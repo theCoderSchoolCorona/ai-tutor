@@ -15,7 +15,6 @@ import math
 import random
 import re
 import unicodedata
-import webbrowser
 from collections import Counter, defaultdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -1538,8 +1537,6 @@ def serve(port: int, open_browser: bool) -> None:
     server = Server((HOST, port), Handler)
     url = f"http://{HOST}:{port}"
     print(f"Clara is at {url}", flush=True)
-    if open_browser:
-        webbrowser.open(url)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
