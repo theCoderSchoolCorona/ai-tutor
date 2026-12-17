@@ -1,0 +1,29 @@
+UNIT 9.3 - MATRICES 3
+MATRIX INVERSION AND SIMULTANEOUS LINEAR EQUATIONS
+9.3.1 INTRODUCTION
+In Matrix Algebra, there is no such thing as division in the usual sense of this word since we
+would eﬀectively be dividing by a table of numbers with the headings of the table removed.
+However, we may discuss an equivalent operation called inversion which is roughly sim-
+ilar to the process in elementary arithmetic where division by a value, a, is the same as
+multiplication by 1
+a.
+For example, consider the solution of a single linear equation in one variable, x, namely
+mx = k,
+for which the solution is obviously
+x = k
+m.
+An apparently over-detailed solution may be set out as follows:
+(a) Pre-multiply both sides of the given equation by m−1, giving
+m−1.(mx) = m−1k.
+(b) Use the Associative Law of Multiplication in elementary arithmetic to rearrange this as
+(m−1.m)x = m−1k.
+(c) Use the property that m−1.m = 1 to conclude that
+1.x = m−1k.
+(d) Use the fact that the number 1 is the multiplicative identity in elementary arithmetic to
+conclude that
+x = m−1k.
+We shall see later how an almost identical sequence of steps, with matrices instead of num-
+bers, can be used to solve a set of simultaneous linear equations with what is called the
+“multiplicative inverse” of a matrix.
+Matrix inversion is a concept which is developed from the rules for matrix multiplication.
+1

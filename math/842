@@ -1,0 +1,32 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+The volume of revolution of a narrow ‘strip’, of width, δx, and height, y, (parallel to the
+y-axis), is a cylindrical ‘shell’, of internal radius x, height, y, and thickness, δx.
+Hence, from the example in the previous section, its second moment about the y-axis is
+2πx3yδx.
+Thus, the total second moment about the y-axis is given by
+lim
+δx→0
+x=b
+X
+x=a
+2πx3yδx =
+Z b
+a
+2πx3y dx.
+Note:
+Second moments about the x-axis will be discussed mainly in the next section of this Unit;
+but we note that, for the volume of revolution, about the x-axis, of a region in the ﬁrst
+quadrant bounded by the y-axis, the lines y = c, y = d and the curve whose equation is
+x = g(y),
+we may reverse the roles of x and y so that the second moment about the x-axis is given by
+Z d
+c
+2πy3x dy.
+3

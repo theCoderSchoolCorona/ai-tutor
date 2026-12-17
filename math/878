@@ -1,0 +1,39 @@
+and
+"dS
+dh
+#
+r const.
+= 2πr.
+These two expressions are called the “partial derivatives of V and S with respect to
+h”.
+Similarly, suppose it were possible for h to be held constant while r is allowed to vary. Then
+the corresponding rates of increase of V and S with respect to r are given by
+"dV
+dr
+#
+h const.
+= 2πrh
+and
+"dS
+dr
+#
+h const.
+= 4πr + 2πh.
+These two expressions are called the “partial derivatives of V and S with respect to
+r”.
+THE NOTATION FOR PARTIAL DERIVATIVES
+In the deﬁning illustration above, the notation used for the partial derivatives of V and
+S was an adaptation of the notation for what will, in future, be referred to as ordinary
+derivatives.
+It was, however, rather cumbersome; and the more standard notation which uses the symbol
+∂rather than d is indicated by restating the earlier results as
+∂V
+∂h = πr2,
+∂S
+∂h = 2πr
+and
+∂V
+∂r = 2πrh,
+∂S
+∂r = 4πr + 2πh.
+3

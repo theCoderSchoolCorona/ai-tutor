@@ -1,0 +1,108 @@
+2. It was shown in Unit 9.6 that the matrix
+A =
+
+
+3
+2
+4
+2
+0
+2
+4
+2
+3
+
+
+has eigenvalues λ = 8,
+and λ = −1 (repeated), with associated eigenvectors
+α
+
+
+2
+1
+2
+
+,
+and β
+
+
+−1
+2
+1
+0
+
++ γ
+
+
+−1
+0
+1
+
+≡
+
+
+−1
+2β −γ
+β
+γ
+
+.
+A set of linearly independent eigenvectors may therefore be given by
+X1 =
+
+
+2
+1
+2
+
+,
+X2 =
+
+
+−1
+2
+1
+0
+
+,
+and
+X3 =
+
+
+−1
+0
+1
+
+.
+Clearly, X1 is orthogonal to X2 and X3, but X2 and X3 are not orthogonal to each other.
+However, we may ﬁnd β and γ such that
+β
+
+
+−1
+2
+1
+0
+
++ γ
+
+
+−1
+0
+1
+
+is orthogonal to
+
+
+−1
+0
+1
+
+.
+We simply require that
+1
+2β + 2γ = 0
+or
+β + 4γ = 0;
+and this will be so, for example, when β = 4 and γ = −1.
+2

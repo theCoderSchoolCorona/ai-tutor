@@ -1,0 +1,34 @@
+UNIT 12.2 - INTEGRATION 2
+INTRODUCTION TO DEFINITE INTEGRALS
+12.2.1 DEFINITION AND EXAMPLES
+So far, all the integrals considered have been “indeﬁnite integrals” since each result has
+contained an arbitrary constant which cannot be assigned a value without further informa-
+tion.
+In practical applications of integration, however, a diﬀerent kind of integral, called a “deﬁ-
+nite integral”, is encountered and is represented by a numerical value rather than a function
+plus an arbitrary constant.
+Suppose that
+Z
+f(x)dx = g(x) + C.
+Then the symbol
+Z b
+a f(x)dx
+is used to mean
+(Value of g(x) + C at x = b) minus (Value of g(x) + C at x = a).
+In other words, since C will cancel out,
+Z b
+a f(x)dx = g(b) −g(a).
+The right hand side of this statement can also be written
+[g(x)]b
+a ,
+a notation which is used as the middle stage of a deﬁnite integral calculation.
+The values a and b are known as the “lower limit” and “upper limit”, respectively, of
+the deﬁnite integral (even when a is larger than b).
+EXAMPLES
+1. Evaluate the deﬁnite integral
+Z
+π
+2
+0
+cos xdx.
+1

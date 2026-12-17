@@ -1,0 +1,38 @@
+Determine
+(a) the probability that one of these tyres will last at most 19000km;
+(b) (i) the mean, (ii) the median and (iii) the standard deviation of the distribution.
+4. The probability density function, f(x), of a random variable, x, is deﬁned by
+f(x) ≡
+ 30x2(1 −x)2
+when 0 < x < 1;
+0
+otherwise.
+Determine the probability that x will take a value within two standard deviations of its
+mean.
+5. The probability density function, f(x), of a random variable, x, is given by
+f(x) ≡
+
+
+
+1
+12xe−x2/12
+when x > 0;
+0
+otherwise.
+Determine (a) the median and (b) the mode for this distribution. Show also, (c), that
+the mean, µ, is given by
+µ =
+Z ∞
+0
+e−x2/12 dx.
+19.4.3 ANSWERS TO EXERCISES
+1. (a) Mean = 1.8; (b) median = 2; (c) mode = 1; (d) standard deviation = 1.34
+2. (a) Mean = 5; (b) median = 3; (c) standard deviation = 4.47
+3. (a) 0.47; (b) (i) mean = 30; (ii) median = 20.8; (iii) standard deviation = 30.
+4. 0.969
+5. (a) Median =
+√
+12 ln 2; (b) mode =
+√
+6.
+6

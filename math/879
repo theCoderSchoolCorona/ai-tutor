@@ -1,0 +1,32 @@
+In this notation, it is understood that each independent variable (except the one with respect
+to which we are diﬀerentiating) is held constant.
+EXAMPLES
+1. Determine the partial derivatives of the following functions with respect to each of the
+independent variables:
+(a)
+z = (x2 + 3y)5;
+Solution
+∂z
+∂x = 5(x2 + 3y)4.2x = 10x(x2 + 3y)4
+and
+∂z
+∂y = 5(x2 + 3y)4.3 = 15(x2 + 3y)4.
+(b)
+w = ze3x−7y;
+Solution
+∂w
+∂x = 3ze3x−7y,
+∂w
+∂y = −7ze3x−7y,
+and
+∂w
+∂z = e3x−7y.
+(c)
+z = x sin(2x2 + 5y).
+Solution
+∂z
+∂x = sin(2x2 + 5y) + 4x2 cos(2x2 + 5y)
+and
+∂z
+∂y = 5x cos(2x2 + 5y).
+4

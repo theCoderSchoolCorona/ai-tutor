@@ -1,0 +1,28 @@
+17.1.5 EXERCISES
+1. Determine the smallest positive solution to the following equations (i) by the Bisec-
+tion Method and (ii) by the Regula Falsi Method, giving your answers correct to four
+signiﬁcant ﬁgures:
+(a)
+x −2sin2x = 0;
+(b)
+ex −cos(x2) −1 = 0.
+2. Use the Newton-Raphson Method to determine the smallest positive solution to each
+of the following equations, correct to ﬁve decimal places:
+(a)
+x4 = 5;
+(b)
+x3 + x2 −4x + 1 = 0;
+(c)
+x −2 = ln x.
+17.1.6 ANSWERS TO EXERCISES
+1. (a)
+x ≃1.849;
+(b)
+x ≃0.6486
+2. (a)
+x ≃1.49535;
+(b)
+x ≃0.27389;
+(c)
+x ≃3.14619
+8

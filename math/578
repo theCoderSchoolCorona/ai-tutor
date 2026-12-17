@@ -1,0 +1,50 @@
+It is perfectly acceptable that the result is expressed in terms of both x and y; this will
+normally happen.
+2. Determine an expression for dy
+dx in the case when
+x2 + 2xy3 + y5 = 4.
+Solution
+Treating y3 and y5 as functions of a function and using the Product Rule in the second
+term on the left hand side,
+2x + 2
+"
+x.3y2 dy
+dx + y3.1
+#
++ 5y4 dy
+dx = 0.
+On rearrangement,
+h
+6xy2 + 5y4i dy
+dx = −(2x + 2y3).
+Hence,
+dy
+dx = −2x + 2y3
+6xy2 + 5y4.
+3. Determine an expression for dy
+dx in the case when
+x2y3 + 9 sin(5x −7y) = 10.
+Solution
+Diﬀerentiating throughout with respect to x and using both the Product Rule and the
+Function of a Function Rule, we obtain
+x2.3y2 dy
+dx + y3.2x + 9 cos(5x −7y).
+"
+5 −7dy
+dx
+#
+= 0.
+On rearrangment,
+h
+3x2y2 −63 cos(5x −7y)
+i dy
+dx = −
+h
+2xy3 + 45 cos(5x −7y)
+i
+.
+Thus,
+dy
+dx = −2xy3 + 45 cos(5x −7y)
+3x2y2 −63 cos(5x −7y).
+2

@@ -1,0 +1,25 @@
+6.3.3 PRODUCTS AND QUOTIENTS IN POLAR FORM
+Let us suppose that two complex numbers z1 and z2 have already been expressed in polar
+form, so that
+z1 = r1(cos θ1 + j sin θ1) = r1̸ θ1
+and
+z2 = r2(cos θ2 + j sin θ2) = r2̸ θ2.
+It is then possible to establish very simple rules for determining both the product and the
+quotient of the two complex numbers. The explanation is as follows:
+(a) The Product
+z1.z2 = r1.r2(cos θ1 + j sin θ1).(cos θ2 + j sin θ2).
+That is,
+z1.z2 = r1.r2([cos θ1. cos θ2 −sin θ1. sin θ2] + j[sin θ1. cos θ2 + cos θ1. sin θ2]).
+Using trigonometric identities, this reduces to
+z1.z2 = r1.r2(cos[θ1 + θ2] + j sin[θ1 + θ2]) = r1.r2̸ [θ1 + θ2].
+We have shown that, to determine the product of two complex numbers in polar form, we
+construct the product of their modulus values and the sum of their argument values.
+(b) The Quotient
+z1
+z2
+= r1
+r2
+(cos θ1 + j sin θ1)
+(cos θ2 + j sin θ2).
+On multiplying the numerator and denominator by cos θ2 −j sin θ2, we obtain
+5

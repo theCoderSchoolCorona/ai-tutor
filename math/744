@@ -1,0 +1,32 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+But here we simply interchange the roles of x and y in the original formula for rotation about
+the x-axis; that is
+V =
+Z d
+c
+πx2 dy.
+Similarly, the volume of rotation of the above area about the x-axis is given by
+V =
+Z d
+c
+2πyx dy.
+13.3.3 EXERCISES
+1. By using a straight line through the origin, obtain a formula for the volume, V , of a
+solid right-circular cone with height, h, and base radius, r.
+2. Determine the volume obtained when the segment straight line
+y = 5 −4x,
+lying between x = 0 and x = 1, is rotated through 2π radians about (a) the x-axis and
+(b) the y-axis.
+3. Determine the volume obtained when the part of the curve
+y = cos 3x,
+lying between x = π
+6 and x = π
+3, is rotated through 2π radians about the x-axis.
+5

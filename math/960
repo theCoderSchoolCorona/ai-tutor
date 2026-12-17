@@ -1,0 +1,32 @@
+Conclusion
+The stationary values of the function, z ≡f(x, y), subject to the constraint that g(x, y) = 0,
+occur at the points for which the function
+φ(x, y, λ) ≡f(x, y) + λg(x, y)
+has stationary values.
+The number, λ, is called a “Lagrange multiplier”.
+Notes:
+(i) In order to determine the nature of the stationary values of z, it will usually be necessary
+to examine the geometrical conditions in the neighbourhood of the stationary points.
+(ii) The Lagrange multiplier method may also be applied to functions of three or more
+independent variables.
+EXAMPLES
+1. Determine any local maxima or local minima of the function,
+z ≡3x2 + 2y2,
+subject to the constraint that x + 2y −1 = 0.
+Solution
+Firstly, we write
+φ(x, y, λ) ≡3x2 + 2y2 + λ(x + 2y −1).
+Then,
+∂φ
+∂x ≡6x + λ,
+∂φ
+∂y ≡4y + 2λ and ∂φ
+∂λ ≡x + 2y −1.
+The third of these is already equal to zero; but we equate the ﬁrst two to zero, giving
+6x + λ
+=
+0,
+2y + λ
+=
+0.
+5

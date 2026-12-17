@@ -1,0 +1,77 @@
+UNIT 19.6 - PROBABILITY 6
+STATISTICS FOR THE BINOMIAL DISTRIBUTION
+19.6.1 CONSTRUCTION OF HISTOGRAMS
+Elementary discussion on the presentation of data, in the form of frequency tables, histograms
+etc., usually involves experiments which are actually carried out.
+But we illustrate now how the binomial distribution may be used to estimate the results of
+a certain kind of experiment before it is performed.
+EXAMPLE
+For four coins, tossed 32 times, construct a histogram showing the expected number of
+occurrences of 0,1,2,3,4..... heads.
+Solution
+Firstly, in a single toss of the four coins, the probability of head (or tail) for each coin is 1
+2.
+The terms in the expansion of
+
+1
+2 + 1
+2
+4 give the probabilities of exactly 0,1,2,3 and 4 heads,
+respectively.
+The expansion is
+1
+2 + 1
+2
+4
+≡
+1
+2
+4
++ 4
+1
+2
+3 1
+2
+
++ 6
+1
+2
+2
++ 4
+1
+2
+ 1
+2
+2
++
+1
+2
+4
+.
+That is,
+1
+2 + 1
+2
+4
+≡
+1
+2
+4
+(1 + 4 + 6 + 4 + 1),
+showing that the probabilities of 0,1,2,3 and 4 heads in a single toss of four coins are
+1
+16,
+1
+4,
+6
+16,
+1
+4,
+and
+1
+16, respectively.
+Therefore, in 32 tosses of four coins, we may expect 0 heads, twice; 1 head, 8 times; 2 heads,
+12 times; 3 heads, 8 times and 4 heads, twice.
+The following histogram uses class-intervals for which each member is, in fact, situated at
+the mid-point:
+1

@@ -1,0 +1,52 @@
+2. For the series
+∞
+X
+r=1
+ur =
+∞
+X
+r=1
+2r,
+ur+1
+ur
+= 2r+1
+2r
+= 2.
+Thus,
+lim
+r→∞
+ur+1
+ur
+= lim
+r→∞2 = 2.
+The limiting value is greater than 1 so that the series diverges.
+2.3.3 EXERCISES
+1. Use the “r-th Term Test” to show that the following series are divergent:
+(a)
+∞
+X
+r=1
+r
+r + 2;
+(b)
+∞
+X
+r=1
+1 + 2r2
+1 + r2 .
+2. Use the “Comparison Test” to determine whether the following series are convergent or
+divergent:
+(a)
+∞
+X
+r=1
+1
+(r + 1)(r + 2);
+(b)
+∞
+X
+r=1
+r
+√
+r6 + 1;
+11

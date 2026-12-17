@@ -1,0 +1,39 @@
+UNIT 10.5 - DIFFERENTIATION 5
+IMPLICIT AND PARAMETRIC FUNCTIONS
+10.5.1 IMPLICIT FUNCTIONS
+Some relationships between two variables x and y do not give y explicitly in terms of x (or
+x explicitly in terms of y); but, nevertheless, it is implied that one of the two variables is
+a function of the other. In the work which follows, we shall normally assume that y is a
+function of x.
+Consider, for instance, the relationship
+x2 + y2 = 16,
+which is not explicit for either x or y but could, if desired, be written in one of the two forms
+y = ±
+√
+16 −x2 or x = ±
+q
+16 −y2.
+By contrast, consider the relationship
+x2y3 + 9 sin(5x −7y) = 10.
+In this case, there is no apparent way of stating either variable explicitly in terms of the
+other; yet we may still wish to calculate dy
+dx or even dx
+dy.
+Such relationships between x and y are said to be “implicit relationships” and, in the
+technique of “implicit diﬀerentiation”, we simply diﬀerentiate each term in the relation-
+ship with respect to the same variable without attempting to rearrange the formula.
+EXAMPLES
+1. Determine an expression for dy
+dx in the case when
+x2 + y2 = 16.
+Solution
+Treating y2 as a function of a function, we have
+2x + 2y dy
+dx = 0.
+Hence,
+dy
+dx = −2x
+2y
+= −x
+y .
+1

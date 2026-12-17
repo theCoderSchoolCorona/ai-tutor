@@ -1,0 +1,38 @@
+-
+6
+x
+y
+O
+-
+6
+X
+Y
+O′
+In the above diagram, everything is drawn in the ﬁrst quadrant, but the relationships ob-
+tained between the old and new co-ordinates will apply in all situations. They are
+X = x −h
+and
+Y = y −k
+or
+x = X + h
+and
+y = Y + k.
+EXAMPLE
+Given the straight line,
+y = 3x + 11,
+determine its equation referred to new axes with new origin at the point (−2, 5).
+Solution
+Using
+x = X −2
+and
+y = Y + 5,
+we obtain
+Y + 5 = 3(X −2) + 11.
+That is,
+Y = 3X,
+which is a straight line through the new origin with gradient 3.
+Note:
+If we had spotted that the point (−2, 5) was on the original line, the new line would be
+bound to pass through the new origin; and its gradient would not alter in the change of
+origin.
+7

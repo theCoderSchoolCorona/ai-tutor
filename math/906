@@ -1,0 +1,28 @@
+Substituting this result into (2) gives
+sin x + dA
+dy ≡1 + sin x.
+That is,
+dA
+dy ≡1;
+and, hence,
+A(y) ≡y + constant.
+We conclude that
+f(x, y) ≡x2
+2 + y sin x + y + constant.
+2. Verify that the expression,
+(yz + 2)dx + (xz + 6y)dy + (xy + 3z2)dz,
+is an exact diﬀerential and obtain the function of which it is the total diﬀerential.
+Solution
+Firstly,
+∂
+∂y(yz + 2) ≡∂
+∂x(xz + 6y) ≡z,
+∂
+∂z(xz + 6y) ≡∂
+∂y(xy + 3z2) ≡x,
+and
+∂
+∂x(xy + 3z2) ≡∂
+∂z(yz + 2) ≡y,
+so that the given expression is an exact diﬀerential.
+6

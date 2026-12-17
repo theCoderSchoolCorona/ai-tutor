@@ -1,0 +1,64 @@
+= 3a3
+Z
+π
+2
+0
+cos7θ sin θ dθ
+= 3a2
+"
+−cos8θ
+8
+# π
+2
+0
+= 3a3
+8 .
+Similarly, the second moment about the x-axis is given by
+Z
+π
+2
+0
+y2
+v
+u
+u
+t
+ dx
+dθ
+!2
++
+ dy
+dθ
+!2
+dθ =
+Z
+π
+2
+0
+a2sin6θ.(3a cos θ sin θ) dθ
+= 3a3
+Z
+π
+2
+0
+sin7θ cos θ dθ = 3a3
+"sin8θ
+8
+# π
+2
+0
+= 3a3
+8 ,
+though, again, this second result could be deduced, by symmetry, from the ﬁrst.
+13.10.4 THE RADIUS OF GYRATION OF AN ARC
+Having calculated the second moment of an arc about a certain axis it is possible to determine
+a positive value, k, with the property that the second moment about the axis is given by
+sk2, where s is the total length of the arc.
+We simply divide the value of the second moment by s in order to obtain the value of k2
+and, hence, the value of k.
+The value of k is called the “radius of gyration” of the given arc about the given axis.
+Note:
+The radius of gyration eﬀectively tries to concentrate the whole arc at a single point for the
+purposes of considering second moments; but, unlike a centroid, this point has no speciﬁc
+location.
+7

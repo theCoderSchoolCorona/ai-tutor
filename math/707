@@ -1,0 +1,45 @@
+where a, b and c are constants; though, in most exercises, one or more of these constants
+will be zero.
+In order to make the substitution, we make the following observations:
+(i)
+sin x ≡2 sin(x/2). cos(x/2) ≡2 tan(x/2).cos2(x/2) ≡2 tan(x/2)
+sec2(x/2) ≡
+2 tan(x/2)
+1 + tan2(x/2).
+Hence,
+sin x ≡
+2t
+1 + t2.
+(ii)
+cos x ≡cos2(x/2)−sin2(x/2) ≡cos2(x/2)
+h
+1 −tan2(x/2)
+i
+≡1 −tan2(x/2)
+sec2(x/2)
+≡1 −tan2(x/2)
+1 + tan2(x/2).
+Hence,
+cos x ≡1 −t2
+1 + t2.
+(iii)
+dt
+dx ≡1
+2sec2(x/2) ≡1
+2
+h
+1 + tan2(x/2)
+i
+≡1
+2[1 + t2].
+Hence,
+dx
+dt ≡
+2
+1 + t2.
+EXAMPLES
+1. Determine the indeﬁnite integral
+Z
+1
+1 + sin x dx
+3

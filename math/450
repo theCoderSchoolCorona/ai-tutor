@@ -1,0 +1,57 @@
+For example,
+
+
+x
+y
+z
+
+=
+
+
+1
+2
+3
+
+
+implies that x = 1, y = 2 and z = 3.
+We shall meet this type of conclusion later in a discussion on the solution, by matrices, of a
+set of simultaneous equations (see Unit 9.3).
+2. Addition and Subtraction
+The scientiﬁc applications of matrices require us to deﬁne the sum and diﬀerence of two
+matrices only when they have the same order.
+The sum of two matrices of order m × n is formed by adding together the pairs of elements
+in corresponding positions. Similarly, the diﬀerence of two matrices of order m×n is formed
+by subtracting the pairs of elements in corresponding positions.
+In symbols, we could say that
+[aij]m×n ± [bij]m×n = [cij]m×n ,
+where
+cij = aij ± bij.
+Note:
+It may occur, in a calculation, that a matrix has to be subtracted from itself, in which case
+we would obtain another matrix of the same order but whose elements are all zero. This
+type of matrix is called a“null matrix” and may be denoted, for short, by [0]m×n or just
+[0] when the order is understood.
+ILLUSTRATION
+A grocer has two shops and, in each shop, he sells apples, oranges and bananas. The sales,
+in kilogrammes, of each fruit for the two shops on two separate days are represented by the
+matrices
+ 36
+25
+10
+20
+30
+15
+
+and
+ 40
+30
+12
+22
+35
+20
+
+where the rows refer to the two shops and the columns refer to apples, oranges and bananas
+respectively.
+The total sales, in kilogrammes, of each fruit for the two shops on both days together are
+represented by the matrix
+6

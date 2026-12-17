@@ -1,0 +1,36 @@
+UNIT 15.5 - ORDINARY DIFFERENTIAL EQUATIONS 5
+SECOND ORDER EQUATIONS (B)
+15.5.1 NON-HOMOGENEOUS DIFFERENTIAL EQUATIONS
+The following discussion will examine the solution of the second order linear diﬀerential
+equation
+ad2y
+dx2 + bdy
+dx + cy = f(x),
+in which a, b and c are constants, but f(x) is not identically equal to zero.
+The Particular Integral and Complementary Function
+(i) Suppose that y = u(x) is any particular solution of the diﬀerential equation; that is, it
+contains no arbitrary constants. In the present context, we shall refer to such particular so-
+lutions as “particular integrals” and systematic methods of ﬁnding them will be discussed
+later.
+It follows that
+ad2u
+dx2 + bdu
+dx + cu = f(x).
+(ii) Suppose also that we make the substitution y = u(x) + v(x) in the original diﬀerential
+equation to give
+ad2(u + v)
+dx2
++ bd(u + v)
+dx
++ c(u + v) = f(x).
+That is,
+ad2u
+dx2 + bdu
+dx + cu + ad2v
+dx2 + bdv
+dx + cv = f(x);
+and, hence,
+ad2v
+dx2 + bdv
+dx + cv = 0.
+1

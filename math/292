@@ -1,0 +1,30 @@
+UNIT 5.11 - GEOMETRY 11 - POLAR CURVES
+5.11.1 INTRODUCTION
+The concept of polar co-ordinates was introduced in Unit 5.1 as an alternative method, to
+cartesian co-ordinates, of specifying the position of a point in a plane. It was also seen that
+a relationship between cartesian co-ordinates, x and y, may be converted into an equivalent
+relationship between polar co-ordinates, r and θ by means of the formulae,
+x = r cos θ,
+and y = r sin θ,
+while the reverse process may be carried out using the formulae
+r2 = x2 + y2 and θ = tan−1(y/x).
+Sometimes the reverse process may be simpliﬁed by using a mixture of both sets of formulae.
+In this Unit, we shall consider the graphs of certain relationships between r and θ without
+necessarily refering to the equivalent of those relationships in cartesian co-ordinates. The
+graphs obtained will be called “polar curves”.
+Note:
+In Unit 5.1, no consideration was given to the possibility of negative values of r; in fact,
+when polar co-ordinates are used in the subject of complex numbers (see Units 6.1 - 6.6)
+r is not allowed to take negative values.
+However, for the present context it will be necessary to assign a meaning to a point (r, θ),
+in polar co-ordinates, when r is negative.
+We simply plot the point at a distance of |r| along the θ −180◦line; and, of course, this
+implies that, when r is negative, the point (r, θ) is the same as the point (|r|, θ −180◦)
+5.11 2 THE USE OF POLAR GRAPH PAPER
+For equations in which r is expressed in terms of θ, it is convenient to plot values of r against
+values of θ using a special kind of graph paper divided into small cells by concentric circles
+and radial lines.
+The radial lines are usually spaced at intervals of 15◦and the concentric circles allow a scale
+to be chosen by which to measure the distances, r, from the pole.
+We illustrate with examples:
+1

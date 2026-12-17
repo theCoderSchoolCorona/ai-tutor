@@ -1,0 +1,52 @@
+Hence,
+d2y
+dx2 =
+d
+dt
+h
+dy
+dx
+i
+dx
+dt
+.
+In the present example, therefore, we obtain
+d2y
+dx2 =
+d
+dt
+h
+1
+t
+i
+6t
+=
+−1
+t2
+6t = −1
+6t3.
+Note:
+For a function f(x), an alternative notation for the derivatives of order two, three, four, etc.
+is
+f ′′(x), f ′′′(x), f (iv)(x), etc.
+10.8.2 EXERCISES
+1. Obtain expressions for d2y
+dx2 in the following cases:
+(a)
+y = 4x3 −7x2 + 5x −17;
+(b)
+y = (3x −2)10;
+(c)
+y = x2e4x;
+(d)
+y = x −1
+x + 1.
+2. If y = sin 3x, evaluate d2y
+dx2 when x = π
+4.
+3. If x2 + y2 −2x + 2y = 23 determine the values of dy
+dx and d2y
+dx2 at the point where x = −2
+and y = 3.
+4. If x = 3(1 −cos θ) and y = 3(θ −sin θ), show that
+3

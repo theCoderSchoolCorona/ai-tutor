@@ -1,0 +1,44 @@
+The characteristic equation is given by
+0 = |A −λI| =
+
+a1 −λ
+b1
+c1
+0
+b2 −λ
+c2
+0
+0
+c3 −λ
+
+= (a1 −λ)(b2 −λ)(c3 −λ).
+Hence, λ = a1, b2 or c3.
+A similar proof holds for a “lower-triangular matrix”.
+Note:
+A special case of both a lower-triangular matrix and an upper-triangular matrix is a diagonal
+matrix.
+(x) The sum of the eigenvalues of a matrix is equal to the trace of the matrix
+(the sum of the diagonal elements) and the product of the eigenvalues is equal
+to the determinant of the matrix.
+ILLUSTRATION
+We consider the case of a 2 × 2 matrix, A, given by
+A =
+ a1
+b1
+a2
+b2
+
+.
+The characteristic equation is
+0 =
+
+a1 −λ
+b1
+a2
+b2 −λ
+ = λ2 −(a1 + b2)λ + (a1b2 −a2b1).
+But, for any quadratic equation, aλ2 + bλ + c = 0, the sum of the solutions is equal to −b/a
+and the product of the solutions is equal to c/a.
+In this case, therefore, the sum of the solutions is a1 + b2, while the product of the solutions
+is a1b2 −a2b1.
+4

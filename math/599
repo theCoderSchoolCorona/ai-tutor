@@ -1,0 +1,34 @@
+UNIT 10.8 - DIFFERENTIATION 8
+HIGHER DERIVATIVES
+10.8.1 THE THEORY
+In most of the examples (seen in earlier Units) on diﬀerentiating a function of x with respect
+to x, the result obtained has been another function of x. In general, this will be the case
+and the possibilty arises of diﬀerentiating again with respect to x.
+This would occur, for example, in the case when the formula
+y = f(x)
+represents the distance, y, travelled by a moving object at time, x.
+The speed of the moving object is the rate of increase of distance with respect to time; that
+is, dy
+dx. But a second quantity called acceleration is deﬁned as the rate of increase of speed
+with respect to time. It is therefore represented by the symbol
+d
+dx
+"dy
+dx
+#
+;
+but this is usually written as
+d2y
+dx2
+and is pronounced “d two y by dx squared”.
+We could, if necessary, diﬀerentiate over and over again to obtain the derivatives of order
+three, four, etc., namely
+d3y
+dx3 and d4y
+dx4,
+etc.
+EXAMPLES
+1. If y = sin 2x, show that
+d2y
+dx2 + 4y = 0.
+1

@@ -1,0 +1,31 @@
+UNIT 19.8 - PROBABILITY 8
+THE NORMAL DISTRIBUTION
+19.8.1 LIMITING POSITION OF A FREQUENCY POLYGON
+The distribution considered here is also appropriate to examples where the number of tri-
+als is large and, hence, the calculation of frequencies and probabilities, using the binomial
+distribution, would be inconvenient.
+We shall introduce the “normal distribution” by considering the histograms of the bino-
+mial distribution for a toss of 32 coins as the number of coins increases.
+The probability of obtaining a head is 1
+2 and the probability of obtaining a tail is also 1
+2.
+(i) One Coin
+32
+1
+2 + 1
+2
+1
+= 32
+1
+2 + 1
+2
+
+= 16 + 16.
+-
+16
+6
+0
+1
+No. of heads in 32 tosses of 1 coin
+Freq.
+1

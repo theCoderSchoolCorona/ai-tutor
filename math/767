@@ -1,0 +1,43 @@
+2. Determine the ﬁrst moments about the x-axis and the y-axis of the ﬁrst quadrant arc
+of the curve with parametric equations
+x = acos3θ,
+y = asin3θ.
+Solution
+-
+6
+x
+y
+O
+Firstly, we have
+dx
+dθ = −3acos2θ sin θ and dy
+dθ = 3asin2θ cos θ.
+Hence, the ﬁrst moment about the x-axis is given by
+−
+Z 0
+π
+2
+y
+q
+9a2cos4θsin2θ + 9a2sin4θcos2θ dθ,
+which, on using cos2θ + sin2θ ≡1, becomes
+Z
+π
+2
+0
+asin3θ.3a cos θ sin θ dθ
+= 3a2
+Z
+π
+2
+0
+sin4θ cos θ dθ
+= 3a2
+"sin5θ
+5
+# π
+2
+0
+= 3a2
+5 .
+6

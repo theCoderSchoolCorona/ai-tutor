@@ -1,0 +1,52 @@
+The matrix, P, may now be determined from the formula
+(2I −M)P = N;
+or, in more detail,
+ 2
+−1
+4
+7
+
+.P = N.
+Hence,
+P = 1
+18
+ 7
+1
+−4
+2
+
+.
+ 1
+0
+
+= 1
+18
+ 7
+−4
+
+.
+The general solution, in this case, is
+X = A
+ 1
+−1
+
+e−t + B
+ 1
+−4
+
+e−4t + 1
+18
+ 7
+−4
+
+e2t.
+(c) g(t) ≡sin t
+Trial solution X = P sin t + Q cos t.
+We require that
+P cos t −Q sin t = M(P sin t + Q cos t) + N sin t.
+Equating the matrix coeﬃcients of cos t and sin t,
+P = MQ and
+−Q = MP + N,
+which means that
+−Q = M2Q + N or (M2 + I)Q = −N.
+5

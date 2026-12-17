@@ -1,0 +1,37 @@
+13.6.5 EXERCISES
+1. Determine the ﬁrst moment about the y-axis of the arc of the curve with equation
+y = x2,
+lying between x = 0 and x = 1.
+2. Determine the ﬁrst moment about the x-axis of the arc of the curve with equation
+x = 5y2,
+lying between y = 0.1 and y = 0.5.
+3. Determine the ﬁrst moment about the x-axis of the arc of the curve with equation
+y = 2√x,
+lying between x = 3 and x = 24.
+4. Verify, using integration, that the centroid of the straight line segment, deﬁned by the
+equation
+y = 3x + 2,
+from x = 0 to x = 1, lies at its centre point.
+5. Determine the cartesian co-ordinates of the centroid of the arc of the circle given para-
+metrically by
+x = 5 cos θ,
+y = 5 sin θ,
+from θ = −π
+6 to θ = π
+6.
+6. For the curve whose equation is
+9y2 = x(3 −x)2,
+show that
+dy
+dx = 1 −x
+2√x .
+Hence show that the centroid of the ﬁrst quadrant arch of this curve lies at the point
+
+7
+5,
+√
+3
+4
+
+.
+10

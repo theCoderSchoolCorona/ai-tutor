@@ -1,0 +1,40 @@
+16.9.2 EXERCISES
+1. Determine the inverse Z-Transforms of each of the following functions, F(z):
+(a)
+F(z) ≡
+z
+z −1;
+(b)
+F(z) ≡
+z
+z + 1;
+(c)
+F(z) ≡
+2z
+2z −1;
+(d)
+F(z) ≡
+z
+3z + 1;
+(e)
+F(z) ≡
+z
+(z −1)(z + 2);
+(f)
+F(z) ≡
+z
+(2z + 1)(z −3);
+(g)
+F(z) ≡
+z2
+(2z + 1)(z −1).
+2. Determine the inverse Z-Transform of each of the following functions, F(z), and list the
+ﬁrst ﬁve terms of the sequence obtained:
+(a)
+F(z) ≡
+1
+z −1;
+(b)
+F(z) ≡z + 2
+z + 1;
+3

@@ -1,0 +1,60 @@
+2. Determine the indeﬁnite integral
+z =
+Z
+cos(3 −5x)dx.
+Solution
+Putting u = 3 −5x gives du
+dx = −5 and hence dx
+du = −1
+5.
+Thus,
+z =
+Z
+cos u. −1
+5du = −1
+5 sin u + C.
+That is,
+z = −1
+5 sin(3 −5x) + C,
+as before.
+3. Determine the indeﬁnite integral
+z =
+Z
+e4x+1dx.
+Solution
+Putting u = 4x + 1 gives du
+dx = 4 and, hence, dx
+du = 1
+4.
+Thus,
+z =
+Z
+eu.1
+4du = eu
+4 + C.
+That is,
+z = e4x+1
+4
++ C,
+as before.
+4. Determine the indeﬁnite integral
+z =
+Z
+1
+7x + 3dx.
+Solution
+Putting u = 7x + 3 gives du
+dx = 7 and, hence, dx
+du = 1
+7
+Thus,
+z =
+Z 1
+u.1
+7du = 1
+7 ln u + C.
+That is,
+z = 1
+7 ln(7x + 3) + C,
+as before.
+7

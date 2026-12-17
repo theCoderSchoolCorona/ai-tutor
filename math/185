@@ -1,0 +1,49 @@
+We also observe that, whenever the angle on the right-hand-side is a right-angle, the Cosine
+Rule reduces to Pythagoras’ Theorem.
+The Proof of the Sine Rule
+In the diagram encountered earlier, suppose we draw the perpendicular ( of length h) from
+the vertex C onto the side AB.
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@@
+A
+B
+C
+b
+a
+c
+x
+c −x
+h
+Then h
+b = sin bA and h
+a = sin bB. In other words,
+b sin bA = a sin bB
+or
+b
+sin bB =
+a
+sin bA.
+Clearly, the remainder of the Sine Rule can be obtained by considering the perpendicular
+drawn from a diﬀerent vertex.
+The Proof of the Cosine Rule
+Using the same diagram as for the Sine Rule, we can assume that the side AB has lengths
+x and c −x either side of the foot of the perpendicular drawn from C. Hence
+h2 = b2 −x2
+and, at the same time,
+h2 = a2 −(c −x)2.
+Expanding and equating the two expressions for h2, we obtain
+b2 −x2 = a2 −c2 + 2cx −x2
+that is
+a2 = b2 + c2 −2xc.
+But x = b cos bA, and so
+a2 = b2 + c2 −2bc cos bA.
+3

@@ -1,0 +1,28 @@
+(r1 • n) + t0n2 = d.
+Hence,
+t0 = d −(r1 • n)
+n2
+Finally, the vector P0P1 = (r1 + t0n) −r1 = t0n
+and its magnitude, t0n, will be the perpendicular distance, p, of the point P1 from the plane.
+In other words,
+p = d −(r1 • n)
+n
+.
+Note:
+In terms of cartesian co-ordinates, this formula is equivalent to
+p = d −(ax1 + by1 + cz1)
+√
+a2 + b2 + c2
+,
+where a, b and c are the i, j and k components of n respectively.
+EXAMPLE
+Determine the perpendicular distance, p, of the point (2, −3, 4) from the plane whose carte-
+sian equation is x + 2y + 2z = 13.
+Solution
+From the cartesian formula
+p = 13 −[(1)(2) + (2)(−3) + (2)(4)]
+√
+12 + 22 + 22
+= 9
+3 = 3.
+7

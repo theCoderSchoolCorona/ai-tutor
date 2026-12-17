@@ -1,0 +1,30 @@
+-
+20
+15
+10
+5
+6
+7.5
+16.5
+22.5
+37.5
+The total area of the histogram = 90 × 3 = 270.
+Half the area of the histogram = 135.
+The area up as far as 16.5 = 3 × 37 = 111 while the area up as far as 19.5 = 3 × 56 = 168;
+hence the Median must lie between 16.5 and 19.5
+The Median = 16.5 + x where 18x = 135 −111 = 24 since 18 is the frequency of the class
+interval 16.5 −19.5
+That is,
+x = 24
+18 = 4
+3 ≃1.33,
+giving a Median of 17.83
+Notes:
+(i) The median, in this case, is close to the arithmetic mean since the distribution is fairly
+symmetrical.
+(ii) If a sequence of zero frequencies occurs, it may be necessary to take the arithmetic mean
+of two class mid-points, which are not consecutive to each other.
+(iii) Another example of the advantage of median over arithmetic mean would be the average
+life of 100 electric lamps. To ﬁnd the arithmetic mean, all 100 must be tested; but to ﬁnd
+the median, the testing may stop after the 51st.
+6

@@ -1,0 +1,46 @@
+y =
+√
+a2 −x2
+and, for the lower half,
+y = −
+√
+a2 −x2.
+Considering, ﬁrstly, the upper half,
+dy
+dx = −
+x
+√
+a2 −x2
+and
+d2y
+dx2 = −
+√
+a2 −x2 +
+x2
+√
+a2−x2
+a2 −x2
+= −
+a2
+(a2 −x2)
+3
+2 .
+Therefore,
+κ =
+−
+a2
+(a2−x2)
+3
+2
+
+1 +
+x2
+a2−x2
+ 3
+2 = −a2
+a3 = −1
+a.
+For the lower half of the circle,
+κ = 1
+a.
+5

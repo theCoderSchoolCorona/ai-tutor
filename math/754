@@ -1,0 +1,38 @@
+UNIT 13.5 - INTEGRATION APPLICATIONS 5
+SURFACES OF REVOLUTION
+13.5.1 SURFACES OF REVOLUTION ABOUT THE X-AXIS
+The problem, in this unit, is to calculate the surface area obtained when the arc of the curve,
+with equation
+y = f(x),
+joining the two points, P and Q, on the curve, at which x = a and x = b, is rotated through
+2π radians about the x-axis or the y-axis.
+-
+6
+δx
+a
+b
+x
+y
+O
+P
+Q
+For two neighbouring points along the arc, the part of the curve joining them may be
+considered, approximately, as a straight line segment.
+Hence, if these neighbouring points are separated by distances of δx and δy, parallel to
+the x-axis and the y-axis, respectively, then the length, δs, of arc between them is given,
+approximately, by
+δs ≃
+q
+(δx)2 + (δy)2 =
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx,
+using Pythagoras’s Theorem.
+When the arc, of length δs, is rotated through 2π radians about the x-axis, it generates a
+thin band whose area is, approximately,
+1

@@ -1,0 +1,32 @@
+X
+R
+(x −x)δV =
+X
+R
+xδV −x
+X
+R
+δV = V x −V x = 0.
+EXAMPLES
+1. Determine the position of the centroid of a solid right-circular cylinder with height, a,
+and radius, b.
+Solution
+- x
+6
+y
+b
+a
+O
+Using Example 1 in Section 13.8.2, the centroid will lie on the x-axis and the ﬁrst
+moment about a plane through the origin, perpendicular to the x-axis is πa2b2
+2
+.
+Also, the volume is πb2a.
+Hence,
+x =
+πa2b2
+2
+πb2a = a
+2,
+as we would expect for a cylinder.
+6

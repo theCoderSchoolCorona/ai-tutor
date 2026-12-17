@@ -1,0 +1,31 @@
+EXAMPLE
+Classify the function f(x) ≡sin4x. tan x as even, odd or neither even nor odd.
+Solution
+f(−x) ≡sin4(−x). tan(−x) ≡sin4x.[−tan x] ≡−sin4x. tan x.
+The function, f(x), is therefore odd.
+10.1.7 EXERCISES
+1. If
+f(x) ≡3 + cos2
+x
+2
+
+determine the values of f(0), f(π), f(π
+2).
+2. If
+f(x) ≡2x and g(x) ≡x2,
+verify that
+f[g(x)]̸ ≡g[f(x)].
+3. If
+f(x) ≡x2 −4x + 6,
+verify that
+f(2 −x) ≡f(2 + x).
+4. Determine simple functions f(x) and g(x) such that the following functions can be
+identiﬁed with f[g(x)]:
+(a)
+3(x2 + 2)3;
+(b)
+(x2 + 1)−1
+2;
+(c)
+cos2x.
+10

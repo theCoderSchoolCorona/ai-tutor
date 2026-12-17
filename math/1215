@@ -1,0 +1,27 @@
+Note:
+For collections of individual values, quartiles may need to be calculated as the arithmetic
+mean of two consecutive values.
+EXAMPLES
+1. (a) The 25th percentile = The 1st quartile.
+(b) The 5th Decile = The median.
+(c) The 85th Percentile = the point at which 85% of the values fall below it and 15%
+above it.
+2. For the collection of values
+5, 12, 13, 19, 25, 26, 30, 33,
+the quartiles are 12.5, 22 and 28.
+3. For the collection of values
+5, 12, 13, 19, 25, 26, 30,
+the quartiles are 12.5, 19 and 25.5
+18.2.6 EXERCISES
+1. The arithmetic mean of 75 observations is 52.6 and the arithmetic mean of 25 similar
+observations is 48.4; determine the Arithmetic Mean of all 100 observations.
+2. Of 500 students, whose mean height is 67.8 inches, 150 are women. If the mean height
+of 150 women is 62.0 inches, what is the mean height of the men ?
+3. By coding the following collection of data, determine the arithmetic mean correct to
+three places of decimals:
+1.847, 1.843, 1.842, 1.847, 1.848, 1.841, 1.845
+4. Using a histogram of the frequency distribution shown, determine
+(a) the arithmetic mean;
+(b) the median class;
+(c) the median;
+8

@@ -1,0 +1,49 @@
+13.16.2 THE PRESSURE ON AN IMMERSED PLATE
+We now consider a rectangular plate, with dimensions a and (d2 −d1), immersed vertically
+in a liquid as shown below.
+a
+
+-
+P
+Q
+δz
+z
+6
+?
+d1
+6
+?
+d2
+6
+?
+Surface
+For a thin strip, PQ, of width, δz, at a depth, z, below the surface of the liquid, the thrust
+on PQ will be the pressure at P multiplied by the area of the strip; that is, wz × aδz.
+The total thrust on the whole plate will therefore be
+z=d2
+X
+z=d1
+wazδz.
+Allowing δz to tend to zero, the total thrust becomes
+Z d2
+d1
+waz dz =
+"waz2
+2
+#d2
+d1
+= wa
+2 (d2
+2 −d2
+1).
+This may be written
+wa(d2 −d1)
+ d2 + d1
+2
+!
+,
+where, in this form, a(d2 −d1) is the area of the plate and d2+d1
+2
+is the depth of the centroid
+of the plate.
+2

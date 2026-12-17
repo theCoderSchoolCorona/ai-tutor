@@ -1,0 +1,53 @@
+Z a
+0
+πxb2 dx =
+"πx2b2
+2
+#a
+0
+= πa2b2
+2
+.
+2. Determine the ﬁrst moment of volume, about its plane base, of a solid hemisphere with
+radius a.
+Solution
+Let us consider the volume of revolution about the x-axis of the region, bounded in the
+ﬁrst quadrant, by the x-axis, y-axis and the circle whose equation is
+x2 + y2 = a2.
+- x
+6
+y
+O
+
+
+
+
+a
+The ﬁrst moment of the volume about a plane through the origin, perpendicular to the
+x-axis is given by
+Z a
+0
+πx(a2 −x2) dx =
+"
+π(
+ a2x2
+2
+−x4
+4
+!#a
+0
+= π
+ a4
+2 −a4
+4
+!
+= πa4
+4 .
+Note:
+The symmetry of the solid ﬁgures in the above two examples shows that their ﬁrst
+moments about a plane through the origin, perpendicular to the y-axis would be zero.
+This is because, for each yδV in the calculation of the total ﬁrst moment, there will be
+a corresponding −yδV .
+In much the same way, the ﬁrst moments of volume about the xy-plane (or indeed any
+plane of symmetry) would also be zero.
+4

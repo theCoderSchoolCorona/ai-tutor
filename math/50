@@ -1,0 +1,28 @@
+1.4.2 LOGARITHMS IN GENERAL
+In practice, with scientiﬁc work, only two bases of logarithms are ever used; but it will be
+useful to include here a general discussion of the deﬁnition and properties of logarithms to
+any base so that unnecessary repetition may be avoided. We consider only positive bases of
+logarithms in the general discussion.
+DEFINITION
+If B is a ﬁxed positive number and x is another positive number such that
+x = By,
+we say that y is the “logarithm to base B” of x and we write
+y = logB x.
+EXAMPLES
+1. logB 1 = 0 simply because B0 = 1.
+2. logB B = 1 simply because B1 = B.
+3. logB 0 doesn’t really exist because no power of B could ever be equal to zero. But, since
+a very large negative power of B will be a very small positive number, we usually write
+logB 0 = −∞.
+1.4.3 USEFUL RESULTS
+In preparation for the general properties of logarithms, we note the following two results
+which can be obtained directly from the deﬁnition of a logarithm:
+(a) For any positive number x,
+x = BlogB x.
+In other words, any positive number can be expressed as a power of B without necessarily
+using a calculator.
+We have simply replaced the y in the statement x = By by logB x in the equivalent statement
+y = logB x.
+(b) For any number y,
+y = logB By.
+2

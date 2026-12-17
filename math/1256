@@ -1,0 +1,34 @@
+UNIT 19.4 - PROBABILITY 4
+MEASURES OF LOCATION AND DISPERSION
+19.4.1 COMMON TYPES OF MEASURE
+We include, here three common measures of location (or central tendency), and one common
+measure of dispersion (or scatter), used in the discussion of probability distributions.
+(a) The Mean
+(i) For Discrete Random Variables
+If the values x1, x2, x3, . . . . , xn of a discrete random variable, x, have probabilities
+P1, P2, P3, . . . . , Pn, respectively, then Pi represents the expected frequency of xi divided
+by the total number of possible outcomes. For example, if the probability of a certain value
+of x is 0.25, then there is a one in four chance of its occurring.
+The arithmetic mean, µ, of the distribution may therefore be given by the formula
+µ =
+n
+X
+i=1
+xiPi.
+(ii) For Continuous Random Variables
+In this case, it is necessary to use the probability density function, f(x), for the distribution
+which is the rate of increase of the probability distribution function, F(x).
+For a small interval, δx of x-values, the probability that any of these values occurs is ap-
+proximately f(x)δx, which leads to the formula
+µ =
+Z ∞
+−∞xf(x) dx.
+(b) The Median
+(i) For Discrete Random Variables
+The median provides an estimate of the middle value of x, taking into account the frequency
+at which each value occurs. More precisely, it is a value, m, of the random variable, x, for
+which
+P(x ≤m) ≥1
+2 and P(x ≥m) ≥1
+2.
+1

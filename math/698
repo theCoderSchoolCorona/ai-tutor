@@ -1,0 +1,44 @@
+12.7.2 POWERS OF SINES AND COSINES
+In this section, we consider the two integrals,
+Z
+sinnx dx and
+Z
+cosn dx,
+where n is a positive integer.
+(a) The Complex Number Method
+A single method which will cover both of the above integrals requires us to use the methods
+of Unit 6.5 in order to express cosnx and sinnx as a sum of whole multiples of sines or cosines
+of whole multiples of x.
+EXAMPLE
+Determine the indeﬁnite integral
+Z
+sin4x dx.
+Solution
+By the complex number method,
+sin4x ≡1
+8[cos 4x −4 cos 2x + 3].
+The Working:
+j424sin4x ≡
+
+z −1
+z
+4
+,
+where z ≡cos x + j sin x.
+That is,
+16sin4x ≡z4 −4z3.1
+z + 6z2.
+1
+z
+2
+−4z.
+1
+z
+3
++
+1
+z
+4
+;
+or, after cancelling common factors,
+2

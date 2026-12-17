@@ -1,0 +1,36 @@
+UNIT 1.10 - ALGEBRA 10 - INEQUALITIES 1.
+1.10.1 INTRODUCTION
+If the symbols a and b denote numerical quantities, then the statement
+a < b
+is used to mean “a is less than b” while the statement
+b > a
+is used to mean “b is greater than a”
+These are called “strict inequalities” because there is no allowance for the possibilty that
+a and b might be equal to each other. For example, if a is the number of days in a particular
+month and b is the number of hours in that month, then b > a.
+Some inequalities do allow the possibility of a and b being equal to each other and are called
+“weak inequalities” written in one of the forms
+a ≤b
+b ≤a
+a ≥b
+b ≥a
+For example, if a is the number of students who enrolled for a particular module in a
+university and b is the number of students who eventually passed that module, then a ≥b.
+1.10.2 ALGEBRAIC RULES FOR INEQUALITIES
+Given two diﬀerent numbers, one of them must be strictly less than the other. Suppose a is
+the smaller of the two and b the larger; i.e.
+a < b
+Then
+1. a + c < b + c for any number c.
+2. ac < bc when c is positive but ac > bc when c is negative.
+3.
+1
+a > 1
+b provided a and b are both positive.
+Note:
+The only other situation in 3. which is consistent with a < b will occur if a is negative and
+b is positive. In this case, 1
+a < 1
+b because a negative number is always less than a positive
+number.
+1

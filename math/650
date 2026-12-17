@@ -1,0 +1,53 @@
+O
+-
+6
+P(x, y)
+Q(x + δx, y + δy)
+R(x + δx, y)
+
+
+
+
+
+
+
+
+
+
+x
+y
+δx
+S
+In the diagram, PR = δx, QR = δy and the gradient of the line PS is given by the value of
+dy
+dx at P.
+Taking SR as an approximation to QR, we obtain
+SR
+PR =
+"dy
+dx
+#
+P
+.
+In other words,
+SR
+δx =
+"dy
+dx
+#
+P
+.
+Hence,
+δy ≃
+"dy
+dx
+#
+P
+δx,
+which is the same result as before.
+Notes:
+(i) The quantity dy
+dxδx is known as the “total diﬀerential of y” (or simply the “diﬀerential
+of y”). It provides an approximation (including the appropriate sign) for the increment,
+δy, in y subject to an increment of δx in x.
+2

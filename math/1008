@@ -1,0 +1,26 @@
+But, by properties of complex numbers, a neater form of this result is obtainable as follows:
+y = eαx[P(cos βx + j sin βx) + Q(cos βx −j sin βx)]
+or
+y = eαx[(P + Q) cos βx + j(P −Q) sin βx].
+Replacing P +Q and j(P −Q) (which are just arbitrary quantities) by A and B, we obtain the
+standard general solution for the case in which the auxiliary equation has complex solutions.
+It is
+y = eαx[A cos βx + B sin βx].
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2y
+dx2 −6dy
+dx + 13y = 0.
+Solution
+The auxiliary equation is
+m2 −6m + 13 = 0,
+which has solutions given by
+m =
+−(−6) ±
+q
+(−6)2 −4 × 13 × 1
+2 × 1
+= 6 ± j4
+2
+= 3 ± j2.
+7

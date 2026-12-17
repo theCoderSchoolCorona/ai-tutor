@@ -1,0 +1,51 @@
+If the ﬁrst of these two is equal to zero, then u contains only x and, hence, x could be
+expressed in terms of u, giving v as a function of u only. If the second is equal to zero, then
+A contains no x’s and, again, v is a function of u only.
+Notes:
+(i) The determinant
+J ≡
+
+∂u
+∂x
+∂u
+∂y
+∂v
+∂x
+∂v
+∂y
+
+may also be denoted by
+∂(u, v)
+∂(x, y)
+and is called the “Jacobian determinant” or simply the “Jacobian” of u and v with
+respect to x and y.
+(ii) Similar Jacobian determinants may be used to test for the dependence or independence
+of three functions of three variables, four functions of four variables, and so on.
+For example, the three functions
+u ≡u(x, y, z),
+v ≡v(x, y, z) and w ≡w(x, y, z)
+are independent if and only if
+J ≡∂(u, v, w)
+∂(x, y, z) ≡
+
+∂u
+∂x
+∂u
+∂y
+∂u
+∂z
+∂v
+∂x
+∂v
+∂y
+∂v
+∂z
+∂w
+∂x
+∂w
+∂y
+∂w
+∂z
+̸
+≡0.
+4

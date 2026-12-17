@@ -1,0 +1,30 @@
+0
+6
+y
+-
+x
+24
+20
+16
+20
+2. Determine the feasible region for the following simultaneous inequalities:
+0 ≤x ≤50, 0 ≤y ≤30, x + y ≤80, x + y ≥60
+Solution
+We require the points which lie on or to the left of the straight line x = 50, on or below
+the straight line y = 30, on or below the straight line y = 80 −x and on or above the
+straight line y = 60 −x.
+The feasible region is shown as the shaded area in the following diagram:
+0
+6
+y
+-
+x
+80
+60
+30
+10
+30
+50
+60
+80
+2

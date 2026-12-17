@@ -1,0 +1,58 @@
+That is,
+x
+−9 = −y
+−7 = 1
+17,
+which gives
+x = −9
+17 and y = 7
+17.
+Note:
+It may be observed that the given set of simultaneous equations above is not an independent
+set because the third equation happens to be the sum of the other two. We say that the
+equations are “linearly dependent”; and this implies that the rows of the determinant of
+coeﬃcients and constants are linearly dependent in the same way.
+(In this case, Row 3 = Row 1 plus Row 2).
+Furthermore, it may shown that the value of a determinant is zero if and only if its rows are
+linearly dependent. Hence, an alternative way of proving that a set of simultaneous linear
+equations is a consistent set is to show that they are linearly dependent in some way.
+7.2.3 THE RULE OF SARRUS
+From the given deﬁnition of a third order determinant, the complete “expansion” of the
+determinant may be given, in general, as
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+= a1(b2c3 −b3c2) −b1(a2c3 −a3c2) + c1(a2b3 −a3b2)
+But it may be observed that precisely the same terms may be obtained by ﬁrst constructing
+a diagram which consists of the original determinant with the ﬁrst two columns written out
+again to the right of this determinant. That is:
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+a1
+b1
+a2
+b2
+a3
+b3
+.
+Taking the sum of the possible products of the trios of numbers in the direction ↘and
+subtracting the sum of the possible products of the trios of numbers in the ↗direction, we
+obtain the terms
+4

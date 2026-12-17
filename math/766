@@ -1,0 +1,52 @@
+EXAMPLES
+1. Determine the ﬁrst moments about the x-axis and the y-axis of the arc of the circle,
+with equation
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Using implicit diﬀerentiation, we have
+2x + 2y dy
+dx = 0,
+and hence, dy
+dx = −x
+y.
+The ﬁrst moment of the arc about the y-axis is therefore given by
+Z a
+0
+x
+s
+1 + x2
+y2 dx =
+Z a
+0
+x
+y
+q
+x2 + y2 dx.
+But x2 + y2 = a2 and y =
+√
+a2 −x2.
+Hence,
+ﬁrst moment =
+Z a
+0
+ax
+√
+a2 −x2 dx =
+
+−a
+q
+(a2 −x2)
+a
+0 = a2.
+By symmetry, the ﬁrst moment of the arc about the x-axis will also be a2.
+5

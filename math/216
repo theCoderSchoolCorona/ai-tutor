@@ -1,0 +1,45 @@
+because we are squaring them and therefore, any negative signs will disappear. For the same
+reason, it does not matter which way round the points are labelled.
+EXAMPLE
+Calculate the distance, d, between the two points (5, −3) and (−11, −7).
+Solution
+Using the formula, we obtain
+d =
+q
+(5 + 11)2 + (−3 + 7)2.
+That is,
+d =
+√
+256 + 16 =
+√
+272 ∼= 16.5
+5.1.4 GRADIENT
+The gradient of the straight-line segment, PQ, joining two points P and Q in a plane is
+deﬁned to be the tangent of the angle which PQ makes with the positive x-direction.
+In practice, when the co-ordinates of the two points are P(x1, y1) and Q(x2, y2), the gradient,
+m, is given by either
+m = y2 −y1
+x2 −x1
+or
+m = y1 −y2
+x1 −x2
+,
+both giving the same result.
+This is not quite the same as the ratio of the horizontal and vertical separations since we
+distinguish between positive gradient and negative gradient.
+EXAMPLE
+Determine the gradient of the straight-line segment joining the two points (8, −13) and
+(−2, 5) and hence calculate the angle which the segment makes with the positive x-direction.
+Solution
+m = 5 + 13
+−2 −8 = −13 −5
+8 + 2
+= −1.8
+Hence, the angle, θ, which the segment makes with the positive x-direction is given by
+tan θ = −1.8
+Thus,
+θ = tan−1(−1.8) ≃119◦.
+5.1.5 EXERCISES
+1. A square, side d, has vertices O,A,B,C (labelled counter-clockwise) where O is the pole
+of a system of polar co-ordinates. Determine the polar co-ordinates of A,B and C when
+4

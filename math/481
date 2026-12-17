@@ -1,0 +1,37 @@
+2. Use Gaussian Elimination (with a check column) to solve the following sets of simulta-
+neous linear equations:
+(a)
+x + 3y
+=
+−8,
+5x −2y
+=
+11;
+(b)
+x + 2y
+=
+−2,
+5x −4y
+=
+3;
+(c)
+2x −y + z
+=
+7,
+3x + y −5z
+=
+13,
+x + y + z
+=
+5;
+(d)
+3x + 2y −2z
+=
+16,
+4x + 3y + 3z
+=
+2,
+2x −y + z
+=
+−1.
+9

@@ -1,0 +1,30 @@
+In other words, any number can be expressed in the form of a logarithm without necessarily
+using a calculator.
+We have simply replaced x in the statement y = logB x by By in the equivalent statement
+x = By.
+1.4.4 PROPERTIES OF LOGARITHMS
+The following properties were once necessary for performing numerical calculations before
+electronic calculators came into use. We do not use logarithms for this purpose nowadays;
+but we do need their properties for various topics in scientiﬁc mathematics.
+(a) The Logarithm of Product.
+logB p.q = logB p + logB q.
+Proof:
+We need to show that, when p.q is expressed as a power of B, that power is the expression
+on the right hand side of the above formula.
+From Result (a) of the previous section,
+p.q = BlogB p.BlogB q = BlogB p+logB q,
+by elementary properties of indices.
+The result therefore follows.
+(b) The Logarithm of a Quotient
+logB
+p
+q = logB p −logB q.
+Proof:
+The proof is along similar lines to that in (i).
+From Result (a) of the previous section,
+p
+q = BlogB p
+BlogB q = BlogB p−logB q,
+by elementary properties of indices.
+The result therefore follows.
+3

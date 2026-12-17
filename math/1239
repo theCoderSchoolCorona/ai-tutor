@@ -1,0 +1,45 @@
+The choices are
+AB
+AC
+AD
+AE
+BC
+BD
+BE
+CD
+CE
+DE,
+giving ten choices.
+These are the various combinations of ﬁve objects, two at a time; hence, the probability
+for AB =
+1
+10.
+Method 2.
+We could also use the ideas of conditional probability as follows:
+The probability of drawing A = 1
+5.
+The probability of drawing B without replacing A = 1
+4.
+The probability of drawing A and B in either order =
+2 × 1
+5 × 1
+4 = 1
+10.
+19.2.2 RULES OF PERMUTATIONS AND COMBINATIONS
+1. The number of permutations of all n objects in a set of n is
+n(n −1)(n −2)....................3.2.1
+which is denoted for short by the symbol n! It is called “n factorial”.
+This rule was demonstrated in Example 1 of the previous section.
+2. The number of permutations of n objects r at a time is given by
+n(n −1)(n −2)....................(n −r + 1) =
+n!
+(n −r)!
+Explanation
+The ﬁrst object can be chosen in any one of n diﬀerent ways.
+For each of these, the second object can then be chosen in n −1 ways.
+For each of these, the third object can then be chosen in n −2 ways.
+...
+...
+...
+For each of these, the r-th object can be chosen in n −(r −1) = n −r + 1 ways.
+2

@@ -1,0 +1,40 @@
+δx = −3x
+100,
+δy =
+y
+100 and δz = 2z
+100.
+Thus,
+δw ≃x3z
+y4
+
+−9
+100 −
+4
+100 +
+2
+100
+
+= −11w
+100 .
+The percentage error in w is given approximately by
+δw
+w × 100 = −11.
+That is, w is too small by approximately 11%.
+14.3.3 THE LOGARITHMIC METHOD
+In this section we consider again examples where it is required to calculate either a percentage
+increment or a percentage error.
+We may conveniently use logarithms if the right hand side of the formula for the dependent
+variable involves a product, a quotient, or a combination of these two in which the inde-
+pendent variables are separated. This would be so, for instance, in the ﬁnal example of the
+previous section.
+The method is to take the natural logarithms of both sides of the equation before considering
+any partial derivatives; and we illustrate this, ﬁrstly, for a function of two independent
+variables.
+Suppose that
+z = f(x, y)
+where f(x, y) is the type of function described above.
+Then,
+ln z = ln f(x, y);
+and, if we temporarily replace ln z by w, we have a new formula
+6

@@ -1,0 +1,28 @@
+Assuming a Poisson distribution, what is the probability that there will be at least two
+claims during the year ?
+Solution
+Using µ =
+7
+10 = 0.7, the probability that there will be at most one claim during the
+year is given by
+P0 + P1 = e−0.7 + e−0.70.7 = e0.7(1 + 0.7).
+The probability that there will be at least two claims during the year is given by
+1 −e−0.7(1 + 0.7) ≃0.1558
+3. There is a probability of 0.005 that a welding machine will produce a faulty joint when
+it is operated. The machine is used to weld 1000 rivets. Determine the probability that
+at least three of these are faulty.
+Solution
+First, we have µ = 0.005 × 1000 = 5.
+Hence, the probability that at most two will be faulty is given by
+P0 + P1 + P2 = e−5
+"50
+0! + 51
+1! + 52
+2!
+#
+.
+That is,
+e−5[1 + 5 + 12.5] ≃0.125
+Hence, the probability that at least three will be faulty is approximately
+1 −0.125 = 0.875
+4

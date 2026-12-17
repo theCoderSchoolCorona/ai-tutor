@@ -1,0 +1,32 @@
+usually turns out that two samples of the same population have arithmetic means which are
+close in value.
+18.2.3 THE MEDIAN
+Collections of data often include one or more values which are widely out of character with
+the rest; and the arithmetic mean can be signiﬁcantly aﬀected by such extreme values.
+For example, the values 8,12,13,15,21,23 have an arithmetic mean of 92
+6 ≃15.33; but the
+values 5,12,13,15,21,36 have an arithmetic mean of 102
+6 ≃17.00.
+A second type of average, not so much aﬀected, is deﬁned as follows:
+DEFINITION
+The “median” of a collection of data is the middle value when the data is arranged in rank
+order. For an even number of values in the collection of data, the median is the arithmetic
+mean of the centre two values.
+EXAMPLES
+1. For both 8,12,13,15,21,23 and 5,12,13,15,21,36, the median is given by
+13 + 15
+2
+= 14.
+2. For a grouped distribution, the problem is more complex since we no longer have access
+to the individual values from the data.
+However, the area of a histogram is directly proportional to the total number of values
+which it represents, since the base of all the rectangles are the same width and each
+height represents a frequency.
+We may thus take the median to be the value for which the vertical line through it
+divides the histogram into two equal areas.
+For non-symmetrical histograms, the median is often a better measure of central ten-
+dency than the arithmetic mean.
+Illustration
+Consider the histogram from Unit 18.1, representing rainfall ﬁgures over a 90 year
+period.
+5

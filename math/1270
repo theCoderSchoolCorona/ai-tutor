@@ -1,0 +1,27 @@
+-
+2
+8
+12 6
+0
+1
+2
+3
+4
+No. of heads in 32 tosses of 4 coins
+Freq.
+Notes:
+(i) The only reason that the above histogram is symmetrical in shape is that the probability
+of success and failure are equal to each other, so that the terms of the binomial expansion
+are, themselves, symmetrical.
+(ii) Since the widths of the class-intervals in the above histogram are 1, the areas of the
+rectangles are equal to their heights. Thus, for example, the total area of the ﬁrst three
+rectangles represents the expected number of times of obtaining at most 2 heads in 32 tosses
+of 4 coins.
+19.6.2 MEAN AND STANDARD DEVIATION OF A
+BINOMIAL DISTRIBUTION
+THEOREM
+If p is the probability of success of an event in a single trial and q is the probability of
+its failure, then the binomial distribution, giving the expected frequencies of 0,1,2,3,.....n
+successes in n trials, has a mean of np and a standard deviation of √npq, irrespective of the
+number of times the experiment is to be carried out.
+2

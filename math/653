@@ -1,0 +1,31 @@
+3. If
+y = xe−x,
+determine, in terms of x, the percentage change in y when x is increased by 2%.
+Solution
+Once again, we have
+δy = e−x(1 −x)δx;
+but, this time, δx = 0.02x, so that
+δy = e−x(1 −x) × 0.02x.
+The percentage change in y is given by
+δy
+y × 100 = e−x(1 −x) × 0.02x
+xe−x
+× 100 = 2(1 −x).
+That is, y increases by 2(1−x)%, which will be positive when x < 1 and negative when
+x > 1.
+Note:
+It is usually more meaningful to discuss increments in the form of a percentage, since this
+gives a better idea of how much a variable has changed in porportion to its original value.
+11.6.2 SMALL ERRORS
+In the functional relationship
+y = f(x),
+let us suppose that x is known to be subject to an error in measurement; then we consider
+what error will be likely in the calculated value of y.
+In particular, suppose x is known to be too large by a small amount, δx, in which case the
+correct value of x could be obtained if we decreased it by δx; or, what amounts to the same
+thing, if we increased it by −δx.
+Correspondingly, the value of y will increase by approximately −dy
+dxδx; that is, y will
+decrease by approximately dy
+dxδx.
+5

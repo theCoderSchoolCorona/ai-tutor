@@ -1,0 +1,42 @@
+α is called the “phase angle” of each of the two original trigonometric functions; but it can
+take inﬁnitely many values diﬀering only by a whole multiple of 360◦(if working in degrees)
+or 2π (if working in radians ).
+EXAMPLES
+1. Express sin t +
+√
+3 cos t in the form A sin(t + α), with α in degrees, and hence solve the
+equation,
+sin t +
+√
+3 cos t = 1
+for t in the range 0◦≤t ≤360◦.
+Solution
+We require that
+sin t +
+√
+3 cos t ≡A sin t cos α + A cos t sin α
+Hence,
+A cos α = 1 and A sin α =
+√
+3,
+which gives A2 = 4 (using cos2α + sin2α ≡1) and also tan α =
+√
+3.
+Thus,
+A = 2 and α = 60◦(principal value).
+To solve the given equation, we may now use
+2 sin(t + 60◦) = 1,
+so that
+t + 60◦= Sin−11
+2 = 30◦+ k360◦or 150◦+ k360◦,
+where k may be any integer.
+For the range 0◦≤t ≤360◦, we conclude that
+t = 330◦or 90◦.
+2. Determine the amplitude and phase-angle which will express the trigonometric function
+a sin ωt + b cos ωt in the form A sin(ωt + α).
+Apply the result to the expression 3 sin 5t −4 cos 5t stating α in degrees, correct to one
+decimal place, and lying in the interval from −180◦to 180◦.
+Solution
+We require that
+A sin(ωt + α) ≡a sin ωt + b cos ωt;
+5

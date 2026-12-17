@@ -1,0 +1,82 @@
+That is,
+arg([x −3] + jy) −arg(x + jy) = π
+4 .
+Taking tangents of both sides and using the trigonometric identity for tan(A −B), we
+obtain
+y
+x−3 −y
+x
+1 +
+y
+x−3
+y
+x
+= 1.
+On simpliﬁcation, the equation becomes
+x2 + y2 −3x −3y = 0
+or
+
+x −3
+2
+2
++
+
+y −3
+2
+2
+= 9
+2,
+the equation of a circle with centre
+
+3
+2, 3
+2
+
+and radius
+3
+√
+2.
+However, we observe that the original complex number,
+z −3
+z
+,
+cannot have an argument of π
+4 unless its real and imaginary parts are both positive.
+In fact,
+z −3
+z
+= (x −3) + jy
+x + jy
+.x −jy
+x −jy = x(x −3) + y2 + j3
+x2 + y2
+which requires, therefore, that
+x(x −3) + y2 > 0.
+That is,
+x2 + y2 −3x > 0
+or
+
+x −3
+2
+2
++ y2 > 9
+4.
+Conclusion
+The locus is that part of the circle with centre
+
+3
+2, 3
+2
+
+and radius
+3
+√
+2 which lies outside
+the circle with centre
+
+3
+2, 0
+
+and radius 3
+2.
+6

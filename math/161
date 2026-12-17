@@ -1,0 +1,41 @@
+UNIT 3.1 - TRIGONOMETRY 1
+ANGLES AND TRIGONOMETRIC FUNCTIONS
+3.1.1 INTRODUCTION
+The following results will be assumed without proof:
+(i) The Circumference, C, and Diameter, D, of a circle are directly proportional to each
+other through the formula
+C = πD
+or, if the radius is r,
+C = 2πr.
+(ii) The area, A, of a circle is related to the radius, r, by means of the formula
+A = πr2.
+3.1.2 ANGULAR MEASURE
+(a) Astronomical Units
+The “degree” is a
+1
+360th part of one complete revolution.
+It is based on the study of
+planetary motion where 360 is approximately the number of days in a year.
+(b) Radian Measure
+A “radian” is the angle subtended at the centre of a circle by an arc which is equal in
+length to the radius.
+
+
+
+
+
+r
+r
+B
+A
+1
+C
+RESULTS
+(i) Using the deﬁnition of a radian, together with the second formula for circumference on
+the previous page, we conclude that there are 2π radians in one complete revolution. That
+is, 2π radians is equivalent to 360◦or, in other words π radians is equivalent to 180◦.
+(ii) In the diagram overleaf, the arclength from A to B will be given by
+θ
+2π × 2πr = rθ,
+assuming that θ is measured in radians.
+1

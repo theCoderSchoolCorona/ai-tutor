@@ -1,0 +1,37 @@
+3. The series
+∞
+X
+r=1
+1
+r
+is such that
+lim
+r→∞
+1
+r = 0,
+but it will be shown later that this series is divergent.
+That is, the converse of the r-th Term Test is not true. It does not imply that a series
+is convergent when its terms do tend to zero; merely that it is divergent when its terms
+do not tend to zero.
+TEST 2 - The Comparison Test
+Given the series
+∞
+X
+r=1
+ur,
+suppose that
+∞
+X
+r=1
+vr
+is a second series which is known to converge.
+Then the ﬁrst series converges provided that ur ≤vr.
+Similarly, if
+∞
+X
+r=1
+wr
+is a series which is known to diverge, then the ﬁrst series diverges provided that ur ≥wr.
+Note:
+It may be necessary to ignore the ﬁrst few values of r.
+5

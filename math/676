@@ -1,0 +1,51 @@
+Solution
+Completing the square in the quadratic expression gives
+x2 −6x + 25 ≡(x −3)2 + 16.
+Hence,
+z =
+Z 7
+3
+dx
+(x −3)2 + 16.
+Putting u = x −3, we obtain du
+dx = 1; and so dx
+du = 1.
+Thus,
+z =
+Z 4
+0
+du
+u2 + 16,
+giving
+z =
+1
+4tan−1u
+4
+4
+0 = π
+16.
+Alternatively, without changing the original limits of integration,
+z =
+1
+4tan−1x −3
+4
+7
+3 .
+Note:
+In cases like the two examples discussed above, when du
+dx = 1 and therefore dx
+du = 1, it seems
+pointless to go through the laborious process of actually making the substitution in detail.
+All we need to do is to treat the linear expression within the completed square as if it were
+a single x, then write the result straight down !
+12.3.2 EXERCISES
+1. Use a table of standard integrals to write down the indeﬁnite integrals of the following
+functions:
+(a)
+1
+√
+4 −x2;
+(b)
+1
+9 + x2;
+3

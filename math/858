@@ -1,0 +1,53 @@
+We may conclude that the second moment about the plane through the origin, perpendicular
+to the x-axis, is given by
+second moment = ±
+Z t2
+t1
+2πy3
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt
+according as dx
+dt is positive or negative.
+(b) For an arc whose equation is
+x = g(y),
+contained between y = c and y = d, we may reverse the roles of x and y in the previous
+section so that the second moment about the y-axis is given by
+Z d
+c
+2πx3
+v
+u
+u
+t1 +
+ dx
+dy
+!2
+dy
+-
+6
+δy
+c
+d
+x
+y
+O
+δs
+δx
+rr
+R
+S
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+3

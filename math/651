@@ -1,0 +1,25 @@
+(ii) It is important not to use the word “diﬀerential” when referring to a “derivative”.
+Rather, the correct alternative to “derivative” is “diﬀerential coeﬃcient”.
+(iii) A more rigorous approach to the calculation of δy is to use the result known as “Taylor’s
+Theorem” (see Unit 11.5) which, in this context, would give the formula
+f(x + δx) = f(x) + f ′(x)δx + f ′′(x)
+2!
+(δx)2 + f ′′′(x)
+3!
+(δx)3 + . . . .
+Hence, if δx is small enough for powers of two and above to be neglected, then
+f(x + δx) −f(x) ≃f ′(x)δx
+to the ﬁrst order of approximation.
+EXAMPLES
+1. If a square has side xcms., determine both the exact and the approximate values of the
+increment in the area Acms2. when x is increased by δx.
+Solution
+(a) Exact Method
+x
+δx
+x
+δx
+The area is given by the formula
+A = x2.
+If x increases by δx, then the increase, δA, in A may be obtained from the formula
+3

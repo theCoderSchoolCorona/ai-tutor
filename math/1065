@@ -1,0 +1,30 @@
+4. MULTIPLICATION BY t
+L[tf(t)] = −d
+ds[F(s)].
+Proof:
+It may be shown that
+d
+ds[F(s)] =
+Z ∞
+0
+∂
+∂s[e−stf(t)]dt =
+Z ∞
+0
+−te−stf(t) dt = −L[tf(t)].
+EXAMPLE
+Determine the Laplace Transform of the function,
+t cos 7t.
+Solution
+L[t cos 7t] = −d
+ds
+
+s
+s2 + 72
+
+= −(s2 + 72).1 −s.2s
+(s2 + 72)2
+=
+s2 −49
+(s2 + 49)2.
+6

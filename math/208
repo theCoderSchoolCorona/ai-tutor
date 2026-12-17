@@ -1,0 +1,37 @@
+ey = 2x ±
+√
+4x2 + 4
+2
+= x ±
+√
+x2 + 1.
+However, x −
+√
+x2 + 1 has a negative value and cannot, therefore, be equated to a power of
+e, which is positive. Hence, this part of the expression for ey must be ignored.
+Taking natural logarithms of both sides gives
+y = ln(x +
+√
+x2 + 1).
+(c) Inverse Hyperbolic Tangent
+If we let y = Tanh−1x, then
+x = tanh y = ey −e−y
+ey + e−y = e2y −1
+e2y + 1.
+Hence,
+x
+
+e2y + 1
+
+= e2y −1,
+giving
+e2y = 1 + x
+1 −x.
+Taking natural logarithms of both sides,
+y = 1
+2 ln 1 + x
+1 −x.
+Note:
+The graphs of inverse hyperbolic functions are discussed fully in Unit 10.7, but we include
+them here for the sake of completeness:
+3

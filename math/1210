@@ -1,0 +1,71 @@
+x = x1 + x2 + x3 + ...... + xn
+n
+.
+If each value is reduced by a constant, k, the arithmetic mean of the reduced data is
+(x1 −k) + (x2 −k) + (x3 −k) + ...... + (xn −k)
+n
+= x1 + x2 + x3 + ...... + xn
+n
+−nk
+n = x −k.
+(iv) Division by a constant
+In a similar way to the previous paragraph, each value in a collection of data could by divided
+by a constant, k, before calculating the arithmetic mean.
+This time, we may show that the arithmetic mean of the original data is obtained on multi-
+plying the arithmetic mean of the reduced data by k.
+Proof:
+x1
+k + x2
+k + x3
+k + ...... + xn
+k
+n
+= x
+k.
+In order to summarise the shortcuts used in the present example, the following table shows
+a combination of the use of frequencies and of the two types of reduction made to the data:
+xi
+xi −4490
+x′
+i = (xi −4490) ÷ 10
+fi
+fix′
+i
+4490
+0
+0
+1
+0
+4500
+10
+1
+2
+2
+4520
+30
+3
+4
+12
+4540
+50
+5
+1
+5
+4570
+80
+8
+2
+16
+4590
+100
+10
+1
+10
+Total
+45
+The ﬁctitious arithmetic mean,
+x′ = 45
+11 ≃4.0909
+The actual arithmetic mean,
+x ≃(4.0909 × 10) + 4490 ≃4530.91
+3

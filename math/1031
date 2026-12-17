@@ -1,0 +1,35 @@
+(b) For −1
+2e−2x, we may try
+y = βe−2x,
+giving
+dy
+dx = −2βe−2x
+and
+d2y
+dx2 = 4βe−2x.
+Substituting these into the diﬀerential equation, it is necessary that
+(4β + 10β + 6β)e−2x ≡−1
+2e−2x,
+which gives β = −1
+40.
+The overall particular integral is thus
+y = −1
+2xe2x −1
+40e−2x.
+15.7.2 EXERCISES
+Solve completely the following diﬀerential equations subject to the given boundary condi-
+tions:
+1.
+d2y
+dx2 + 4dy
+dx + 3y = e−x,
+where y = 0 and dy
+dx = 5
+2 when x = 0.
+2.
+d2y
+dx2 + 9y = 2 sin 3x,
+where y = 2 and dy
+dx = 8
+3 when x = 0.
+5

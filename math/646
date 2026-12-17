@@ -1,0 +1,51 @@
+7. Use appropriate Maclaurin’s series to evaluate the following limits:
+(a)
+lim
+x→0
+"ex + e−x −2
+2 cos 2x −2
+#
+;
+(b)
+lim
+x→0
+"sin2x −x2 cos x
+x4
+#
+.
+8. Use a Maclaurin’s series to evaluate 3√
+1.05 correct to four places of decimals.
+9. Expand cos(x + h) as a series of ascending powers of h.
+Given that sin π
+6 =
+1
+2 and cos π
+6 =
+√
+3
+2 , evaluate cos(x + h), correct to ﬁve places of
+decimals, in the case when x = π
+6 and h = −0.05.
+11.5.5 ANSWERS TO EXERCISES
+1.
+1 + x2
+2 + x4
+8 + . .
+2.
+x + x3
+3 + 2x5
+15 + . . .
+3.
+ln 2 + x
+2 + x2
+8 −x4
+192 + . . .
+4. (a)
+cosh x = 1 + x2
+2! + x4
+4! + . . .;
+(b)
+sinh x = x + x3
+3! + x5
+5! + . .
+9

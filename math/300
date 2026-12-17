@@ -1,0 +1,47 @@
+7. The graph is as follows:
+  0.5
+  1
+  1.5
+  2
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Note:
+This is an example of the more general curve, r = acos2θ, which is also called a
+“lemniscate”.
+8. The graph is as follows:
+  1
+  2
+  3
+  4
+  5
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Note:
+This is an example of the more general curve, r2 = a2 cos 2θ. It is another example of
+a “lemniscate”; but, since r2 cannot be negative, there are no points on the curve in
+the intervals π
+4 < θ < 3π
+4 and 5π
+4 < θ < 7π
+4 .
+9

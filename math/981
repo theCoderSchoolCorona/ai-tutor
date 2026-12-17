@@ -1,0 +1,51 @@
+2. Solve the diﬀerential equation
+x(4 −x)dy
+dx −y = 0,
+subject to the boundary condition that y = 7 when x = 2.
+Solution
+The diﬀerential equation may be rearranged as
+1
+y
+dy
+dx =
+1
+x(4 −x).
+Hence,
+Z
+1
+y dy =
+Z
+1
+x(4 −x) dx;
+or, using the theory of partial fractions,
+Z
+1
+y dy =
+Z
+" 1
+4
+x +
+1
+4
+4 −x
+#
+dx.
+The general solution is therefore
+ln y = 1
+4 ln x −1
+4 ln(4 −x) + ln A
+or
+y = A
+
+x
+4 −x
+ 1
+4.
+Applying the boundary condition, 7 = A, so that the particular solution is
+y = 7
+
+x
+4 −x
+ 1
+4.
+6

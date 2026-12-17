@@ -1,0 +1,56 @@
+1 + 1
+2 +
+1
+3 + 1
+4
+
++
+1
+5 + 1
+6 + 1
+7 + 1
+8
+
++ . . .,
+a series whose terms are all greater than (or, for the second term, equal to) 1
+2.
+But the series
+1 + 1
+2 + 1
+2 + 1
+2 + . .
+is a divergent series and, hence, the series
+∞
+X
+r=1
+1
+r
+is divergent.
+2. Given that
+∞
+X
+r=1
+1
+r2
+is a convergent series, show that
+∞
+X
+r=1
+1
+r(r + 1)
+is also a convergent series.
+Solution
+First, we observe that, for r = 1, 2, 3, 4, . . .,
+1
+r(r + 1) < 1
+r.r = 1
+r2.
+Hence, the terms of the series
+∞
+X
+r=1
+1
+r(r + 1)
+are smaller in value than those of a known convergent series. It therefore converges
+also.
+7

@@ -1,0 +1,46 @@
+2. The series
+1 −1
+2 + 1
+3 −1
+4 + 1
+5 −. . .
+is conditionally convergent since, although it converges (by the Alternating Series Test),
+the series
+1 + 1
+2 + 1
+3 + 1
+4 + 1
+5 + . . .
+is divergent.
+Notes:
+(i) It may be shown that any series of positive and negative terms which is absolutely
+convergent will also be convergent.
+(ii) Any test for the convergence of a series of positive terms may be used as a test for the
+absolute convergence of a series of both positive and negative terms.
+2.4.3 TESTS FOR ABSOLUTE CONVERGENCE
+The Comparison Test
+Given the series
+∞
+X
+r=1
+ur,
+suppose that |ur| ≤vr where
+∞
+X
+r=1
+vr
+is a convergent series of positive terms. Then, the given series is absolutely convergent.
+D’Alembert’s Ratio Test
+Given the series
+∞
+X
+r=1
+ur,
+suppose that
+lim
+r→∞
+
+ur+1
+ur
+ = L.
+4

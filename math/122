@@ -1,0 +1,53 @@
+and
+a + ar + ar2 + ar3 + ......arn−1 =
+n−1
+X
+k=0
+ark.
+In general, for a series with n terms starting at u0,
+u0 + u1 + u2 + u3 + ....... + un−1 =
+n−1
+X
+r=0
+ur.
+(ii) We may also use the sigma notation for “inﬁnite series” such as those we encountered
+in the sum to inﬁnity of a geometric series. For example
+1 + 1
+3 + 1
+32 + 1
+33 + ....... =
+∞
+X
+r=1
+1
+3r−1 or
+∞
+X
+r=0
+1
+3r .
+STANDARD RESULTS
+It may be shown that
+n
+X
+r=1
+r = 1
+2n(n + 1),
+n
+X
+r=1
+r2 = 1
+6n(n + 1)(2n + 1)
+and
+n
+X
+r=1
+r3 =
+1
+2n(n + 1)
+2
+.
+Outline Proofs:
+The ﬁrst of these is simply the formula for the sum of an arithmetic series with ﬁrst term 1
+and last term n.
+9

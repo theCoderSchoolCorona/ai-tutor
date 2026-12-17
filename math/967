@@ -1,0 +1,52 @@
+UNIT 14.12 - PARTIAL DIFFERENTIATION 12
+THE PRINCIPLE OF LEAST SQUARES
+14.12.1 THE NORMAL EQUATIONS
+Suppose two variables, x and y, are known to obey a “straight line law”, of the form
+y = a + bx, where a and b are constants to be found.
+Suppose also that, in an experiment to test this law, we obtain n pairs of values, (xi, yi),
+where i = 1,2,3,...,n.
+If the values xi are assigned values, they are likely to be free from error, whereas the
+observed values, yi, will be subject to experimental error.
+The principle underlying the straight line of “best ﬁt” is that, in its most likely position,
+the sum of the squares of the y-deviations, from the line, of all observed points is a minimum.
+The Calculation
+The y-deviation, ϵi, of the point, (xi, yi), is given by
+ϵi = yi −(a + bxi).
+Hence,
+n
+X
+i=1
+ϵ2
+i =
+n
+X
+i=1
+[yi −(a + bxi]2 = P say.
+Regarding P as a function of a and b, it will be a minimum when
+∂P
+∂a = 0,
+∂P
+∂b = 0,
+∂2P
+∂a2 > 0 or ∂2P
+∂b2 > 0,
+and ∂2P
+∂a2 .∂2P
+∂b2 −
+ ∂2P
+∂a∂b
+!2
+> 0.
+For these conditions, we have
+∂P
+∂a = −2
+n
+X
+i=1
+[yi −(a + bxi] and ∂P
+∂b = −2
+n
+X
+i=1
+xi[yi + bxi],
+1

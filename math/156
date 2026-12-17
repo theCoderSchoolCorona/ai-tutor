@@ -1,0 +1,49 @@
+since this may be reduced to the true statement r2 + r > 1.
+Hence, by the Alternating Series Test, the series converges.
+However, it is also true that
+r
+r2 + 1 >
+r
+r2 + r =
+1
+r + 1;
+and, hence, by the Comparison Test, the series of absolute values is divergent, since
+∞
+X
+r=1
+1
+r + 1
+is divergent.
+2.4.4 POWER SERIES
+A series of the form
+a0 + a1x + a2x2 + a3x3 + . . =
+∞
+X
+r=0
+arxr or
+∞
+X
+r=1
+ar−1xr−1,
+where x is usually a variable quantity, is called a “power Series in x with coeﬃcients
+a0, a1, a2, a3, . . .”.
+Notes:
+(i) In this kind of series, it is particularly useful to sum the series from r = 0 to inﬁnity
+rather than from r = 1 to inﬁnity so that the constant term at the beginning (if there is
+one) can be considered as the term in x0.
+But the various tests for convergence and divergence still apply in this alternative notation.
+(ii) A power series will not necessarily be convergent (or divergent) for all values of x and
+it is usually required to determine the speciﬁc range of values of x for which the series
+converges. This can most frequently be done using D’Alembert’s Ratio Test.
+ILLUSTRATION
+For the series
+x −x2
+2 + x3
+3 −x4
+4 + . . =
+∞
+X
+r=1
+(−1)r−1xr
+r ,
+6

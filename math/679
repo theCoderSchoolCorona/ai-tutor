@@ -1,0 +1,47 @@
+UNIT 12.4 - INTEGRATION 4
+INTEGRATION BY SUBSTITUTION IN GENERAL
+12.4.1 EXAMPLES USING THE STANDARD FORMULA
+With any integral
+Z
+f(x)dx,
+it may be convenient to make some kind of substitution relating the variable, x, to a new
+variable, u. In such cases, we may use the formula discussed in Unit 12.1, namely
+Z
+f(x)dx =
+Z
+f(x)dx
+dudu,
+where it is assumed that, on the right hand side, the integrand has been expressed wholly
+in terms of u.
+For this Unit, substitutions other than linear ones will be given in the problems to be solved.
+EXAMPLES
+1. Use the substitution x = a sin u to show that
+Z
+dx
+√
+a2 −x2 = sin−1x
+a + C.
+Solution
+To be precise, we shall assume for simplicity that u is the acute angle for which x =
+a sin u. In eﬀect, we shall be making the substitution u = sin−1 x
+a using the principal
+value of the inverse function; we can certainly do this because the expression
+√
+a2 −x2
+requires that −a < x < a.
+If x = a sin u, then dx
+du = a cos u, so that the integral becomes
+Z
+a cos u
+√
+a2 −a2sin2u
+du.
+But, from trigonometric identities,
+q
+a2 −a2sin2u ≡a cos u,
+both sides being positive when u is an acute angle.
+We are thus left with
+Z
+1du = u + C = sin−1x
+a + C.
+1

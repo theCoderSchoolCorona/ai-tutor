@@ -1,0 +1,42 @@
+Solution
+-
+6
+x
+y
+O
+1
+1
+Firstly, by symmetry, the centroid will lie on the y-axis.
+Secondly, the ﬁrst moment about a plane through the origin, perpendicular to the y-axis
+is given by
+Z 1
+0
+πy(1 −y) dy = π
+"y2
+2 −y3
+3
+#1
+0
+= π
+6 .
+Thirdly, the volume is given by
+Z 1
+0
+π(1 −y) dy =
+"
+y −y2
+2
+#1
+0
+= π
+2 .
+Hence,
+y = π
+6 ÷ π
+2 = 1
+3.
+4. Determine the position of the centroid of the volume of revolution about the x-axis of
+the region, bounded in the ﬁrst quadrant by the x-axis, the lines x = 1, x = 2 and the
+curve whose equation is
+y = ex.
+8

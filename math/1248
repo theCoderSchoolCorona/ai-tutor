@@ -1,0 +1,39 @@
+The graph of the probability distribution function is as follows:
+-
+6
+0.2
+0.4
+0.6
+0.8
+1
+0
+1
+2
+3
+4
+F(x)
+•
+•
+•
+•
+•
+Arrivals
+Prob.
+The value of the probability distribution function at a value, x, of the random variable is
+the sum of the probabilities to the left of, and including, x.
+In view of the discontinuous nature of the graph, we have used “bullet” marks to indicate
+which end of each horizontal line belongs to the graph.
+(ii) Probability distribution functions for continuous variables
+For a continuous random variable, the probability distribution function is deﬁned in a similar
+way as for a discrete variable. It measures (as before) the probability that the value of the
+random variable is less than or equal to x.
+By way of illustration, we shall quote, here, the example of an “exponential distribution”
+in which it may be shown that the lifetime of a certain electronic component (in thousands
+of hours) is represented by a probability distribution function
+F(x) ≡
+ 1 −e−x
+2
+when x ≥0;
+0
+when x < 0.
+3

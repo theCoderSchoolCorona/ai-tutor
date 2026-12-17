@@ -1,0 +1,29 @@
+On substituting these into the diﬀerential equation, it is necessary that
+(4F(x) + 2F ′(x) + F ′′(x) + 2F ′(x) −6F(x) −3F ′(x) + 2F(x)) e2x ≡e2x.
+That is,
+F ′′(x) + F ′(x) = 1,
+which is satisﬁed by the function F(x) ≡x and thus a suitable particular integral is
+y = xe2x.
+Note:
+It may be shown, in other cases too that, if the standard trial solution is already
+contained in the complementary function, then it is is necessary to multiply it by x in
+order to obtain a suitable particular integral.
+2. Determine the complementary function and a particular integral for the diﬀerential
+equation
+d2y
+dx2 + y = sin x.
+Solution
+The auxilary equation is m2 + 1 = 0, with solutions m = ±j and, hence, the comple-
+mentary function is A sin x + B cos x, where A and B are arbitrary constants.
+A trial solution of y = α sin x + β cos x gives
+d2y
+dx2 = −α sin x −β cos x;
+and, on substituting into the diﬀerential equation, it is necessary that 0 ≡sin x, which
+is impossible.
+Here, we may try y = x(α sin x + β cos x), giving
+dy
+dx = α sin x + β cos x + x(α cos x −β sin x) = (α −βx) sin x + (β + αx) cos x
+and, therefore,
+d2y
+dx2 = (α−βx) cos x−β sin x−(β+αx) sin x+α cos x = (2α−βx) cos x−(2β+αx) sin x.
+2

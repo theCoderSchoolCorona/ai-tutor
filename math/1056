@@ -1,0 +1,66 @@
+Taking l = 0 for simplicity, a particular integral is therefore
+X = 1
+3
+ 0
+1
+
++
+ 1
+−1
+
+t
+
+e−t.
+and the general solution is
+X = A
+ 1
+−1
+
+e−t + B
+ 1
+−4
+
+e−4t + 1
+3
+ 0
+1
+
++
+ 1
+−1
+
+t
+
+e−t.
+Note:
+In examples for which neither f(t) nor g(t) is identically equal to zero, the particular integral
+may be found by adding together the separate forms of particular integral for f(t) and g(t)
+and writing the system of diﬀerential equations in the form
+dX
+dt = MX + N1f(t) + N2g(t),
+where
+N1 =
+ 1
+0
+
+and N2 =
+ 0
+1
+
+.
+For instance, if f(t) ≡t and g(t) ≡e2t, the particular integral would take the form
+X = P + Qt + Re2t,
+where P, Q and R are matrices of order 2 × 1.
+15.10.2 EXERCISES
+1. Determine the general solutions of the following systems of simultaneous diﬀerential
+equations:
+(a)
+dx1
+dt
+=
+x1 + 3x2 + 5t,
+dx2
+dt
+=
+3x1 + x2 + e3t.
+8

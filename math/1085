@@ -1,0 +1,35 @@
+16.3.3 EXERCISES
+1. Solve the following diﬀerential equations subject to the conditions given:
+(a)
+d2x
+dt2 −2dx
+dt + 5x = 0,
+given that x(0) = 3 and x′(0) = 1;
+(b)
+4d2x
+dt2 + 4dx
+dt + x = 0,
+given that x(0) = 4 and x′(0) = 1;
+(c)
+d2x
+dt2 + 2dx
+dt −8x = 2t,
+given that x(0) = 3 and x′(0) = 1;
+(d)
+d2x
+dt2 −4x = 2e2t,
+given that x(0) = 1 and x′(0) = 10.5;
+(e)
+d2x
+dt2 + 4x = 3cos2t,
+given that x(0) = 1 and x′(0) = 2.
+Hint: cos 2t ≡2cos2t −1.
+2. Determine the particular solution of the diﬀerential equation
+d2x
+dt2 −2dx
+dt = et(t −3)
+in the case when x(0) = 2 and x(3) = −1.
+Hint:
+Since x(0) is given, just let x′(0) = B to obtain a solution in terms of B; then substitute
+the second boundary condition at the end.
+6

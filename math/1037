@@ -1,0 +1,44 @@
+15.8.2 EXERCISES
+Solve the following pairs of simultaneous diﬀerential equations, subject to the given boundary
+conditions:
+1.
+dy
+dx + 2z
+=
+e−x,
+dz
+dx + 3z
+=
+y,
+given that y = 1 and z = 0 when x = 0.
+2.
+dy
+dx −z
+=
+sin x,
+dz
+dx + y
+=
+cos x,
+given that y = 3 and z = 4 when x = 0.
+3.
+dy
+dx + 2y −3z
+=
+1,
+dz
+dx −y
+=
+e−2x,
+given that y = 0 and z = 0 when x = 0.
+4.
+dy
+dx
+=
+2z,
+dz
+dx
+=
+8y,
+given that y = 1 and z = 0 when x = 0.
+4

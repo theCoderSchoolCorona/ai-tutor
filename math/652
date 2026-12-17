@@ -1,0 +1,27 @@
+A + δA = (x + δx)2 = x2 + 2xδx + (δx)2.
+That is,
+δA = 2xδx + (δx)2.
+(b) Approximate Method
+Here, we use
+dA
+dx = 2x
+to give
+δA ≃2xδx;
+and we observe from the diagram that the two results diﬀer only by the area of the
+small square, with side δx.
+2. If
+y = xe−x,
+calculate, approximately, the change in y when x increases from 5 to 5.03.
+Solution
+We have
+dy
+dx = e−x(1 −x),
+so that
+δy ≃e−x(1 −x)δx,
+where x = 5 and δx = 0.3.
+Hence,
+δy ≃e−5.(1 −5).(0.3) ≃−0.00809,
+showing a decrease of 0.00809 in y.
+We may compare this with the exact value which is given by
+δy = 5.3e−5.3 −5e−5 ≃−0.00723
+4

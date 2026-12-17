@@ -1,0 +1,34 @@
+UNIT 5.8 - GEOMETRY 8
+CONIC SECTIONS - THE HYPERBOLA
+5.8.1 INTRODUCTION
+DEFINITION
+The hyperbola is the path traced out by (or “locus” of) a point, P, for which the distance,
+SP, from a ﬁxed point, S, and the perpendicular distance, PM, from a ﬁxed line, l, satisfy a
+relationship of the form
+SP = ϵ.PM,
+where ϵ > 1 is a constant called the “eccentricity” of the hyperbola. The ﬁxed line, l,
+is called a “directrix” of the hyperbola and the ﬁxed point, S, is called a “focus” of the
+hyperbola.
+B
+B
+B
+S
+l
+P
+M
+In fact, there are two foci and two directrices because the curve turns out to be symmetrical
+about a line parallel to l and the perpendicular line from S onto l. The diagram below
+illustrates two foci S and S′ together with two directrices l and l′. The axes of symmetry are
+taken as the co-ordinate axes.
+6y
+- x
+O
+l′
+l
+S′
+S
+It can be shown that, with this system of reference, the hyperbola has equation
+x2
+a2 −y2
+b2 = 1,
+1

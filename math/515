@@ -1,0 +1,46 @@
+P−1APP−1X = λP−1X,
+which may be written
+(P−1AP)(P−1X) = λ(P−1X)
+or
+BY = λY,
+where B = P−1AP and Y = P−1X.
+This shows that the eigenvalues of A are also the eigenvalues of B and that the eigenvectors
+of B are of the form P−1X.
+Reminders
+ a
+b
+c
+d
+−1
+=
+1
+ad −bc
+ d
+−b
+−c
+a
+
+;
+and, in general, for a square matrix M,
+M−1 =
+1
+|M|× the transpose of the cofactor matrix.
+9.8.3 EXERCISES
+1. For the matrix,
+A =
+
+
+1
+−1
+0
+2
+4
+0
+−2
+−1
+1
+
+,
+and its multiplicative inverse, A−1, determine the eigenvalues and a set of corresponding
+linearly independent normalised eigenvectors.
+6

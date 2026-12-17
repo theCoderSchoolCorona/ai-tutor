@@ -1,0 +1,56 @@
+but this may be written
+A(x + 1) + B −A
+(x + 1)2
+≡
+A
+x + 1 + B −A
+(x + 1)2 ≡
+A
+x + 1 +
+C
+(x + 1)2.
+Thus, a better form of statement for the problem as a whole, is
+9
+(x + 1)2(x −2) ≡
+A
+x + 1 +
+C
+(x + 1)2 +
+D
+x −2.
+Eliminating fractions, we obtain
+9 ≡A(x + 1)(x −2) + C(x −2) + D(x + 1)2.
+Putting x = −1 gives 9 = −3C so that C = −3.
+Putting x = 2 gives 9 = 9D so that D = 1.
+Equating coeﬃcients of x2 gives 0 = A + D so that A = −1.
+Therefore,
+9
+(x + 1)2(x −2) ≡−
+1
+x + 1 −
+3
+(x + 1)2 +
+1
+x −2.
+Notes:
+(i) Similar partial fractions may be developed for higher repeated powers so that, for a
+repeated linear factor of power of n, there will be n corresponding partial fractions, each
+with a constant numerator. The labels for these numerators in future will be taken as A, B,
+C, etc. in sequence.
+(ii) We observe that the numerator above the repeated factor itself (D in this case) could
+actually have been obtained by the cover-up rule; covering up (x + 1)2 in the original rational
+function, then substituting x = −1 into the rest.
+(d) Keily’s Method
+A useful method for repeated linear factors is to use these factors one at a time, keeping the
+rest outside the expression as a factor.
+EXAMPLE
+Express the rational function
+9
+(x + 1)2(x −2) ≡
+1
+x + 1
+"
+9
+(x + 1)(x −2)
+#
+5

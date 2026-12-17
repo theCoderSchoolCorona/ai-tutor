@@ -1,0 +1,80 @@
+9.9.3 EXERCISES
+1. Determine a modal matrix, M, of linearly independent eigenvectors for the matrix
+A =
+
+
+−1
+6
+−12
+0
+−13
+30
+0
+−9
+20
+
+.
+Verify that M−1AM = S, where S is the spectral matrix of A.
+2. Determine a modal matrix, M, of linearly independent eigenvectors for the matrix
+B =
+
+
+1
+2
+2
+0
+2
+1
+−1
+1
+2
+
+.
+Verify that M−1AM = S, where S is the spectral matrix of B.
+3. Determine a modal matrix, N, of linearly independent normalised eigenvectors for the
+matrix
+C =
+
+
+2
+−2
+0
+0
+4
+0
+2
+5
+1
+
+.
+Verify that N−1AN = S, where S is the spectral matrix of C.
+4. Show that the following matrices are not similar to a diagonal matrix:
+(a)
+
+
+1
+2
+2
+0
+2
+1
+−1
+2
+2
+
+,
+(b)
+
+
+0
+1
+0
+0
+0
+1
+1
+−3
+3
+
+.
+7

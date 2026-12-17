@@ -1,0 +1,137 @@
+2. State the eigenvalues for the upper-triangular matrix
+
+
+2
+−4
+1
+0
+3
+2
+0
+0
+−1
+
+
+and, hence, obtain a set of linearly independent normalised eigenvectors for the matrix.
+3. State the eigenvalues of the lower-triangular matrix
+
+
+6
+0
+0
+3
+0
+0
+2
+1
+−10
+
+
+and, hence, obtain a set of linearly independent normalised eigenvectors for the matrix.
+4. Determine the eigenvalues and a set of corresponding linearly independent eigenvectors
+for the matrix B = P−1AP, where
+A =
+ 1
+3
+2
+6
+
+and P =
+ 4
+7
+1
+2
+
+.
+5. Determine the eigenvalues and a set of corresponding linearly independent eigenvectors
+for the matrix B = P−1AP, where
+A =
+
+
+1
+−1
+0
+2
+4
+0
+−2
+−1
+1
+
+
+and
+P =
+
+
+2
+−1
+3
+0
+−2
+4
+5
+1
+6
+
+.
+6. Show that the matrix
+C =
+
+
+1
+2
+1
+2
+√
+2
+2
+1
+2
+1
+2
+−
+√
+2
+2
+√
+2
+2
+−
+√
+2
+2
+0
+
+
+is orthogonal and verify that its eigenvalues are either 1 or −1.
+9.8.4 ANSWERS TO EXERCISES
+1. The eigenvalues of A are 3, 2 and 1 with corresponding normalised eigenvectors,
+1
+√
+5
+
+
+−1
+2
+0
+
+,
+1
+√
+3
+
+
+−1
+1
+1
+
+
+and
+
+
+0
+0
+1
+
+.
+7

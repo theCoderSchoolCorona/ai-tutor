@@ -1,0 +1,39 @@
+EXAMPLES
+1. Solve the diﬀerential equation
+xdy
+dx = y,
+subject to the boundary condition that y = 6 when x = 2.
+Solution
+The diﬀerential equation may be rearranged as
+1
+y
+dy
+dx = 1
+x;
+and, hence,
+Z
+1
+y dy =
+Z
+1
+x dx,
+giving
+ln y = ln x + C.
+Applying the boundary condition,
+ln 6 = ln 2 + C,
+so that
+C = ln 6 −ln 2 = ln
+6
+2
+
+= ln 3.
+The particular solution is therefore
+ln y = ln x + ln 3 or y = 3x.
+Note:
+In a general solution where most of the terms are logarithms, the calculation can be
+made simpler by regarding the arbitrary constant itself as a logarithm, calling it ln A,
+for instance, rather than C. In the above example, we would then write
+ln y = ln x + ln A simplifying to y = Ax.
+On applying the boundary condition, 6 = 2A, so that A = 3 and the particular solution
+is the same as before.
+5

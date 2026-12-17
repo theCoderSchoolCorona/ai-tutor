@@ -1,0 +1,37 @@
+Note:
+It may be shown that the series
+∞
+X
+r=1
+1
+rp
+is convergent whenever p > 1 and divergent whenever p ≤1. This result provides a useful
+standard tool to use with the Comparison Test.
+TEST 3 - D’Alembert’s Ratio Test
+Given the series
+∞
+X
+r=1
+ur,
+suppose that
+lim
+r→∞
+ur+1
+ur
+= L;
+Then the series converges if L < 1 and diverges if L > 1.
+There is no conclusion if L = 1.
+Outline Proof:
+(i) If L > 1, all the values of ur+1
+ur
+will ultimately be greater than 1 and so ur+1 > ur for a
+large enough value of r.
+Hence, the terms cannot ultimately be decreasing; so Test 1 shows that the series diverges.
+(ii) If L < 1, all the values of ur+1
+ur
+will ultimately be less than 1 and so ur+1 < ur for a
+large enough value or r.
+We will consider that this ﬁrst occurs when r = s; and, from this value onwards, the terms
+steadily decrease in value.
+Furthermore, we can certainly ﬁnd a positive number, h, between L and 1 such that
+8

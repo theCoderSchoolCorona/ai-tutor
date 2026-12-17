@@ -1,0 +1,29 @@
+4. y = axb.
+Method
+This kind of law brings in the properties of logarithms since, if we take logarithms of
+both sides (base 10 will do here), we obtain
+log10 y = log10 a + b log10 x.
+Letting log10 y = Y and log10 x = X, we have
+Y = log10 a + bX,
+so that a straight line will be obtained by plotting Y against X.
+5. y = abx.
+Method
+Here again, logarithms may be used to give
+log10 y = log10 a + x log10 b
+Letting log10 y = Y , we have
+Y = log10 a + x log10 b,
+which will give a straight line if we plot Y against x.
+6. y = aebx.
+Method
+In this case, it makes sense to take natural logarithms of both sides to give
+loge y = loge a + bx,
+which may also be written
+ln y = ln a + bx
+Hence, letting ln y = Y , we can obtain a straight line by plotting a graph of Y against
+x.
+Note:
+In all six of the above examples, it is even more important not to try to read oﬀthe gradient
+and the intercept from the graph drawn. As before, we should take two sets of readings for
+x (or X) and y (or Y ), substitute them in the straight-line form of the equation and solve
+two simultaneous linear equations for the constants required.
+3

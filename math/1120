@@ -1,0 +1,24 @@
+UNIT 16.8 - Z TRANSFORMS 1 - DEFINITION AND RULES
+16.8.1 INTRODUCTION - Linear Diﬀerence Equations
+Closely linked with the concept of a linear diﬀerential equation with constant coeﬃcients is
+that of a “linear diﬀerence equation with constant coeﬃcients”.
+Two particular types of diﬀerence equation to be discussed in the present section may be
+deﬁned as follows:
+DEFINITION 1
+A ﬁrst-order linear diﬀerence equation with constant coeﬃcients has the general form,
+a1un+1 + a0un = f(n),
+where a0, a1 are constants, n is a positive integer, f(n) is a given function of n (possibly zero)
+and un is the general term of an inﬁnite sequence of numbers, {un} ≡u0, u1, u2, u3, . . . .
+DEFINITION 2
+A second-order linear diﬀerence equation with constant coeﬃcients has the general form,
+a2un+2 + a1un+1 + a0un = f(n),
+where a0, a1, a2 are constants, n is an integer, f(n) is a given function of n (possibly zero)
+and un is the general term of an inﬁnite sequence of numbers, {un} ≡u0, u1, u2 , u3, . . . .
+Notes:
+(i) We shall assume that the sequences under discussion are such that un = 0 whenever
+n < 0.
+(ii) Diﬀerence equations are usually associated with given “boundary conditions”, such as the
+value of u0 for a ﬁrst-order equation or the values of u0 and u1 for a second-order equation.
+ILLUSTRATION
+Certain simple diﬀerence equations may be solved by very elementary methods.
+1

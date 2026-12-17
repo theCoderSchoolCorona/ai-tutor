@@ -1,0 +1,32 @@
+Note:
+The angle θ in the diagram could be used as a parameter for the point (x, y) to give the
+parametric equations
+x = a cos θ,
+y = a sin θ.
+Each point on the curve has inﬁnitely many possible parameter values, all diﬀering by a
+multiple of 2π; but it is usually most convenient to choose the value which lies in the interval
+−π < θ ≤π.
+(b) Circle with centre (h, k) having radius a.
+
+
+
+
+(h, k)
+(x, y)
+a
+O
+- x
+6
+y
+If we were to consider a temporary change of origin to the point (h, k) with X-axis and
+Y -axis, the circle would have equation
+X2 + Y 2 = a2,
+with reference to the new axes. But, from previous work,
+X = x −h and Y = y −k.
+Hence, with reference to the original axes, the circle has equation
+(x −h)2 + (y −k)2 = a2;
+or, in its expanded form,
+x2 + y2 −2hx −2ky + c = 0,
+where
+c = h2 + k2 −a2.
+2

@@ -1,0 +1,54 @@
+UNIT 12.5 - INTEGRATION 5
+INTEGRATION BY PARTS
+12.5.1 THE STANDARD FORMULA
+The technique to be discussed here provides a convenient method for integrating the product
+of two functions. However, it is possible to develop a suitable formula by considering, instead,
+the derivative of the product of two functions.
+We consider, ﬁrst, the following comparison:
+d
+dx[x sin x] = x cos x + sin x
+d
+dx[uv] = u dv
+dx + v du
+dx
+x cos x =
+d
+dx[x sin x] −sin x
+u dv
+dx =
+d
+dx[uv] −v du
+dx
+R x cos x dx = x sin x −
+R
+sin x dx
+R u dv
+dx dx = uv −
+R v du
+dx dx
+= x sin x + cos x + C
+We see that, by labelling the product of two given functions as u dv
+dx, we may express the
+integral of this product in terms of another integral which, it is anticipated, will be simpler
+than the original.
+To summarise, the formula for “integration by parts” is
+Z
+udv
+dx dx = uv −
+Z
+vdu
+dx dx.
+EXAMPLES
+1. Determine
+I =
+Z
+x2e3x dx.
+Solution
+In theory, it does not matter which element of the product x2e3x is labelled as u and
+which is labelled as dv
+dx; but the integral obtained on the right-hand-side of the integration
+by parts formula must be simpler than the original.
+In this case we shall take
+u = x2 and dv
+dx = e3x.
+1

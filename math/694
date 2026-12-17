@@ -1,0 +1,32 @@
+12.6.2 EXERCISES
+Integrate the following functions with respect to x:
+1. (a)
+3x + 5
+(x + 1)(x + 2);
+(b)
+17x + 11
+(x + 1)(x −2)(x + 3);
+(c)
+3x2 −8
+(x −1)(x2 + x −7).
+(d)
+2x + 1
+(x + 2)2(x −3);
+(e)
+9 + 11x −x2
+(x + 1)2(x + 2);
+(f)
+x5
+(x + 2)(x −4).
+2. Evaluate the following deﬁnite integrals
+(a)
+Z 5
+2
+7x2 + 11x + 47
+(x −1)(x2 + 2x + 10) dx;
+(b)
+Z 3
+1
+4x2 + 1
+x(2x −1)2 dx.
+3

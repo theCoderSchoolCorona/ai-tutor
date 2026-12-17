@@ -1,0 +1,56 @@
+18.3.3 PRACTICAL CALCULATION OF MEAN DEVIATION
+In calculating a mean deviation, the following short-cuts usually turn out to be useful,
+especially for larger collections of values:
+(a) If a constant, k, is subtracted from each of the values xi (i = 1,2,3...n), and also we use
+the “ﬁctitious” arithmetic mean, x−k, in the formula, then the mean deviation is unaﬀected.
+Proof:
+1
+n
+n
+X
+i=1
+|xi −x| = 1
+n
+n
+X
+i=1
+|(xi −k) −(x −k)|.
+(b) If we divide each of the values xi (i = 1,2,3,...n) by a positive constant, l, and also we
+use the “ﬁctitious” arithmetic mean x
+l , then the mean deviation will be divided by l.
+Proof:
+1
+ln
+n
+X
+i=1
+|xi −x| = 1
+n
+n
+X
+i=1
+
+xi
+l −x
+l
+ .
+Summary
+If we code the data using both a subtraction by k and a division by l, the value obtained
+from the mean deviation formula needs to multiplied by l to give the correct value.
+18.3.4 THE ROOT MEAN SQUARE (OR STANDARD) DEVIATION
+A more common method of measuring dispersion, which ensures that negative deviations
+from the arithmetic mean do not tend to cancel out positive deviations, is to determine the
+arithmetic mean of their squares, and then take the square root.
+DEFINITION
+The “root mean square deviation” (or “standard deviaton”) is deﬁned by the formula
+R.M.S.D. =
+v
+u
+u
+t1
+n
+n
+X
+i=1
+(xi −x)2.
+2

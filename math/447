@@ -1,0 +1,72 @@
+9.1.2 DEFINITIONS
+(i) A matrix is a rectangular array of numbers arranged in rows (horizontally), columns
+(vertically) and enclosed in brackets.
+ILLUSTRATIONS:
+ 1
+3
+7
+9
+9
+10
+
+,
+
+
+10
+16
+17
+3
+5
+11
+4
+0
+10
+
+, [ 1
+5
+7 ].
+Note:
+The rows are counted from the top to the bottom of the matrix and the columns are counted
+from the left to the right of the matrix.
+(ii) Any number within the array is called an “element” of the matrix. The term ij −th element
+refers to the element lying in the i-th row and the j-th column of the matrix.
+(iii) If a matrix has m rows and n columns, it is called a “matrix of order m × n” or
+simply an “m × n matrix”. It clearly has mn elements.
+(iv) A matrix of order m × m is called a “square matrix”.
+Note:
+A matrix of order 1 × 1 is considered to be the same as a single number. This assumption
+has particular signiﬁcance in the deﬁnition of a matrix product (see later).
+(v) A matrix of order m × 1 is called a “column vector” and a matrix of order 1 × n is
+called a “row vector”.
+Note:
+Matrices of order 2 × 1, 1 × 2, 3 × 1 and 1 × 3 have easy physical interpretations as vectors.
+But, in abstract linear algebra, there are vectors of any dimension; so the names “column
+vector” and “row vector” are retained no matter how many elements there are.
+(vi) An arbitrary matrix whose elements and order do not have to be speciﬁed may be
+denoted by a single capital letter such as A,B,C, etc.
+An arbitrary matrix of order m × n may be denoted fully by the symbol
+
+
+a11
+a12
+a13
+. . .
+a1n
+a21
+a22
+a23
+. . .
+a2n
+. . .
+. . .
+. . .
+. . .
+. . .
+am1
+am2
+am3
+. . .
+amn
+
+
+3

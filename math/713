@@ -1,0 +1,29 @@
+where
+I0 =
+Z
+cos x dx = sin x + constant.
+Hence,
+I2 = x2 sin x + 2x cos x −2 sin x + C,
+where C is an arbitrary constant.
+Also, substituting n = 3,
+I3 = x3 sin x −3x2 cos x −3.2.I1,
+where
+I1 =
+Z
+x cos x dx = x sin x + cos x + constant.
+Therefore,
+I3 = x3 sin x −3x2 cos x −6x sin x −6 cos x + D,
+where D is an arbitrary constant.
+12.9.2 DEFINITE INTEGRALS
+Integrals of the type encountered in the previous section may also include upper and lower
+limits of integration. The process of ﬁnding a reduction formula is virtually the same, except
+that the limits of integration are inserted where appropriate. Again, the method is illustrated
+by examples.
+EXAMPLES
+1. Obtain a reduction formula for the deﬁnite integral
+In =
+Z 1
+0
+xnex dx
+and, hence, determine I3.
+3

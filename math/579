@@ -1,0 +1,36 @@
+10.5.2 PARAMETRIC FUNCTIONS
+In the geometry of straight lines, circles etc, we encounter “parametric equations” in
+which the variables x and y, related to each other by a formula, may each be expressed
+individually in terms of a third variable, usually t or θ, called a “parameter”.
+In general, we write
+x = x(t) and y = y(t);
+but, in theory, we can imagine that t could be expressed explicitly in terms of x; so, essen-
+tially, y is a function of t, where t is a function of x. Hence, from the Function of a Function
+Rule,
+dy
+dx = dy
+dt . dt
+dx.
+However, we are not given t explicitly in terms of x and it may not be practical to obtain it
+in this form. Therefore, we write
+dy
+dx = dy
+dt /dx
+dt .
+This is the standard formula for diﬀerentiating y with respect to x from a pair of parametric
+equations.
+EXAMPLES
+1. Determine an expression for dy
+dx in terms of t in the case when
+x = 3t2 and y = 6t.
+Solution
+dy
+dt = 6 and
+dx
+dt = 6t.
+Hence,
+dy
+dx = 6
+6t = 1
+t .
+3

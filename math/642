@@ -1,0 +1,52 @@
+(b) When n is a negative integer or a fraction, the expansion of (1 + x)n in ascending
+powers of x is an inﬁnite series.
+Here, we examine the proof of the Binomial Formula.
+(i) f(x) ≡(1 + x)n;
+hence, f(0) = 1.
+(ii) f ′(x) = n(1 + x)n−1;
+hence, f ′(0) = n.
+(iii) f ′′(x) = n(n −1)(1 + x)n−2;
+hence, f ′′(0) = n(n −1).
+(iv) f ′′′(x) = n(n −1)(n −2)(1 + x)n−3;
+hence, f ′′′(0) = n(n −1)(n −2).
+(v) f (iv)(x) = n(n−1)(n−2)(n−3)(1 + x)n−4; hence, f (iv)(0) = n(n−1)(n−2)(n−3).
+Thus,
+(1 + x)n = 1 + nx + n(n −1)
+2!
+x2 + n(n −1)(n −2)
+3!
+x3 + n(n −1)(n −2)(n −3)
+4!
+x4 + . . .
+If n is a positive integer, all of the derivatives of (1 + x)n after the n-th derivative are
+identically equal to zero; so the series is a ﬁnite series ending with the term in xn.
+In all other cases, the series is an inﬁnite series and it may be shown that it is valid
+whenever −1 < x ≤1.
+EXAMPLES
+1. Use the Maclaurin’s series for sin x to evaluate
+lim
+x→0
+x + sin x
+x(x + 1) .
+Solution
+Substituting the series for sin x gives
+lim
+x→0
+x + x −x3
+3! + x5
+5! −. . .
+x2 + x
+= lim
+x→0
+2x −x3
+6 + x5
+120 −. . .
+x2 + x
+= lim
+x→0
+2 −x2
+6 + x4
+120 −. . .
+x + 1
+= 2.
+5

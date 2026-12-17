@@ -1,0 +1,84 @@
+The matrix, A, possesses a set of three linearly independent eigenvectors which may,
+conveniently, be chosen as
+X1 =
+
+
+2
+1
+2
+
+,
+X2 =
+
+
+−1
+2
+0
+
+,
+and
+X3 =
+
+
+−1
+0
+1
+
+.
+It is reasonably obvious that these are linearly independent, but a formal check would
+be to show that the matrix,
+
+
+2
+−1
+−1
+1
+2
+0
+2
+0
+1
+
+,
+has rank 3.
+2. It may be shown that the matrix,
+
+
+1
+2
+2
+0
+2
+1
+−1
+2
+2
+
+,
+has eigenvalues λ = 2 (repeated) and λ = 1, with corresponding eigenvectors,
+α
+
+
+2
+1
+0
+
+
+and
+β
+
+
+1
+1
+−1
+
+,
+where α and β are any non-zero numbers.
+In this case, it is not possible to obtain a full set of three linearly independent eigen-
+vectors.
+9.7.2 NORMALISED EIGENVECTORS
+It is sometimes convenient to use a set of “normalised” eigenvectors, which means that,
+for each eigenvector, the sum of the squares of its elements is equal to 1.
+An eigenvector may be normalised if we multiply it by (plus or minus) the reciprocal of the
+square root of the sum of the squares of its elements.
+2

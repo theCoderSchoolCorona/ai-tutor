@@ -1,0 +1,27 @@
+1.2.4 SCIENTIFIC NOTATION
+(a) Very large numbers, especially decimal numbers are customarily written in the form
+a × 10n
+where n is a positive integer and a lies between 1 and 10.
+For instance,
+521983677.103 = 5.21983677103 × 108.
+(b) Very small decimal numbers are customarily written in the form
+a × 10−n
+where n is a positive integer and a lies between 1 and 10.
+For instance,
+0.00045938 = 4.5938 × 10−4.
+Note:
+An electronic calculator will allow you to enter numbers in scientiﬁc notation by using the
+EXP or EE buttons.
+EXAMPLES
+1. Key in the number 3.90816 × 1057 on a calculator.
+Press 3.90816 EXP 57
+In the display there will now be 3.90816 57 or 3.90816×1057.
+2. Key in the number 1.5 × 10−27 on a calculator
+Press 1.5 EXP 27 +/-
+In the display there will now be 1.5 - 27 or 1.5×10−27.
+Notes:
+(i) On a calculator or computer, scientiﬁc notation is also called ﬂoating point notation.
+(ii) When performing a calculation involving decimal numbers, it is always a good idea to
+check that the result is reasonable and that a major arithmetical error has not been made
+with the calculator.
+4

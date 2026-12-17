@@ -1,0 +1,38 @@
+(iii) In three trials, the probabilities that there will be exactly 0, exactly 1, exactly 2 or
+exactly 3 successes are the respective terms of the expression
+q3 + 3q2p + 3qp2 + p3;
+that is, (q + p)3.
+(iv) In any number, n, of trials, the probabilities that there will be exactly 0, exactly 1,
+exactly 2, exactly 3, ...... or exactly n successes are the respective terms in the binomial
+expansion of the expression
+(q + p)n.
+(d) MAIN RESULT:
+The probability that, in n trials, there will be exactly r successes, is the term containing pr
+in the binomial expansion of (q + p)n.
+It can be shown that this is the value of
+nCrqn−rpr.
+EXAMPLES
+1. Determine the probability that, in 6 tosses of a coin, there will be exactly 4 heads.
+Solution
+q = 0.5,
+p = 0.5,
+n = 6,
+r = 4.
+Hence, the required probability is given by
+6C4.(0.5)2.(0.5)4 = 6!
+2!4!.1
+4. 1
+16 = 15
+64.
+2. Determine the probability of obtaining the most probable number of heads in 6 tosses
+of a coin.
+Solution
+The most probable number of heads is given by 1
+2 × 6 = 3.
+The probability of obtaining exactly 3 heads is given by
+6C3.(0.5)3(0.5)3 = 6!
+3!3!.1
+8.1
+8 = 20
+64 ≃0.31
+2

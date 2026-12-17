@@ -1,0 +1,41 @@
+UNIT 10.4 - DIFFERENTIATION 4
+PRODUCTS, QUOTIENTS AND LOGARITHMIC DIFFERENTIATION
+10.4.1 PRODUCTS
+Suppose
+y = u(x)v(x),
+where u(x) and v(x) are two functions of x.
+Suppose, also, that a small increase of δx in x gives rise to increases (positive or negative)
+of δu in u, δv in v and δy in y.
+Then,
+dy
+dx = lim
+δx→0
+(u + δu)(v + δv) −uv
+δx
+= lim
+δx→0
+uv + uδv + vδu + δuδv −uv
+δx
+= lim
+δx→0
+"
+uδv
+δx + vδu
+δx
+#
+.
+Hence,
+d
+dx[u.v] = udv
+dx + vdu
+dx.
+Hint: Think of this as
+(FIRST x DERIVATIVE OF SECOND) + (SECOND x DERIVATIVE OF FIRST)
+EXAMPLES
+1. Determine an expression for dy
+dx in the case when
+y = x7 cos 3x.
+Solution
+dy
+dx = x7. −3 sin 3x + cos 3x.7x6 = x6[7 cos 3x −3x sin 3x].
+1

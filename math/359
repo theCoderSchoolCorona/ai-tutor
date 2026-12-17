@@ -1,0 +1,80 @@
+a1
+
+b2
+c2
+b3
+c3
+ −b1
+
+a2
+c2
+a3
+c3
+ + c1
+
+a2
+b2
+a3
+b3
+ = 0.
+This is the determinant condition for the consistency of three simultaneous linear equations
+in two unknowns.
+7.2.2 THE DEFINITION OF A THIRD ORDER DETERMINANT
+In the consistency condition of the previous section, the expression on the left-hand-side is
+called a “determinant of the third order” and is denoted by the symbol
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+It has three “rows” (horizontally), three “columns” (vertically) and nine “elements”
+(the numbers inside the determinant).
+The deﬁnition of a third order determinant may be stated in the form
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+= a1
+
+b2
+c2
+b3
+c3
+ −b1
+
+a2
+c2
+a3
+c3
+ + c1
+
+a2
+b2
+a3
+b3
+ .
+Notes:
+(i) Other forms of the deﬁnition are also possible and will be encountered in Unit 7.3
+(ii) The given formula for evaluating a third order determinant can be remembered by
+taking each element of the ﬁrst row in turn and multiplying it by the so-called “minor”
+of the element, which is the second order determinant obtained by covering up the row and
+column in which the element appears; the results are then combined according to a +, −, +
+pattern.
+(iii) For the purpose of locating various parts of a determinant, the rows are counted from
+the top to the bottom and the columns are counted from the left to the right. Each row is
+read from the left to the right and each column is read from the top to the bottom. Thus,
+for example, the third element of the second column is b3.
+2

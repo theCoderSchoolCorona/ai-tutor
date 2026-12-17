@@ -1,0 +1,38 @@
+UNIT 3.4 - TRIGONOMETRY 4
+SOLUTION OF TRIANGLES
+3.4.1 INTRODUCTION
+The “solution of a triangle” is deﬁned to mean the complete set of data relating to the
+lengths of its three sides and the values of its three interior angles. It can be shown that
+these angles always add up to 180◦.
+If a suﬃcient amount of information is provided about some of this data, then it is usually
+possible to determine the remaining data.
+We shall use a standardised type of diagram for an arbitrary triangle whose “vertices” (i.e.
+corners) are A,B and C and whose sides have lengths a, b and c. It is as follows:
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@@
+A
+B
+C
+b
+a
+c
+The angles at A,B and C will be denoted by bA, bB and bC.
+3.4.2 RIGHT-ANGLED TRIANGLES
+Right-angled triangles are easier to solve than the more general kinds of triangle because all
+we need to use are the relationships between the lengths of the sides and the trigonometric
+ratios sine, cosine and tangent. An example will serve to illustrate the technique:
+EXAMPLE
+From the top of a vertical pylon, 15 meters high, a guide cable is to be secured into the
+(horizontal) ground at a distance of 7 meters from the base of the pylon.
+What will be the length of the cable and what will be its inclination (in degrees) to the
+horizontal ?
+1

@@ -1,0 +1,49 @@
+Note:
+For convenience, the polar form may be abbreviated to r̸ θ, where θ may be positive, negative
+or zero and may be expressed in either degrees or radians.
+EXAMPLES
+1. Express the complex number z =
+√
+3 + j in polar form.
+Solution
+|z| = r =
+√
+3 + 1 = 2
+and
+Argz = θ = tan−1 1
+√
+3 = 30◦+ k360◦,
+where k may be any integer.
+Alternatively, using radians,
+Argz = π
+6 + k2π,
+where k may be any integer.
+Hence, in polar form,
+z = 2(cos[30◦+ k360◦] + j sin[30◦+ k360◦]) = 2̸ [30◦+ k360◦]
+or
+z = 2
+
+cos
+π
+6 + k2π
+
++ j sin
+π
+6 + k2π
+
+= 2̸
+π
+6 + k2π
+
+.
+2. Express the complex number z = −1 −j in polar form.
+Solution
+|z| = r =
+√
+1 + 1 =
+√
+2
+and
+Argz = θ = tan−1(1) = −135◦+ k360◦,
+where k may be any integer.
+2

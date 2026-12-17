@@ -1,0 +1,42 @@
+UNIT 15.2 - ORDINARY DIFFERENTIAL EQUATIONS 2
+FIRST ORDER EQUATIONS (B)
+15.2.1 HOMOGENEOUS EQUATIONS
+A diﬀerential equation of the ﬁrst order is said to be “homogeneous” if, on replacing x
+by λx and y by λy in all the parts of the equation except dy
+dx, λ may be removed from the
+equation by cancelling a common factor of λn, for some integer n.
+Note:
+Some examples of homogeneous equations would be
+(x + y)dy
+dx + (4x −y) = 0,
+and 2xy dy
+dx + (x2 + y2) = 0,
+where, from the ﬁrst of these, a factor of λ could be cancelled and, from the second, a factor
+of λ2 could be cancelled.
+15.2.2 THE STANDARD METHOD
+It turns out that the substitution
+y = vx
+ 
+giving dy
+dx = v + xdv
+dx
+!
+,
+always converts a homogeneous diﬀerential equation into one in which the variables can be
+separated. The method will be illustrated by examples.
+EXAMPLES
+1. Solve the diﬀerential equation
+xdy
+dx = x + 2y,
+subject to the condition that y = 6 when x = 6.
+Solution
+If y = vx, then dy
+dx = v + x dv
+dx, so that the diﬀerential equation becomes
+x
+ 
+v + xdy
+dx
+!
+= x + 2vx.
+1

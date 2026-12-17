@@ -1,0 +1,26 @@
+Using the Distributive Law a second time gives
+ac + bc + ad + bd.
+In other words, each of the two terms in the ﬁrst bracket are multiplied by each of the two
+terms in the second bracket, giving four terms in all.
+Again, we illustrate with examples:
+EXAMPLES
+1. (x + 3)(x −5) ≡x2 + 3x −5x −15 ≡x2 −2x −15.
+2. (x3 −x)(x + 5) ≡x4 −x2 + 5x3 −5x.
+3. (x + a)2 ≡(x + a)(x + a) ≡x2 + ax + ax + a2 ≡x2 + 2ax + a2.
+4. (x + a)(x −a) ≡x2 + ax −ax −a2 ≡x2 −a2.
+The last two illustrations above are signiﬁcant for later work because they incorporate,
+respectively, the standard results for a “perfect square” and “the diﬀerence between
+two squares”.
+1.5.2 FACTORISATION
+Introduction
+In an algebraic context, the word “factor” means the same as “multiplier”. Thus, to
+factorise an algebraic expression, is to write it as a product of separate multipliers or factors.
+Some simple examples will serve to introduce the idea:
+EXAMPLES
+1.
+3x + 12 ≡3(x + 4).
+2.
+8x2 −12x ≡x(8x −12) ≡4x(2x −3).
+3.
+5x2 + 15x3 ≡x2(5 + 15x) ≡5x2(1 + 3x).
+2

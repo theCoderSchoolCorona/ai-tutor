@@ -1,0 +1,47 @@
+Note:
+The quantity b sin θ is the perpendicular distance from the point B to the force OA.
+8.3.5 DEDUCTIONS FROM THE DEFINITION OF CROSS PRODUCT
+(i)
+a x b = −(b x a) = (−b) x a = b x (−a).
+Proof:
+This follows easily by considering the implications of the right-hand-thread screw rule.
+(ii) Two vectors are parallel if and only if their Cross Product is a zero vector.
+Proof:
+Two vectors are parallel if and only if the angle, θ, between them is zero or π. In either case,
+sin θ = 0, which means that ab sin θ = 0; that is, |a x b| = 0.
+(iii) The Cross Product of a vector with itself is a zero vector.
+Proof:
+Clearly, the angle between a vector, a, and itself is zero. Hence,
+|a x a| = a.a. sin 0 = 0.
+(iv)
+a x (b + c) = a x b + a x c.
+Proof:
+This is best proved using the standard formula for a Cross Product in terms of components
+(see 8.3.6 below).
+(v) The multiplication table for the Cross Products of the standard unit vectors i, j and k
+is as follows:
+x
+i
+j
+k
+i
+O
+k
+−j
+j
+−k
+O
+i
+k
+j
+−i
+O
+That is,
+i x i = O, j x j = O, k x k = O, i x j = k, j x k = i, k x i = j, j x i = −k,
+k x j = −i and i x k = −j.
+8.3.6 THE STANDARD FORMULA FOR CROSS PRODUCT
+If
+a = a1i + a2j + a3k and b = b1i + b2j + b3k,
+then,
+a x b = (a2b3 −a3b2)i −(a1b3 −a3b1)j + (a1b2 −a2b1)k.
+5

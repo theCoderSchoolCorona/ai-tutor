@@ -1,0 +1,42 @@
+Solution
+-
+6
+x
+y
+O
+1
+The ﬁrst moment about the y-axis is given by
+Z 1
+0
+x(x2 + 1) dx =
+"x4
+4 + x2
+2
+#1
+0
+= 3
+4.
+The area is given by
+Z 1
+0
+(x2 + 1) dx =
+"x3
+3 + x
+#1
+0
+= 4
+3.
+Hence,
+x = 3
+4 ÷ 4
+3 = 1.
+The ﬁrst moment about the x-axis is 28
+15, from Example 1 in section 13.7.3; and, therefore,
+y = 28
+15 ÷ 4
+3 = 7
+5.
+4. Determine the position of the centroid of the region bounded in the ﬁrst quadrant by
+the x-axis, the lines x = 1, x = 2 and the curve whose equation is
+y = xex.
+10

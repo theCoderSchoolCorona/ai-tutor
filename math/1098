@@ -1,0 +1,42 @@
+16.5.4 THE SECOND SHIFTING THEOREM
+THEOREM
+L[H(t −T)f(t −T)] = e−sTL[f(t)].
+Proof:
+Left-hand side =
+Z ∞
+0
+e−stH(t −T)f(t −T) dt
+=
+Z T
+0
+0 dt +
+Z ∞
+T
+e−stf(t −T) dt
+=
+Z ∞
+T
+e−stf(t −T) dt.
+Making the substitution u = t −T, we obtain
+Z ∞
+0
+e−s(u+T)f(u) du
+= e−sT
+Z ∞
+0
+e−suf(u) du = e−sTL[f(t)].
+EXAMPLES
+1. Express, in terms of Heaviside functions, the function
+f(t) =
+ (t −1)2
+for t > 1;
+0
+for 0 < t < 1.
+and, hence, determine its Laplace Transform.
+Solution
+For values of t > 0, we may write
+f(t) = (t −1)2H(t −1).
+Therefore, using T = 1 in the second shifting theorem,
+L[f(t)] = e−sL[t2] = e−s. 2
+s3.
+5

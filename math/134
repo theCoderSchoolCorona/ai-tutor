@@ -1,0 +1,38 @@
+(b)
+(1 −2x)
+1
+2;
+(c)
+(2 + x)−4.
+5. Using the ﬁrst four terms of the expansion for (1 + x)n, calculate an approximate value
+of
+√
+1.1, stating the result correct to ﬁve signiﬁcant ﬁgures.
+6. If x is small, show that
+(1 + x)−1 −(1 −2x)
+1
+2 ≃3x2
+2 .
+2.2.4 ANSWERS TO EXERCISES
+1. (a)
+1 + 5x + 10x2 + 10x3 + 5x4 + x5;
+(b)
+x6 + 6x5y + 15x4y2 + 20x3y3 + 15x2y4 + 6xy5 + y6;
+(c)
+x7 −7x6y + 21x5y2 −35x4y3 + 35x3y4 −21x2y5 + 7xy6 −y7;
+(d)
+x8 −8x7 + 28x6 −56x5 + 70x4 −56x3 + 28x2 −8x + 1.
+2.
+1.0510100501 to ten places of decimals.
+3. (a)
+32x5 −80x4 + 80x3 −40x2 + 10x −1;
+(b)
+81 + 54x + 27
+2 x2 + 3
+2x3 + 1
+16x4;
+(c)
+x3 −6x + 12
+x −8
+x3.
+8

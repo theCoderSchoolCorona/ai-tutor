@@ -1,0 +1,34 @@
+11.2.5 THE LOCATION OF STATIONARY POINTS AND THEIR NATURE
+In order to determine the location of any stationary points on the curve whose equation is
+y = f(x),
+we simply obtain an expression for the derivate of y with respect to x, then equate it to zero.
+That is, we solve the equation
+dy
+dx = 0.
+Having located a stationary point (x0, y0), we may then determine whether it is a local
+maximum, a local minimum, or a point of inﬂexion using two alternative methods. These
+methods will be illustrated by examples:
+METHOD 1. - The “First Derivative” Method
+Suppose ϵ denotes a number which is relatively small compared with x0.
+If we examine the sign of dy
+dx , ﬁrst at x = x0 −ϵ and then at x = x0 + ϵ, the following
+conclusions may be drawn:
+(a) If the sign of dy
+dx changes from positive to negative, there is a local maximum at (x0, y0).
+(b) If the sign of dy
+dx changes from negative to positive, there is a local minimum at (x0, y0).
+(c) If the sign of dy
+dx does not change, there is a point of inﬂexion at (x0, y0).
+EXAMPLES
+1. Determine the stationary point on the graph whose equation is
+y = 3 −x2.
+Solution:
+dy
+dx = −2x,
+which is equal to zero at the point where x = 0 and hence, y = 3.
+If x = 0 −ϵ, (for example, x = −0.01), then dy
+dx > 0 and
+If x = 0 + ϵ, (for example x = 0.01), then dy
+dx < 0.
+Hence, there is a local maximum at the point (0, 3).
+4

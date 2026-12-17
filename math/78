@@ -1,0 +1,36 @@
+UNIT 1.7 - ALGEBRA 7 - SIMULTANEOUS LINEAR EQUATIONS
+Introduction
+When Mathematics is applied to scientiﬁc work, it is often necessary to consider several
+statements involving several variables which are required to have a common solution for
+those variables.
+We illustrate here the case of two simultaneous linear equations in two
+variables x and y and three simultaneous linear equations in three unknowns x, y and z.
+1.7.1 TWO SIMULTANEOUS LINEAR EQUATIONS IN TWO UNKNOWNS
+Consider the simultaneous linear equations:
+ax + by
+=
+p,
+cx + dy
+=
+q.
+To obtain the solution we ﬁrst eliminate one of the variables in order to calculate the other.
+For instance, to eliminate x, we try to make coeﬃcient of x the same in both equations so
+that, subtracting one statement from the other, x disappears. In this case, we multiply the
+ﬁrst equation by c and the second equation by a to give
+cax + cby
+=
+cp,
+acx + ady
+=
+aq.
+Subtracting the second equation from the ﬁrst, we obtain
+y(cb −ad) = cp −aq
+which, in turn, means that
+y = cp −aq
+cb −ad provided cb −ad̸ = 0.
+Having found the value of y, we could then either substitute back into one of the original
+equations to ﬁnd x or begin again by eliminating y.
+However, it is better not to think of the above explanation as providing a formula for solving
+two simultaneous linear equations. Rather, a numerical example should be dealt with from
+ﬁrst principles with the numbers provided.
+1

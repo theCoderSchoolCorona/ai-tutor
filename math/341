@@ -1,0 +1,29 @@
+UNIT 6.6 - COMPLEX NUMBERS 6
+COMPLEX LOCI
+6.6.1 INTRODUCTION
+In Unit 6.2, it was mentioned that the directed line segment joining the point representing
+a complex number z1 to the point representing a complex number z2 is of length equal
+to |z2 −z1| and is inclined to the positive direction of the real axis at an angle equal to
+arg(z2 −z1).
+This observation now has signiﬁcance when discussing variable complex numbers which are
+constrained to move along a certain path (or “locus”) in the Argand Diagram. For many
+practical applications, such paths (or “loci”) will normally be either straight lines or circles
+and two standard types of example appear in what follows.
+In both types, we shall assume that z = x + jy denotes a variable complex number (rep-
+resented by the point (x, y) in the Argand Diagram), while z0 = x0 + jy0 denotes a ﬁxed
+complex number (represented by the point (x0, y0) in the Argand Diagram).
+6.6.2 THE CIRCLE
+Suppose that the moving point representing z moves on a circle, with radius a, whose centre
+is at the ﬁxed point representing z0.
+
+
+
+
+z0
+z
+a
+O
+- x
+6
+y
+1

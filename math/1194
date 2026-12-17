@@ -1,0 +1,27 @@
+(i) The value of f(A)
+This is already given, namely, f(x0, y0).
+(ii) The Value of f(B)
+A
+B0
+
+
+B1
+B2
+B
+
+In the diagram, if the tangent at A meets B0B in B1, then the gradient at A is given by
+B1B0
+AB0
+= f(x0, y0).
+Therefore,
+B1B0 = AB0f(x0, y0) = hf(x0, y0).
+Calling this value k1, as an initial approximation to k, we have
+k1 = hf(x0, y0).
+As a rough approximation to the gradient of the solution curve passing through B, we now
+take the gradient of the solution curve passing through B1. Its value is
+f(x0 + h, y0 + k1).
+To ﬁnd a better approximation, we assume that a straight line of gradient f(x0 + h, y0 + k1),
+drawn at A, meets B0B in B2, a point nearer to B than B1.
+Letting B0B2 = k2, we have
+k2 = hf(x0 + h, y0 + k1).
+2

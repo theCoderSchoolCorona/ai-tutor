@@ -1,0 +1,58 @@
+(a) At the point (0, 0, 4),
+∂2z
+∂x2 = 2,
+∂2z
+∂y2 = 2,
+and
+∂2z
+∂x∂y = −1.
+Hence,
+∂2z
+∂x2 > 0,
+∂2z
+∂y2 > 0,
+and ∂2z
+∂x2.∂2z
+∂y2 −
+ ∂2z
+∂x∂y
+!2
+= 3 > 0
+and, therefore, the point, (0, 0, 4), is a local minimum, with z having a corresponding
+extreme value of 4.
+(b) At the point
+
+−1
+2, −1
+4, 65
+16
+
+,
+∂2z
+∂x2 = −1,
+∂2z
+∂y2 = 2,
+and
+∂2z
+∂x∂y = −1.
+Hence,
+∂2z
+∂x2 < 0,
+∂2z
+∂y2 > 0,
+and ∂2z
+∂x2.∂2z
+∂y2 −
+ ∂2z
+∂x∂y
+!2
+= −3 < 0
+and, therefore, the point,
+
+−1
+2, −1
+4, −65
+16
+
+, is a saddle-point.
+4

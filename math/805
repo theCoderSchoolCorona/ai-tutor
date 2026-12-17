@@ -1,0 +1,32 @@
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+From Example 1 of Section 13.9.2, we know that the ﬁrst moment of the surface about
+a plane through the origin, perpendicular to the the x-axis is equal to πa3.
+Also, the total surface area is
+Z a
+0
+2πy
+s
+1 + x2
+y2 dx =
+Z a
+0
+2πa dx = 2πa2,
+which implies that
+x = πa3
+2πa2
+= a
+2.
+2. Determine the position of the centroid of the surface of revolution (about the x-axis) of
+the ﬁrst quadrant arc of the curve with parametric equations
+x = acos3θ,
+y = asin3θ.
+8

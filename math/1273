@@ -1,0 +1,41 @@
+That is,
+n
+X
+r=0
+r2fr = Nnp + Nn(n −1)p2(q + p)n−2 = Nnp + Nn(n −1)p2,
+since q + p = 1.
+It was also established, in Unit 18.3, that the standard deviation of a set, x1, x2, x3, . . . xm,
+of m observations, with a mean value of x, is given by the formula
+σ2 = 1
+m
+m
+X
+i=1
+x2
+i −x2,
+which, in the present case, may be written
+σ2 = 1
+N
+n
+X
+r=0
+r2fr −1
+N 2
+ n
+X
+r=0
+rfr
+!2
+.
+Hence,
+σ2 = 1
+N
+
+Nnp + Nn(n −1)p2
+−1
+N 2(Nnp)2,
+which gives
+σ2 = np + n2p2 −np2 −n2p2 = np(1 −p) = npq;
+and so,
+σ = √npq.
+5

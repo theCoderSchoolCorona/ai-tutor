@@ -1,0 +1,28 @@
+It is called “Bernouilli’s Equation” and may be converted to a linear diﬀerential equation
+by making the substitution
+z = y1−n.
+Proof
+The diﬀerential equation may be rewritten as
+y−n dy
+dx + P(x)y1−n = Q(x).
+Also,
+dz
+dx = (1 −n)y−n dy
+dx.
+Hence the diﬀerential equation becomes
+1
+1 −n
+dz
+dx + P(x)z = Q(x).
+That is,
+dz
+dx + (1 −n)P(x)z = (1 −n)Q(x),
+which is a linear diﬀerential equation.
+Note:
+It is better not to regard this as a standard formula, but to apply the method of obtaining
+it in the case of particular examples.
+EXAMPLES
+1. Determine the general solution of the diﬀerential equation
+xy −dy
+dx = y3e−x2.
+5

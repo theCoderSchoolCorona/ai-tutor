@@ -1,0 +1,32 @@
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2y
+dx2 −2dy
+dx + 2y = 8 cos 3x −19 sin 3x.
+Solution
+The auxiliary equation is
+m2 −2m + 2 = 0,
+which has complex number solutions given by
+m = 2 ± √4 −8
+2
+= 1 ± j.
+Hence, the complementary function is
+ex(A cos x + B sin x),
+where A and B are arbitrary constants.
+To determine a particular integral, we may make a trial solution of the form
+y = α sin 3x + β cos 3x,
+giving dy
+dx = 3α cos 3x −3β sin 3x and d2y
+dx2 = −9α sin 3x −9β cos 3x.
+We thus require that
+−9α sin 3x−9β cos 3x−6α cos 3x+6β sin 3x+2α sin 3x+2β cos 3x ≡8 cos 3x−19 sin 3x.
+That is,
+(−9α + 6β + 2α) sin 3x + (−9β −6α + 2β) cos 3x ≡8 cos 3x −19 sin 3x.
+Comparing corresponding coeﬃcients on both sides, we have
+−7α + 6β
+=
+−19,
+−6α −7β
+=
+8.
+3

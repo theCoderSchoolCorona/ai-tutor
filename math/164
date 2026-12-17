@@ -1,0 +1,44 @@
+Notes:
+(i) The traditional aid to remembering the above deﬁnitions is the abbreviation
+S.O.H.C.A.H.T.O.A.
+(ii) The deﬁnitions of sin θ, cos θ and tan θ can be extended to angles of any size by regarding
+the end-points of the hypotenuse, with length h, to be, respectively, the origin and the point
+(x, y) in a cartesian system of reference.
+6
+-
+
+O θ
+h
+x
+y
+(x, y)
+For any values of x and y, positive, negative or zero, the three basic trigonometric functions
+are deﬁned in general by the formulae
+sin θ ≡y
+h;
+cos θ ≡x
+h;
+tan θ ≡y
+x ≡sin θ
+cos θ.
+Clearly these reduce to the original deﬁnitions in the case when θ is a positive acute angle.
+Trigonometric functions can also be called “trigonometric ratios”.
+(iii) It is useful to indicate diagramatically which of the three basic trigonometric functions
+have positive values in the various quadrants.
+S ine
+A ll
+C osine
+T an
+6
+-
+(iv) Three other trigonometric functions are sometimes used and are deﬁned as the reciprocals
+of the three basic functions as follows:
+“Secant”
+secθ ≡
+1
+cos θ;
+“Cosecant”
+cosecθ ≡
+1
+sin θ;
+4

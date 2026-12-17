@@ -1,0 +1,52 @@
+Making the substitution x = a sin u gives
+second moment =
+Z
+π
+2
+0
+a3sin2u du = a3
+Z
+π
+2
+0
+1 −cos 2u
+2
+du = a3
+u
+2 −sin 2u
+4
+ π
+2
+0 = πa3
+4 .
+By symmetry, the second moment about the x-axis will also be πa3
+4 .
+2. Determine the second moments about the x-axis and the y-axis of the ﬁrst quadrant
+arc of the curve with parametric equations
+x = acos3θ,
+y = asin3θ.
+Solution
+-
+6
+x
+y
+O
+Firstly, we have
+dx
+dθ = −3acos2θ sin θ and dy
+dθ = 3asin2θ cos θ.
+Hence, the second moment about the y-axis is given by
+−
+Z 0
+π
+2
+x2
+q
+9a2cos4θsin2θ + 9a2sin4θcos2θ dθ,
+which, on using cos2θ + sin2θ ≡1, becomes
+Z
+π
+2
+0
+a2cos6θ.3a cos θ sin θ dθ
+6

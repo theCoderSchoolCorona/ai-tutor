@@ -1,0 +1,43 @@
+We conclude that
+Total Thrust = Area of Plate × Pressure at the Centroid.
+Note:
+It may be shown that this result holds whatever the shape of the plate is; and even when
+the plate is not vertical.
+EXAMPLES
+1. A triangular plate is immersed vertically in a liquid for which the weight per unit volume
+is w. The dimensions of the plate and its position in the liquid is shown in the following
+diagram:
+Surface
+4cm
+
+-
+A
+A
+A
+A
+AA
+1cm
+6
+?
+3cm
+6
+?
+Determine the total thrust on the plate as a multiple of w.
+Solution
+The area of the plate is given by
+Area = 1
+2 × 4 × 2 = 4cm2
+The centroid of the plate, which is at a distance from its horizontal side equal to one
+third of its perpendicular height, will lie at a depth of
+
+1 + 1
+3 × 2
+
+cms. = 5
+3cms.
+Hence, the pressure at the centroid is 5w
+3 and we conclude that
+Total thrust = 4 × 5w
+3 = 20w
+3 .
+3

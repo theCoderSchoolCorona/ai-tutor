@@ -1,0 +1,27 @@
+2. Solve the linear diﬀerence equation,
+un+1 + un = f(n),
+given that
+f(n) ≡
+ 1
+when n = 0;
+0
+when n > 0.
+and u0 = 5.
+Solution
+First of all, using the second shifting theorem,
+Z{un+1} = z.Z{un} −z.5
+Taking the Z-Transform of the diﬀerence equation, we obtain
+z.Z{un} −5z + Z{un} = 1,
+which, on rearrangement, gives
+Z{un} =
+1
+z + 1 +
+5z
+z + 1.
+Hence,
+{un} =
+ 5
+when n = 0;
+(−1)n−1 + 5(−1)n ≡4(−1)n
+when n > 0.
+2

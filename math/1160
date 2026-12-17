@@ -1,0 +1,27 @@
+h
+3[y5 + y7 + 4y6].
+Thus, the total area is given by
+Area = h
+3[y1 + yn + 4(y2 + y4 + y6 + . . .) + 2(y3 + y5 + y7 + . . .),
+usually interpreted as
+Area = h
+3[First+Last+4×The even numbered y co −ords.+2×The remaining y co −ords.]
+or
+Area = h
+3[F + L + 4E + 2R]
+This result is known as SIMPSON’S RULE.
+Notes:
+(i) Since the area of the pairs of strips depends only on the three corresponding y co-ordinates,
+together with the value of h, the Simpson’s rule formula provides an approximate value of
+the deﬁnite integral
+Z b
+a
+f(x) dx
+whatever the values of a and b are, as long as the curve does not cross the x-axis between
+x = a and x = b.
+(ii) If the curve does cross the x-axis between x = a and x = b, it is necessary to consider
+separately the positive parts of the area above the x-axis and the negative parts below the
+x-axis.
+(iii) The approximate evaluation, by Simpson’s rule, of a deﬁnite integral should be set out
+in tabular form, as illustrated in the examples overleaf.
+3

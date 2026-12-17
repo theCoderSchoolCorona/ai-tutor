@@ -1,0 +1,27 @@
+This means that the function v(x) is the general solution of the homogeneous diﬀerential
+equation whose auxiliary equation is
+am2 + bm + c = 0.
+In future, v(x) will be called the “complementary function” in the general solution of
+the original (non-homogeneous) diﬀerential equation. It complements the particular integral
+to provide the general solution.
+Summary
+General solution = particular integral + complementary function.
+15.5.2 DETERMINATION OF SIMPLE PARTICULAR INTEGRALS
+(a) Particular integrals, when f(x) is a constant, k.
+For the diﬀerential equation
+ad2y
+dx2 + bdy
+dx + cy = k,
+it is easy to see that a particular integral will be y = k
+c, since its ﬁrst and second derivatives
+are both zero, while cy = k.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2y
+dx2 + 7dy
+dx + 10y = 20.
+Solution
+(i) By inspection, we may observe that a particular integral is y = 2.
+(ii) The auxiliary equation is
+m2 + 7m + 10 = 0 or (m + 2)(m + 5) = 0,
+2

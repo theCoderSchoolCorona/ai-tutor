@@ -1,0 +1,65 @@
+Solution
+First of all, the probability of success in obtaining a six with a single throw of a die is 1
+6, and
+the corresponding probability of failure is 5
+6.
+For a single throw of three dice, we require the expansion
+1
+6 + 5
+6
+3
+≡
+1
+6
+3
++ 3
+1
+6
+2 5
+6
+
++ 3
+1
+6
+ 5
+6
+2
++
+5
+6
+3
+,
+showing that the probabilities of 0,1,2 and 3 sixes are 125
+216,
+75
+216,
+15
+216 and
+1
+216, respectively.
+Hence, in 216 throws of the three dice we may expect 0 sixes, 125 times; 1 six, 75 times; 2
+sixes, 15 times and 3 sixes, once. The corresponding histogram is as follows:
+-
+125
+75
+15
+6
+0
+1
+2
+3
+No. of sixes in 216 throws of 3 dice
+Freq.
+From the previous Theorem, the mean value is
+3 × 1
+6 = 1
+2
+and the standard deviation is
+s
+3 × 1
+6 × 5
+6 =
+√
+15
+6 .
+7

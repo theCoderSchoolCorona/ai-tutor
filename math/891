@@ -1,0 +1,39 @@
+δz ≃∂z
+∂xδx.
+Similarly, if y is subject to a small increment (or a small error) of δy, while x remains
+constant, then the corresponding increment (or error) of δz in z will be given approximately
+by
+δz ≃∂z
+∂yδy.
+It seems reasonable to assume, therefore, that, when x is subject to a small increment (or a
+small error) of δx and y is subject to a small increment (or a small error) of δy, then the
+corresponding increment (or error) of δz in z will be given approximately by
+δz ≃∂z
+∂xδx + ∂z
+∂yδy.
+It may be shown that, to the ﬁrst order of approximation, this is indeed true.
+Notes:
+(i) To prove more rigorously that the above result is true, use would have to be made of the
+result known as “Taylor’s Theorem” for a function of two independent variables.
+In the present case, where z = f(x, y), it would give
+f(x+δx, y+δy) = f(x, y)+
+ ∂z
+∂xδx + ∂z
+∂yδy
+!
++
+ ∂2z
+∂x2(δx)2 + 2 ∂2z
+∂x∂yδxδy + ∂2z
+∂y2(δy)2
+!
++. . .,
+which shows that
+δz = f(x + δx, y + δy) −f(x, y) ≃∂z
+∂xδx + ∂z
+∂yδy
+to the ﬁrst order of approximation.
+(ii) The formula for a function of two independent variables may be extended to functions
+of a greater number of independent variables by simply adding further appropriate terms to
+the right hand side.
+2

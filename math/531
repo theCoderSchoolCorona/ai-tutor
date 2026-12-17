@@ -1,0 +1,106 @@
+Putting X = NU, the expression XTAX becomes UTNTANX.
+But, since N is orthogonal when A is symmetric, NT = N−1 and, hence, NTAN is the spectral
+matrix, S, for A.
+The new quadratic form is therefore
+UTSU ≡[ u
+v
+w ] .
+
+
+λ1
+0
+0
+0
+λ2
+0
+0
+0
+λ3
+
+.
+
+
+u
+v
+w
+
+≡λ1u2 + λ2v2 + λ3w2.
+Clearly, if all of the eigenvalues are positive, then the new quadratic form is always positive;
+and, if all of the eigenvalues are negative, then the new quadratic form is always negative.
+The new quadratic form is called the “canonical form under similarity” of the original
+quadratic form.
+9.10.3 EXERCISES
+1. For the following symmetric matrices, determine a set of three linearly independent and
+mutually orthogonal eigenvectors:
+(a)
+
+
+2
+0
+0
+0
+10
+6
+0
+6
+5
+
+,
+(b)
+
+
+2
+2
+0
+2
+5
+0
+0
+0
+3
+
+.
+2. Repeat the previous question for the following symmetric matrices:
+(a)
+
+
+3
+3
+3
+√
+2
+3
+3
+3
+√
+2
+3
+√
+2
+3
+√
+2
+6
+
+,
+(b)
+
+
+2
+0
+0
+0
+1
+2
+0
+2
+−2
+
+.
+3. Using the results of question 1, show that the following quadratic forms are always
+positive:
+(a)
+2x2 + 10y2 + 5z2 + 12yz;
+(b)
+2x2 + 5y2 + 3z2 + 4xy.
+4

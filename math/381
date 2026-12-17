@@ -1,0 +1,40 @@
+∆0 =
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+= 0.
+5. Once it has been established that non-trivial solutions exist, it can be seen that any
+solution x = α, y = β, z = γ will imply other solutions of the form x = λα, y = λβ,
+z = λγ, where λ is any non-zero number.
+TYPE 1 - One of the three equations is redundant
+The non-trivial solutions to a set which reduces to two linearly independent homogeneous
+linear equations in x, y and z may be stated in the form
+x : y : z = α : β : γ,
+in which we mean that
+x
+y = α
+β , y
+z = β
+γ and x
+z = α
+γ .
+One method of obtaining these ratios is ﬁrst to eliminate z between the two equations in
+order to obtain the ratio x : y, then to eliminate y between the two equations in order to
+ﬁnd the ratio x : z; but a slightly simpler method is described in the ﬁrst worked example
+to be discussed shortly.
+TYPE 2 - Two of the three equations are redundant
+This case arises when the three homogeneous linear equations are multiples of one another.
+Again, any solution implies an inﬁnite number of others in the same set of ratios, x : y : z.
+But it turns out that not all solutions are in the same set of ratios.
+For example, if the only equation remaining is
+ax + by + cz = 0,
+we could choose any two of the variables at random and solve for the remaining variable.
+2

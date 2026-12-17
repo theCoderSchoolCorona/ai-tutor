@@ -1,0 +1,36 @@
+UNIT 18.2 - STATISTICS 2
+MEASURES OF CENTRAL TENDENCY
+18.2.1 INTRODUCTION
+Having shown, in Unit 18.1, how statistical data may be presented in a clear and concise
+form, we shall now be concerned with the methods of analysing the data in order to obtain
+the maximum amount of information from it.
+In the previous Unit, it was stated that statistical problems may be either “descriptive
+problems” (in which all the data is known and can be analysed) or “inference problems”
+(in which data collected from a “sample” population is used to infer properties of a larger
+population).
+In both types of problem, it is useful to be able to measure some value around which all
+items in the data may be considered to cluster. This is called “a measure of central
+tendency”; and we ﬁnd it by using several types of average value as follows:
+18.2.2 THE ARITHMETIC MEAN (BY CODING)
+To obtain the “arithmetic mean” of a ﬁnite collection of n numbers, we may simply add
+all the numbers together and then divide by n. This elementary rule applies even if some of
+the numbers occur more than once and even if some of the numbers are negative.
+However, the purpose of this section is to introduce some short-cuts (called “coding”) in
+the calculation of the arithmetic mean of large collections of data. The methods will be
+illustrated by the following example, in which the number of items of data is not over-large:
+EXAMPLE
+The solid contents, x, of water (in parts per million) was measured in eleven samples and
+the following data was obtained:
+4520
+4490
+4500
+4500
+4570
+4540
+4520
+4590
+4520
+4570
+4520
+Determine the arithmetic mean, x, of the data.
+1

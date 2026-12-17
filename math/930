@@ -1,0 +1,77 @@
+Hence, by using the previous example with z, r, θ in place of x, y, z respectively and
+u, φ in place of r, θ, respectively, we obtain
+∂2V
+∂z2 + ∂2V
+∂r2 = ∂2V
+∂u2 + 1
+u
+∂V
+∂u + 1
+u2
+∂2V
+∂φ2 .
+Therefore, to complete the conversion we need only to consider ∂V
+∂r ; and, by using r, u,
+φ in place of y, r, θ, respectively, the previous formula for ∂V
+∂y gives
+∂V
+∂r = sin φ∂V
+∂u + cos φ
+u
+∂V
+∂φ .
+The given diﬀerential equation thus becomes
+∂2V
+∂u2 + 1
+u
+∂V
+∂u + 1
+u2
+∂2V
+∂φ2 +
+1
+u2sin2φ
+∂2V
+∂θ2 +
+1
+u sin φ
+"
+sin φ∂V
+∂u + cos φ
+u
+∂V
+∂φ
+#
+= 0.
+That is,
+∂2V
+∂u2 + 2
+u
+∂V
+∂u + 1
+u2
+∂2V
+∂φ2 + cot φ
+u2
+∂V
+∂φ +
+1
+u2sin2φ
+∂2V
+∂θ2 = 0.
+14.7.2 EXERCISES
+1. Express the partial diﬀerential equation,
+x∂V
+∂x + y∂V
+∂x = 0,
+in plane polar co-ordinates, r and θ, where
+x = r cos θ and y = r sin θ.
+2. Express the diﬀerential equation,
+x∂V
+∂x + y∂V
+∂y = ∂V
+∂z ,
+in spherical polar co-ordinates u, θ and φ, where
+x = u sin φ cos θ,
+y = u sin φ sin θ and z = u cos φ.
+4

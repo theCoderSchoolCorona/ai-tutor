@@ -1,0 +1,18 @@
+Substituting into the diﬀerential equation, we require that
+−11α + 28(αx + β) ≡84x −5.
+Hence, 28α = 84 and −11α + 28β = −5, giving α = 3 and β = 1.
+Thus, the particular integral is
+y = 3x + 1.
+(ii) The auxiliary equation is
+m2 −11m + 28 = 0 or (m −4)(m −7) = 0,
+having solutions m = 4 and m = 7.
+(iii) The complementary function is
+Ae4x + Be7x,
+where A and B are arbitrary constants.
+(iv) The general solution is
+y = 3x + 1 + Ae4x + Be7x.
+Note:
+In examples of the above types, the complementary function must not be preﬁxed by “y =”,
+since the given diﬀerential equation, as a whole, is not normally satisﬁed by the complemen-
+tary function alone.
+4

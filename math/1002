@@ -1,0 +1,28 @@
+UNIT 15.4 - ORDINARY DIFFERENTIAL EQUATIONS 4
+SECOND ORDER EQUATIONS (A)
+15.4.1 INTRODUCTION
+In the discussion which follows, we shall consider a particular kind of second order ordinary
+diﬀerential equation which is called “linear, with constant coeﬃcients”; it has the
+general form
+ad2y
+dx2 + bdy
+dx + cy = f(x),
+where a, b and c are the constant coeﬃcients.
+The various cases of solution which arise depend on the values of the coeﬃcients, together
+with the type of function, f(x), on the right hand side. These cases will now be dealt with
+in turn.
+15.4.2 SECOND ORDER HOMOGENEOUS EQUATIONS
+The term “homogeneous”, in the context of second order diﬀerential equations, is used to
+mean that the function, f(x), on the right hand side is zero. It should not be confused with
+the previous use of this term in the context of ﬁrst order diﬀerential equations.
+We therefore consider equations of the general form
+ad2y
+dx2 + bdy
+dx + cy = 0.
+Note:
+A very simple case of this equation is
+d2y
+dx2 = 0,
+which, on integration twice, gives the general solution
+y = Ax + B,
+1

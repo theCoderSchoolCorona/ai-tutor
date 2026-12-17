@@ -1,0 +1,30 @@
+18.2.4 THE MODE
+DEFINITIONS
+1. For a collection of individual items of data, the “mode” is the value having the highest
+frequency.
+2. In a grouped frequency distribution, the mid-point of the class interval with the highest
+frequency is called the “crude mode” and the class interval itself is called the “modal
+class”.
+Note:
+Like the median, the mode is not much aﬀected by changes in the extreme values of the data.
+However, some distributions may have several diﬀerent modes, which is a disadvantage of
+this measure of central tendency.
+EXAMPLE
+For the histogram discussed earlier, the mode is 18.0; but if the class interval, 22.5 −25.5,
+had 5 more members, then 24.0 would be a mode as well.
+18.2.5 QUANTILES
+To conclude this Unit, we shall deﬁne three more standard measurements which, in fact,
+extend the idea of a median; and we may recall that a median divides a collection of values
+in such a way that half of them fall on either side of it.
+Collectively, these three new measurements are called “quantiles” but may be considered
+separately by their own names as follows:
+(a) Quartiles
+These are the three numbers dividing a ranked collection of values (or the area of a histogram)
+into 4 equal parts.
+(b) Deciles
+These are the nine numbers dividing a ranked collection of values (or the area of a histogram)
+into 10 equal parts.
+(c) Percentiles
+These are the ninety nine numbers dividing a ranked collection of values (or the area of a
+histogram) into 100 equal parts.
+7

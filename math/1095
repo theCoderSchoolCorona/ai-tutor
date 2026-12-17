@@ -1,0 +1,41 @@
+Solution
+-
+6
+f(t)
+T
+t
+1
+O
+Clearly, f(t) is the same type of function as H(t), but we have eﬀectively moved the origin
+to the point (T, 0). Hence,
+f(t) ≡H(t −T).
+Note:
+The function H(t−T) is of importance in constructing what are known as “pulse functions”
+(see later).
+16.5.2 THE LAPLACE TRANSFORM OF H(t - T)
+From the deﬁnition of a Laplace Transform,
+L[H(t −T)] =
+Z ∞
+0
+e−stH(t −T) dt
+=
+Z T
+0
+e−st.0 dt +
+Z ∞
+T
+e−st.1 dt
+=
+"e−st
+−s
+#∞
+T
+= e−sT
+s
+.
+Note:
+In the special case when T = 0, we have
+L[H(t)] = 1
+s,
+which can be expected since H(t) and 1 are identical over the range of integration.
+2

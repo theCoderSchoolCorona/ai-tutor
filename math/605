@@ -1,0 +1,44 @@
+dy
+dx = −2x + 3y
+3x + 2y,
+which takes the value −2 at the point (2, −2).
+Hence, the equation of the tangent is
+y + 2 = −2(x −2).
+That is,
+2x + y −2 = 0.
+3. Determine the equation of the tangent at the point where t = 2 to the curve given
+parametrically by
+x =
+3t
+1 + t and y =
+t2
+1 + t.
+Solution
+We note ﬁrst that the point at which t = 2 has co-ordinates
+
+2, 4
+3
+
+.
+Furthermore,
+dx
+dt =
+3
+(1 + t)2 and dy
+dt = 2t + t2
+(1 + t)2,
+by the quotient rule.
+Thus,
+dy
+dx = 2t + t2
+3
+,
+which takes the value 8
+3 when t = 2.
+Hence, the equation of the tangent is
+y −4
+3 = 8
+3(x −2).
+That is,
+3y + 12 = 8x.
+2

@@ -1,0 +1,28 @@
+UNIT 7.1 - DETERMINANTS 1
+SECOND ORDER DETERMINANTS
+7.1.1 PAIRS OF SIMULTANEOUS LINEAR EQUATIONS
+The subject of Determinants may be introduced by considering, ﬁrst, a set of two simulta-
+neous linear equations in two unknowns. We shall take them in the form
+a1x + b1y + c1
+=
+0, −−−−−−−−(1)
+a2x + b2y + c2
+=
+0. −−−−−−−−(2)
+If we subtract equation (2) × b1 from equation (1) × b2, we obtain
+a1b2x −a2b1x + c1b2 −c2b1 = 0.
+Hence,
+x = b1c2 −b2c1
+a1b2 −a2b1
+,
+provided that a1b2 −a2b1̸ = 0.
+Similarly, if we subtract equation (2) × a1 from equation (1) × a2, we obtain
+a2b1y −a1b2y + a2c1 −a1c2 = 0.
+Hence,
+y = −a1c2 −a2c1
+a1b2 −a2b1
+,
+provided that a1b2 −a2b1̸ = 0.
+Note:
+Other arrangements of the solutions for x and y are possible, but the above arrangements
+1

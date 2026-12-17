@@ -1,0 +1,37 @@
+= 1
+x lim
+r→0 logb(1 + r)
+1
+r .
+For convenience, we may choose a base of logarithms which causes the limiting value
+above to equal 1; and this will occur when
+b = lim
+r→0 (1 + r)
+1
+r .
+The appropriate value of b turns out to be approximately 2.71828 and this is the stan-
+dard base of natural logarithms denoted by e.
+Hence,
+d
+dx [logex] = 1
+x.
+Note:
+In scientiﬁc work, the natural logarithm of x is usually denoted by ln x and this notation
+will be used in future.
+10.2.5 EXERCISES
+1. Diﬀerentiate from ﬁrst principles the function x3 + 2.
+2. Diﬀerentiate from ﬁrst principles the function cos x.
+3. Diﬀerentiate from ﬁrst principles the function √x.
+Hint:
+(
+√
+x + δx −√x)(
+√
+x + δx + √x) = δx.
+10.2.6 ANSWERS TO EXERCISES
+1. 3x2.
+2. −sin x.
+3.
+1
+2√x.
+7

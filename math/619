@@ -1,0 +1,24 @@
+(c) Points of inﬂexion
+-
+6
+x
+y
+O
+x0
+y0
+As x passes from values below x0 to values above x0, the corresponding values of dy
+dx appear
+to reach either a minimum or a maximum value at x = x0.
+O
+-
+6
+x
+dy
+dx
+x0
+It may be expected, therefore, that the slope at x = x0 on the ﬁrst derived curve is zero and
+changes sign as x passes through the value x0.
+d2y
+dx2 = 0 at x = x0 and changes sign.
+This is the second derivative test for a point of inﬂexion.
+10

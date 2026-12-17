@@ -1,0 +1,39 @@
+5.
+10dx
+dt −3dy
+dt + 6x + 5y
+=
+0,
+2dx
+dt −dy
+dt + 2x + y
+=
+2e−t,
+given that x = 2 and y = −1 when t = 0.
+6.
+dx
+dt + 4dy
+dt + 6y
+=
+0,
+5dx
+dt + 2dy
+dt + 6x
+=
+0,
+given that x = 3 and y = 0 when t = 0.
+7.
+dx
+dt
+=
+2y,
+dy
+dt
+=
+2z,
+dz
+dt
+=
+2x,
+given that x = 1, y = 0 and z = −1 when t = 0.
+4

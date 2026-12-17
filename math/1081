@@ -1,0 +1,49 @@
+Thus,
+x(t) = 3e−2t cos 3t + 2e−2t sin 3t
+t > 0
+or
+x(t) = e−2t[3 cos 3t + 2 sin 3t]
+t > 0.
+2. Solve the diﬀerential equation
+d2x
+dt2 + 6dx
+dt + 9x = 50 sin t,
+given that x = 1 and dx
+dt = 4 when t = 0.
+Solution
+Taking the Laplace Transform of the diﬀerential equation,
+s[sX(s) −1] −4 + 6[sX(s) −1] + 9X(s) =
+50
+s2 + 1,
+giving
+(s2 + 6s + 9)X(s) =
+50
+s2 + 1 + s + 10.
+Hint: Do not combine the terms on the right into a single fraction - it won’t help !
+Thus,
+X(s) ≡
+50
+(s2 + 6s + 9)(s2 + 1) +
+s + 10
+s2 + 6s + 9
+or
+X(s) ≡
+50
+(s + 3)2(s2 + 1) + s + 10
+(s + 3)2.
+Using the principles of partial fractions in the ﬁrst term on the right,
+50
+(s + 3)2(s2 + 1) ≡
+A
+(s + 3)2 +
+B
+s + 3 + Cs + D
+s2 + 1 .
+Hence,
+50 ≡A(s2 + 1) + B(s + 3)(s2 + 1) + (Cs + D)(s + 3)2.
+Substituting s = −3,
+50 = 10A giving A = 5.
+Equating coeﬃcients of s3 on both sides,
+0 = B + C.
+(1)
+2

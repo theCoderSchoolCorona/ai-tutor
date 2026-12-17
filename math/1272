@@ -1,0 +1,46 @@
+For example,
+02f0 = 0.Nqn = 0 = 0.f0.
+12f1 = 1.Nnqn−1p = 1.f1.
+22f2 =
+2Nn(n −1)qn−2p2 = Nn(n −1)qn−2p2 + Nn(n −1)p2qn−2
+= 2f2 + Nn(n −1)p2qn−2;
+32f3 =
+3N n(n −1)(n −2)
+2!
+qn−3p3 = N n(n −1)(n −2)
+2!
+qn−3p3 + Nn(n −1)p2(n −2)qn−3p
+= 3f3 + Nn(n −1)p2(n −2)qn−3p;
+42f4 =
+4N n(n −1)(n −2)(n −3)
+3!
+qn−4p4 = N n(n −1)(n −2)(n −3)
+3!
+qn−4p4+Nn(n−1)p2(n −2)(n −3)
+2!
+qn−4p2
+= 4f4 + Nn(n −1)p2(n −2)(n −3)
+2!
+qn−4p2;
+and, in general, when r ≥2,
+r2fr =
+N n(n −1)(n −2)....(n −r + 1)
+(r −1)!
++Nn(n−1)p2qn−rpr = rfr+Nn(n−1)p2
+(n −2)!
+(n −r)!(r −2)!qn−rpr−2.
+This result, together with those for 02.f0 and 12f1, shows that
+n
+X
+r=0
+r2fr =
+n
+X
+r=0
+rfr + Nn(n −1)p2
+n
+X
+r=2
+(n −2)!
+(n −r)!(r −2)!qn−rpr−2.
+4

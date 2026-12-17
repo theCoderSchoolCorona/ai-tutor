@@ -1,0 +1,44 @@
+We may deduce that
+Pr ≃nrpr(1 −p)n
+r!
+= (np)r(1 −p)n
+r!
+or
+Pr ≃(np)r
+r!
+"
+1 −np + n(n −1)
+2!
+p2 −n(n −1)(n −2)
+3!
+p3 + . . . .
+#
+≃(np)r
+r!
+"
+1 −np + (np)2
+2!
+−(np)3
+3!
++ . . . .
+#
+.
+Hence,
+Pr ≃(np)r
+r!
+e−np.
+The number, np, in this formula is of special signiﬁcance, being the average number of
+successes to be expected a single set of n trials.
+If we denote np by µ, we obtain the “Poisson distribution” formula,
+Pr ≃µre−µ
+r!
+.
+Notes:
+(i) Although the formula has been derived from the binomial distribution, as an approx-
+imation, it may also be used in its own right, in which case we drop the approximation
+sign.
+(ii) The Poisson distribution is more use than the binomial distribution when n is a very large
+number, the binomial distribution requiring the tedious evaluation of its various coeﬃcients.
+(iii) The Poisson distribution is of particular use when the average frequency of occurrence
+of an event is known, but not the number of trials.
+2

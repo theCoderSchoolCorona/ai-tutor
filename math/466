@@ -1,0 +1,84 @@
+Note:
+Example 2 should be regarded as a model solution to this type of problem but the student
+should not expect every exercise to yield whole number answers.
+(b) The inverse of a 3 x 3 Matrix
+The most convenient version of Cramer’s rule to use here may be stated as follows:
+The simultaneous linear equations
+a1x + b1y + c1z
+=
+k1,
+a2x + b2y + c2z
+=
+k2,
+a3x + b3y + c3z
+=
+k3
+have the solution
+x
+
+k1
+b1
+c1
+k2
+b2
+c2
+k3
+b3
+c3
+
+=
+y
+
+a1
+k1
+c1
+a2
+k2
+c2
+a3
+k3
+c3
+
+=
+z
+
+a1
+b1
+k1
+a2
+b2
+k2
+a3
+b3
+k3
+
+=
+1
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+.
+METHOD
+(i) We observe, ﬁrst, that the last determinant in the Cramer’s Rule formula contains the
+same arrangement of numbers as the matrix M; as in (a), we call it “the determinant of
+the matrix M” and we denote it by | M |.
+In this determinant, we let the symbols A1, A2, A3, B1, B2, B3, C1, C2 and C3 denote
+the “cofactors” (or “signed minors”) of the elements a1, a2, a3, b1, b2, b3, c1, c2 and c3
+respectively.
+(ii) We now observe that, for each of the elements k1, k2 and k3 in the ﬁrst three determinants
+of Cramer’s Rule, the cofactor is the same as the cofactor of one of the elements in the ﬁnal
+determinant | M |.
+(iii) Expanding each of the ﬁrst three determinants in Cramer’s Rule along the column of
+k-values, the solutions for x, y and z can be written as follows:
+x =
+1
+| M | (k1A1 + k2A2 + k3A3) ;
+6

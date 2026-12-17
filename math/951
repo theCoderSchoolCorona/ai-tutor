@@ -1,0 +1,75 @@
+2. Determine the stationary points of the function,
+z = 2x3 + 6xy2 −3y3 −150x,
+and determine their nature.
+Solution
+Following the same steps as in the previous example, we have
+∂z
+∂x = 6x2 + 6y2 −150 and ∂z
+∂y = 12xy −9y2.
+Hence, the stationary points occur where x and y are the solutions of the simultaneous
+equations,
+x2 + y2
+=
+25, −−−−−−−−(1)
+y(4x −3y)
+=
+0. −−−−−−−−−(2)
+From the second equation, y = 0 or 4x = 3y.
+Putting y = 0 in the ﬁrst equation gives x = ±5 and, with these values of x and y, we
+obtain stationary points at (5, 0, −500) and (−5, 0, 500).
+Putting x = 3
+4y into the ﬁrst equation gives y = ±4, x = ±3 and, with these values of
+x and y, we obtain stationary points at (3, 4, −300) and (−3, −4, 300).
+To classify the stationary points we require
+∂2z
+∂x2 = 12x,
+∂2z
+∂y2 = 12x −18y,
+and
+∂2z
+∂x∂y = 12y,
+and the conclusions are given in the following table:
+Point
+∂2z
+∂x2
+∂2z
+∂y2
+∂2z
+∂x∂y
+∂2z
+∂x2. ∂2z
+∂y2 −
+
+∂2z
+∂x∂y
+2
+Nature
+(5, 0, −500)
+60
+60
+0
+positive
+minimum
+(−5, 0, 500)
+−60
+−60
+0
+positive
+maximum
+(3, 4, −300)
+36
+−36
+48
+negative
+saddle-point
+(−3, −4, 300)
+−36
+36
+−48
+negative
+saddle-point
+Note:
+The conditions used in the examples above are only suﬃcient conditions; that is, if the
+conditions are satisﬁed, we may make a conclusion. But it may be shown that there are
+stationary points which do not satisfy the conditions.
+5

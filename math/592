@@ -1,0 +1,32 @@
+noting that cosh y is never negative.
+Thus,
+dy
+dx =
+1
+√
+1 + x2.
+Consider now the graph of the formula
+y = Sinh−1x
+which may be obtained from the graph of y = sinh x by reversing the roles of x and y and
+rearranging the new axes into the usual positions. We obtain:
+-x
+6
+y
+O
+Observations
+(i) The variable x may lie anywhere in the interval −∞< x < ∞.
+(ii) For each value of x, the variable y has only one value.
+(iii) For each value of x, there is only one possible value of dy
+dx, which is positive.
+(iv) In this case (unlike the case of an inverse sine, in Unit 10.6) there is no need to distinguish
+between a general value and a principal value of the inverse hyperbolic sine function. This
+is because there is only one value of both the function and its derivative.
+However, it is customary to denote the inverse function by sinh−1x, using a lower-case s
+rather than an upper-case S.
+Hence,
+d
+dx[sinh−1x] =
+1
+√
+1 + x2.
+2

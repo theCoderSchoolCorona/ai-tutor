@@ -1,0 +1,58 @@
+2. The following diagram shows a rectangular plate immersed in a liquid for which the
+weight per unit volume is w; and the plate is inclined at 30◦to the horizontal:
+Surface
+Surface
+QQQQQQQQQQQQ
+QQQQQQQQQQQQ
+30◦
+d1
+6
+?
+d1
+6
+?
+z
+6
+?G
+·G
+b
+QQQQQ
+Q
+s
+Q
+Q
+Q
+Q
+Q
+Q
+k
+d2
+d2
+6
+?
+6
+?
+a
+
+-
+Determine the total thrust on the plate as a multiple of w.
+Solution
+The depth, z, of the centroid, G, of the plate is given by
+z = d1 + b
+2 sin 30◦= d1 + b
+4.
+Hence, the pressure, p, at G is given by
+p =
+ 
+d1 + b
+4
+!
+w;
+and, since the area of the plate is ab, we obtain
+Total thrust = ab
+ 
+d1 + b
+4
+!
+w.
+4

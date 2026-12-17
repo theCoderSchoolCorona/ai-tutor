@@ -1,0 +1,62 @@
+UNIT 9.10 - MATRICES 10
+SYMMETRIC MATRICES AND QUADRATIC FORMS
+9.10.1 SYMMETRIC MATRICES
+The deﬁnition of a symmetric matrix was introduced in Unit 9.1 and matrices of this type
+have certain special properties with regard to eigenvalues and eigenvectors. We list them as
+follows:
+(i) All of the eigenvalues of a symmetric matrix are real and, hence, so are the eigenvectors.
+(ii) A symmetric matrix of order n × n always has n linearly independent eigenvectors.
+(iii) For a symmetric matrix, suppose that Xi and Xj are linearly independent eigenvectors
+associated with diﬀerent eigenvectors; then
+XiXT
+j ≡xixj + yiyj + zizj = 0.
+We say that Xi and Xj are “mutually orthogonal”.
+If a symmetric matrix has any repeated eigenvalues, it is still possible to determine a full
+set of mutually orthogonal eigenvectors, but not every full set of eigenvectors will have the
+orthogonality property.
+(iv) A symmetric matrix always has a modal matrix whose columns are mutually orthogonal.
+When the eigenvalues are distinct, this is true for every modal matrix.
+(v) A modal matrix, N, of normalised eigenvectors is an orthogonal matrix.
+ILLUSTRATIONS
+1. If N is of order 3 × 3, we have
+NT.N =
+
+
+x1
+y1
+z1
+x2
+y2
+z2
+x3
+y3
+z3
+
+.
+
+
+x1
+x2
+x3
+y1
+y2
+y3
+z1
+z2
+z3
+
+=
+
+
+1
+0
+0
+0
+1
+0
+0
+0
+1
+
+.
+1

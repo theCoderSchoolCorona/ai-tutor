@@ -1,0 +1,45 @@
+with cartesian co-ordinates (x, y) then the distance, r, of P from the origin is called the
+“modulus” of z and is denoted by either |z| or |x + jy|.
+Using the theorem of Pythagoras in the diagram, we conclude that
+r = |z| = |x + jy| =
+q
+x2 + y2.
+Note:
+This deﬁnition of modulus is consistent with the deﬁnition of modulus for real numbers
+(which are included in the system of complex numbers). For any real number x, we may say
+that
+|x| = |x + j0| =
+√
+x2 + 02 =
+√
+x2,
+giving the usual numerical value of x.
+ILLUSTRATIONS
+1.
+|3 −j4| =
+q
+32 + (−4)2 =
+√
+25 = 5.
+2.
+|1 + j| =
+√
+12 + 12 =
+√
+2.
+3.
+|j7| = |0 + j7| =
+√
+02 + 72 =
+√
+49 = 7.
+Note:
+The result of the last example above is obvious from the Argand Diagram since the point on
+the y-axis representing j7 is a distance of exactly 7 units from the origin. In the same way,
+a real number is represented by a point on the x-axis whose distance from the origin is the
+numerical value of the real number.
+(b) Argument
+The “argument” (or “amplitude”) of a complex number, z, is deﬁned to be the angle, θ,
+which the straight line segment OP makes with the positive real axis (measuring θ positively
+from this axis in a counter-clockwise sense).
+4

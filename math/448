@@ -1,0 +1,64 @@
+where, in each double-subscript, the ﬁrst number is the row number and the second number
+is the column number. In a situation where the matrix has already been denoted by a single
+capital letter, the subsequent use of the full notation should include the corresponding small
+letter on which to attach the double-subscripts.
+If the matrix is square, the elements a11, a22, a33, ...amm are called the “diagonal elements”
+and their sum is called the “trace” of the matrix. This line of elements is called the “leading
+diagonal” of the matrix.
+An abbreviated form of the full notation is [aij]m×n
+EXAMPLE
+A matrix A = [aij]2×3 is such that aij = i2 + 2j. Write out A in full.
+Solution
+This is an artiﬁcially contrived example, but will serve to illustrate the use of the double-
+subscript notation. We obtain
+A =
+ 3
+5
+7
+6
+8
+10
+
+.
+(vii) Given a matrix, A, of order m × n, the matrix of order n × m obtained from A by
+writing the rows as columns is called the “transpose” of A and is denoted by AT - some
+books use A′ or ˜A.
+ILLUSTRATION
+If
+A =
+
+
+a1
+b1
+a2
+b2
+a3
+b3
+
+,
+then,
+AT =
+ a1
+a2
+a3
+b1
+b2
+b3
+
+(viii) A matrix, A, is said to be “symmetric” if A = AT.
+ILLUSTRATION
+A =
+
+
+a
+h
+g
+h
+b
+f
+g
+f
+c
+
+is symmetric.
+4

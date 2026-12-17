@@ -1,0 +1,36 @@
+These equations are satisﬁed by α = 1 and β = −2, so that the particular integral is
+y = sin 3x −2 cos 3x.
+Finally, the general solution is
+y = sin 3x −2 cos 3x + ex(A cos x + B sin x).
+3. f(x) ≡pekx, an exponential function in which p and k are given constants.
+Trial solution :
+y = αekx.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+9d2y
+dx2 + 6dy
+dx + y = 50e3x.
+Solution
+The auxiliary equation is
+9m2 + 6m + 1 = 0 or (3m + 1)2 = 0,
+which has coincident solutions at m = −1
+3.
+The complementary function is therefore
+(Ax + B)e−1
+3x.
+To ﬁnd a particular integral, we may make a trial solution of the form
+y = αe3x,
+which gives dy
+dx = 3αe3x and d2y
+dx2 = 9αe3x.
+Hence, on substituting into the diﬀerential equation, it is necessary that
+81αe3x + 18αe3x + αe3x = 50e3x.
+That is, 100α = 50, from which we deduce that α = 1
+2 and a particular integral is
+y = 1
+2e3x.
+Finally, the general solution is
+y = 1
+2e3x + (Ax + B)e−1
+3 x.
+4

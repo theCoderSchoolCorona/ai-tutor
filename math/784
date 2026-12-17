@@ -1,0 +1,32 @@
+Solution
+-
+6
+x
+y
+O
+1
+2
+The ﬁrst moment about the y-axis is given by
+Z 2
+1
+x2ex dx =
+h
+x2ex −2xex + 2exi2
+1 ≃12.06,
+using integration by parts (twice).
+The area is given by
+Z 2
+1
+xex dx = [xex −ex]2
+1 ≃7.39
+using integration by parts (once).
+Hence,
+x ≃12.06 ÷ 7.39 ≃1.63
+The ﬁrst moment about the x-axis is approximately 33.20, from Example 2 in section
+13.7.3; and so,
+y ≃33.20 ÷ 7.39 ≃4.47
+13.7.5 EXERCISES
+Determine the position of the centroid of each of the following regions of the xy-plane:
+1. Bounded in the ﬁrst quadrant by the x-axis, the y-axis and the curve whose equation is
+x2 + y2 = a2.
+11

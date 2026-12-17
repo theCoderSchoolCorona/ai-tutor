@@ -1,0 +1,43 @@
+The three distinct cube roots are therefore
+2̸ 30◦, 2̸ 150◦and 2̸ 270◦= 2̸ (−90◦).
+They all have the same modulus of 2 but their arguments are spaced around the Argand
+Diagram at regular intervals of 360◦
+3
+= 120◦.
+Notes:
+(i) In general, the n-th roots of a complex number will all have the same modulus, but their
+arguments will be spaced at regular intervals of 360◦
+n .
+(ii) Assuming that −180◦< θ ≤180◦; that is, assuming that the polar form of z uses the
+principal value of the argument, then the particular n-th root of z which is given by k = 0
+is called the “principal n-th root”.
+(iii) If m
+n is a fraction in its lowest terms, we deﬁne
+z
+m
+n
+to be either
+
+z
+1
+n
+m or (zm)
+1
+n both of which turn out to give the same set of n distinct results.
+The discussion, so far, on powers of complex numbers leads us to the following statement:
+DE MOIVRE’S THEOREM
+If z = r̸ θ, then, for any rational number n, one value of zn is rn̸ nθ.
+6.4.4 EXERCISES
+1. Determine the following in the form a + jb, expressing a and b in decimals correct to
+four signiﬁcant ﬁgures:
+(a)
+(1 + j
+√
+3)10;
+(b)
+(2 −j5)−4.
+2. Determine the fourth roots of j81 in exponential form rejθ where r > 0 and −π < θ ≤π.
+3. Determine the ﬁfth roots of the complex number −4 + j4 in the form a + jb expressing
+a and b in decimals, where appropriate, correct to two places. State also which root is
+the principal root.
+4

@@ -1,0 +1,40 @@
+Solution
+-
+6
+x
+y
+O
+1
+2
+Firstly, by symmetry, the centroid will lie on the x axis.
+Secondly, the First Moment about a plane through the origin, perpendicular to the
+x-axis is given by
+Z 2
+1
+πxe2x dx = π
+"xe2x
+2
+−e2x
+4
+#2
+1
+≃122.84,
+using integration by parts.
+The volume is given by
+Z 2
+1
+πe2x dx = π
+"e2x
+2
+#2
+1
+≃74.15
+Hence,
+x ≃122.84 ÷ 74.15 ≃1.66
+13.8.4 EXERCISES
+1. Determine the position of the centroid of the volume obtained when each of the following
+regions of the xy-plane is rotated through 2π radians about the x-axis:
+(a) Bounded in the ﬁrst quadrant by the x-axis, the line x = 1 and the quarter-circle
+represented by
+(x −1)2 + y2 = 4, x > 1, y > 0;
+9

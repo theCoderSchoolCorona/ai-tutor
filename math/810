@@ -1,0 +1,36 @@
+UNIT 13.10 - INTEGRATION APPLICATIONS 10
+SECOND MOMENTS OF AN ARC
+13.10.1 INTRODUCTION
+Suppose that C denotes an arc (with length s) in the xy-plane of cartesian co-ordinates, and
+suppose that δs is the length of a small element of this arc.
+Then the “second moment” of C about a ﬁxed line, l, in the plane of C is given by
+lim
+δs→0
+X
+C
+h2δs,
+where h is the perpendicular distance, from l, of the element with length δs.
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQ δs
+l
+h
+C
+r
+r
+13.10.2 THE SECOND MOMENT OF AN ARC ABOUT THE Y-AXIS
+Let us consider an arc of the curve whose equation is
+y = f(x),
+joining two points, P and Q, at x = a and x = b, respectively.
+1

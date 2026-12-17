@@ -1,0 +1,26 @@
+2.4.6 ANSWERS TO EXERCISES
+1. (a) Use ur =
+1
+2r−1 (numerically);
+(b) Use ur =
+r
+3r+1 (numerically).
+2. (a) Use ur =
+1
+√r (numerically);
+(b) Use ur =
+r+1
+r(r+2) (numerically).
+3. (a) Use ur = r+2
+r+1 ×
+1
+2r−1 - (numerically);
+(b) Use ur = 2r(r!)2
+(2r+1)! (numerically).
+4. (a) The power series converges for all values of x;
+(b) −1 ≤x ≤1;
+(c) −1 ≤x ≤1;
+(d) −5 < x < 5.
+Note:
+For further discussion of limiting values, see Unit 10.1
+9

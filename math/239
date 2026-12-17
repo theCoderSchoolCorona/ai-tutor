@@ -1,0 +1,29 @@
+2. A cement manufacturer has two depots, D1 and D2, which contain current stocks of 80
+tons and 20 tons of cement respectively.
+Two customers C1 and C2 place orders for 50 and 30 tons respectively.
+The transport cost is £1 per ton, per mile and the distances, in miles, between D1, D2,
+C1 and C2 are given by the following table:
+C1
+C2
+D1
+40
+30
+D2
+10
+20
+From which depots should the orders be dispatched in order to minimise the transport
+costs ?
+Solution
+Suppose that D1 distributes x tons to C1 and y tons to C2; then D2 must distribute
+50 −x tons to C1 and 30 −y tons to C2.
+All quantities are positive and the following inequalties must be satisﬁed:
+x ≤50, y ≤30, x + y ≤80, 80 −(x + y) ≤20 or x + y ≥60
+The total transport costs, T, are made up of 40x, 30y, 10(50 −x) and 20(30 −y).
+That is,
+T ≡30x + 10y + 1100,
+and this is the objective function to be minimised.
+From the diagram in the second example of the previous section, we need to evaluate
+the objective function at the points (30, 30), (50, 30) and (50, 10).
+The minimum occurs, in fact, at the point (30, 30) so that D1 should send 30 tons to
+C1 and 30 tons to C2 while D2 should send 20 tons to C1 but 0 tons to C2.
+4

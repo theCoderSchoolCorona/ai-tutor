@@ -1,0 +1,42 @@
+7. Solve the equation
+2 cos 3t + 5 sin 3t = 4
+for t in the interval from zero to 360◦, expressing t in decimals correct to two decimal
+places.
+3.5.4 ANSWERS TO EXERCISES
+1. (a) sin2x; (b) cos2x.
+2. Use the cos(A - B) formula to expand left hand side.
+3. cos x −cos 9x.
+4. (a) Use the formulae for sinA + sinB and cosA + cosB;
+(b) Use the formulae for cos 2x to make the 1’s cancel;
+(c) Both sides are identically equal to
+2
+1−tan2x;
+(d) Invert the formula for tan(x + y).
+5. (a) 36.9◦,
+126.9◦;
+(b) 19.5◦,
+270◦;
+(c) 0,
+3.14;
+(d) 226.24◦
+6.
+A =
+√
+a2 + b2,
+and α = tan−1
+ 
+−b
+a
+!
+;
+4 cos 5t −4
+√
+3 sin 5t ≡8 cos(5t + 60◦).
+7.
+√
+29 cos(3t −68.20◦) = 4 or
+√
+29 sin(3t + 21.80◦) = 4
+give
+t = 8.72◦, 36.74◦, 156.74◦and 276.74◦
+8

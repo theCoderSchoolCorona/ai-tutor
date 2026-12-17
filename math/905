@@ -1,0 +1,29 @@
+14.4.3 INTEGRATION OF EXACT DIFFERENTIALS
+In section 14.4.2, the second half of the proof of the condition for the expression,
+P(x, y)dx + Q(x, y)dy,
+to be an exact diﬀerential suggests, also, a method of determining which function, f(x, y),
+it is the total diﬀerential of. The method may be illustrated by the following examples:
+EXAMPLES
+1. Verify that the expression,
+(x + y cos x)dx + (1 + sin x)dy,
+is an exact diﬀerential, and obtain the function of which it is the total diﬀerential.
+Solution
+Firstly,
+∂
+∂y(x + y cos x) ≡∂
+∂x(1 + sin x) ≡cos x;
+and, hence, the expression is an exact diﬀerential.
+Secondly, suppose that the expression is the total diﬀerential of the function, f(x, y).
+Then,
+∂f
+∂x ≡x + y cos x
+−−−−−−−−−(1)
+and
+∂f
+∂y ≡1 + sin x.
+−−−−−−−−−−(2)
+Integrating (1) partially with respect to x gives
+f(x, y) ≡x2
+2 + y sin x + A(y),
+where A(y) is an arbitrary function of y only.
+5

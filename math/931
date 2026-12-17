@@ -1,0 +1,44 @@
+3. A function φ(x, t) satisﬁes the partial diﬀerential equation,
+∂2φ
+∂x2 = 1
+k2
+∂2φ
+∂t2 ,
+where k is a constant.
+Express this equation in terms of new independent variables, u and v, where
+x = 1
+2(u + v) and t = 1
+2k(u −v).
+4. A function θ(x, y) satisﬁes the partial diﬀerential equation,
+∂2θ
+∂x2 + ∂2θ
+∂y2 = 0.
+Express this equation in terms of new independent variables, s and t, where
+x = ln u and y = ln v.
+Determine, also, an expression for
+∂2θ
+∂x∂y in terms of θ, u and v.
+14.7.3 ANSWERS TO EXERCISES
+1.
+∂V
+∂r = 0.
+2.
+(sin φ −cos φ)∂V
+∂u −cos φ + sin φ
+u
+∂V
+∂φ = 0.
+3.
+∂2φ
+∂u∂v = 0.
+4.
+u2 ∂2θ
+∂x2 + v2 ∂2θ
+∂v2 + u∂θ
+∂u + v∂θ
+∂v = 0,
+and
+∂2θ
+∂x∂y = uv ∂2θ
+∂u∂v.
+5

@@ -1,0 +1,54 @@
+Convenient results may be obtained from this formula according as n is an odd number or
+an even number, as follows:
+(a) n is an odd number
+Repeated application of the reduction formula gives
+In = n −1
+n
+.n −3
+n −2.n −5
+n −4. . . . 6
+7.4
+5.2
+3.I1.
+But
+I1 =
+Z
+π
+2
+0
+sin x dx or I1 =
+Z
+π
+2
+0
+cos x dx,
+both of which have a value of 1.
+Therefore,
+In = (n −1)(n −3)(n −5). . . . 6.4.2
+n(n −2)(n −4). . . . 7.5.3
+,
+which is the ﬁrst of “Wallis’s formulae”.
+(b) n is an even number
+This time, repeated application of the reduction formula gives
+In = n −1
+n
+.n −3
+n −2.n −5
+n −4. . . . 5
+6.3
+4.1
+2.I0.
+But
+I0 =
+Z
+π
+2
+0
+dx = π
+2 .
+Therefore,
+In = (n −1)(n −3)(n −5). . . . 5.3.1
+n(n −2)(n −4). . . . 6.4.2
+π
+2 ,
+5

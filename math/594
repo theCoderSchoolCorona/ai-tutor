@@ -1,0 +1,39 @@
+Observations
+(i) The variable x must lie in the interval x ≥1.
+(ii) For each value of x in the interval x > 1, the variable y has two values one of which is
+positive and the other negative.
+(iii) For each value of x in the interval x > 1, there are only two possible values of dy
+dx, one
+of which is postive and the other negative.
+(iv) By restricting the discussion to the part of the graph for which y ≥0, there will be only
+one value of y with one (positive) value of dy
+dx for each value of x in the interval x ≥1.
+The restricted part of the graph deﬁnes what is called the “principal value” of the inverse
+cosine function and is denoted by cosh−1x, using a lower-case c.
+Hence,
+d
+dx[cosh−1x] =
+1
+√
+x2 −1.
+10.7.4 THE DERIVATIVE OF AN INVERSE HYPERBOLIC TANGENT
+We shall consider the formula
+y = Tanh−1x
+and determine an expression for dy
+dx.
+Note:
+The use of the upper-case T in the formula is temporary; and the reason will be explained
+later.
+The formula is equivalent to
+x = tanh y,
+so we may say that
+dx
+dy = sech2y ≡1 −tanh2y ≡1 −x2.
+Thus,
+dy
+dx =
+1
+1 −x2.
+Consider now the graph of the formula
+y = Tanh−1x,
+4

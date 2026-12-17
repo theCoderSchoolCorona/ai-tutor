@@ -1,0 +1,36 @@
+UNIT 11.1 - APPLICATIONS OF DIFFERENTIATION 1
+TANGENTS AND NORMALS
+11.1.1 TANGENTS
+In the deﬁnition of a derivative (Unit 10.2), it is explained that the derivative of the function
+f(x) can be interpreted as the gradient of the tangent to the curve y = f(x) at the point
+(x, y).
+We may now use this information, together with the geometry of the straight line, in order
+to determine the equation of the tangent to a given curve at a particular point on it.
+We illustrate with examples which will then be used also in the subsequent paragraph dealing
+with normals.
+EXAMPLES
+1. Determine the equation of the tangent at the point (−1, 2) to the curve whose equation
+is
+y = 2x3 + 5x2 −2x −3.
+Solution
+dy
+dx = 6x2 + 10x −2,
+which takes the value −6 when x = −1.
+Hence the tangent is the straight line passing through the point (−1, 2) having gradient
+−6. Its equation is therefore
+y −2 = −6(x + 1).
+That is,
+6x + y + 4 = 0.
+2. Determine the equation of the tangent at the point (2, −2) to the curve to the curve
+whose equation is
+x2 + y2 + 3xy + 4 = 0.
+Solution
+2x + 2y dy
+dx + 3
+"
+xdy
+dx + y
+#
+= 0.
+That is,
+1

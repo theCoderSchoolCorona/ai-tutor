@@ -1,0 +1,35 @@
+UNIT 13.7 - INTEGRATION APPLICATIONS 7
+FIRST MOMENTS OF AN AREA
+13.7.1 INTRODUCTION
+Suppose that R denotes a region (with area A) of the xy-plane of cartesian co-ordinates, and
+suppose that δA is the area of a small element of this region.
+Then the “ﬁrst moment” of R about a ﬁxed line, l, in the plane of R is given by
+lim
+δA→0
+X
+R
+hδA,
+where h is the perpendicular distance, from l, of the element with area, δA.
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQδA
+e
+l
+h
+R
+13.7.2 FIRST MOMENT OF AN AREA ABOUT THE Y-AXIS
+Let us consider a region in the ﬁrst quadrant of the xy-plane, bounded by the x-axis, the
+lines x = a, x = b and the curve whose equation is
+y = f(x).
+1

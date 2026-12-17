@@ -1,0 +1,41 @@
+(ix) A matrix, A, is said to be “skew-symmetric” if the elements of AT are minus the
+corresponding elements of A itself. This will mean that the leading diagonal elements must
+be zero.
+ILLUSTRATION
+A =
+
+
+0
+a
+−b
+−a
+0
+c
+b
+−c
+0
+
+is skew −symmetric.
+(x) A matrix is said to be “diagonal” if the elements which are not on the leading diagonal
+have value zero while the elements on the leading diagonal are not all equal to zero.
+9.1.3 THE ALGEBRA OF MATRICES (Part One)
+An “Algebra” (coming from the Arabic word AL-JABR) refers to any mathematical system
+which uses the concepts of equality, addition, subtraction, multiplication and division. For
+example, the algebra of numbers is what we normally call “arithmetic”; but algebraical
+concepts can be applied to other mathematical systems of which matrices is one.
+In meeting a new mathematical system for the ﬁrst time, the concepts of equality, addition,
+subtraction, multiplication and division need to be properly deﬁned, and that is the purpose
+of the present section. In some cases, the deﬁnitions are fairly obvious, but they need to
+be made without contradicting ideas already established in the system of numbers which
+matrices depend on.
+1. Equality
+Unlike a determinant, a matrix does not have a numerical value; so the use of equality here
+is not that which is made in elementary arithmetic. Rather we use it to mean “is the same
+as”.
+Two matrices are said to be equal if they have the same order and also pairs of elements
+in corresponding positions are equal in value.
+In symbols, we could say that
+[aij]m×n = [bij]m×n
+provided
+aij = bij.
+5

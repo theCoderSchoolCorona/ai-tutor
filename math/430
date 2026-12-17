@@ -1,0 +1,26 @@
+M1M2 = m2 −m1 = (r2 −r1) + t2a2 −t1a1.
+Secondly, a vector which is certainly perpendicular to both of the skew lines is a1 x a2, so
+that a unit vector perpendicular to both of the skew lines is
+a1 x a2
+|a1 x a2|.
+This implies that
+(r2 −r1) + t2a2 −t1a1 = ±d a1 x a2
+|a1 x a2|,
+where d is the shortest distance between the skew lines.
+Finally, if we take the scalar (dot) product of both sides of this result with the vector a1 x a2,
+we obtain
+(r2 −r1) • (a1 x a2) = ±d|a1 x a2|2
+|a1 x a2| ,
+giving
+d =
+
+(r2 −r1) • (a1 x a2)
+|a1 x a2|
+ .
+EXAMPLE
+Determine the perpendicular distance between the two skew lines
+r = r1 + ta1 and r = r2 + ta2,
+where
+r1 = 9j + 2k,
+a1 = 3i −j + k,
+11

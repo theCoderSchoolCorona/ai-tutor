@@ -1,0 +1,78 @@
+2. Use a Maclaurin’s series to evaluate
+√
+1.01 correct to six places of decimals.
+Solution
+We shall consider the expansion of the function (1 + x)
+1
+2 and then substitute x = 0.01.
+(1 + x)
+1
+2 = 1 + 1
+2x +
+
+1
+2
+ 
+−1
+2
+
+2!
+x2 +
+
+1
+2
+ 
+−1
+2
+ 
+−3
+2
+
+3!
+x3 + . . .
+That is,
+(1 + x)
+1
+2 = 1 + 1
+2x −1
+8x2 + 1
+16x3 + . . .
+Substituting x = 0.01 gives
+√
+1.01 = 1 + 1
+2 × 0.01 −1
+8 × 0.0001 + 1
+16 × 0.000001 −. . .
+= 1 + 0.005 −0.0000125 + 0.0000000625 −. . .
+The fourth term will not aﬀect the sixth decimal place in the result given by the ﬁrst
+three terms; and this is equal to 1.004988 correct to six places of decimals.
+3. Assuming the Maclaurin’s series for ex and sin x and assuming that they may be multi-
+plied together term-by-term, obtain the expansion of ex sin x in ascending powers of x
+as far as the term in x5.
+Solution
+ex sin x =
+ 
+1 + x + x2
+2! + x3
+3! + x4
+4! + . . .
+! 
+x −x3
+3! + x5
+120 + . . .
+!
+= x −x3
+6 + x5
+120 + x2 −x4
+6 + x3
+2 −x5
+12 + x4
+6 + x5
+24 + . . .
+= x + x2 + x3
+3 −x5
+30 + . . .
+11.5.3 TAYLOR’S SERIES
+A useful consequence of Maclaurin’s series is known as Taylor’s series and one form of it may
+be stated as follows:
+6

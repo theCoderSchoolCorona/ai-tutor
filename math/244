@@ -1,0 +1,18 @@
+3. The feasible region is as follows:
+6
+-
+O
+y
+x
+4
+3
+2
+4
+The maximum value of 5x + 7y occurs at the point (0, 4) and is equal to 28.
+4. Subject to the simultaneous inequalities
+x ≥0, y ≥0, 2x + y ≥10, x + y ≥7, 2x + 5y ≥20 and 4x + 5y ≥45,
+the function 2x + 5y has minimum value 20 at any point on the line 2x + 5y = 20.
+5. Subject to the simultaneous inequalities
+x ≥0, y ≥0, x + 2y ≤0 and 3x + 2y ≤80,
+the objective function P ≡8x + 10y has maximum value 260 at the point (20, 10).
+9

@@ -1,0 +1,40 @@
+EXAMPLES
+1. Use parametric equations to ﬁnd two other points on the line joining (3, −6) and (−1, 4).
+Solution
+One possible parametric representation of the line is
+x = 3 −4t
+y = −6 + 10t.
+To ﬁnd another two points, we simply substitute any two values of t other than 0 or 1.
+For example, with t = 2 and t = 3,
+x = −5, y = 14
+and
+x = −9, y = 24.
+A pair of suitable points is therefore (−5, 14) and (−9, 24).
+2. The co-ordinates, x and y, of a moving particle are given, at time t, by the equations
+x = 3 −4t
+and
+y = 5 + 2t
+Determine the gradient of the straight line along which the particle moves.
+Solution
+Eliminating t, we have
+x −3
+−4
+= y −5
+2
+.
+That is,
+2(x −3) = −4(y −5),
+giving
+y = −2
+4x + 26
+4 .
+Hence, the gradient of the line is
+−2
+4 = −1
+2.
+5.2.3 PERPENDICULAR STRAIGHT LINES
+The perpendicularity of two straight lines is not dependent on either their length or their
+precise position in the plane. Hence, without loss of generality, we may consider two straight
+line segments of equal length passing through the origin. The following diagram indicates
+appropriate co-ordinates and angles to demonstrate perpendicularity:
+5

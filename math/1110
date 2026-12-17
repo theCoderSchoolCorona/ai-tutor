@@ -1,0 +1,38 @@
+= Im
+ 10
+3
+"e−t.e(1+j3)t −e−t
+1 + j3
+#!
+= Im
+ 10
+3
+"[(cos 3t −e−t) + j sin 3t](1 −j3)
+10
+#!
+= 10
+3
+"sin 3t −3 cos 3t + 3e−t
+10
+#
+= e−t −cos 3t + 1
+3 sin 3t
+t > 0,
+as before.
+Note:
+Clearly, in this example, the method using partial fractions is simpler.
+16.6.4 STEADY-STATE RESPONSE TO A SINGLE FREQUENCY INPUT
+In the diﬀerential equation,
+ad2x
+dt2 + bdx
+dt + cx = f(t),
+suppose that the quadratic denominator of the transfer function, U(s), has negative real
+roots; that is, it gives rise to an impulse response, u(t), involving negative powers of e and,
+hence, tending to zero as t tends to inﬁnity.
+Suppose also that f(t) takes one of the forms, cos ωt or sin ωt, which may be regarded,
+respectively, as the real and imaginary parts of the function, ejωt.
+It turns out that the response, x(t), will consist of a “transient” part which tends to
+zero as t tends to inﬁnity, together with a non-transient part forming the “steady-state
+response”.
+We illustrate with an example:
+8

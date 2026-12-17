@@ -1,0 +1,31 @@
+1.4.7 LOGARITHMIC SCALES
+In a certain kind of graphical work (see Unit 5.3), some use is made of a linear scale along
+which numbers can be allocated according to their logarithmic distances from a chosen origin
+of measurement.
+Considering ﬁrstly that 10 is the base of logarithms, the number 1 is always placed at the
+zero of measurement (since log10 1 = 0); 10 is placed at the ﬁrst unit of measurement (since
+log10 10 = 1), 100 is placed at the second unit of measurement (since log10 100 = 2), and so
+on.
+Negative powers of 10 such as 10−1 = 0.1, 10−2 = 0.01 etc.
+are placed at the points
+corresponding to −1 and −2 etc. respectively on an ordinary linear scale.
+The logarithmic scale appears therefore in “cycles”, each cycle corresponding to a range of
+numbers between two consecutive powers of 10.
+Intermediate numbers are placed at intervals which correspond to their logarithm values.
+An extract from a typical logarithmic scale would be as follows:
+0.1
+0.2
+0.3
+0.4
+1
+2
+3
+4
+10
+Notes:
+(i) A given set of numbers will determine how many cycles are required on the logarithmic
+scale. For example .3, .6, 5, 9, 23, 42, 166 will require four cycles.
+(ii) Commercially printed logarithmic scales do not specify the base of logarithms; the change
+of base formula implies that logarithms to diﬀerent bases are proportional to each other and
+hence their logarithmic scales will have the same relative shape.
+8

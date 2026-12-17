@@ -1,0 +1,66 @@
+UNIT 13.8 - INTEGRATION APPLICATIONS 8
+FIRST MOMENTS OF A VOLUME
+13.8.1 INTRODUCTION
+Suppose that R denotes a region of space (with volume V ) and suppose that δV is the volume
+of a small element of this region.
+Then the “ﬁrst moment” of R about a ﬁxed plane, p, is given by
+lim
+δV →0
+X
+R
+hδV,
+where h is the perpendicular distance, from p, of the element with volume, δV .
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+δV
+p
+h
+e
+R
+13.8.2 FIRST MOMENT OF A VOLUME OF REVOLUTION ABOUT A PLANE
+THROUGH THE ORIGIN, PERPENDICULAR TO THE X-AXIS.
+Let us consider the volume of revolution about the x-axis of a region, in the ﬁrst quadrant
+of the xy-plane, bounded by the x-axis, the lines x = a, x = b and the curve whose equation
+is
+y = f(x).
+1

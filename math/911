@@ -1,0 +1,34 @@
+UNIT 14.5 - PARTIAL DIFFERENTIATION 5
+PARTIAL DERIVATIVES OF COMPOSITE FUNCTIONS
+14.5.1 SINGLE INDEPENDENT VARIABLES
+In this Unit, we shall be concerned with functions, f(x, y...), of two or more variables in
+which those variables are not independent, but are themselves dependent on some other
+variable, t.
+The problem is to calculate the rate of increase (positive or negative) of such functions with
+respect to t.
+Let us suppose that the variable, t, is subject to a small increment of δt, so that the variables
+x, y... are subject to small increments of δx, δy, . . . , respectively. Then the corresponding
+increment, δf, in f(x, y...) is given by
+δf ≃∂f
+∂xδx + ∂f
+∂y δy + . . .,
+where we note that no label other than f is being used, here, for the function of several
+variables. That is, it is not essential to use a speciﬁc formula, such as w = f(x, y..).
+Dividing throughout by δt gives
+δf
+δt ≃∂f
+∂x.δx
+δt + ∂f
+∂y .δy
+δt + . . .
+Allowing δt to tend to zero, we obtain the standard result for the “total derivative” of
+f(x, y..) with respect to t, namely
+df
+dt = ∂f
+∂x.dx
+dt + ∂f
+∂y .dy
+dt + . . .
+This rule may be referred to as the “chain rule”, but more advanced versions of it will
+appear later.
+1

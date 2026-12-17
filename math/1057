@@ -1,0 +1,47 @@
+(b)
+dx1
+dt
+=
+3x1 + 2x2 + t2,
+dx2
+dt
+=
+4x1 + x2 + e−2t.
+2. Determine the complete solutions of the following systems of diﬀerential equations,
+subject to the conditions given:
+(a)
+dx1
+dt
+=
+−x1 + 9x2 + 3,
+dx2
+dt
+=
+11x1 + x2 + e10t,
+given that x1 =
+1
+225 and x2 = −1
+100 when t = 0.
+(b)
+dx1
+dt
+=
+5x1 + 2x2 + 2t2 + t,
+dx2
+dt
+=
+−2x1 + x2,
+given that x1 = 32
+27 and x2 = −12
+27 when t = 0.
+(c)
+dx1
+dt
+=
+8x1 + x2 + sin t,
+dx2
+dt
+=
+−5x1 + 6x2 + cos t,
+given that x1 = 0 and x2 = 0 when t = 0.
+9

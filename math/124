@@ -1,0 +1,49 @@
+2.1.6 EXERCISES
+1. Write down the next two terms and also the n-th term of the following sequences of
+numbers which are either arithmetic progressions or geometric progressions:
+(a) 40, 29, 18, 7, ...;
+(b) 13
+3 , 17
+3 , 7, ...;
+(c) 5, 15, 45, ...;
+(d) 10, 9.2, 8.4, ...;
+(e) 81, −54, 36, ...;
+(f) 1
+3, 1
+4,
+3
+16, ...
+2. The third term of an arithmetic series is 34 and the 17th term is −8. Find the sum of
+the ﬁrst 20 terms.
+3. For the geometric series 1 + 1.2 + 1.44 + ..., ﬁnd the 6th term and the sum of the ﬁrst
+10 terms.
+4. A parent places in a savings bank £25 on his son’s ﬁrst birthday, £50 on his second, £75
+on his third and so on, increasing the amount by £25 on each birthday. How much will
+be saved up (apart from any accrued interest) when the boy reaches his 16th birthday
+if the ﬁnal amount is added on this day ?
+5. Every year, a gardner takes 4 runners from each of his one year old strawberry plants
+in order to form 4 additional plants. If he starts with 5 plants, how many new plants
+will he take at the end of the 6th year and what will then be his total number of
+plants ?
+6. A superball is dropped from a height of 10m. At each rebound, it rises to a height
+which is 90% of the height from which it has just fallen. What is the total distance
+through which the ball will have moved before it ﬁnally comes to rest ?
+7. Express the series
+2
+3 + 4
+5 + 6
+7 + 8
+9 + ......nterms
+in both of the forms
+n
+X
+r=1
+ur
+and
+n−1
+X
+r=0
+ur.
+Hint:
+Find the pattern in the numerators and denominators separately
+11

@@ -1,0 +1,49 @@
+(c) Rational Indices
+(i) Indices of the form 1
+n where n is a natural number.
+In order to preserve Law No. 3, we interpret a
+1
+n to mean a number which gives the value a
+when it is raised to the power n. It is called an “n-th Root of a” and, sometimes there is
+more than one value.
+ILLUSTRATION
+81
+1
+4 = ±3 but (−27)
+1
+3 = −3 only.
+(ii) Indices of the form m
+n where m and n are natural numbers with no common
+factor.
+The expression y
+m
+n may be interpreted in two ways as either (ym)
+1
+n or (y
+1
+n)m. It may be shown
+that both interpretations give the same result but, sometimes, the arithmetic is shorter with
+one rather than the other.
+ILLUSTRATION
+27
+2
+3 = 32 = 9 or 27
+2
+3 = 729
+1
+3 = 9.
+Note:
+It may be shown that all of the standard laws of indices may be used for fractional indices.
+1.3.2 RADICALS (or Surds)
+The symbol “√” is called a “radical” (or “surd”). It is used to indicate the positive or
+“principal” square root of a number. Thus
+√
+16 = 4 and
+√
+25 = 5.
+The number under the radical is called the “radicand”.
+Most of our work on radicals will deal with square roots, but we may have occasion to use
+other roots of a number. For instance the principal n-th root of a number a is denoted by
+n√a, and is a number x such that xn = a. The number n is called the index of the radical
+but, of course, when n = 2 we usually leave the index out.
+3

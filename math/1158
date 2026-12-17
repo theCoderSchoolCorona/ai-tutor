@@ -1,0 +1,22 @@
+UNIT 17.3 - NUMERICAL MATHEMATICS 3
+APPROXIMATE INTEGRATION (B)
+17.3.1 SIMPSON’S RULE
+A better approximation to
+Z b
+a
+f(x)dx
+than that provided by the Trapezoidal rule (Unit 17.2) may be obtained by usingan even
+number of narrow strips of width, h, and considering them in pairs.
+To begin with, we examine a special case in which the ﬁrst strip lies to the left of the y-axis
+as in the following diagram:
+-
+6
+x
+y
+O
+A B C
+The arc of the curve passing through the points A(−h, y1), B(0, y2) and C(h, y3) may be
+regarded as an arc of a parabola whose equation is
+y = Lx2 + Mx + N,
+provided that the coeﬃcients L, M and N satisfy the equations
+1

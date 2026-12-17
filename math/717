@@ -1,0 +1,15 @@
+3.
+In = −xn cos x + nxn−1 sin x −n(n −1)In−2,
+giving
+I4 = −x4 cos x + 4x3 sin x + 12x2 cos x −24x sin x −24 cos x + C.
+4.
+In = πn −n(n −1)In−2,
+giving
+I3 = π3 −6π.
+5.
+I3 = x
+h
+ln x)3 −3(ln x)2 + 6 ln x −6
+i
++ C.
+7

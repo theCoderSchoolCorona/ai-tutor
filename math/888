@@ -1,0 +1,22 @@
+∂2w
+∂x∂y = ∂2w
+∂y∂x = z2exy + z2xyexy −2yz sin(y2z);
+∂2w
+∂y∂z = ∂2w
+∂z∂y = 2zxexy −2xy sin(y2z) −2xy3z cos(y2z);
+∂2w
+∂z∂x = ∂2w
+∂x∂z = 2zyexy −y2 sin(y2z).
+3.
+∂2z
+∂x2 = 1
+x −y
+x2 and ∂2z
+∂y2 = −1
+y + x
+y2.
+4.
+∂2z
+∂x2 = f ′′(x + ay) + F ′′(x −ay) and ∂2z
+∂y2 = a2f ′′(x + ay) + a2F ′′(x −ay).
+5

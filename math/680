@@ -1,0 +1,62 @@
+2. Use the substitution u = 1
+x to determine the indeﬁnite integral
+z =
+Z
+dx
+x
+√
+1 + x2.
+Solution
+Converting the substitution to the form
+x = 1
+u,
+we have
+dx
+du = −1
+u2.
+Hence,
+z =
+Z
+1
+1
+u
+q
+1 + 1
+u2
+. −1
+u2du
+That is,
+z =
+Z
+−
+1
+√
+u2 + 1 = −ln(u +
+√
+u2 + 1) + C.
+Returning to the original variable, x, we have
+z = −ln
+
+1
+x +
+s
+1
+x2 + 1
+
++ C.
+Note:
+This example is somewhat harder than would be expected under examination condi-
+tions.
+12.4.2 INTEGRALS INVOLVING A FUNCTION AND ITS DERIVATIVE
+The method of integration by substitution provides two useful results applicable to a wide
+range of problems. They are as follows:
+(a)
+Z
+[f(x)]nf ′(x)dx = [f(x)]n+1
+n + 1
++ C
+provided n̸ = −1.
+(b)
+Z f ′(x)
+f(x) dx = ln f(x) + C.
+2

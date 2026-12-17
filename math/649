@@ -1,0 +1,29 @@
+UNIT 11.6 - DIFFERENTIATION APPLICATIONS 6
+SMALL INCREMENTS AND SMALL ERRORS
+11.6.1 SMALL INCREMENTS
+Given that a dependent variable, y, and an independent variable, x are related by means of
+the formula
+y = f(x),
+suppose that x is subject to a small “increment”, δx,
+In the present context we use the term “increment” to mean that δx is positive when x is
+increased, but negative when x is decreased.
+The exact value of the corresponding increment, δy, in y is given by
+δy = f(x + δx) −f(x),
+but this can often be a cumbersome expression to evaluate.
+However, since δx is small, we may recall, from the deﬁnition of a derivative (Unit 10.2),
+that
+f(x + δx) −f(x)
+δx
+≃dy
+dx.
+That is,
+δy
+δx ≃dy
+dx;
+and we may conclude that
+δy ≃dy
+dxδx.
+For a diagramatic approach to this approximation for the increment in y, let us consider the
+graph of y against x in the neighbourhood of the two points P(x, y) and Q(x + δx, y + δy)
+on the curve whose equation is y = f(x).
+1

@@ -1,0 +1,47 @@
+EXAMPLE
+Determine the equation of the straight line joining the two points (−5, 3) and (2, −7), stating
+the values of its gradient and its intercept on the y-axis.
+Solution (Method 1).
+y −3
+−7 −3 = x + 5
+2 + 5,
+giving
+7(y −3) = −10(x + 5).
+That is,
+10x + 7y + 29 = 0.
+Solution (Method 2).
+y + 7
+3 + 7 = x −2
+−5 −2,
+giving
+−7(y + 7) = 10(x −2).
+That is,
+10x + 7y + 29 = 0,
+as before.
+By rewriting the equation of the line as
+y = −10
+7 x −29
+7
+we see that the gradient is −10
+7 and the intercept on the y-axis is −29
+7 .
+(e) The parametric equations of a straight line
+In the previous section, the common value of the two fractions
+y −y1
+y2 −y1
+and
+x −x1
+x2 −x1
+is called the “parameter” of the point (x, y) and is usually denoted by t.
+By equating each fraction separately to t, we obtain
+x = x1 + (x2 −x1)t
+and
+y = y1 + (y2 −y1)t.
+These are called the “parametric equations” of the straight line while (x1, y1) and (x2, y2)
+are known as the “base points” of the parametric representation of the line.
+Notes:
+(i) In the above parametric representation, (x1, y1) has parameter t = 0 and (x2, y2) has
+parameter t = 1.
+(ii) Other parametric representations of the same line can be found by using the given base
+points in the opposite order, or by using a diﬀerent pair of points on the line as base points.
+4

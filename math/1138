@@ -1,0 +1,45 @@
+16.10.2 SECOND ORDER LINEAR DIFFERENCE EQUATIONS
+EXAMPLES
+1. Solve the linear diﬀerence equation
+un+2 = un+1 + un,
+given that u0 = 0 and u1 = 1.
+Solution
+First of all, using the second shifting theorem,
+Z{un+1} = z.Z{un −z.0 ≡z.Z{un}
+and
+Z{un+2} = z2Z{un} −z.1 ≡z2Z{un} −z.
+Taking the Z-Transform of the diﬀerence equation, we obtain
+z2.Z{un} −z = z.Z{un} + Z{un},
+so that, on rearrangement,
+Z{un} =
+z
+z2 −z −1,
+which may be written
+Z{un} =
+z
+(z −α)(z −β),
+where, from the quadratic formula,
+α, β = 1 ±
+√
+5
+2
+.
+Using partial fractions,
+Z{un} =
+1
+α −β
+"
+z
+z −α −
+z
+z −β
+#
+.
+Taking the inverse Z-Transform of this function of z gives the solution
+{un} ≡
+(
+1
+α −β [(α)n −(β)n]
+)
+.
+3

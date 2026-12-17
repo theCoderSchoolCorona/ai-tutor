@@ -1,0 +1,47 @@
+11. Determine the Inverse Laplace Transform of
+F(s) =
+1
+(s −1)(s + 2).
+Solution
+The Inverse Laplace Transform of this function could certainly be obtained by using
+partial fractions, but we note here how it could be obtained from the Convolution
+Theorem.
+Writing
+F(s) =
+1
+(s −1).
+1
+(s + 2),
+we obtain
+f(t) =
+Z t
+0
+eT.e−2(t−T) dT =
+Z t
+0
+e(3T−2t) dT =
+"e3T−2t
+3
+#t
+0
+.
+That is,
+f(t) = et
+3 −e−2t
+3
+t > 0.
+16.2.3 EXERCISES
+Determine the Inverse Laplace Transforms of the following rational functions of s:
+1. (a)
+1
+(s −1)2;
+(b)
+1
+(s + 1)2 + 4;
+(c)
+s + 2
+(s + 2)2 + 9;
+(d)
+s −2
+(s −3)3;
+6

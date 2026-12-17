@@ -1,0 +1,47 @@
+Hence,
+δw
+w ≃1
+2
+"
+3δx
+x −δy
+y
+#
+,
+where δx
+x = 0.02, and we require that δw = 0.
+Thus,
+0 = 1
+2
+"
+0.06 −δy
+y
+#
+,
+giving
+δy
+y = 0.06,
+which means that y must be approximately 6% too large.
+14.3.4 EXERCISES
+1. A triangle is such that two of its sides (of length 6cms. and 8cms.) are at right-angles
+to each other.
+Calculate, approximately, the change in the length of the hypotenuse of the triangle
+when the shorter side is lengthened by 0.25cms. and the longer side is shortened by
+0.125cms.
+2. Two sides of a triangle are measured as x = 150cms. and y = 200cms. while the angle
+included between them is measured as θ = 60◦. Calculate the area of the triangle.
+If there are possible errors of ±0.2cms. in the measurement of the sides and ±1◦in the
+angle, determine, approximately, the maximum possible error in the calculated area of
+the triangle.
+State your answers correct to the nearest whole number.
+(Hint use the formula, Area = 1
+2xy sin θ).
+3. Given that the volume of a segment of a sphere is 1
+6x(x2 + 3y2) where x is the height
+and y is the radius of the base, obtain, in terms of x and y, the percentage error in the
+volume when x is too large by 1% and y is too small by 0.5%.
+4. If
+z = kx0.01y0.08,
+where k is a constant, calculate, approximately, the percentage change in z when x is
+increased by 2% and y is decreased by 1%.
+9

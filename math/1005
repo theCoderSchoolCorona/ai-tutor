@@ -1,0 +1,25 @@
+(m + 2)(m + 3) = 0.
+Its solutions are therefore m = −2 and m = −3.
+Hence, the diﬀerential equation has general solution
+y = Ae−2x + Be−3x,
+where A and B are arbitrary constants.
+Applying the boundary conditions, we shall also need
+dy
+dx = −2Ae−2x −3Be−3x.
+Hence,
+2
+=
+A + B,
+−5
+=
+−2A −3B
+giving A = 1, B = 1 and a particular solution
+y = e−2x + e−3x.
+15.4.3 SPECIAL CASES OF THE AUXILIARY EQUATION
+(a) The auxilary equation has coincident solutions
+Suppose that both solutions of the auxiliary equation are the same number, m1.
+In other words, the quadratic expression am2 +bm +c is a “perfect square”, which means
+that it is actually a(m −m1)2.
+Apparently, the general solution of the diﬀerential equation is
+y = Aem1x + Bem1x,
+4

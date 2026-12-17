@@ -1,0 +1,34 @@
+where A and B are arbitrary constants. We should therefore expect two arbitrary constants
+in the solution of any second order linear diﬀerential equation with constant coeﬃcients.
+The Standard General Solution
+The equivalent of
+ad2y
+dx2 + bdy
+dx + cy = 0
+in the discussion of ﬁrst order diﬀerential equations would have been
+bdy
+dx + cy = 0;
+that is, dy
+dx + c
+by = 0
+and this could have been solved using an integrating factor of
+e
+R
+c
+b dx = e
+c
+b x,
+giving the general solution
+y = Ae−c
+b x,
+where A is an arbitrary constant.
+It seems reasonable, therefore, to make a trial solution of the form y = Aemx, where A̸ = 0,
+in the second order case.
+We shall need
+dy
+dx = Amemx and d2y
+dx2 = Am2emx.
+Hence, on substituting the trial solution, we require that
+aAm2emx + bAmemx + cAemx = 0;
+and, by cancelling Aemx, this condition reduces to
+2

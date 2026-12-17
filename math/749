@@ -1,0 +1,87 @@
+That is,
+s =
+Z b
+a
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx.
+Notes:
+(i) If the curve is given parametrically by
+x = x(t),
+y = y(t),
+then
+dy
+dx =
+dy
+dt
+dx
+dt
+.
+Hence,
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+=
+r
+dx
+dt
+2 +
+
+dy
+dt
+2
+dx
+dt
+,
+provided dx
+dt is positive on the arc being considered. If not, then the above line needs to be
+preﬁxed by a negative sign.
+From the technique of integration by substitution,
+Z b
+a
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx =
+Z t2
+t1
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+.dx
+dt dt,
+where t = t1 when x = a and t = t2 when x = b.
+We may conclude that
+s = ±
+Z t2
+t1
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+2

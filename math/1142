@@ -1,0 +1,46 @@
+(c)
+un+2 −8un+1 −9un = 24,
+given that u0 = 2 and u1 = 0;
+(d)
+6un+2 + 5un+1 −un = 20,
+given that u0 = 3 and u1 = 8;
+(e)
+un+2 + 2un+1 −15un = 32 cos nπ,
+given that u0 = 0 and u1 = 0;
+(f)
+un+2 −3un+1 + 3un = 5,
+given that u0 = 5 and u1 = 8.
+16.10.4 ANSWERS TO EXERCISES
+1. (a)
+{un} ≡
+
+−2
+3
+n
+−(−1)n
+
+;
+(b)
+{un} ≡{2(5)n −(2)n} ;
+(c)
+{un} ≡
+1
+2n −1
+4 + 5
+4(−1)n
+
+;
+(d)
+{un} ≡2(−2)n + 3(−2)n−1 when n > 0;
+(e)
+{un} ≡
+(1
+4
+"
+(3n −
+√
+2 cos (2n −1)π
+4
+#)
+.
+7

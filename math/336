@@ -1,0 +1,33 @@
+using sin2θ ≡1 −cos2θ;
+and
+sin 3θ ≡3cos2θ. sin θ −sin3θ or 3 sin θ −4sin3θ,
+using cos2θ ≡1 −sin2θ.
+6.5.3 EXPRESSIONS FOR cosnθ AND sinnθ IN TERMS OF SINES AND COSINES
+OF WHOLE MULTIPLES OF θ.
+The technique described here is particularly useful in calculus problems when we are required
+to integrate an integer power of a sine function or a cosine function. It does stand, however,
+as a self-contained application to trigonometry of complex numbers.
+Suppose
+z ≡cos θ + j sin θ
+−
+(1)
+Then, by De Moivre’s Theorem, or by direct manipulation,
+1
+z ≡cos θ −j sin θ
+−
+(2).
+Adding (1) and (2) together, then subtracting (2) from (1), we obtain
+z + 1
+z ≡2 cos θ
+z −1
+z ≡j2 sin θ
+Also, by De Moivre’s Theorem,
+zn ≡cos nθ + j sin nθ
+−
+(3)
+and
+1
+zn ≡cos nθ −j sin nθ
+−
+(4).
+2

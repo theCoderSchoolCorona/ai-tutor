@@ -1,0 +1,45 @@
+Solution
+-
+6
+x
+y
+O
+We know from Example 2 in section 13.15.2, that that the second moment of the surface
+about the x-axis is equal to 6πa4
+29 .
+Also, the total surface area is given by
+−
+Z 0
+π
+2
+2πasin3θ.3a cos θ sin θ dθ =
+Z
+π
+2
+0
+3a2sin4θ cos θ dθ = 3πa2
+"sin5θ
+5
+# π
+2
+0
+= 3πa2
+5
+.
+Thus,
+k2 = 6πa4
+29
+×
+5
+3πa2 = 10a2
+29 .
+13.15.4 EXERCISES
+1. Determine the second moment, about the x-axis, of the surface of revolution (about the
+x-axis) of the straight-line segment joining the origin to the point (2, 3).
+2. Determine the second moment about the x-axis, of the surface of revolution (about the
+x-axis) of the ﬁrst quadrant arc of the curve whose equation is y2 = 4x, lying between
+x = 0 and x = 1.
+3. Determine, correct to two places of decimals, the second moment about the y-axis, of
+the surface of revolution (about the y-axis) of the ﬁrst quadrant arc of the curve whose
+equation is 3y = x3, lying between x = 1 and x = 2.
+8

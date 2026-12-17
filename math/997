@@ -1,0 +1,36 @@
+Solution
+The diﬀerential equation may be rewritten
+−y−3 dy
+dx + x.y−2 = e−x2.
+Substituting z = y−2, we obtain dz
+dx = −2y−3 dy
+dx and, hence,
+1
+2
+dz
+dx + xz = e−x2
+or
+dz
+dx + 2xz = 2e−x2.
+An integrating factor for this equation is
+e
+R
+2x dx = ex2.
+Thus,
+d
+dx
+
+zex2
+= 2,
+giving
+zex2 = 2x + C,
+where C is an arbitrary constant.
+Finally, replacing z by y−2,
+y2 =
+ex2
+2x + C .
+2. Determine the general solution of the diﬀerential equation
+dy
+dx + y
+x = xy2.
+6

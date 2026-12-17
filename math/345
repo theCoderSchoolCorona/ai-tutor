@@ -1,0 +1,44 @@
+6.6.4 MORE GENERAL LOCI
+Certain types of locus problem may be encountered which cannot be identiﬁed with either
+of the two standard types discussed above. The secret, in such problems is to substitute
+z = x + jy in order to obtain the cartesian equation of the locus. We have already seen that
+this method is applicable to the two standard types anyway.
+ILLUSTRATIONS
+1. The equation
+
+z −1
+z + 2
+ = 3
+may be written
+|z −1| = 3|z + 2|.
+That is,
+(x −1)2 + y2 = 3[(x + 2)2 + y2],
+which simpliﬁes to
+2x2 + 2y2 + 14x + 13 = 0
+or
+
+x + 7
+2
+2
++ y2 = 23
+4 ,
+representing a circle with centre
+
+−7
+2, 0
+
+and radius
+q
+23
+4 .
+2. The equation
+arg
+z −3
+z
+
+= π
+4
+may be written
+arg(z −3) −arg z = π
+4 .
+5

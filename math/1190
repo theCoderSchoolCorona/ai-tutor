@@ -1,0 +1,51 @@
+when x = 1.2.
+(c) Third Iteration
+Finally, we use
+dy
+dx = 2 −y2
+x = 2 −2
+x −(ln x)2
+x
+.
+Hence,
+Z x
+1
+dy
+dxdx =
+Z x
+1
+"
+2 −2
+x −(lnx)2
+x
+#
+dx.
+That is,
+y −2 =
+"
+2x −2 ln x −(ln x)3
+3
+#x
+1
+= 2x −2 ln x −(ln x)3
+3
+−2.
+The result of the third iteration is thus given by
+y3 = 2x −2 ln x −(ln x)3
+3
+≃2.0293,
+when x = 1.2.
+The results of the last two iterations are identical when rounded oﬀto two places of
+decimals, namely 2.03. Hence, the accuracy of the third iteration is two decimal place
+accuracy.
+17.7.2 EXERCISES
+1. Use Picard’s method to solve the diﬀerential equation
+dy
+dx = y + ex
+at x = 1, correct to two signiﬁcant ﬁgures, given that y = 0 when x = 0.
+2. Use Picard’s method to solve the diﬀerential equation
+dy
+dx = x2 + y
+2
+at x = 0.5, correct to two decimal places, given that y = 1 when x = 0.
+5

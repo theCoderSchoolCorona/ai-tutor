@@ -1,0 +1,35 @@
+UNIT 14.11 - PARTIAL DIFFERENTIATION 11
+CONSTRAINED MAXIMA AND MINIMA
+Having discussed the determination of local maxima and local minima for a function, f(x, y, ...),
+of several independent variables, we shall now consider that an additional constraint is im-
+posed in the form of a relationship, g(x, y, ...) = 0.
+This would occur, for example, if we wished to construct a container with the largest possible
+volume for a ﬁxed value of the surface area.
+14.11.1 THE SUBSTITUTION METHOD
+The following examples illustrate a technique which may be used in elementary cases:
+EXAMPLES
+1. Determine any local maxima or local minima of the function,
+f(x, y) ≡3x2 + 2y2,
+subject to the constraint that x + 2y −1 = 0.
+Solution
+In this kind of example, it is possible to eliminate either x or y by using the constraint.
+If we eliminate x, for instance, we may write f(x, y) as a function, F(y), of y only.
+In fact,
+f(x, y) ≡F(y) ≡3(1 −2y)2 + 2y2 ≡3 −12y + 14y2.
+Using the principles of maxima and minima for functions of a single independent vari-
+able, we have
+F ′(y) ≡28y −12 and F ′′ ≡28
+and, hence, a local minimum occurs when y = 3/7 and hence, x = 1/7.
+The corresponding local minimum value of f(x, y) is
+3
+1
+7
+2
++ 2
+3
+7
+2
+= 21
+49 = 3
+7.
+1

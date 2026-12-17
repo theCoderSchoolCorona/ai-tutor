@@ -1,0 +1,54 @@
+14.1.4 ANSWERS TO EXERCISES
+1. (a)
+∂z
+∂x = 4x −4y and ∂z
+∂y = −4x + 3y2;
+(b)
+∂z
+∂x = −5 sin(5x −3y) and ∂z
+∂y = 3 sin(5x −3y);
+(c)
+∂z
+∂x = 2xex2+2y2 and ∂z
+∂y = 4yex2+2y2;
+(d)
+∂z
+∂x = sin(y −x) −x cos(y −x) and ∂z
+∂y = x cos(y −x).
+2.
+∂z
+∂x = ln
+ x
+y
+!
++ x + y
+x
+and ∂z
+∂y = ln
+ x
+y
+!
+−x + y
+y
+.
+3. (a)
+∂w
+∂x = 5x4 + 3yz,
+∂w
+∂y = 3xz,
+∂w
+∂z = 3xy + 2z;
+(b)
+∂w
+∂x = 2ze2x−3y,
+∂w
+∂y = −3ze2x−3y, ∂w
+∂z = e2x−3y;
+(c)
+∂w
+∂x = 2x cos(x2 −yz),
+∂w
+∂y = −z cos(x2 −yz),
+∂w
+∂z = −y cos(x2 −yz).
+7

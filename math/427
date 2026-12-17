@@ -1,0 +1,25 @@
+c = 3i −j + 7k,
+and
+c −a = (3 −2)i + (−1 −2)j + (7 −[−1])k = i −3j + 8k.
+Hence, the perpendicular distance, d, is given by
+d2 = 12 + (−3)2 + 82 −(1)(−2) + (−3)(1) + (8)(6)
+√
+41
+= 74 −43
+√
+41
+which gives d ≃8.20.
+8.5.5 THE SHORTEST DISTANCE BETWEEN TWO PARALLEL STRAIGHT
+LINES
+The result of the previous section may also be used to determine the shortest distance
+between two parallel straight lines, because this will be the perpendicular distance from one
+of the lines of any point on the other line.
+We may consider the perpendicular distance between
+(a) the straight line passing through the ﬁxed point with position vector r1 and parallel to
+the ﬁxed vector, a
+and
+(b) the straight line passing through the ﬁxed point with position vector r2, also parallel to
+the ﬁxed vector, a.
+These will have vector equations,
+r = r1 + ta and r = r2 + ta.
+8

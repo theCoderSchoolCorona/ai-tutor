@@ -1,0 +1,30 @@
+UNIT 15.7 - ORDINARY DIFFERENTIAL EQUATIONS 7
+SECOND ORDER EQUATIONS (D)
+15.7.1 PROBLEMATIC CASES OF PARTICULAR INTEGRALS
+Diﬃculties can arise if all or part of any trial solution would already be included in the
+complementary function. We illustrate with some examples:
+EXAMPLES
+1. Determine the complementary function and a particular integral for the diﬀerential
+equation
+d2y
+dx2 −3dy
+dx + 2y = e2x.
+Solution
+The auxiliary equation is m2 −3m + 2 = 0, with solutions m = 1 and m = 2 and hence
+the complementary function is Aex + Be2x, where A and B are arbitrary constants.
+A trial solution of y = αe2x gives
+dy
+dx = 2αe2x and d2y
+dx2 = 4αe2x
+and, on substituting these into the diﬀerential equation, it is necessary that
+4αe2x −6αe2x + 2αe2x ≡e2x.
+That is, 0 ≡e2x which is impossible.
+However, if y = αe2x has proved to be unsatisfactory, let us investigate, as an alternative,
+y = F(x)e2x (where F(x) is a function of x instead of a constant).
+We have
+dy
+dx = 2F(x)e2x + F ′(x)e2x
+and, hence,
+d2y
+dx2 = 4F(x)e2x + 2F ′(x)e2x + F ′′(x)e2x + 2F ′(x)e2x.
+1

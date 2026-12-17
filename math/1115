@@ -1,0 +1,38 @@
+UNIT 16.7 - LAPLACE TRANSFORMS 7 (AN APPENDIX)
+ONE VIEW OF HOW LAPLACE TRANSFORMS MIGHT HAVE ARISEN.
+(i) Let us consider that our main problem is to solve a second order linear diﬀerential
+equation with constant coeﬃcients, the general form of which is
+ad2x
+dt2 + bdx
+dt + cx = f(t).
+(ii) Assuming that the solution of an equivalent ﬁrst order diﬀerential equation,
+adx
+dt + bx = f(t),
+has already been included in previous knowledge, we examine a typical worked example as
+follows:
+EXAMPLE
+Solve the diﬀerential equation,
+dx
+dt + 3x = e2t,
+given that x = 0 when t = 0.
+Solution
+A method called the “integrating factor method” uses the coeﬃcient of x to ﬁnd a
+function of t which multiplies both sides of the given diﬀerential equation to convert it to an
+“exact” diﬀerential equation.
+The integrating factor in the current example is e3t since the coeﬃcient of x is 3.
+We obtain, therefore,
+e3t
+"dx
+dt + 3x
+#
+= e5t.
+which is equivalent to
+d
+dt
+h
+xe3ti
+= e5t.
+On integrating both sides with respect to t,
+xe3t = e5t
+5 + C
+1

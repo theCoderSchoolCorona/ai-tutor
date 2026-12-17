@@ -1,0 +1,57 @@
+Eliminating x from the second and third equations gives 18y −9z = 0.
+Eliminating y from the second and third equations gives 18x −18z = 0.
+Since z appears twice in the two statements, we may try letting z = 1 to give y = 1
+2
+and x = 1.
+Hence,
+x : y : z = 1 : 1
+2 : 1 = 2 : 1 : 2
+The eigenvectors corresponding to λ = 8 are thus given by
+X = α
+
+
+2
+1
+2
+
+,
+where α is any non-zero scalar.
+Case 2. λ = −1
+This time, we require to solve the homogeneous equations
+4x + 2y + 4z
+=
+0,
+2x + y + 2z
+=
+0,
+4x + 2y + 4z
+=
+0,
+which, of course, are all the same equation, 2x + y + 2z = 0.
+Hence, two of the variables may be chosen at random (say y = β and z = γ), then the
+third variable may be expressed in terms of them; (in this case x = −1
+2β −γ).
+However, a neater technique is to obtain, ﬁrst, a pair of independent particular solutions
+by setting one pair of the variables at 1 and 0, in both orders. For example y = 1 and
+z = 0 gives x = −1
+2 while y = 0 and z = 1 gives x = −1.
+The general solution (in which y and z are randomly chosen as β and γ respectively) is
+then given by
+X = β
+
+
+−1
+2
+1
+0
+
++ γ
+
+
+−1
+0
+1
+
+,
+where β and γ are not both equal to zero at the same time.
+5

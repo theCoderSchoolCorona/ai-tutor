@@ -1,0 +1,48 @@
+2.4.2 ABSOLUTE AND CONDITIONAL CONVERGENCE
+In this section, a link is made between a series having both positive and negative terms and
+the corresponding series for which all of the terms are positive.
+By making this link, we shall be able to make use of earlier tests for convergence and
+divergence.
+DEFINITION (A)
+If
+∞
+X
+r=1
+ur
+is a series with both positive and negative terms, it is said to be “absolutely convergent”
+if
+∞
+X
+r=1
+|ur|
+is convergent.
+DEFINITION (B)
+If
+∞
+X
+r=1
+ur
+is a convergent series of positive and negative terms, but
+∞
+X
+r=1
+|ur|
+is a divergent series, then the ﬁrst of these two series is said to be “conditionally conver-
+gent”.
+ILLUSTRATIONS
+1. The series
+1 + 1
+22 −1
+32 −1
+42 + 1
+52 + 1
+62 + . . .
+converges absolutely since the series
+1 + 1
+22 + 1
+32 + 1
+42 + 1
+52 + 1
+62 + . . .
+converges.
+3

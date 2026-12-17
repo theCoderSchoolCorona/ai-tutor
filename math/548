@@ -1,0 +1,27 @@
+UNIT 10.2 - DIFFERENTIATION 2
+RATES OF CHANGE
+10.2.1 INTRODUCTION
+The functional relationship
+y = f(x)
+can be represented diagramatically by drawing the graph of y against x to obtain, in general,
+some kind of curve.
+Between one point of the curve and another, the values of both x and y will change, in
+general; and the purpose of this section is to introduce the concept of the rate of increase
+of y with respect to x.
+A convenient practical illustration which will provide an aid to understanding is to think of
+y as the distance travelled by a moving object at time x; because, in this case, the rate of
+increase of y with respect to x becomes the familiar quantity which we know as speed.
+10.2.2 AVERAGE RATES OF CHANGE
+Suppose that a vehicle travelled a distance of 280 miles in 7 hours, a journey which is likely to
+have included short stops, traﬃc jams, traﬃc lights and also some fairly high speed motoring.
+The ratio
+280
+7
+= 40
+represents the “average speed” of 40 miles per hour over the whole journey.
+It is a
+convenient representation of the speed during the journey even though the vehicle might not
+have been travelling at that speed very often.
+Consider now a graph representing the relationship, y = f(x), between two arbitrary
+variables, x and y, not necessarily time and distance variables.
+1

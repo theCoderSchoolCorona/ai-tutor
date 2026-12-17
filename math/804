@@ -1,0 +1,52 @@
+13.9.3 THE CENTROID OF A SURFACE OF REVOLUTION
+Having calculated the ﬁrst moment of a surface of revolution about a plane through the
+origin, perpendicular to the x-axis, it is possible to determine a point, (x, 0), on the x-axis
+with the property that the ﬁrst moment is given by Sx, where S is the total surface area.
+The point is called the “centroid” or the “geometric centre” of the surface of revolution
+and, for the surface of revolution of the arc of the curve whose equation is y = f(x), between
+x = a and x = b, the value of x is given by
+x =
+R b
+a 2πxy
+r
+1 +
+
+dy
+dx
+2 dx
+R b
+a 2πy
+r
+1 +
+
+dy
+dx
+2dx
+=
+R b
+a xy
+r
+1 +
+
+dy
+dx
+2dx
+R b
+a y
+r
+1 +
+
+dy
+dx
+2 dx
+.
+Note:
+The centroid eﬀectively tries to concentrate the whole surface at a single point for the
+purposes of considering ﬁrst moments. In practice, it corresponds to the position of the
+centre of mass of a thin sheet, for example, with uniform density.
+EXAMPLES
+1. Determine the position of the centroid of the surface of revolution (about the x-axis) of
+the arc of the circle whose equation is
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+7

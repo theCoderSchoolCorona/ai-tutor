@@ -1,0 +1,28 @@
+UNIT 17.6 - NUMERICAL MATHEMATICS 6
+NUMERICAL SOLUTION OF ORDINARY DIFFERENTIAL
+EQUATIONS (A)
+17.6.1 EULER’S UNMODIFIED METHOD
+Every ﬁrst order ordinary diﬀerential equation can be written in the form
+dy
+dx = f(x, y);
+and, if it is given that y = y0 when x = x0, then the solution for y in terms of x represents
+some curve through the point P0(x0, y0).
+Suppose that we wish to ﬁnd the solution for y at x = d, where d > x0.
+We sub-divide the interval from x = x0 to x = d into n equal parts of width, δx.
+-
+6
+P0
+x0
+d
+x
+y
+O
+Letting x1, x2, x3, ... be the points of subdivision, we have
+x1 = x0 + δx,
+x2 = x0 + 2δx,
+x3 = x0 + 3δx,
+...,
+...,
+d = xn = x0 + nδx.
+If y1, y2, y3, ... are the y co-ordinates of x1, x2, x3, ..., we are required to ﬁnd yn.
+1

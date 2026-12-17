@@ -1,0 +1,73 @@
+which is the second of “Wallis’s formulae”.
+EXAMPLES
+1. Evaluate the deﬁnite integral
+Z
+π
+2
+0
+sin5x dx.
+Solution
+Z
+π
+2
+0
+sin5x dx = 4.2
+5.3 = 8
+15.
+2. Evaluate the deﬁnite integral
+Z
+π
+2
+0
+cos4x dx.
+Solution
+Z
+π
+2
+0
+cos4x dx = 3.1
+4.2
+π
+2 = 3π
+16 .
+12.10.4 COMBINATIONS OF SINES AND COSINES
+Another type of problem to which Wallis’s formulae may be applied is of the form
+Z
+π
+2
+0
+sinmxcosnx dx,
+where either m or n (or both) is an even number. We simply use sin2x ≡1 −cos2x or
+cos2x ≡1 −sin2x in order to convert the problem to several integrals of the types already
+discussed.
+EXAMPLE
+Evaluate the deﬁnite integral
+Z
+π
+2
+0
+cos5xsin2x dx.
+Solution
+Z
+π
+2
+0
+cos5xsin2x dx =
+Z
+π
+2
+0
+cos5x
+
+1 −cos2x
+
+dx =
+Z
+π
+2
+0
+
+cos5x −cos7x
+
+dx,
+6

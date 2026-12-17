@@ -1,0 +1,45 @@
+Z
+π
+2
+0
+2πa3sin27θ.3a cos θ sin θ dθ =
+Z
+π
+2
+0
+6πa4sin28θ cos θ dθ
+= 6πa4
+Z
+π
+2
+0
+sin28θ cos θ dθ,
+which, by the methods of Unit 12.7 gives
+6πa4
+"sin29θ
+29
+# π
+2
+0
+= 6πa4
+29 .
+(b) By symmetry, or by direct integration, the second moment about the y-axis is also
+6πa4
+29 .
+13.15.3 THE RADIUS OF GYRATION OF A SURFACE OF REVOLUTION
+Having calculated the second moment of a surface of revolution about a speciﬁed axis, it is
+possible to determine a positive value, k, with the property that the second moment about
+the axis is given by Sk2, where S is the total surface area of revolution.
+We simply divide the value of the second moment by S in order to obtain the value of k2
+and hence the value of k.
+The value of k is called the “radius of gyration” of the given arc about the given axis.
+Note:
+The radius of gyration eﬀectively tries to concentrate the whole surface at a single point
+for the purposes of considering second moments; but, unlike a centroid, this point has no
+speciﬁc location.
+EXAMPLES
+1. Determine the radius of gyration about the x-axis of the surface of revolution (about
+the x-axis) of the arc of the circle whose equation is
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+6

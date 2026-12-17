@@ -1,0 +1,40 @@
+3.
+cosh2x −sinh2x ≡1.
+Proof
+This follows if we multiply together the results of the previous two illustrations since
+ex.e−x = 1 and (cosh x + sinh x)(cosh x −sinh x) ≡cosh2x −sinh2x.
+Notes:
+(i) Dividing throughout by cosh2x gives the identity
+1 −tanh2x ≡sech2x.
+(ii) Dividing throughout by sinh2x gives the identity
+coth2x −1 ≡cosech2x.
+4.
+sinh(x + y) ≡sinh x cosh y + cosh x sinh y.
+Proof:
+The right hand side may be expressed in the form
+ex −e−x
+2
+.ey + e−y
+2
++ ex + e−x
+2
+.ey −e−y
+2
+,
+which expands out to
+e(x+y) + e(x−y) −e(−x+y) −e(−x−y)
+4
++ e(x+y) −e(x−y) + e(−x+y) −e(−x−y)
+4
+;
+and this simpliﬁes to
+2e(x+y) −2e(−x−y)
+4
+≡e(x+y) −e−(x+y)
+2
+≡sinh(x + y).
+5.
+cosh(x + y) ≡cosh x cosh y + sinh x sinh y.
+Proof
+The proof is similar to the previous illustration.
+4

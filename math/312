@@ -1,0 +1,30 @@
+UNIT 6.2 - COMPLEX NUMBERS 2
+THE ARGAND DIAGRAM
+6.2.1 INTRODUCTION
+It may be observed that a complex number x + jy is completely speciﬁed if we know the
+values of x and y in the correct order. But the same is true for the cartesian co-ordinates,
+(x, y), of a point in two dimesions. There is therefore a “one-to-one correspondence”
+between the complex number x + jy and the point with co-ordinates (x, y).
+Hence it is possible to represent the complex number x+jy by the point (x, y) in a geometrical
+diagram called the Argand Diagram:
+-
+6
+x
+y
+.........................
+...
+...
+...
+(x, y)
+O
+DEFINITIONS:
+1. The x-axis is called the “real axis” since the points on it represent real numbers.
+2. The y-axis is called the “imaginary axis” since the points on it represent purely
+imaginary numbers.
+6.2.2 GRAPHICAL ADDITON AND SUBTRACTION
+If two complex numbers, z1 = x1 + jy1 and z2 = x2 + jy2, are represented in the Argand
+Diagram by the points P1(x1, y1) and P2(x2, y2) respectively, then the sum, z1 + z2, of the
+complex numbers will be represented by the point Q(x1 + x2, y1 + y2).
+If O is the origin, it is possible to show that Q is the fourth vertex of the parallelogram
+having OP1 and OP2 as adjacent sides.
+1

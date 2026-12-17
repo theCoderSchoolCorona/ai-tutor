@@ -1,0 +1,52 @@
+Hence,
+I = x2e3x
+3 −
+Z
+e3x
+3 .2x dx.
+That is,
+I = 1
+3x2e3x −2
+3
+Z
+xe3x dx.
+The integral on the right-hand-side still contains the product of two functions and so
+we must use integration by parts a second time, setting
+u = x and dv
+dx = e3x.
+Thus,
+I = 1
+3x2e3x −2
+3
+"
+xe3x
+3 −
+Z
+e3x
+3 .1 dx
+#
+.
+The integration may now be completed to obtain
+I = 1
+3x2e3x −2
+9xe3x + 2
+27e3x + C,
+or
+I = e3x
+27
+h
+9x2 −6x + 2
+i
++ C.
+2. Determine
+I =
+Z
+x ln x dx.
+Solution
+In this case, we cannot eﬀectively choose dv
+dx = ln x since we would need to know the
+integral of ln x in order to ﬁnd v. Hence, we choose
+u = ln x and dv
+dx = x,
+obtaining
+2

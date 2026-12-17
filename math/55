@@ -1,0 +1,25 @@
+1.4.6 GRAPHS OF LOGARITHMIC AND EXPONENTIAL FUNCTIONS
+In the applications of mathematics to science and engineering, two commonly used “func-
+tions” are y = ex and y = loge x. Their graphs are as follows:
+-
+6
+x
+y = ex
+O
+1
+-
+6
+x
+y = loge x
+O
+1
+They are closely linked with each other by virtue of the two equivalent statements:
+P = loge Q
+and
+Q = eP
+for any number P and any postive number Q.
+Because of these statements, we would expect similarities in the graphs of the equations
+y = loge x
+and
+y = ex.
+7

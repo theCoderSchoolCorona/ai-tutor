@@ -1,0 +1,26 @@
+System response for any input
+Assuming zero initial conditions, the Laplace Transform of the diﬀerential equation
+ad2x
+dt2 + bx + cx = f(t)
+is given by
+(as2 + bs + c)X(s) = F(s),
+which means that
+X(s) =
+F(s)
+as2 + bs + c = F(s).U(s).
+In order to ﬁnd the response of the system to the function f(t), we need the inverse Laplace
+Transform of F(s).U(s) which may possibly be found using partial fractions but may, if
+necessary, be found by using the Convolution Theorem referred to in Unit 16.1
+The Convolution Theorem shows, in this case, that
+L
+Z t
+0
+f(T).u(t −T) dT
+
+= F(s).U(s);
+in other words,
+L−1[F(s).U(s)] =
+Z t
+0
+f(T).u(t −T) dT.
+6

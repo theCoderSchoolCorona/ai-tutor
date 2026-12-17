@@ -1,0 +1,28 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+If a narrow strip of width δx and height y is regarded, approximately, as a rectangle, its
+second moment about the x-axis is 1
+3y3δx. Hence the second moment of the whole region
+about the x-axis is given by
+lim
+δx→0
+x=b
+X
+x=a
+1
+3y3δx =
+Z b
+a
+1
+3y3 dx.
+EXAMPLES
+1. Determine the second moment about the x-axis of the region bounded, in the ﬁrst
+quadrant, by the x-axis, the y-axis, the line x = 1 and the line whose equation is
+y = x + 1.
+5

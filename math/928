@@ -1,0 +1,91 @@
+or
+∂V
+∂θ = −∂V
+∂x r sin θ + ∂V
+∂y r cos θ.
+Now, we may eliminate, ﬁrst ∂V
+∂y , and then ∂V
+∂x to obtain
+∂V
+∂x = cos θ∂V
+∂r −sin θ
+r
+∂V
+∂θ
+and
+∂V
+∂y = sin θ∂V
+∂r + cos θ
+r
+∂V
+∂θ .
+Hence, diﬀerential equation, (a), becomes
+(cos θ + 5 sin θ)∂V
+∂r +
+ 5 cos θ
+r
+−sin θ
+! ∂V
+∂θ = 1.
+In order to ﬁnd the second-order derivatives of V with respect to x and y, it is necessary
+to write the formulae for the ﬁrst-order derivatives in the form
+∂
+∂x[V ] =
+ 
+cos θ ∂
+∂r −sin θ
+r
+∂
+∂θ
+!
+[V ]
+and
+∂
+∂y[V ] =
+ 
+sin θ ∂
+∂r + cos θ
+r
+∂
+∂θ
+!
+[V ].
+From these, we obtain
+∂2V
+∂x2 = ∂
+∂x
+ ∂V
+∂x
+!
+=
+ 
+cos θ ∂
+∂r −sin θ
+r
+∂
+∂θ
+! 
+cos θ∂V
+∂r −sin θ
+r
+∂V
+∂θ
+!
+,
+which gives
+∂2V
+∂x2 = cos2θ∂2V
+∂r2 + 2 sin θ cos θ
+r2
+∂V
+∂θ −2 sin θ cos θ
+r
+∂2V
+∂r∂θ + sin2θ
+r
+∂V
+∂r + sin2θ
+r2
+∂2V
+∂θ2 .
+2

@@ -1,0 +1,74 @@
+1. The equations MX = K are inconsistent if rank M < rank M|K.
+2. The equations MX = K have an inﬁnite number of solutions if
+rank M = rank M|K < n where n is the number of equations.
+3. The equations MX = K have a unique solution if rank M = rank M|K = n where n is
+the number of equations.
+9.5.4 EXERCISES
+1. Use Gaussian Elimination to show that the following sets of simultaneous equations are
+inconsistent:
+(a)
+x −y + 2z
+=
+2,
+3x + y −z
+=
+3,
+5x −y + 3z
+=
+4;
+(b)
+x −y + 2z
+=
+1,
+−x + 3y −z
+=
+−1,
+3x −7y + 4z
+=
+5.
+2. Determine the rank of the following matrices:
+(a)
+
+
+1
+2
+3
+4
+0
+1
+−1
+5
+3
+4
+11
+2
+
+; (b)
+
+
+a
+1
+2
+−1
+−3
+8
+1
+12
+−3
+4
+−3
+7
+
+.
+3. Determine the general solution of the following equations by reducing the augmented
+matrix to row echelon form:
+x + 3y −z
+=
+6,
+8x + 9y + 4z
+=
+21,
+2x + y + 2z
+=
+3.
+7

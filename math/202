@@ -1,0 +1,28 @@
+6.
+tanh(x + y) ≡tanh x + tanh y
+1 −tanh x tanh y.
+Proof
+The proof again is similar to that in Illustration No. 4.
+4.1.5 OSBORN’S RULE
+Many other results, similar to those previously encountered in the standard list of trigono-
+metric identities can be proved in the same way as for Illustration No. 4 above; that is, we
+substitute the deﬁnitions of the appropriate hyperbolic functions.
+However, if we merely wish to write down a hyperbolic identity without proving it, we may
+use the following observation due to Osborn:
+Starting with any trigonometric identity, change cos to cosh and sin to sinh. Then, if the
+trigonometric identity contains (or implies) two sine functions multiplied together, change
+the sign in front of the relevant term from + to −or vice versa.
+ILLUSTRATIONS
+1.
+cos2x + sin2x ≡1,
+which leads to the hyperbolic identity
+cosh2x −sinh2x ≡1
+since the trigonometric identity contains two sine functions multiplied together.
+2.
+sin(x −y) ≡sin x cos y −cos x sin y,
+which leads to the hyperbolic identity
+sinh(x −y) ≡sinh x cosh y −cosh x sinh y
+in which no changes of sign are required.
+3.
+sec2x ≡1 + tan2x,
+5

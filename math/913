@@ -1,0 +1,37 @@
+2. Determine the total derivative of u with respect to t in the case when
+u = xy + yz + zx,
+x = et,
+y = e−t and z = x + y.
+Solution
+We may use the formula
+du
+dt = ∂u
+∂x.dx
+dt + ∂u
+∂y .dy
+dt + ∂u
+∂z .dz
+dt ,
+where
+∂u
+∂x = y + z,
+∂u
+∂y = z + x,
+∂u
+∂z = x + y
+and
+dx
+dt = et = x,
+dy
+dt = −e−t = −y,
+dz
+dt = et −e−t = x −y.
+Hence,
+du
+dt = (y + z)x −(z + x)y + (x + y)(x −y)
+= −zy + zx + x2 −y2
+= z(x −y) + (x −y)(x + y).
+That is,
+du
+dt = (x −y)(x + y + z).
+3

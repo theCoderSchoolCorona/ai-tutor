@@ -1,0 +1,25 @@
+UNIT 16.5 - LAPLACE TRANSFORMS 5
+THE HEAVISIDE STEP FUNCTION
+16.5.1 THE DEFINITION OF THE HEAVISIDE STEP FUNCTION
+The Heaviside Step Function, H(t), is deﬁned by the statements
+H(t) =
+ 0
+for t < 0;
+1
+for t > 0.
+Note:
+H(t) is undeﬁned when t = 0.
+-
+6
+H(t)
+O
+t
+1
+EXAMPLE
+Express, in terms of H(t), the function, f(t), given by the statements
+f(t) =
+ 0
+for t < T;
+1
+for t > T.
+1

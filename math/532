@@ -1,0 +1,107 @@
+4. Using the results of question 2(b), obtain the matrix, P, of the orthogonal transforma-
+tion, X = PU, which transforms the quadratic function
+2x2 + y2 −2z2 + 4xz
+into the quadratic function
+2u2 + 2v2 −3w2.
+State whether or the not the original quadratic form is always positive.
+9.10.4 ANSWERS TO EXERCISES
+1. (a) The eigenvalues are 14, 2 and 1 and a set of linearly independent mutually orthog-
+onal eigenvectors is
+
+
+0
+3
+2
+
+,
+
+
+1
+0
+0
+
+
+and
+
+
+0
+−2
+3
+
+.
+(b) The eigenvalues are 6, 3 and 1 and a set of linearly independent mutually orthogonal
+eigenvectors is
+
+
+1
+2
+0
+
+,
+
+
+0
+0
+1
+
+
+and
+
+
+2
+−1
+0
+
+.
+2. (a) The eigenvalues are 12 and 0 (repeated) and set of linearly independent mutually
+orthogonal eigenvectors is
+
+
+1
+1
+√
+2
+
+,
+
+
+1
+−1
+0
+
+
+and
+
+
+1
+1
+−
+√
+2
+
+.
+(b) The eigenvalues are 2 and −3 (repeated) and a set of linearly independent mutually
+orthogonal eigenvectors is
+
+
+0
+2
+1
+
+,
+
+
+1
+0
+0
+
+
+and
+
+
+0
+1
+−2
+
+.
+5

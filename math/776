@@ -1,0 +1,29 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+EXAMPLES
+1. Determine the ﬁrst moment of a rectangular region, with sides of lengths a and b about
+the side of length b.
+Solution
+- x
+6
+y
+b
+a
+O
+The ﬁrst moment about the y-axis is given by
+Z a
+0
+xb dx =
+"x2b
+2
+#a
+0
+= 1
+2a2b.
+3

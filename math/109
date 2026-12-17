@@ -1,0 +1,35 @@
+Case 1. x −a > 0.
+The inequality can be rewritten as
+x −a < k
+i.e.
+x < a + k.
+Case 2. x −a < 0.
+The inequality can be rewritten as
+−(x −a) < k
+i.e.
+a −x < k
+i.e.
+x > a −k.
+Combining the two cases, we conclude that
+| x −a |< k
+means
+a −k < x < a + k,
+which is an open interval having x = a at the centre and extending to a distance of a either
+side of the centre. A similar interpretation could be given of | x −a |≤k.
+EXAMPLE
+Obtain the closed interval represented by the statement
+| x + 3 |≤10.
+Solution
+Using a = −3 and k = 10, we have
+−3 −10 ≤x ≤−3 + 10.
+That is,
+−13 ≤x ≤7.
+(b) Using Factorised Polynomials
+Suppose a polynomial in x has been factorised into a number of linear factors corresponding
+to the degree of the polynomial. Then, if certain values of x are substituted in, the polynomial
+will be positive (or zero) as long as the number of individual factors which become negative is
+even. Similarly, the polynomial will be negative (or zero) as long as the number of individual
+factors which become negative is odd.
+These observations enable us to ﬁnd the ranges of values of x for which a factorised polyno-
+mial is positive or negative.
+2

@@ -1,0 +1,26 @@
+15.2.3 EXERCISES
+Use the substitution y = vx to solve the following diﬀerential equations subject to the given
+boundary condition:
+1.
+(2y −x)dy
+dx = 2x + y,
+where y = 3 when x = −2.
+2.
+(x2 −y2)dy
+dx = xy,
+where y = 5 when x = 0.
+3.
+x3 + y3 = 3xy2 dy
+dx,
+where y = 1 when x = 2.
+4.
+x(x2 + y2)dy
+dx = 2y3,
+where y = 2 when x = 1.
+5.
+xdy
+dx −(y +
+q
+x2 −y2) = 0,
+where y = 0 when x = 1.
+5

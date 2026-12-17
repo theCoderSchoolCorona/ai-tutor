@@ -1,0 +1,41 @@
+has a clearly deﬁned pattern but is not arithmetic or geometric.
+An arbitrary progression of n numbers which conform to some regular pattern is often
+denoted by
+u1, u2, u3, u4, ......, un,
+and it may or may not be possible to ﬁnd a simple formula for the sum Sn.
+The Sigma Notation (Σ).
+If the general term of a series with n terms is known, then the complete series can be written
+down in short notation as indicated by the following illustrations:
+1.
+a + (a + d) + (a + 2d) + ...... + (a + [n −1]d) =
+n
+X
+r=1
+(a + [r −1]d).
+2.
+a + ar + ar2 + ......arn−1 =
+n
+X
+k=1
+ark−1.
+3.
+12 + 22 + 32 + ......n2 =
+n
+X
+r=1
+r2.
+4.
+−13 + 23 −33 + 43 + ......(−1)nn3 =
+n
+X
+r=1
+(−1)rr3.
+Notes:
+(i) It is sometimes more convenient to count the terms of a series from zero rather than 1.
+For example:
+a + (a + d) + (a + 2d) + ......a + [n −1]d =
+n−1
+X
+r=0
+(a + rd)
+8

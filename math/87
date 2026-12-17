@@ -1,0 +1,29 @@
+where Q(x) is some quadratic expression to be found and, if possible, factorised further.
+In other words,
+x3 + 3x2 −x −3 ≡(x −1)(px2 + qx + r)
+for some constants p, q and r.
+Usually, it is fairly easy to determine Q(x) using trial and error by comparing, initially,
+the highest and lowest powers of x on both sides of the above identity; then comparing
+any intermediate powers as necessary. We obtain
+x3 + 3x2 −x −3 ≡(x −1)(x2 + 4x + 3).
+In this example, the quadratic expression does factorise even further giving
+x3 + 3x2 −x −3 ≡(x −1)(x + 1)(x + 3).
+2. Factorise the cubic expression
+x3 + 4x2 + 4x + 1.
+Solution
+By trial and error, we discover that the cubic expression has value zero when x = −1,
+and so x + 1 must be a factor.
+Hence,
+x3 + 4x2 + 4x + 1 ≡(x + 1)Q(x),
+where Q(x) is a quadratic expression to be found. In other words,
+x3 + 4x2 + 4x + 1 ≡(x + 1)(px2 + qx + r)
+for some constants p, q and r.
+Comparing the relevant coeﬃcients, we obtain
+x3 + 4x2 + 4x + 1 ≡(x + 1)(x2 + 3x + 1)
+but, this time, the quadratic part of the answer will not conveniently factorise further.
+1.8.3 CUBIC EQUATIONS
+There is no convenient general method of solving a cubic equation; hence, the discussion
+here will be limited to those equations where at least one of the solutions is known to be a
+fairly small whole number, that solution being obtainable by trial and error.
+We illustrate with examples.
+3

@@ -1,0 +1,39 @@
+UNIT 8.4 - VECTORS 4
+TRIPLE PRODUCTS
+INTRODUCTION
+Once the ideas of scalar (dot) product and vector (cross) product for two vectors has been
+introduced, it is then possible to consider certain products of three or more vectors where,
+in some cases, there may be a mixture of scalar and vector products.
+8.4.1 THE TRIPLE SCALAR PRODUCT
+DEFINITION 1
+Given three vectors a, b and c, expressions such as
+a • (b x c),
+b • (c x a),
+c • (a x b)
+or
+(a x b) • c,
+(b x c) • a,
+(c x a) • b
+are called “triple scalar products” because their results are all scalar quantities. Strictly
+speaking, the brackets are not necessary because there is no ambiguity without them; that
+is, it is not possible to form the vector product of a vector with the result of a scalar product.
+In the work which follows, we shall take a • (b x c) as the typical triple scalar product.
+The formula for a triple scalar product
+Suppose that
+a = a1i + a2j + a3k,
+b = b1i + b2j + b3k and c = c1i + c2j + c3k.
+Then,
+a • (b x c) = (a1i + a2j + a3k) •
+
+i
+j
+k
+b1
+b2
+b3
+c1
+c2
+c3
+
+.
+1

@@ -1,0 +1,42 @@
+Solution
+First we factorise the denominator, knowing already that one of its factors must be x −1
+because it takes the value zero when x = 1.
+The result is therefore
+lim
+x→1
+x −1
+(x −1)(x + 3)
+= lim
+x→1
+1
+x + 3.
+What we now need to establish is the ﬁxed value which this new fraction approaches as x be-
+comes increasingly close to 1. But since there are no longer any problems with indeterminate
+forms, we do in fact simply substitute x = 1, obtaining the number 1
+4.
+Hence,
+lim
+x→1
+x −1
+x2 + 2x −3 = 1
+4.
+(b) The Indeterminate Form ∞
+∞
+This kind of indeterminate form is usually encountered when the value of x itself becomes
+inﬁnite, either positively or negatively. The object is to evaluate either
+lim
+x→∞
+f(x)
+g(x)
+or
+lim
+x→−∞
+f(x)
+g(x).
+EXAMPLE
+Calculate
+lim
+x→∞
+2x2 + 3x −1
+7x2 −2x + 5.
+4

@@ -1,0 +1,30 @@
+8.3.7 EXERCISES
+1. In the following cases, evaluate the Scalar Product a • b and hence determine the angle,
+θ between a and b:
+(a) a = 2i + 2j −k and b = 3i −6j + 2k;
+(b) a = i + 2j −k and b = 3j + k;
+(c) a = −i −j + 4k and b = 7i −2k.
+2. Find out which of the following pairs of vectors are perpendicular and determine the
+cosine of the angle between those which are not:
+(a) 3j and 2j −2k;
+(b) i + 3j −5k and −i + 2j + k;
+(c) 2i + 10k and 7j;
+(d) 2i + 2j −k and 6i −3j + 2k.
+3. If a = 2i + j + k, b = i −2j −2k and c = 3i −4j + 2k, determine the length of the
+projection of a + c onto b.
+4. If a = 2i −3j + 5k and b = 3i + j −2k, evaluate
+(a + b) • (a −b).
+5. Determine the components of the vector a x b in the following cases:
+(a) a = 2i + 2j −k and b = 3i −6j + 2k;
+(b) a = i + 2j −k and b = 3j + k;
+(c) a = −i −j + 4k and b = 7i −2k.
+6. If a = 3i −j + 2k and b = i + 3j −2k, show that a x b is perpendicular to the vector
+c = 9i + 2j + 2k.
+7. Given that a x b is perpendicular to each one of the vectors a and b, determine a unit
+vector which is perpendicluar to each one of the vectors a = 2i −j + k and b = 3i +
+4j −k.
+Calculate also the sine of the angle, θ, between a and b.
+8. Determine the area of the triangle whose vertices are the points A(3, −1,2),
+B(1, −1, −3) and C(4, −3,1) in space. State your answer correct to two places of
+decimals.
+7

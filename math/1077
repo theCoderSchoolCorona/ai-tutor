@@ -1,0 +1,32 @@
+(e)
+1
+(s2 + 4)2;
+(f)
+s + 1
+s2 + 2s + 5;
+(g)
+s −3
+s2 −4s + 5;
+(h)
+s −3
+(s −1)2(s −2);
+(i)
+5
+(s + 1)(s2 −2s + 2);
+(j)
+2s −9
+(s −3)(s + 2);
+(k)
+3
+s(s2 + 9);
+(l)
+2s −1
+(s −1)(s2 + 2s + 2).
+2. Use the Convolution Theorem to obtain the Inverse Laplace Transform of
+s
+(s2 + 1)2.
+16.2.4 ANSWERS TO EXERCISES
+1. (a)
+tet
+t > 0;
+7

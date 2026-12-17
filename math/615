@@ -1,0 +1,21 @@
+Solution:
+dy
+dx = 3x2,
+which is equal to zero at the point where x = 0 and hence, y = 5.
+If x = 0 −ϵ, (for example, x = −0.01), then dy
+dx > 0 and
+If x = 0 + ϵ, (for example, x = 0.01), then dy
+dx > 0.
+Hence, there is a point of inﬂexion at (0, 5).
+-
+6
+x
+y
+O
+5
+METHOD 2. - The “Second Derivative” Method
+This method considers the general appearance of the graph of dy
+dx against x, which is called
+the “ﬁrst derived curve”. The properties of the ﬁrst derived curve in the neighbourhood
+of a stationary point (x0, y0) may be used to predict the nature of this point.
+6

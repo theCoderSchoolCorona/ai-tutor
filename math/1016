@@ -1,0 +1,38 @@
+15.5.3 EXERCISES
+1. Determine the general solutions of the following diﬀerential equations:
+(a)
+d2y
+dx2 −dy
+dx −2y = 6;
+(b)
+d2y
+dx2 + 16y = 7;
+(c)
+3d2y
+dx2 −2dy
+dx −y = x + 1;
+(d)
+d2y
+dx2 −6dy
+dx + 9y = 18x + 28.
+2. Solve, completely, the following diﬀerential equations, subject to the given boundary
+condidtions:
+(a)
+2d2y
+dx2 −7dy
+dx −4y = 100,
+where y = −26 and dy
+dx = 5 when x = 0;
+(b)
+d2y
+dx2 + 4dy
+dx + 4y = 12x + 16,
+where y = 0 and dy
+dx = 4 when x = 0;
+(c)
+d2y
+dx2 −6dy
+dx + 10y = 10x + 14,
+where y = 3 and dy
+dx = 2 when x = 0.
+5

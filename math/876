@@ -1,0 +1,29 @@
+UNIT 14.1 - PARTIAL DIFFERENTIATION 1 - PARTIAL DERIVATIVES OF
+THE FIRST ORDER
+14.1.1 FUNCTIONS OF SEVERAL VARIABLES
+In most scientiﬁc problems, it is likely that a variable quantity under investigation will
+depend (for its values), not only on one other variable quantity, but on several other
+variable quantities.
+The type of notation used may be indicated by examples such as the following:
+1.
+z = f(x, y),
+which means that the variable, z, depends (for its values) on two variables, x and y.
+2.
+w = F(x, y, z),
+which means that the variable, w, depends (for its values) on three variables, x, y and
+z.
+Normally, the variables on the right-hand side of examples like those above may be
+chosen independently of one another and, as such, are called the “independent vari-
+ables”.
+By contrast, the variable on the left-hand side is called the “dependent
+variable”.
+Notes:
+(i) Some relationships between several variables are not stated as an explicit formula for
+one of the variables in terms of the others.
+An illustration of this type would be x2 + y2 + z2 = 16.
+In such cases, it may be necessary to specify separately which is the dependent variable.
+(ii) The variables on the right-hand side of an explicit formula, giving a dependent variable
+in terms of them, may not actually be independent of one another. This would occur if those
+variables were already, themselves, dependent on a quantity not speciﬁcally mentioned in
+the formula.
+1

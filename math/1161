@@ -1,0 +1,77 @@
+EXAMPLES
+1. Working to a maximum of three places of decimals throughout, use Simpson’s rule with
+ten divisions to evaluate, approximately, the deﬁnite integral
+Z 1
+0
+ex2 dx.
+Solution
+xi
+yi = ex2
+i
+F & L
+E
+R
+0
+1
+1
+0.1
+1.010
+1.010
+0.2
+1.041
+1.041
+0.3
+1.094
+1.094
+0.4
+1.174
+1.174
+0.5
+1.284
+1.284
+0.6
+1.433
+1.433
+0.7
+1.632
+1.632
+0.8
+1.896
+1.896
+0.9
+2.248
+2.248
+1.0
+2.718
+2.718
+F + L →
+3.718
+7.268
+5.544
+4E →
+29.072
+×4
+×2
+2R →
+11.088
+29.072
+11.088
+(F + L) + 4E + 2R →
+43.878
+//////
+//////
+Hence,
+Z 1
+0
+ex2 dx ≃0.1
+3 × 43.878 ≃1.463
+2. Working to a maximum of three places of decimals throughout, use Simpson’s rule with
+eight divisions between x = −1 and x = 1 and four divisions between x = 1 and x = 2
+in order to evaluate, approximately, the area between the curve whose equation is
+y = (x2 −1)e−x
+and the x-axis from x = −1 to x = 2.
+Solution
+We note that the curve crosses the x-axis when x = −1 and when x = 1, the y co-
+ordinates being negative in the interval between these two values of x and positive
+outside this interval.
+4

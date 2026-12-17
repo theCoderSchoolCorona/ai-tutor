@@ -1,0 +1,66 @@
+UNIT 14.2 - PARTIAL DIFFERENTIATION 2
+PARTIAL DERIVATIVES OF THE SECOND AND HIGHER ORDERS
+14.2.1 STANDARD NOTATIONS AND THEIR MEANINGS
+In Unit 14.1, the partial derivatives encountered are known as partial derivatives of the ﬁrst
+order; that is, the dependent variable was diﬀerentiated only once with respect to each
+independent variable.
+But a partial derivative will, in general contain all of the independent variables, suggesting
+that we may need to diﬀerentiate again with respect to any of those variables.
+For example, in the case where a variable, z, is a function of two independent variables, x
+and y, the possible partial derivatives of the second order are
+(i)
+∂2z
+∂x2,
+which means
+∂
+∂x
+ ∂z
+∂x
+!
+;
+(ii)
+∂2z
+∂y2,
+which means
+∂
+∂y
+ ∂z
+∂y
+!
+;
+(iii)
+∂2z
+∂x∂y,
+which means
+∂
+∂x
+ ∂z
+∂y
+!
+;
+(iv)
+∂2z
+∂y∂x,
+which means
+∂
+∂y
+ ∂z
+∂x
+!
+.
+The last two can be shown to give the same result for all elementary functions likely to be
+encountered in science and engineering.
+Note:
+Occasionally, it may be necessary to use partial derivatives of order higher than two, as
+illustrated, for example, by
+∂3z
+∂x∂y2,
+which means
+∂
+∂x
+" ∂
+∂y
+ ∂z
+∂y
+!#
+1

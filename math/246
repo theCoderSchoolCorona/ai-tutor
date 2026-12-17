@@ -1,0 +1,36 @@
+UNIT 5.5 - GEOMETRY 5
+CONIC SECTIONS - THE CIRCLE
+5.5.1 INTRODUCTION
+In this and the following three units, we shall investigate some of the geometry of four
+standard curves likely to be encountered in the scientiﬁc applications of Mathematics. They
+are the Circle, the Parabola, the Ellipse and the Hyperbola.
+These curves could be generated, if desired, by considering plane sections through a cone;
+and, because of this, they are often called “conic sections” or even just “conics”. We
+shall not discuss this interpretation further, but rather use a more analytical approach.
+The properties of the four standard conics to be included here will be restricted to those
+required for simple applications work and, therefore, these notes will not provide an extensive
+course on elementary co-ordinate geometry.
+Useful results from previous work which will be used in these units include the Change of
+Origin technique (Unit 5.2) and the method of Completing the Square (Unit 1.5). These
+results should be reviewed, if necessary, by the student.
+DEFINITION
+A circle is the path traced out by (or “locus’’ of) a point which moves at a ﬁxed distance,
+called the “radius”, from a ﬁxed point, called the “centre”.
+5.5.2 STANDARD EQUATIONS FOR A CIRCLE
+(a) Circle with centre at the origin and having radius a.
+- x
+6
+y
+
+
+
+
+
+(x, y)
+a
+O
+Using Pythagoras’s Theorem in the diagram, the equation which is satisﬁed by every point
+(x, y) on the circle, but no other points in the plane of the axes, is
+x2 + y2 = a2.
+This is therefore the cartesian equation of a circle with centre (0, 0) and radius a.
+1

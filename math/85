@@ -1,0 +1,28 @@
+UNIT 1.8 - ALGEBRA 8 - POLYNOMIALS
+Introduction
+The work already covered in earlier units has frequently been concerned with mathemati-
+cal expressions involving constant quantities together positive integer powers of a variable
+quantity (usually x). The general form of such expressions is
+a0 + a1x + a2x2 + a3x3 + ...... + anxn
+which is called a
+“polynomial of degree n in x”, having “coeﬃcients” a0, a1, a2, a3, ......an, usually con-
+stant.
+Note:
+Polynomials of degree 1, 2 and 3 are called respectively “linear”, “quadratic” and “cubic”
+polynomials.
+1.8.1 THE FACTOR THEOREM
+If P(x) denotes an algebraic polynomial which has the value zero when x = α, then x −α is
+a factor of the polynomial and
+P(x) ≡(x −α)× another polynomial, Q(x), of one degree lower.
+Notes:
+(i) The statement of this Theorem includes some functional notation (i.e. P(x), Q(x)) which
+will be discussed fully as an introduction to the subject of Calculus in Unit 10.1.
+(ii) x = α is called a “root” of the polynomial.
+1.8.2 APPLICATION TO QUADRATIC AND CUBIC EXPRESSIONS
+(a) Quadratic Expressions
+Suppose we are given a quadratic expression where we suspect that at least one of the values
+of x making it zero is a whole number. We may systematically try
+x = 0, 1, −1, 2, −2, 3, −3, 4, −4, ......
+until such a value of x (say x = α) is located. Then one of the factors of the quadratic
+expression is x −α enabling us to determine the other factor(s) easily.
+1

@@ -1,0 +1,34 @@
+Thus,
+A−1X = 1
+λX.
+(iii) The eigenvectors of a matrix and its multiplicative inverse are the same.
+Proof:
+This follows from the proof of (ii), since
+A−1X = 1
+λX
+implies that X is an eigenvector of A−1.
+(iv) If a matrix is multiplied by a single number, the eigenvalues are multiplied
+by that number, but the eigenvectors remain the same.
+Proof:
+If A is multiplied by α, we may write the equation AX = λX in the form αAX = αλX.
+Thus, αA has eigenvalues, αλ, and eigenvectors, X.
+(v) If λ1,
+λ2,
+λ3, . .
+are the eigenvalues of the matrix A and n is a positive
+integer, then λn
+1,
+λn
+2,
+λn
+3, . . are the eigenvalues of An.
+Proof:
+If λ denotes any one of the eigenvalues of the matrix, A, then AX = λX.
+Premultiplying both sides by A, we obtain A2X = AλX = λAX = λ2X
+Hence, λ2 is an eigenvlaue of A2.
+Similarly, A3X = λ3X, and so on.
+(vi) If λ1, λ2, λ3,
+. . . are the eigenvalues of the n × n matrix A, I is the n × n
+multiplicative identity matrix and k is a single number, then the eigenvalues of
+the matrix A + kI are λ1 + k, λ2 + k, λ3 + k, . . ..
+2

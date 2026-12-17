@@ -1,0 +1,39 @@
+In fact, either version may be used whatever the value of r is.
+EXAMPLES
+1. Determine the sum of the geometric series
+4 + 2 + 1 + 1
+2 + 1
+4 + 1
+8.
+Solution
+The sum is given by
+S6 = 4(1 −(1
+2)6)
+1 −1
+2
+= 4(1 −0.0156)
+0.5
+≃7.875
+2. A sum of money £C is invested for n years at an interest of 100r%, compounded
+annually. What will be the total interest earned by the end of the n-th year ?
+Solution
+At the end of year 1, the interest earned will be Cr.
+At the end of year 2, the interest earned will be (C + Cr)r = Cr(1 + r).
+At the end of year 3, the interest earned will be C(1 + r)r + C(1 + r)r2 = Cr(1 + r)2.
+This pattern reveals that,
+at the end of year n, the interest earned will be Cr(1 + r)n−1.
+Thus the total interest earned by the end of year n will be
+Cr + Cr(1 + r) + Cr(1 + r)2 + ... + Cr(1 + r)n−1,
+which is a geometric series of n terms with ﬁrst term Cr and common ratio 1 + r. Its
+sum is therefore
+Cr((1 + r)n −1)
+r
+= C((1 + r)n −1).
+Note:
+The same result can be obtained using only a geometric progression as follows:
+At the end of year 1, the total amount will be C + Cr = C(1 + r).
+At the end of year 2, the total amount will be C(1 + r) + C(1 + r)r = C(1 + r)2.
+At the end of year 3, the total amount will be C(1 + r)2 + C(1 + r)2r = C(1 + r)3.
+At the end of year n, the total amount will be C(1 + r)n.
+Thus the total interest earned will be C(1 + r)n −C = C((1 + r)n −1) as before.
+6

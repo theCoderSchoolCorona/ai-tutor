@@ -1,0 +1,43 @@
+12.7.3 EXERCISES
+1. Determine the indeﬁnite integral
+Z
+cos x cos 3x dx.
+2. Evaluate the deﬁnite integral
+Z
+π
+3
+0
+cos 4x sin 2x dx.
+3. Determine the following indeﬁnite integrals:
+(a)
+Z
+sin5x dx;
+(b)
+Z
+cos3x dx.
+4. Evaluate the following deﬁnite integrals:
+(a)
+Z
+π
+8
+0
+sin4x dx;
+(b)
+Z
+π
+2
+0
+cos6x dx.
+12.7.4 ANSWERS TO EXERCISES
+1.
+sin 4x
+8
++ sin 2x
+4
++ C.
+2.
+−
+√
+3
+4 ≃−0.433
+6

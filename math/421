@@ -1,0 +1,28 @@
+From the diagram,
+OP = OP1 + P1P.
+But,
+P1P = ta,
+for some number t.
+Hence,
+r = r1 + ta,
+which is the vector equation of the straight line.
+The components of a form a set of direction ratios for the straight line.
+Notes:
+(i) The vector equation of a straight line passing through the origin and parallel to a given
+vector a will be of the form
+r = ta.
+(ii) By equating i, j and k components on both sides, the vector equation of the straight line
+passing through P1 and parallel to a leads to parametric equations
+x = x1 + a1t,
+y = y1 + a2t,
+z = z1 + a3t;
+and, if these are solved for the parameter, t, we obtain
+x −x1
+a1
+= y −y1
+a2
+= z −z1
+a3
+,
+which is the standard cartesian form of the straight line.
+2

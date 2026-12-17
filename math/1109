@@ -1,0 +1,52 @@
+EXAMPLE
+The impulse response of a system is known to be u(t) = 10e−t
+3
+.
+Determine the response, x(t), of the system to an input of f(t) ≡sin 3t.
+Solution
+First, we note that
+U(s) =
+10
+3(s + 1) and F(s) =
+3
+s2 + 9.
+Hence,
+X(s) =
+10
+(s + 1)(s2 + 9) =
+1
+s + 1 + −s + 1
+s2 + 9 ,
+using partial fractions.
+Thus
+x(t) = e−t −cos 3t + 1
+3 sin 3t
+t > 0.
+Alternatively, using the Convolution Theorem,
+x(t) =
+Z t
+0
+sin 3T.10e−(t−T)
+3
+dT;
+but the integration here can be made simpler if we replace sin 3T by ej3T and use the
+imaginary part, only, of the result.
+Hence,
+x(t) = Im
+Z t
+0
+10
+3 e−t.e(1+j3)T dT
+
+= Im
+
+10
+3
+"
+e−te(1+j3)T
+1 + j3
+#t
+0
+
+
+7

@@ -1,0 +1,38 @@
+UNIT 10.1 - DIFFERENTIATION 1
+10.1.1 FUNCTIONAL NOTATION
+Introduction
+If a variable quantity, y, depends for its values on another variable quantity, x, we say that
+“y is a function of x” and we write, in general:
+y = f(x),
+which is pronounced “y equals f of x”.
+Notes:
+(i) y is called the “dependent variable” and x is called the “independent variable”.
+The choice of value for x will be arbitrary, within certain possible constraints, but, once it
+is chosen, the value of y is then ﬁxed.
+(ii) The use of the letter f in f(x) is logical because it stands for the word “function”; but
+once the format of the notation is understood, we can use other letters as appropriate. For
+example:
+the statement P = P(T) could be used to indicate that a pressure, P, is a function of
+absolute temperature, T;
+the statement i = i(t) could be used to indicate that an electric current, i, is a function of
+time t;
+the original statement could have been written y = y(x) without using f at all.
+The general format of functional notation may be described as follows:
+DEPENDENT VARIABLE =
+DEPENDENT VARIABLE(INDEPENDENT VARIABLE)
+10.1.2 NUMERICAL EVALUATION OF FUNCTIONS
+If α is a number, then f(α) denotes the value of the function f(x) when x = α is substituted
+into it.
+For example, if
+f(x) ≡4 sin 3x,
+then,
+f
+π
+4
+
+= 4 sin 3π
+4 = 4 × 1
+√
+2
+∼= 2.828
+1

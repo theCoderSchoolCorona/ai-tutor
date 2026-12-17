@@ -1,0 +1,31 @@
+5.4.2 OBJECTIVE FUNCTIONS
+An important application of the feasible region discussed in the previous section is that
+of maximising (or minimising) a linear function of the form px + qy subject to a set of
+simultaneous linear inequalities. Such a function is known as an “objective function”
+Essentially, it is required that a straight line with gradient −p
+q is moved across the appropriate
+feasible region until it reaches the highest possible point of that region for a maximum value
+or the lowest possible point for a minimum value. This will imply that the straight line
+px + qy = r is such that r is the optimum value required.
+However, for convenience, it may be shown that the optimum value of the objective function
+always occurs at one of the corners of the feasible region so that we simply evaluate it at
+each corner and choose the maximum (or minimum) value.
+EXAMPLES
+1. A farmer wishes to buy a number of cows and sheep. Cows cost £18 each and sheep
+cost £12 each.
+The farmer has accommodation for not more than 20 animals, and cannot aﬀord to
+pay more than £288.
+If he can reasonably expect to make a proﬁt of £11 per cow and £9 per sheep, how
+many of each should he buy in order to make his total proﬁt as large as possible ?
+Solution
+Suppose he needs to buy x cows and y sheep; then, his proﬁt is the objective function
+P ≡11x + 9y.
+Also,
+x ≥0, y ≥0, x + y ≤20, and 18x + 12y ≤288 or 3x + 2y ≤48.
+Thus, we require to maximize P ≡11x + 9y in the feasible region for the ﬁrst example
+of the previous section.
+The corners of the region are the points (0, 0), (16, 0), (0, 20) and (8, 12), the last of
+these being the point of intersection of the two straight lines x+y = 20 and 3x+2y = 48.
+The maximum value occurs at the point (8, 12) and is equal to 88 + 108 = 196. Hence,
+the farmer should buy 8 cows and 12 sheep.
+3

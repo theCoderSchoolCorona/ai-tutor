@@ -1,0 +1,21 @@
+we obtain, approximately, a cylindrical shell of internal radius, x, external radius, x + δx
+and height, y.
+The volume, δV , of the shell is thus given by
+δV ≃2πxyδx.
+The total volume is given by
+V = lim
+δx→0
+x=b
+X
+x=a
+2πxyδx.
+That is,
+V =
+Z b
+a
+2πxy dx.
+EXAMPLE
+Determine the volume obtained when the area, bounded in the ﬁrst quadrant by the x-axis,
+the y-axis, the straight line x = 2 and the parabola y2 = 8x is rotated through 2π radians
+about the y-axis.
+3

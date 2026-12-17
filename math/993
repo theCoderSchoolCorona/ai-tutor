@@ -1,0 +1,32 @@
+DEFINITION
+A diﬀerential equation of the form
+dy
+dx + P(x)y = Q(x)
+is said to be “linear”.
+RESULT
+Given the linear diﬀerential equation
+dy
+dx + P(x)y = Q(x),
+the function
+e
+R
+P(x) dx
+is always an integrating factor; and, on multiplying the diﬀerential equation throughout by
+this factor, its left hand side becomes
+d
+dx
+h
+y × e
+R
+P(x) dxi
+.
+Proof
+Suppose that the function, R(x), is an integrating factor; then, in the equation
+R(x)dy
+dx + R(x)P(x)y = R(x)Q(x),
+the left hand side must be the exact derivative of some function of x.
+Using the formula for diﬀerentiating the product of two functions of x, we can make it the
+derivative of R(x)y provided we can arrange that
+R(x)P(x) = d
+dx[R(x)].
+2

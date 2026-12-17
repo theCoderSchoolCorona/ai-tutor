@@ -1,0 +1,96 @@
+right and each column of the second matrix from top to bottom.
+The Formal Deﬁnition of a Matrix Product
+If A and B are matrices, then the product AB is deﬁned (that is, it has a meaning) only
+when the number of columns in A is equal to the number of rows in B.
+If A is of order m × n and B is of order n × p, then AB is of order m × p.
+To obtain the element in the i-th row and j-th column of AB, we multiply corresponding
+elements of the i-th row of A and the j-th column of B, then add up the results.
+ILLUSTRATION
+ 1
+2
+1
+0
+−1
+4
+
+.
+
+
+1
+0
+1
+6
+3
+2
+−1
+1
+1
+−2
+0
+4
+
+=
+ 8
+2
+−1
+12
+1
+−10
+1
+15
+
+Note:
+Confusion could arise when multiplying a matrix of order 1 × 1 by another matrix. Appar-
+ently, the other matrix would need to have either a single row or a single column depending
+on the order of multiplication.
+However, as stated in Unit 9.1, a matrix of order 1 × 1 is considered to be a special case,
+and is deﬁned separately to be the same as a single number. Hence a matrix of any order
+can be multiplied by a matrix of order 1 × 1 even though this does not ﬁt the formal rules
+for matrix multiplication in general.
+9.2.3 THE NON-COMMUTATIVITY OF MATRIX PRODUCTS
+In elementary arithmetic, if a and b are two numbers, then ab = ba (that is, the product
+“commutes”). But this is not so for matrices A and B as we now show:
+(a) If A is of order m × n, then B must be of order n × m if both AB and BA are to be
+deﬁned.
+(b) AB and BA will have diﬀerent orders unless m = n, in which case the two products will
+be square matrices of order m × m.
+(c) Even if A and B are both square matrices of order m × m, it will not normally be the
+case that AB is the same as BA. A simple numerical example will illustrate this fact:
+ 2
+1
+3
+7
+
+.
+ −1
+0
+2
+5
+
+=
+ 0
+5
+11
+35
+
+;
+but
+ −1
+0
+2
+5
+
+.
+ 2
+1
+3
+7
+
+=
+ −2
+−1
+19
+37
+
+.
+3

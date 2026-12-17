@@ -1,0 +1,43 @@
+UNIT 9.2 - MATRICES 2 - THE ALGEBRA OF MATRICES (Part Two)
+9.2.1 MULTIPLICATION BY A SINGLE NUMBER
+If we were required to multiply a matrix of any order by a positive whole number, n,
+we would clearly regard the operation as equivalent to adding together n copies of the given
+matrix. Thus, in the result, every element of this given matrix would be multiplied by n;
+but it is logical to extend the idea to the multiplication of a matrix by any number, λ, not
+necessarily a positive whole number, the rule being to multiply every element of the matrix
+by λ.
+In symbols we could say that
+λ [aij]m×n = [bij]m×n ,
+where
+bij = λaij.
+Note:
+The rule for multiplying a matrix by a single number can also be used in reverse to remove
+common factors from the elements of a matrix as illustrated as follows:
+ILLUSTRATION
+ 5
+10
+15
+20
+
+= 5
+ 1
+2
+3
+4
+
+.
+9.2.2 THE PRODUCT OF TWO MATRICES
+The deﬁnition of a matrix product is more diﬃcult to justify than the previous concepts,
+partly because it is by no means an obvious deﬁnition and partly because we cannot be sure
+exactly what originally led to the making of the deﬁnition.
+Some hint is given by the matrix equation at the end of the introduction to Unit 9.1, where
+the product of a 2 × 2 matrix and a 2 × 1 matrix is another 2 × 1 matrix; but we must be
+prepared to meet other orders of matrix as well.
+We shall introduce the deﬁnition with a semi-practical illustration, then make a formal
+statement of the deﬁnition itself.
+ILLUSTRATION
+A motor manufacturer, with three separate factories, makes two types of car, one called
+“standard” and the other called “luxury”.
+In order to manufacture each type of car, he needs a certain number of units of material and
+a certain number of units of labour each unit representing £300.
+1

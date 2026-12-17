@@ -1,0 +1,48 @@
+dy
+dx = −
+∂g
+∂x
+∂g
+∂y
+.
+Thus, throughout the surface with equation, g(x, y) = 0,
+dz
+dx = ∂f
+∂x −
+ ∂f
+∂y
+! 
+∂g
+∂x
+
+
+∂g
+∂y
+.
+(d) Stationary values of z, subject to the constraint that g(x, y) = 0, will, therefore, occur
+when
+∂f
+∂x.∂g
+∂y −∂f
+∂y .∂g
+∂x = 0.
+But this may be interpreted as the condition that the two equations,
+∂f
+∂x + λ∂g
+∂x = 0 and ∂f
+∂y + λ∂g
+∂y = 0,
+should have a common solution for λ.
+(e) Suppose that
+φ(x, y, λ) ≡f(x, y) + λg(x, y).
+Then φ(x, y, λ) would have stationary values whenever its ﬁrst order partial derivatives with
+respect to x, y and λ were equal to zero.
+In other words,
+∂f
+∂x + λ∂g
+∂x = 0,
+∂f
+∂y + λ∂g
+∂y = 0,
+and g(x, y) = 0.
+4

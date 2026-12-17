@@ -1,0 +1,83 @@
+7.3.3 EXERCISES
+1. Use row and/or column operations to evaluate the following determinants:
+(a)
+
+100
+101
+102
+101
+102
+103
+102
+103
+104
+
+;
+(b)
+
+1!
+2!
+3!
+2!
+3!
+4!
+3!
+4!
+5!
+
+.
+2. Use row and/or column operations to evaluate, in terms of a and b, the determinant
+
+1
+1
+1
+1
+1 + a
+1
+1
+1
+1 + b
+
+.
+3. Show that the equation
+
+x
+a
+b
+a
+x
+b
+a
+b
+x
+
+= 0
+has one solution x = −(a + b) and hence solve it completely.
+4. Solve completely, for x, the following equations:
+(a)
+
+x −3
+x + 2
+x −1
+x + 2
+x −4
+x
+x −1
+x + 4
+x −5
+
+= 0;
+(b)
+
+x + 1
+x + 2
+3
+2
+x + 3
+x + 1
+x + 3
+1
+x + 2
+
+= 0.
+9

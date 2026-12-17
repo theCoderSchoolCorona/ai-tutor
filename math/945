@@ -1,0 +1,61 @@
+∂2f
+∂x∂y ≡cos xy −xy sin xy giving 1
+2 −π
+√
+3
+6
+at x = 1,
+y = π
+3 ;
+∂2f
+∂y2 ≡−x2 sin xy giving
+−
+√
+3
+2
+at x = 1,
+y = π
+3 .
+Neglecting terms of degree higher than two, we have
+sin xy =
+√
+3
+2 + π
+6 x + 1
+2y −
+√
+3π2
+36 x2 +
+ 1
+2 −π
+√
+3
+6
+!
+xy −
+√
+3
+4 y2 + . . .
+14.9.2 EXERCISES
+1. If f(x, y) ≡x3 −3xy2, show that
+f(2 + h, 1 + k) = 2 + 9h −12k + 6
+
+h2 −hk −k2
++ h3 −3hk2.
+2. If f(x, y) ≡sin x cosh y, evaluate all the partial derivatives of f(x, y) up to order ﬁve at
+the point, (x, y) = (0, 0), and, hence, show that
+sin x cosh y = x −1
+6
+
+x3 −3xy2
++
+1
+120
+
+x5 −10x3y2 + 5xy4
++ . . .
+3. If z is a function of two independent variables, x and y, where y ≡z −x sin z, evaluate
+all the partial derivatives of z(x, y) up to order three at the point, (x, y) = (0, 0), and,
+hence, show that
+z(x, y) = y + xy + x2y + . . .
+5

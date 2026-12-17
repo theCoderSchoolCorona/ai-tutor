@@ -1,0 +1,47 @@
+UNIT 16.9 - Z TRANSFORMS 2
+INVERSE Z - TRANSFORMS
+16.9.1 THE USE OF PARTIAL FRACTIONS
+When solving linear diﬀerence equations by means of Z-Transforms, it is necessary to be able
+to determine a sequence, {un}, of numbers, whose Z-Transform is a known function, F(z),
+of z. Such a sequence is called the “inverse Z-Transform of F(z)” and may be denoted
+by Z−1[F(z)].
+For simple diﬀerence equations, the function F(z) turns out to be a rational function of
+z, and the method of partial fractions may be used to determine the corresponding inverse
+Z-Transform.
+EXAMPLES
+1. Determine the inverse Z-Transform of the function
+F(z) ≡
+10z(z + 5)
+(z −1)(z −2)(z + 3).
+Solution
+Bearing in mind that
+Z{an} =
+z
+z −a,
+for any non-zero constant, a, we shall write
+F(z) ≡z.
+"
+10(z + 5)
+(z −1)(z −2)(z + 3)
+#
+,
+which gives
+F(z) ≡z.
+ −15
+z −1 +
+14
+z −2 +
+1
+z + 3
+
+or
+F(z) ≡
+z
+z + 3 + 14
+z
+z −2 −15
+z
+z −1.
+Hence,
+Z−1[F(z)] = {(−3)n + 14(2)n −15} .
+1

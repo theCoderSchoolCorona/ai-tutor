@@ -1,0 +1,40 @@
+tan θ = tan θ2 −tan θ1
+1 + tan θ2 tan θ1
+.
+That is,
+tan θ = m2 −m1
+1 + m2m1
+.
+O
+-
+6
+
+
+
+
+
+
+
+
+
+
+θ1
+θ2
+θ
+x
+y
+11.1.3 EXERCISES
+1. Determine the equations of the tangent and normal to the following curves at the point
+given:
+(a)
+8y = x3 at (2, 1);
+(b)
+y = e2x cos x
+(1 + x)3
+at (0, 1).
+2. The parametric equations of a curve are
+x = 1 + sin 2t,
+y = 1 + cos t + cos 2t.
+Determine the equation of the tangent to the curve at the point for which t = π
+2.
+4

@@ -1,0 +1,50 @@
+4. f(t) ≡sin at.
+The method is similar to that for cos at, and we obtain
+L[sin at] =
+a
+s2 + a2.
+16.1.3 ELEMENTARY LAPLACE TRANSFORM RULES
+The following list of results is of use in ﬁnding the Laplace Transform of a function which is
+made up of basic functions, such as those encountered in the previous section.
+1. LINEARITY
+If A and B are constants, then
+L[Af(t) + Bg(t)] = AL[f(t)] + BL[g(t)].
+Proof:
+This follows easily from the linearity of an integral.
+EXAMPLE
+Determine the Laplace Transform of the function,
+2t5 + 7 cos 4t −1.
+Solution
+L[2t5 + 7 cos 4t −1] = 2.5!
+s6 + 7.
+s
+s2 + 42 −1
+s = 240
+s6 +
+7s
+s2 + 16 −1
+s.
+2. THE TRANSFORM OF A DERIVATIVE
+The two results which follow are of special use when solving ﬁrst and second order
+diﬀerential equations. We shall begin by discussing them in relation to an arbitrary
+function, f(t); then we shall restate them in the form which will be needed for solving
+diﬀerential equations.
+(a)
+L[f ′(t)] = sL[f(t)] −f(0).
+Proof:
+L[f ′(t)] =
+Z ∞
+0
+e−stf ′(t) dt =
+h
+e−stf(t)
+i∞
+0 + s
+Z ∞
+0
+e−stf(t) dt
+using integration by parts.
+Thus,
+L[f ′(t)] = −f(0) + sL[f(t)],
+as required.
+4

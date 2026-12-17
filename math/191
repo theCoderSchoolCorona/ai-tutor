@@ -1,0 +1,93 @@
+EXAMPLES
+1. Show that
+sin22x ≡1
+2(1 −cos 4x).
+Solution
+From the standard trigonometric identities, we have
+cos 4x ≡1 −2sin22x
+on replacing A by 2x.
+Rearranging this new identity, gives the required result.
+2. Show that
+sin
+
+θ + π
+2
+
+≡cos θ.
+Solution
+The left hand side can be expanded as
+sin θ cos π
+2 + cos θ sin π
+2 ;
+and the result follows, because cos π
+2 = 0 and sin π
+2 = 1.
+3. Simplify the expression
+sin 2α + sin 3α
+cos 2α −cos 3α.
+Solution
+Using separate trigonometric identities in the numerator and denominator, the expres-
+sion becomes
+2 sin
+
+2α+3α
+2
+
+. cos
+
+2α−3α
+2
+
+−2 sin
+
+2α+3α
+2
+
+. sin
+
+2α−3α
+2
+
+≡
+2 sin
+
+5α
+2
+
+. cos
+
+−α
+2
+
+−2 sin
+
+5α
+2
+
+. sin
+
+−α
+2
+
+≡
+cos
+
+α
+2
+
+sin
+
+α
+2
+
+≡cot
+α
+2
+
+.
+4. Express 2 sin 3x cos 7x as the diﬀerence of two sines.
+Solution
+2 sin 3x cos 7x ≡sin(3x + 7x) + sin(3x −7x).
+Hence,
+2 sin 3x cos 7x ≡sin 10x −sin 4x.
+3

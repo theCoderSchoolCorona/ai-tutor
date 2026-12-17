@@ -1,0 +1,69 @@
+giving
+Q = −M−1N and P = M−1Q.
+Thus, using
+M−1 = 1
+4
+ −5
+−1
+4
+0
+
+,
+we obtain
+Q = −1
+4
+ −5
+−1
+4
+0
+
+.
+ 0
+1
+
+=
+ 0.25
+0
+
+and
+P = 1
+4
+ −5
+−1
+4
+0
+
+.
+ 0.25
+0
+
+=
+ −0.3125
+0.25
+
+.
+The general solution, in this case, is
+X = A
+ 1
+−1
+
+e−t + B
+ 1
+−4
+
+e−4t +
+ −0.3125
+0.25
+
++
+ 0.25
+0
+
+t.
+(b) g(t) ≡e2t
+Trial solution X = Pe2t
+We require that
+2Pe2t = MPe2t + Ne2t.
+That is,
+2P = MP + N.
+4

@@ -1,0 +1,120 @@
+
+1
+2
+3
+4
+5
+6
+1
+2
+3
+
+= −4
+
+2
+3
+2
+3
+ + 5
+
+1
+3
+1
+3
+ −6
+
+1
+2
+1
+2
+ = 0.
+4. If two rows, or two columns, are interchanged the value of the determinant is unchanged
+numerically but it is reversed in sign.
+Proof:
+If we expand the determinant by a row or column other than the two which have been
+interchanged, then all of the cofactors will be changed in sign.
+For example,
+
+a1
+c1
+b1
+a2
+c2
+b2
+a3
+c3
+b3
+
+= a1
+
+c2
+b2
+c3
+b3
+ −a2
+
+c1
+b1
+c3
+b3
+ + a3
+
+c1
+b1
+c2
+b2
+ .
+5. If all of the elements in a row or column have a common factor, then this common factor
+may be removed from the determinant and placed outside.
+Proof:
+Expanding the determinant by the row or column which contains the common factor
+is equivalent to removing the common factor ﬁrst, then expanding by the new row or
+column so created.
+For example,
+
+a1
+kb1
+c1
+a2
+kb2
+c2
+a3
+kb3
+c3
+
+= k
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+,
+if we expand the left-hand-side by the second column.
+Note:
+Another way of stating this property is that, if all of the elements in any row or column
+of a determinant are multiplied by the same factor, then the value of the determinant
+is also multiplied by that factor.
+6. If the elements of any row in a determinant are altered by adding to them (or subtracting
+from them) a common multiple of the corresponding elements in another row, then the
+value of the determinant is unaltered. A similar result applies to columns.
+ILLUSTRATION
+The validity of this result is easily shown in the case of 2 × 2 determinants as follows:
+
+a1 + kb1
+b1
+a2 + kb2
+b2
+ = [(a1 + kb1)b2 −(a2 + kb2)b1] = a1b2 −a2b1 =
+
+a1
+b1
+a2
+b2
+ .
+4

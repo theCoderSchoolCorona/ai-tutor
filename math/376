@@ -1,0 +1,68 @@
+Hence,
+0 =
+
+x
+3
+2
+4
+x + 4
+4
+2
+1
+x −1
+
+R2
+−→
+R2 −2R1
+=
+
+x
+3
+2
+4 −2x
+x −2
+0
+2
+1
+x −1
+
+R2
+−→
+R2 ÷ (x −2)
+= (x −2)
+
+x
+3
+2
+−2
+1
+0
+2
+1
+x −1
+
+C1
+−→
+C1 + 2C2
+= (x −2)
+
+x + 6
+3
+2
+0
+1
+0
+4
+1
+x −1
+
+= (x −2)[(x + 6)(x −1) −8] = (x −2)[x2 + 5x −14] = (x −2)(x + 7)(x −2).
+Thus,
+x = 2 (repeated) and x = −7.
+Note:
+It is not possible to cover, by examples, every type of problem which may occur. The secret
+is ﬁrst to spend a few seconds examining whether or not the sum or diﬀerence of a group of
+rows or columns can give a common factor immediately. If not, the procedure is to look for
+ways of obtaining a row or column in which all but one of the elements is zero and hence,
+eﬀectively, to reduce the order of the determinant.
+8

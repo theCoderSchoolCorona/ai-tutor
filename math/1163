@@ -1,0 +1,75 @@
+(b) The Positive Area
+xi
+yi = (x2 −1)e−x
+F & L
+E
+R
+1
+0
+0
+1.25
+0.161
+0.161
+1.5
+0.279
+0.279
+1.75
+0.358
+0.358
+2
+0.406
+0.406
+F + L →
+0.406
+0.519
+0.279
+4E →
+2.076
+×4
+×2
+2R →
+0.558
+2.076
+0.558
+(F + L) + 4E + 2R →
+3.040
+//////
+//////
+The total area is thus
+0.25
+3
+× (16.824 + 3.040) ≃1.655
+17.3.2 EXERCISES
+Use Simpson’s rule with six divisions of the x-axis to ﬁnd an approximation for each of the
+following, working to a maximum of three decimal places throughout:
+1.
+Z 7
+1
+x ln x dx.
+2.
+Z 1
+−2
+1
+5 −x2 dx.
+3.
+Z
+π
+2
+π
+4
+cot x dx.
+4.
+Z
+π
+2
+0
+sin
+√
+x2 + 1 dx.
+5.
+Z
+π
+2
+0
+ln(1 + sin x) dx.
+6

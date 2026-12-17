@@ -1,0 +1,73 @@
+This is usually abbreviated to
+a x b =
+
+i
+j
+k
+a1
+a2
+a3
+b1
+b2
+b3
+
+,
+the symbol on the right hand side being called a “determinant” (see Unit 7.2).
+EXAMPLES
+1. If a = 2i + 2j −k and b = 3j −4k, determine a x b.
+Solution
+a x b =
+
+i
+j
+k
+2
+2
+−1
+0
+3
+−4
+
+= (−8 + 3)i −(−8 −0)j + (6 −0)k = −5i + 8j + 6k.
+2. Show that, for any two vectors a and b,
+(a + b) x (a −b) = 2(b x a).
+Solution
+The left hand side =
+a x a −a x b + b x a −b x b.
+That is,
+O + b x a + b x a = 2(b x a).
+3. Determine the area of the triangle deﬁned by the vectors
+a = i + j + k and b = 2i −3j + k.
+Solution
+If θ is the angle between the two vectors a and b, then the area of the triangle is
+1
+2ab sin θ from elementary trigonometry. The area is therefore given by
+1
+2|a x b|.
+That is,
+Area = 1
+2
+
+
+i
+j
+k
+1
+1
+1
+2
+−3
+1
+
+
+= 1
+2|4i + j −5k|.
+This gives
+Area = 1
+2
+√
+16 + 1 + 25 = 1
+2
+√
+42 ≃3.24
+6

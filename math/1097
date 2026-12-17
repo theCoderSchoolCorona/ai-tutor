@@ -1,0 +1,25 @@
+Notes:
+(i) The “strength” of the pulse, described above, is deﬁned as the area of the rectangle
+with base, b −a, and height, k. That is,
+strength = k(b −a).
+(ii) In general, the expression,
+[H(t −a) −H(t −b)]f(t),
+may be considered to “switch on” the function, f(t), between t = a and t = b but “switch
+oﬀ” the function, f(t), when t < a or t > b.
+(iii) Similarly, the expression,
+H(t −a)f(t),
+may be considered to “switch on” the function, f(t), when t > a but “switch oﬀ” the
+function, f(t), when t < a.
+For example, the train of rectangular pulses, Q(t), in the following diagram:
+-
+6
+Q(t)
+a
+3a
+5a
+t
+k
+O
+may be represented by the function
+Q(t) ≡k {[H(t) −H(t −a)] + [H(t −2a) −H(t −3a)] + [H(t −4a) −H(t −5a)] + ...........} .
+4

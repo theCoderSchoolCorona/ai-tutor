@@ -1,0 +1,54 @@
+UNIT 9.7 - MATRICES 7
+LINEARLY INDEPENDENT AND NORMALISED EIGENVECTORS
+9.7.1 LINEARLY INDEPENDENT EIGENVECTORS
+It is often useful to know if an n × n matrix, A, possesses a full set of n eigenvectors
+X1, X2, X3, . . . , Xn, which are “linearly independent”.
+That is, they are not connected by any relationship of the form
+a1X1 + a2X2 + a3X3 + . . . ≡0,
+where a1, a2, a3, . . . are constants.
+If the eigenvalues of A are distinct, it turns out that the eigenvectors are linearly independent;
+but, if any of the eigenvalues are repeated, further investigation may be necessary.
+ILLUSTRATIONS
+1. In Unit 9.6, it was shown that the matrix
+A =
+
+
+3
+2
+4
+2
+0
+2
+4
+2
+3
+
+
+has eigenvalues λ = 8 and λ = −1(repeated), with corresponding eigenvectors,
+α
+
+
+2
+1
+2
+
+,
+where α is any non-zero scalar and
+β
+
+
+−1
+2
+1
+0
+
++ γ
+
+
+−1
+0
+1
+
+,
+where β and γ are not both equal to zero at the same time.
+1

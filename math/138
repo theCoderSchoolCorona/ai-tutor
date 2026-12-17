@@ -1,0 +1,38 @@
+For example, the inﬁnite geometric series
+1
+2 + 1
+4 + 1
+8 + . . . =
+∞
+X
+r=1
+1
+2r
+is such that the sum, Sn, of the ﬁrst n terms is given by
+Sn =
+1
+2(1 −1
+2
+n)
+1 −1
+2
+= 1 −1
+2n.
+As n becomes larger and larger, Sn approaches ever closer to the ﬁxed value, 1.
+We say that the “limiting value” of Sn as n “tends to inﬁnity” is 1; and we write
+lim
+n→∞Sn = 1.
+Since this limiting value is a ﬁnite number, we say that the series “converges” to 1.
+DEFINITION (A)
+For the inﬁnite series
+∞
+X
+r=1
+ur,
+the expression
+u1 + u2 + u3 + . . . + un
+is called its “n-th partial sum”.
+DEFINITION (B)
+If the n-th partial sum of an inﬁnite series tends to a ﬁnite limit as n tends to inﬁnity, the
+series is said to “converge”. In all other cases, the series is said to “diverge”.
+2

@@ -1,0 +1,24 @@
+9.8.2 SIMILAR MATRICES
+In the previous section, a matrix and its transpose illustrated how two matrices can have
+the same eigenvalues. In this section, we deal with a more general case of this occurrence.
+DEFINITION
+Two matrices, A and B, are said to be “similar” if
+B = P−1AP,
+for some non-singular matrix, P.
+Notes:
+(i) P is certainly square, so that A and B must also be square and of the same order as P.
+(ii) The relationship B = P−1AP is regarded as a “transformation” of the matrix, A, into
+the matrix, B.
+(iii) A relationship of the form B = QAQ−1 may also be regarded as a similarity transfor-
+mation on A, since Q is the multiplicative inverse of Q−1.
+THEOREM
+Two similar matrices, A and B, have the same eigenvalues. Furthermore, if the similarity
+transformation from A to B is B = P−1AP, then the eigenvectors, X and Y, of A and B
+respectively are related by the equation
+Y = P−1X.
+Proof:
+The eigenvalues, λ, and the eigenvectors, X, of A satisfy the relationship AX = λX.
+Hence,
+P−1AX = λP−1X.
+Secondly, using the fact that PP−1 = I, we have
+5

@@ -1,0 +1,21 @@
+Then the distance between these two points will always be equal to a. In other words,
+|z −z0| = a
+and this is the standard equation of the circle in terms of complex numbers.
+Note:
+By substituting z = x + jy and z0 = x0 + jy0 in the above equation, we may obtain the
+equivalent equation in terms of cartesian co-ordinates, namely,
+|(x −x0) + j(y −y0)| = a.
+That is,
+(x −x0)2 + (y −y0)2 = a2.
+ILLUSTRATION
+The equation
+|z −3 + j4| = 7
+represents a circle, with radius 7, whose centre is the point representing the complex number
+3 −j4.
+In cartesian co-ordinates, it is the circle with equation
+(x −3)2 + (y + 4)2 = 49.
+6.6.3 THE HALF-STRAIGHT-LINE
+Suppose now that the “directed” straight line segment described from the ﬁxed point
+representing z0 to the moving point representing z is inclined at an angle θ to the positive
+direction of the real axis.
+2

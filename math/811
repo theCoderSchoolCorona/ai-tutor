@@ -1,0 +1,65 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+P
+Q
+δs
+δy rr
+The arc may be divided up into small elements of typical length, δs, by using neighbouring
+points along the arc, separated by typical distances of δx (parallel to the x-axis) and δy
+(parallel to the y-axis).
+The second moment of each element about the y-axis is x2 times the length of the element;
+that is, x2δs, implying that the total second moment of the arc about the y-axis is given by
+lim
+δs→0
+X
+C
+x2δs.
+But, by Pythagoras’ Theorem,
+δs ≃
+q
+(δx)2 + (δy)2 =
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx,
+so that the second moment of arc becomes
+lim
+δx→0
+x=b
+X
+x=a
+x2
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx =
+Z b
+a
+x2
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx.
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+2

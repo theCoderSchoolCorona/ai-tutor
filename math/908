@@ -1,0 +1,29 @@
+which implies that
+B(z) ≡z3 + constant.
+We conclude that
+F(x, y, z) ≡xyz + 2x + 3y2 + z3 + constant.
+14.4.4 EXERCISES
+1. Verify which of the following are exact diﬀerentials and integrate those which are:
+(a)
+5x + 12y −9)dx + (2x + 5y −4)dy;
+(b)
+12x + 5y −9)dx + (5x + 2y −4)dy;
+(c)
+(3x2 + 2y + 1)dx + (2x + 6y2 + 2)dy;
+(d)
+(y −ex)dx + xdy;
+(e)
+1
+xdx −
+ y
+x2 + 2x
+
+dy;
+(f)
+cos(x + y)dx + cos(y −x)dy;
+(g)
+(1 −cos 2x)dy + 2y sin 2xdx.
+2. Verify that the expression,
+3x2dx + 2yzdy + y2dz,
+is an exact diﬀerential and obtain the function of which it is the total diﬀerential.
+8

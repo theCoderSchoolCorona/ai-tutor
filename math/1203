@@ -1,0 +1,25 @@
+18.1.3 THE GRAPHICAL REPRESENTATION OF DATA
+(a) The Histogram
+A “histogram” is a diagram which is directly related to a grouped frequency distribution
+table and consists of a collection of rectangles whose height represents the class frequency
+(to some suitable scale) and whose breadth represents the class width.
+-
+20
+15
+10
+5
+6
+7.5
+22.5
+37.5
+The histogram shows, at a glance, not just the class intervals with the highest and lowest
+frequencies, but also how the frequencies are distributed.
+In the case of examination results, for example, there is usually a group of high frequencies
+around the central class intervals and lower ones at the ends. Such an ideal situation would
+be called a “Normal Distribution”.
+(b) The Frequency Polygon
+Using the fact that each class interval may be represented, on average, by its class mid-point,
+we may plot the class mid-points against the class frequencies to obtain a display of single
+points. By joining up these points with straight line segments and including two extra class
+mid-points, we obtain a “frequency polygon”.
+5

@@ -1,0 +1,73 @@
+UNIT 9.4 - MATRICES 4 - ROW OPERATIONS
+9.4.1 MATRIX INVERSES BY ROW OPERATIONS
+In this section, we shall examine an alternative method for ﬁnding the multiplicative inverse
+of a matrix but the techniques introduced will lead on to other aspects of solving simultaneous
+linear equations not discussed in earlier units.
+DEFINITION
+An “elementary row operation” on a matrix is any one of the following three possibilities:
+(a) The interchange of two rows;
+(b) The multiplication of the elements in any row by a non-zero number;
+(c) The addition of the elements in any row to the corresponding elements in another row.
+Notes:
+(i) Elementary row operations are essentially the same kind of operations as those used in
+the solution of a set of simultaneous linear equations by the method of elimination; but here
+we shall be considering sets of coeﬃcients in the form of matrices rather than complete sets
+of equations.
+(ii) Elementary row operations of types (b) and (c) imply that the elements in any row
+may be subtracted from the corresponding elements in another row and, more generally,
+multiples of the elements in any row may be added to or subtracted from the corresponding
+elements in another row.
+RESULT 1.
+To perform an elementary row operation on a matrix algebraically, we may pre-multiply
+the matrix by an identity matrix on which the same elementary row operation has been
+already performed. For example, in the matrix
+
+
+a1
+b1
+a2
+b2
+a3
+b3
+
+,
+suppose we wished to subtract twice the third row from the second row. It is easy enough to
+carry this out by inspection, but could also be regarded as the succession of two elementary
+row operations as follows:
+
+
+1
+0
+0
+0
+1
+−1
+0
+0
+1
+
+.
+
+
+1
+0
+0
+0
+1
+0
+0
+0
+2
+
+.
+
+
+a1
+b1
+a2
+b2
+a3
+b3
+
+
+1

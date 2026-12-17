@@ -1,0 +1,43 @@
+UNIT 1.6 - ALGEBRA 6 - FORMULAE AND ALGEBRAIC EQUATIONS
+1.6.1 TRANSPOSITION OF FORMULAE
+In dealing with technical formulae, it is often required to single out one of the quantities
+involved in terms of all the others. We are said to “transpose the formula” and make
+that quantity “the subject of the equation”.
+In order to do this, steps of the following types may be carried out on both sides of a given
+formula:
+(a) Addition or subtraction of the same value;
+(b) Multiplication or division by the same value;
+(c) The raising of both sides to equal powers;
+(d) Taking logarithms of both sides.
+EXAMPLES
+1. Make x the subject of the formula
+y = 3(x + 7).
+Solution
+Dividing both sides by 3 gives y
+3 = x + 7; then subtracting 7 gives x = y
+3 −7.
+2. Make y the subject of the formula
+a = b + c
+q
+x2 −y2.
+Solution
+(i) Subtracting b gives a −b = c√x2 −y2;
+(ii) Dividing by c gives a−b
+c
+= √x2 −y2;
+(iii) Squaring both sides gives
+
+a−b
+c
+2 = x2 −y2;
+(iv) Subtracting x2 gives
+
+a−b
+c
+2 −x2 = −y2;
+(v) Multiplying throughout by −1 gives x2 −
+
+a−b
+c
+2 = y2;
+1

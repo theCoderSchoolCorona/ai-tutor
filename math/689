@@ -1,0 +1,27 @@
+On simpliﬁcation,
+5I = e2x sin x + 2e2x cos x,
+so that
+I = 1
+5e2x[sin x + 2 cos x] + C.
+Note:
+The above examples suggest a priority order for choosing u in a typical integration by parts
+problem. For example, if the product to be integrated contains a logarithm or an inverse
+function, then we must choose the logarithm or the inverse function as u; but if there are
+powers of x without logarithms or inverse functions, then we choose the power of x to be u.
+The order of priorities is as follows:
+1. LOGARITHMS or INVERSE FUNCTIONS;
+2. POWERS OF x;
+3. POWERS OF e.
+12.5.2 EXERCISES
+1. Use integration by parts to evaluate the deﬁnite integral
+Z 1
+0
+x3e2x dx.
+2. Use integration by parts to integrate the following functions with respect to x:
+(a)
+x2 cos 2x;
+(b)
+x5 ln x;
+(c)
+tan−1x;
+5

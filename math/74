@@ -1,0 +1,67 @@
+That is,
+x = −1
+2 ±
+s
+3
+4
+or
+x = −1 ±
+√
+3
+2
+.
+(c) By the Quadratic Formula
+Starting now with an arbitrary quadratic equation
+ax2 + bx + c = 0,
+we shall use the method of completing the square in order to establish the general solution.
+The sequence of steps is as follows:
+a
+"
+x2 + b
+ax + c
+a
+#
+= 0;
+a
+
+
+ 
+x + b
+2a
+!2
+−b2
+4a2 + c
+a
+
+= 0;
+ 
+x + b
+2a
+!2
+= b2
+4a2 −c
+a;
+x + b
+2a = ±
+s
+b2
+4a2 −c
+a;
+x = −b
+2a ±
+s
+b2 −4ac
+4a2
+;
+x = −b ±
+√
+b2 −4ac
+2a
+.
+Note:
+The quantity b2 −4ac is called the “discriminant” of the equation and gives either two
+solutions, one solution or no solutions according as its value is positive, zero or negative.
+The single solution case is usually interpreted as a pair of coincident solutions while the no
+solution case really means no real solutions. A more complete discussion of this case arises
+in the subject of “complex numbers” (see Unit 6.1).
+5

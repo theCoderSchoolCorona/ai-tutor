@@ -1,0 +1,26 @@
+UNIT 2.4 - SERIES 4- FURTHER CONVERGENCE AND DIVERGENCE
+2.4.1 SERIES OF POSITIVE AND NEGATIVE TERMS
+Introduction
+In Units 2.2 and 2.3, most of the series considered have included only positive terms. But
+now we shall examine the concepts of convergence and divergence in cases where negative
+terms are present.
+We note here, for example, that the r-th Term Test encountered in Unit 2.3 may be used
+for series whose terms are not necessarily all positive. This is because the formula
+ur = Sr −Sr−1
+is valid for any series.
+The series cannot converge unless the partial sums Sr and Sr−1 both tend to the same ﬁnite
+limit as r tends to inﬁnity which implies that ur tends to zero as r tends to inﬁnity.
+A particularly simple kind of series with both positive and negative terms is one whose terms
+are alternately positive and negative. The following test is applicable to such series:
+Test 4 - The Alternating Series Test
+If
+u1 −u2 + u3 −u4 + . . ,
+where ur > 0,
+is such that
+ur > ur+1 and ur →0 as r →∞,
+then the series converges.
+Outline Proof:
+(a) Suppose we re-group the series as
+(u1 −u2) + (u3 −u4) + (u5 −u6) + . . .;
+then, it may be considered in the form
+1

@@ -1,0 +1,45 @@
+(ii) For Continuous Random Variables
+In this case, the standard deviation is deﬁned by the formula
+σ =
+sZ ∞
+−∞(x −µ)2f(x) dx,
+where f(x) denotes the probability density function.
+Each measures the dispersion of the x values around the mean, µ.
+Note:
+σ2 is known as the “variance” of the probability distribution.
+EXAMPLES
+1. Determine (a) the mean, (b) the median, (c) the mode and (d) the standard deviation
+for a simple toss of an unbiased die.
+Solution
+(a) The mean is given by
+µ =
+6
+X
+i=1
+i × 1
+6 = 22
+6 = 3.5
+(b) Both 3 and 4 on the die ﬁt the deﬁnition of a median, since
+P(x ≤3) = 1
+2,
+P(x ≥3) = 2
+3
+and
+P(x ≤4) = 2
+3,
+P(x ≥4) = 1
+2.
+(c) All six outcomes count as a mode since they all have a probability of 1
+6.
+(d) The standard deviation is given by
+σ =
+v
+u
+u
+t
+6
+X
+i=1
+1
+6(i −3.5)2 ≃2.917
+3

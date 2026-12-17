@@ -1,0 +1,57 @@
+7.4.2 EXERCISES
+1. Show that the homogeneous linear equations
+x −2y + 2z
+=
+0,
+2x −2y −z
+=
+0,
+3x + y + z
+=
+0
+have no solutions other than the trivial solution.
+2. Show that the following sets of homogeneous linear equations have non-trivial solutions
+and express these solutions as a set of ratios for x : y : z
+(a)
+x −2y + z
+=
+0,
+x + y −3z
+=
+0,
+3x −3y −z
+=
+0;
+(b)
+3x + y −2z
+=
+0,
+2x + 4y + 2z
+=
+0,
+4x + 3y −z
+=
+0.
+3. Determine the values of λ for which the homogeneous linear equations
+λx + 2y + 3z
+=
+0,
+2x + (λ + 3)y + 6z
+=
+0,
+3x + 4y + (λ + 6)z
+=
+0
+have non-trivial solutions and solve them for the case when λ is an integer.
+4. Determine the general solution to the homogeneous linear simultaneous equations
+(λ + 1)x −5y + 3z
+=
+0,
+−2x + (λ −8)y + 6z
+=
+0,
+−3x −15y + (λ + 11)z
+=
+0
+in the case when λ = −2.
+6

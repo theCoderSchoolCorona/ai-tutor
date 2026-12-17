@@ -1,0 +1,47 @@
+= (1 −λ)
+
+1
+0
+−1
+−1
+2 −λ
+1
+0
+1
+−1 −λ
+
+C3
+−→
+C3 + C1
+= (1 −λ)
+
+1
+0
+0
+−1
+2 −λ
+0
+0
+1
+−1 −λ
+
+= −(1 −λ)(2 −λ)(1 + λ)
+Hence,
+λ = 1,
+−1 or 2.
+3. Determine the general solution of the homogeneous linear equation
+3x −7y + z = 0.
+Solution
+Substituting y = 0, we obtain 3x + z = 0 and hence x : y : z = −1
+3 : 0 : 1.
+Substituting z = 0, we obtain 3x −7y = 0 and hence x : y : z = 7
+3 : 1 : 0
+The general solution may thus be given by
+x = 7β
+3 −γ
+3,
+y = β,
+z = γ
+for arbitrary values of β and γ, though other equivalent versions are possible according
+to which of the three variables are chosen to have arbitrary values.
+5

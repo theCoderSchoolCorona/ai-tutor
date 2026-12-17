@@ -1,0 +1,59 @@
+(a −λ2)k1 + bk2
+=
+0,
+ck1 + (d −λ2)k2
+=
+0,
+giving k1 : k2 = 1 : β (say).
+Finally, it may be shown that, according to the types of solution to the auxiliary equation,
+the solution of the diﬀerential equation will take one of the following three forms, in which
+A and B are arbitrary constants:
+(a)
+A
+ 1
+α
+
+eλ1t + B
+ 1
+β
+
+eλ2t;
+(b)
+
+(At + B)
+ 1
+α
+
++ A
+b
+ 0
+1
+
+eλt;
+or
+(c)
+elt
+
+A
+pA + qB
+
+cos mt +
+
+B
+pB −qA
+
+sin mt
+
+,
+where, in (c), 1 : α = 1 : p + jq and 1 : β = 1 : p −jq.
+EXAMPLES
+1. Determine the general solution of the simultaneous diﬀerential equations
+dx1
+dt
+=
+−4x1 + 5x2,
+dx2
+dt
+=
+−x1 + 2x2.
+3

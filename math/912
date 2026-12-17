@@ -1,0 +1,59 @@
+EXAMPLES
+1. A point, P, is moving along the curve of intersection of the surface whose cartesian
+equation is
+x2
+16 −y2
+9 = z (a
+Paraboloid)
+and the surface whose cartesian equation is
+x2 + y2 = 5
+(a Cylinder).
+If x is increasing at 0.2 cms/sec, how fast is z changing when x = 2 ?
+Solution
+We may use the formula
+dz
+dt = ∂z
+∂x.dx
+dt + ∂z
+∂y.dy
+dt ,
+where
+dx
+dt = 0.2 and dy
+dt = dy
+dx.dx
+dt = 0.2dy
+dx.
+But, from the equation of the paraboloid,
+∂z
+∂x = x
+8 and ∂z
+∂y = −2y
+9 ;
+and, from the equation of the cylinder,
+dy
+dx = −x
+y .
+Substituting x = 2 gives y = ±1 on the curve of intersection, so that
+dz
+dt =
+2
+8
+
+(0.2) +
+
+−2
+9
+
+(±1)(0.2)
+−2
+±1
+
+= 0.2
+1
+4 + 4
+9
+
+= 5
+36 cms/sec.
+2

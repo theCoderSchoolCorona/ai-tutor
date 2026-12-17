@@ -1,0 +1,47 @@
+since it is assumed that un = 0 whenever n < 0.
+Thus,
+Z{un−1} ≡1
+z.
+
+u0 + u1
+z + u2
+z2 + u3
+z3 + . . . .
+
+,
+which is equivalent to the right-hand side.
+Note:
+A more general form of the ﬁrst shifting theorem states that
+Z{un−k} ≡1
+zk .Z{un},
+where {un−k} denotes the sequence whose ﬁrst k terms, corresponding to
+n = 0, 1, 2, . . . . , k −1, are taken as zero and whose subsequent terms, corresponding to
+n = k, k + 1, k + 2, . . . . are the terms u0, u1, u2, . . . . of the original sequence.
+ILLUSTRATION
+Given that {un} ≡{4n}, we may say that
+Z{un−2} ≡1
+z2.Z{un} ≡1
+z2.
+z
+z −4 ≡
+1
+z(z −4).
+Note:
+In this illustration, the sequence, {un−2} has terms 0, 0, 1, 4, 42, 43, . . . and, by applying
+the deﬁnition of a Z-Transform directly, we would obtain
+Z{un−2} = 1
+z2 + 4
+z3 + 42
+z4 + 43
+z5 . . . .,
+which gives
+Z{un} ≡1
+z2.
+1
+1 −4
+z
+≡
+1
+z(z −4),
+by properties of inﬁnite geometric series.
+6

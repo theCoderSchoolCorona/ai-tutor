@@ -1,0 +1,22 @@
+UNIT 9.8 - MATRICES 8
+CHARACTERISTIC PROPERTIES AND
+SIMILARITY TRANSFORMATIONS
+9.8.1 PROPERTIES OF EIGENVALUES AND EIGENVECTORS
+We list, here, a number of standard properties, together with either their proofs or an
+illustration of their proofs.
+(i) The eigenvalues of a matrix are the same as those of its transpose.
+Proof:
+Given a square matrix, A, the eigenvalues of AT are the solutions of the equation
+|AT −λI| = 0.
+But, since I is a symmetric matrix, this is equivalent to
+|(A −λI)T| = 0.
+The result follows since a determinant is unchanged in value when it is transposed.
+(ii) The eigenvalues of the multiplicative inverse of a matrix are the reciprocals
+of the eigenvalues of the matrix itself.
+Proof:
+If λ is any eigenvalue of a square matrix, A, then
+AX = λX,
+for some column vector, X.
+Premultiplying this relationship by A−1, we obtain
+A−1AX = A−1(λX) = λ(A−1X).
+1

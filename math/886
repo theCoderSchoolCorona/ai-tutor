@@ -1,0 +1,40 @@
+3.
+z = exy(2x −y).
+Solution
+∂z
+∂x = exy[y(2x −y) + 2]
+∂z
+∂y = exy[x(2x −y) −1]
+= exy[2xy −y2 + 2];
+= exy[2x2 −xy −1];
+∂2z
+∂x2 = exy[y(2xy −y2 + 2) + 2y]
+∂2z
+∂y2 = exy[x(2x2 −xy −1) −x]
+= exy[2xy2 −y3 + 4y];
+= exy[2x3 −x2y −2x];
+∂2z
+∂y∂x = exy[x(2xy −y2 + 2) + 2x −2y]
+∂2z
+∂x∂y = exy[y(2x2 −xy −1) + 4x −y]
+= exy[2x2y −xy2 + 4x −2y];
+= exy[2x2y −xy2 + 4x −2y].
+14.2.2 EXERCISES
+1. Determine all the ﬁrst and second order partial derivatives of the following functions:
+(a)
+z = 5x2y3 −7x3y5;
+(b)
+z = x4 sin 3y.
+2. Determine all the ﬁrst and second order partial derivatives of the function
+w ≡z2exy + x cos(y2z).
+3. If
+z = (x + y) ln
+ x
+y
+!
+,
+show that
+x2 ∂2z
+∂x2 = y2∂2z
+∂y2.
+3

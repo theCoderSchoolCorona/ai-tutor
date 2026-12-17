@@ -1,0 +1,25 @@
+UNIT 11.5 - DIFFERENTIATION APPLICATIONS 5
+MACLAURIN’S AND TAYLOR’S SERIES
+11.5.1 MACLAURIN’S SERIES
+One of the simplest kinds of function to deal with, in either algebra or calculus, is a polyno-
+mial (see Unit 1.8). Polynomials are easy to substitute numerical values into and they are
+easy to diﬀerentiate.
+One useful application of the present section is to approximate, to a polynomial, functions
+which are not already in polynomial form.
+THE GENERAL THEORY
+Suppose f(x) is a given function of x which is not in the form of a polynomial, and let us
+assume that it may be expressed in the form of an inﬁnite series of ascending powers of x;
+that is, a “power series”, (see Unit 2.4).
+More speciﬁcally, we assume that
+f(x) = a0 + a1x + a2x2 + a3x3 + a4x4 + . . .
+This assumption cannot be justiﬁed unless there is a way of determining the “coeﬃcients”,
+a0, a1, a2, a3, a4, etc.; but this is possible as an application of diﬀerentiation as we now show:
+(a) Firstly, if we substitute x = 0 into the assumed formula for f(x), we obtain f(0) = a0;
+in other words,
+a0 = f(0).
+(b) Secondly, if we diﬀerentiate the assumed formula for f(x) once with respect to x, we
+obtain
+f ′(x) = a1 + 2a2x + 3a3x2 + 4a4x3 + . . .
+which, on substituting x = 0, gives f ′(0) = a1; in other words,
+a1 = f ′(0).
+1

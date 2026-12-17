@@ -1,0 +1,52 @@
+These two results are readily established by means of the substitution
+u = f(x).
+In both cases du
+dx = f ′(x) and hence dx
+du =
+1
+f′(x). This converts the integrals, respectively, into
+(a)
+Z
+undu = un+1
+n + 1 + C
+and (b)
+Z 1
+udu = ln u + C.
+EXAMPLES
+1. Evaluate the deﬁnite integral
+Z
+π
+3
+0
+sin3x. cos x dx.
+Solution
+In this example we can consider sin x to be f(x) and cos x to be f ′(x).
+Thus, by quoting result (a), we obtain
+Z
+π
+3
+0
+sin3x. cos xdx =
+"sin4x
+4
+# π
+3
+0
+= 9
+64,
+using sin π
+3 =
+√
+3
+2 .
+2. Integrate the function
+2x + 1
+x2 + x −11
+with respect to x.
+Solution
+Here, we can identify x2 + x −11 with f(x) and 2x + 1 with f ′(x).
+Thus, by quoting result (b), we obtain
+Z
+2x + 1
+x2 + x −11dx = ln(x2 + x −11) + C.
+3

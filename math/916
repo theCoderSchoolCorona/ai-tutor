@@ -1,0 +1,31 @@
+(ii) ∂w
+∂θ = −2xu sin φ sin θ + 4yu sin φ cos θ
+= −2u2sin2φ sin θ cos θ + 4u2sin2φ sin θ cos θ
+= 2u2sin2φ sin θ cos θ;
+(iii) ∂w
+∂φ = 2xu cos φ cos θ + 4yu cos φ sin θ −4zu sin φ
+= 2u2 sin φ cos φcos2θ + 4u2 sin φ cos φsin2θ −4u2 sin φ cos φ
+= 2u2 sin φ cos φ
+
+cos2θ + 2sin2θ −2
+
+.
+14.5.3 EXERCISES
+1. Determine the total derivative of z with respect to t in the cases when
+(a)
+z = x2 + 3xy + 5y2,
+where x = sin t and y = cos t;
+(b)
+z = ln(x2 + y2),
+where x = e−t and y = et;
+(c)
+z = x2y2 where x = 2t3 and y = 3t2.
+2. If z = f(x, y), show that, when y is a function of x,
+dz
+dx = ∂f
+∂x + ∂f
+∂y .dy
+dx.
+Hence, determine dz
+dx in the case when z = xy + x2y and y = ln x.
+6

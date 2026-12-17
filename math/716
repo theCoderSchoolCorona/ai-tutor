@@ -1,0 +1,53 @@
+5. If
+In =
+Z
+(ln x)n dx,
+where n ≥1, show that
+In = x(ln x)n −nIn−1
+and, hence, determine I3.
+6. If
+In =
+Z
+
+x2 + a2n dx,
+show that
+In =
+1
+2n + 1
+h
+x
+
+x2 + a2n + 2na2In−1
+i
+.
+Hint: Write (x2 + a2)n as 1.(x2 + a2)n.
+12.9.4 ANSWERS TO EXERCISES
+1.
+In = 1
+2
+h
+xne2x −nIn−1
+i
+,
+giving
+I3 = e2x
+8
+h
+4x3 −6x2 + 6x −3
+i
++ C.
+2.
+In = 1
+2
+h
+e2 −nIn−1
+i
+,
+giving
+I4 = 1
+4
+h
+e2 −3
+i
+.
+6

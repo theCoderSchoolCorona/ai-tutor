@@ -1,0 +1,108 @@
+2. Use elementary row operations to show that the matrix
+ 1
+3
+2
+6
+
+has no inverse.
+Solution
+We set up the scheme in the following format:
+
+1
+3
+...
+1
+0
+2
+6
+...
+0
+1
+
+.
+Then, we proceed according to the instructions indicated:
+R2 →R2 −2R1
+
+1
+3
+...
+1
+0
+0
+0
+...
+−1
+1
+
+.
+There is no way now of continuing to convert the given matrix into the identity matrix;
+hence, there is no inverse.
+3. Use elementary row operations to determine the inverse of the matrix
+
+
+4
+1
+6
+2
+1
+3
+3
+2
+5
+
+.
+Solution
+We set up the scheme in the following format:
+
+
+4
+1
+6
+...
+1
+0
+0
+2
+1
+3
+...
+0
+1
+0
+3
+2
+5
+...
+0
+0
+1
+
+.
+Then, we proceed according to the instructions indicated:
+R1 →R1 −R3
+
+
+1
+−1
+1
+...
+1
+0
+1
+2
+1
+3
+...
+0
+1
+0
+3
+2
+5
+...
+0
+0
+1
+
+;
+4

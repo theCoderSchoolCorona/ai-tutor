@@ -1,0 +1,28 @@
+EXAMPLES
+1. Determine the cartesian co-ordinates of the centroid of the arc of the circle, with equa-
+tion
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+From an earlier example in this unit, we know that the ﬁrst moments of the arc about
+the x-axis and the y-axis are both equal to a2.
+Also, the length of the arc is πa
+2 , which implies that
+x = 2a
+π
+and y = 2a
+π .
+2. Determine the cartesian co-ordinates of the centroid of the ﬁrst quadrant arc of the
+curve with parametric equations
+x = acos3θ,
+y = asin3θ.
+8

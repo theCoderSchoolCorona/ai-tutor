@@ -1,0 +1,46 @@
+(iv) The Distributive Laws for Multiplication by a Scalar
+(m + n)a = ma + na
+and
+m(a + b) = ma + mb.
+8.1.5 VECTOR PROOFS OF GEOMETRICAL RESULTS
+The following examples illustrate how certain geometrical results which could be very cum-
+bersome to prove using traditional geometrical methods can be much more easily proved
+using a vector method.
+EXAMPLES
+1. Prove that the line joining the midpoints of two sides of a triangle is parallel to the
+third side and equal to half of its length.
+Solution
+
+
+
+
+
+
+
+
+
+
+
+@
+@
+@
+@
+@@
+
+B
+M
+A
+N
+C
+By the Triangle Law,
+BC = BA + AC
+and
+MN = MA + AN = 1
+2BA + 1
+2AC.
+Hence,
+MN = 1
+2(BA + AC) = 1
+2BC,
+which proves the result.
+4

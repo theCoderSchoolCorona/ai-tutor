@@ -1,0 +1,40 @@
+14.6.4 ANSWERS TO EXERCISES
+1. (a)
+dy
+dx = 4xy −3x2
+3y2 −2x2 ;
+(b)
+dy
+dx = ex cos y −ey cos x
+xx sin y + ey sin x ;
+(c)
+dy
+dx = 5 cos x cos y −2 sin x cos x
+5 sin xsiny + sec2y
+.
+2.
+∂z
+∂x = −2xy + z2
+y2 + 2zx
+and
+∂z
+∂y = −x2 + 2yz
+y2 + 2zx.
+3.
+∂z
+∂x = −yz −4x cos(x2 + y + z) −y sin(xy + z2)
+xy −2 cos(x2 + y + z) −2z sin(xy + z2)
+and
+∂z
+∂y = −xz −2 cos(x2 + y + z) −x sin(xy + z2)
+xy −2 cos(x2 + y + z) −2z sin(xy + z2).
+4.
+∂z
+∂r = 2r sin θ −z cos θ
+r cos θ −1
+and
+∂z
+∂θ = r2 cos θ + rz sin θ
+r cos θ −1
+.
+6

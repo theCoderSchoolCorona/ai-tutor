@@ -1,0 +1,37 @@
+(ii) The derivative of ex may easily be used to establish the standard derivatives of the
+hyperbolic functions, sinh x, cosh x and tanh x as follows:
+d
+dx[sinh x] = cosh x,
+d
+dx[cosh x] = sinh x,
+d
+dx[tanh x] = sech2 x.
+The ﬁrst two of these follow from the deﬁnitions
+sinh x ≡ex −e−x
+2
+and
+cosh x ≡ex + e−x
+2
+,
+while the third may be obtained using the deﬁnition
+tanh x ≡sinh x
+cosh x,
+together with the Quotient Rule.
+FURTHER EXAMPLES
+1. Write down the derivative with respect to x of the function
+esin x
+Solution
+All that is required in this example is the standard derivative of ex together with the
+Function of a Function Rule. We obtain
+d
+dx
+h
+esin xi
+= esin x. cos x.
+2. Determine an expression for dy
+dx in the case when
+y = (3x + 2)x.
+Solution
+Taking natural logarithms of both sides,
+ln y = x ln(3x + 2).
+5

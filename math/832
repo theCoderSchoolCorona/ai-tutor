@@ -1,0 +1,31 @@
+The Parallel Axis Theorem states that
+Ml = Mg + Ad2.
+EXAMPLES
+1. Determine the second moment of a rectangular region about an axis through its centroid,
+parallel to one side.
+Solution
+- x
+6
+y
+b
+a
+O
+For a rectangular region with sides of length a and b, the second moment about the side
+of length b is a3b
+3 from Example 1 in the previous Unit, section 13.11.2.
+The perpendicular distance between the two axes is then a
+2, so that the required second
+moment, Mg is given by
+a3b
+3 = Mg + ab
+a
+2
+2
+= Mg + a3b
+4
+Hence,
+Mg = a3b
+12 .
+2. Determine the second moment of a semi-circular region about an axis through its cen-
+troid, parallel to its diameter.
+2

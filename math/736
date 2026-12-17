@@ -1,0 +1,55 @@
+in which the denominator is equivalent to (b −a + δx), since there are only n −1 spaces
+between the n y-coordinates.
+Allowing the number of y-coordinates to increase indeﬁnitely, δx will to tend to zero and we
+obtain the formula for the “Mean Value” in the form
+M.V. =
+1
+b −a lim
+δx→0
+x=b
+X
+x=a
+yδx.
+That is,
+M.V. =
+1
+b −a
+Z b
+a
+f(x) dx.
+Note:
+In cases where the deﬁnite integral in this formula represents the area between the curve
+and the x-axis, the Mean Value provides the height of a rectangle, with base b −a, having
+the same area as that represented by the deﬁnite integral.
+EXAMPLE
+Determine the Mean Value of the function
+f(x) ≡x2 −5x
+from x = 1 to x = 4.
+Solution
+The Mean Value is given by
+M.V. =
+1
+4 −1
+Z 4
+1
+(x2 −5x) dx = 1
+3
+"x3
+3 −5x2
+2
+#4
+1
+=
+1
+3
+64
+3 −40
+
+−
+1
+3 −5
+2
+
+= −33
+2 .
+2

@@ -1,0 +1,39 @@
+(vi) Taking square roots of both sides gives
+y = ±
+v
+u
+u
+tx2 −
+ a −b
+c
+!2
+.
+3. Make x the subject of the formula
+e2x−1 = y3.
+Solution
+Taking natural logarithms of both sides of the formula
+2x −1 = 3 ln y.
+Hence
+x = 3 ln y + 1
+2
+.
+Note:
+A genuine scientiﬁc formula will usually involve quantities which can assume only positive
+values; in which case we can ignore the negative value of a square root.
+1.6.2 SOLUTION OF LINEAR EQUATIONS
+A Linear Equation in a variable quantity x has the general form
+ax + b = c.
+Its solution is obtained by ﬁrst subtracting b from both sides then dividing both sides by a.
+That is
+x = c −b
+a
+.
+EXAMPLES
+1. Solve the equation
+5x + 11 = 20.
+Solution
+The solution is clearly x = 20−11
+5
+= 9
+5 = 1.8
+2

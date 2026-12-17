@@ -1,0 +1,28 @@
+EXAMPLES
+1. By trial and error, the quadratic expression
+x2 + 2x −3
+has the value zero when x = 1; hence, x −1 is a factor.
+By further trial and error, the complete factorisation is
+(x −1)(x + 3).
+2. By trial and error, the quadratic expression
+3x2 + 20x −7
+has the value zero when x = −7; hence, (x + 7) is a factor.
+By further trial and error, the complete factorisation is
+(x + 7)(3x −1).
+(b) Cubic Expressions
+The method just used for the factorisation of quadratic expressions may also be used for
+polynomials having powers of x higher than two. In particular, it may be used for cubic
+expressions whose standard form is
+ax3 + bx2 + cx + d,
+where a, b, c and d are constants.
+EXAMPLES
+1. Factorise the cubic expression
+x3 + 3x2 −x −3
+assuming that there is at least one whole number value of x for which the expression
+has the value zero.
+Solution
+By trial and error, the cubic expression has the value zero when x = 1. Hence, by the
+Factor Theorem, (x −1) is a factor.
+Thus,
+x3 + 3x2 −x −3 ≡(x −1)Q(x)
+2

@@ -1,0 +1,146 @@
+Notes:
+(i) The framed elements indicate those for which the place sign is positive and hence no
+changes of sign are required to convert the minor of the corresponding elements of M into
+their cofactor. It is a good idea to work these out ﬁrst.
+(ii) The remaining four elements are those for which the place sign is negative and so the
+cofactor is minus the value of the minor in these cases. If these, too, are worked out together,
+there is less scope for making mistakes.
+(iii) It is important to remember that, in ﬁnding the elements of C, we do not multiply
+the cofactors of the elements in M by the elements themselves.
+The transpose of C now provides the adjoint matrix and hence the inverse as follows:
+M−1 =
+1
+| M |AdjM =
+1
+−17CT =
+1
+−17
+
+
+−4
+−3
+−1
+1
+5
+−4
+6
+−4
+−7
+
+.
+Thus, the solution of the simultaneous equations is given by
+
+
+x
+y
+z
+
+=
+1
+−17
+
+
+−4
+−3
+−1
+1
+5
+−4
+6
+−4
+−7
+
+
+
+
+1
+0
+13
+
+=
+1
+−17
+
+
+−17
+−51
+−85
+
+=
+
+
+1
+3
+5
+
+.
+That is,
+x = 1
+y = 3
+and
+z = 5.
+Note:
+Once again, the example should be regarded as a model solution to this type of problem but
+the student should not expect every exercise to yield whole number answers.
+9.3.5 EXERCISES
+1. Determine, where possible, the multiplicative inverses of the following matrices:
+(a)
+ 1
+5
+7
+9
+
+; (b)
+ −2
+1
+−6
+3
+
+; (c)
+ −1
+2
+1
+2
+
+;
+(d)
+
+
+1
+4
+−2
+−3
+2
+−7
+1
+0
+5
+
+; (e)
+
+
+6
+3
+1
+0
+−5
+2
+1
+1
+4
+
+; (f)
+
+
+11
+3
+5
+6
+2
+2
+10
+3
+4
+
+.
+9

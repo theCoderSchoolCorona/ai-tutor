@@ -1,0 +1,19 @@
+UNIT 13.16 - INTEGRATION APPLICATIONS 16
+CENTRES OF PRESSURE
+13.16.1 THE PRESSURE AT A POINT IN A LIQUID
+In the following diagram, we consider the pressure in a liquid at a point, P, whose depth
+below the surface of the liquid is z.
+6
+?
+z
+Surface
+P
+Ignoring atmospheric pressure, the pressure, p, at P is measured as the thrust acting upon
+unit area and is due to the weight of the column of liquid with height z above it.
+Hence,
+p = wz
+where w is the weight, per unit volume, of the liquid.
+Note:
+The pressure at P is directly proportional to the depth of P below the surface; and we shall
+assume that the pressure acts equally in all directions at P.
+1

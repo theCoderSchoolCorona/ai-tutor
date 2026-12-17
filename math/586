@@ -1,0 +1,39 @@
+Observations
+(i) The variable x must lie in the interval −1 ≤x ≤1;
+(ii) For each value of x in the interval −1 ≤x ≤1, the variable y has inﬁnitely many values
+which are spaced at regular intervals of π
+2.
+(iii) For each value of x in the interval −1 ≤x ≤1, there are only two possible values of dy
+dx,
+one of which is positive and the other negative.
+(iv) By restricting the discussion to the part of the graph from y = 0 to y = π, we may
+distinguish the results from those of the inverse sine function; and there will be only one
+value of y with one (negative) value of dy
+dx for each value of x in the interval −1 ≤x ≤1.
+The restricted part of the graph deﬁnes what is called the “principal value” of the inverse
+cosine function and is denoted by cos−1x using a lower-case c.
+Hence,
+d
+dx[cos−1x] = −
+1
+√
+1 −x2.
+10.6.4 THE DERIVATIVE OF AN INVERSE TANGENT
+We shall consider the formula
+y = Tan−1x
+and determine an expression for dy
+dx.
+Note:
+There is a special signiﬁcance in using the upper-case T in the formula; the reason will be
+explained later.
+The formula is equivalent to
+x = tan y,
+so we may say that
+dx
+dy = sec2y ≡1 + tan2y ≡1 + x2.
+Thus,
+dy
+dx =
+1
+1 + x2.
+4

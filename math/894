@@ -1,0 +1,35 @@
+Also,
+δS ≃∂S
+∂x δx + ∂S
+∂y δy + ∂S
+∂z δz,
+which gives
+δS ≃2(y + z)δx + 2(x + z)δy + 2(y + x)δz;
+and, on substituting x = 10, y = 12, z = 20, δx = ±0.05, δy = ±0.05 and δz = ±0.05,
+we obtain
+δS ≃±2(12 + 20)(0.05) ± 2(10 + 20)(0.05) ± 2(12 + 10)(0.05).
+The greatest error will occur when all the terms of the above expression have the same
+sign. Hence, the greatest error is given by
+δSmax ≃±8.4cms.2;
+and, since the originally calculated value was 1120, this represents a percentage error
+of approximately
+± 8.4
+1120 × 100 = ±0.75
+3. If
+w = x3z
+y4 ,
+calculate, approximately, the percentage error in w when x is too small by 3%, y is too
+large by 1% and z is too large by 2%.
+Solution
+We have
+δw ≃∂w
+∂x δx + ∂w
+∂y δy + ∂w
+∂z δz.
+That is,
+δw ≃3x2z
+y4 δx −4x3z
+y5 δy + x3
+y4 δz,
+where
+5

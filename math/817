@@ -1,0 +1,32 @@
+EXAMPLES
+1. Determine the radius of gyration, about the y-axis, of the arc of the circle whose equation
+is
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+From Example 1 in Section 13.10.3, we know that the Second Moment of the arc about
+the y-axis is equal to πa3
+4 .
+Also, the length of the arc is πa
+2 , which implies that the radius of gyration is
+s
+πa3
+4
+× 2
+πa = a
+√
+2.
+2. Determine the radius of gyration, about the y-axis, of the ﬁrst quadrant arc of the curve
+with parametric equations
+x = acos3θ,
+y = asin3θ.
+8

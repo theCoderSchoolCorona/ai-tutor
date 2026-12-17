@@ -1,0 +1,46 @@
+Note:
+Other Z-Transforms may be obtained, in the same way as in the above examples, from the
+deﬁnition.
+We list, here, for reference, a short table of standard Z-Transforms, including those already
+proven:
+A SHORT TABLE OF Z-TRANSFORMS
+{un}
+Z{un}
+Region of Existence
+{1}
+z
+z−1
+|z| > 1
+{an} (a constant)
+z
+z−a
+|z| > |a|
+{n}
+z
+(z−1)2
+|z| > 1
+n
+e−nT o
+(T constant)
+z
+z−e−T
+|z| > e−T
+sin nT (T constant)
+z sin T
+z2−2z cos T+1
+|z| > 1
+cos nT (T constant)
+z(z−cos T)
+z2−2z cos T+1
+|z| > 1
+1 for n = 0
+1
+All z
+0 for n > 0
+(Unit pulse sequence)
+0 for n = 0
+1
+z−a
+|z| > |a|
+{an−1} for n > 0
+4

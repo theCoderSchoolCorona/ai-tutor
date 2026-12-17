@@ -1,0 +1,62 @@
+From the technique of integration by substitution,
+Z b
+a
+2πxy
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx =
+Z t2
+t1
+2πxy
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+.dx
+dt dt,
+where t = t1 when x = a and t = t2 when x = b.
+We may conclude that the ﬁrst moment about the plane through the origin, perpendicular
+to the x-axis is given by
+First Moment = ±
+Z t2
+t1
+2πxy
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dx
+dt is positive or negative.
+(b) For an arc whose equation is
+x = g(y),
+contained between y = c and y = d, we may reverse the roles of x and y in the previous
+section so that the ﬁrst moment about a plane through the origin, perpendicular to the
+y-axis is given by
+Z d
+c
+2πyx
+v
+u
+u
+t1 +
+ dx
+dy
+!2
+dy.
+3

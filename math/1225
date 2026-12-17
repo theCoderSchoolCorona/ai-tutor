@@ -1,0 +1,45 @@
+UNIT 18.4 - STATISTICS 4
+THE PRINCIPLE OF LEAST SQUARES
+18.4.1 THE NORMAL EQUATIONS
+Suppose two variables, x and y, are known to obey a “straight line law” of the form
+y = a + bx, where a and b are constants to be found.
+Suppose also that, in an experiment to test this law, we obtain n pairs of values, (xi, yi),
+where i = 1,2,3,...,n.
+If the values xi are assigned values, they are likely to be free from error, whereas the
+observed values, yi will be subject to experimental error.
+The principle underlying the straight line of “best ﬁt” is that, in its most likely position,
+the sum of the squares of the y-deviations, from the line, of all observed points is a minimum.
+Using partial diﬀerentiation, it may be shown that
+n
+X
+i=1
+yi = na + b
+n
+X
+i=1
+xi
+−−−(1)
+and
+n
+X
+i=1
+xiyi = a
+n
+X
+i=1
+xi + b
+n
+X
+i=1
+x2
+i
+−−−(2).
+The statements (1) and (2) are two simultaneous equations which may be solved for a and
+b.
+They are called the “normal equations”.
+A simpler notation for the normal equations is
+Σ y = na + bΣ x
+and
+Σxy = aΣx + bΣ x2.
+By eliminating a and b in turn, we obtain the solutions
+1

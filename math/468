@@ -1,0 +1,93 @@
+Hence, if
+M =
+ a1
+b1
+a2
+b2
+
+,
+then,
+M−1 =
+1
+a1b2 −a2b1
+ b2
+−b1
+−a2
+a1
+
+.
+As before, we see that the matrix part of the result can be obtained by interchanging the
+diagonal elements of M and reversing the signs of the other two elements.
+EXAMPLE
+Use matrices to solve the simultaneous linear equations
+3x + y −z
+=
+1,
+x −2y + z
+=
+0,
+2x + 2y + z
+=
+13.
+Solution
+The equations can be written in the form MX = K, where
+M =
+
+
+3
+1
+−1
+1
+−2
+1
+2
+2
+1
+
+
+X =
+
+
+x
+y
+z
+
+
+and K =
+
+
+1
+0
+13
+
+.
+Initially, we must check that M is non-singluar by evaluating its determinant:
+| M |=
+
+3
+1
+−1
+1
+−2
+1
+2
+2
+1
+
+= 3(−2 −2) −1(1 −2) + (−1)(2 + 4) = −17.
+If C denotes the matrix of cofactors, then
+C =
+
+
+-4
+1
+6
+−3
+5
+−4
+-1
+−4
+-7
+
+.
+8

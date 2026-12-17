@@ -1,0 +1,61 @@
+Hence, the equation becomes
+(y −3)2 −9 + 3x = 10.
+That is,
+(y −3)2 = 19 −3x,
+or
+(y −3)2 = 4.
+
+−3
+4
+ 
+x −19
+3
+
+.
+Thus, the vertex lies at the point
+
+19
+3 , 3
+
+and the focus lies at the point
+
+19
+3 −3
+4, 3
+
+; that
+is,
+
+67
+12, 3
+
+.
+The parabola intersects the x-axis where y = 0, i.e.
+3x = 10,
+giving x = 10
+3 .
+The parabola intersects the y-axis where x = 0; that is,
+y2 −6y −10 = 0,
+which is a quadratic equation with solutions
+y = 6 ± √36 + 40
+2
+∼= 7.36 or −1.36
+-
+6
+x
+y
+O
+7.36
+−1.36
+10
+3
+r
+2. Use the parametric equations of the parabola
+x2 = 8y
+to determine its points of intesection with the straight line
+y = x + 6.
+Solution
+The parametric equations are x = 4t, y = 2t2.
+Substituting these into the equation of the straight line, we have
+2t2 = 4t + 6.
+5

@@ -1,0 +1,36 @@
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+The second moment of the semi-circular region about its diameter is πa4
+8 , from Example
+2 in the previous Unit, section 13.11.2.
+Also the position of the centroid, from Example 2 in Unit 13.7, section 13.7.4, is a
+distance of 4a
+3π from the diameter, along the radius which perpendicular to it.
+Hence,
+πa4
+8
+= Mg + πa2
+2 .
+4a
+3π
+2
+= Mg + 8a4
+9π2.
+That is,
+Mg = πa4
+8
+−8a4
+9π2.
+13.12.2 THE PERPENDICULAR AXIS THEOREM
+Suppose l1 and l2 are two straight lines, at right-angles to each other, in the plane of a region
+R with area A and suppose h1 and h2 are the perpendicular distances from these two lines,
+respectively, of an element δA in R.
+3

@@ -1,0 +1,29 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+EXAMPLES
+1. Determine the second moment of a rectangular region with sides of lengths, a and b,
+about the side of length b.
+Solution
+- x
+6
+y
+b
+a
+O
+The second moment about the y-axis is given by
+Z a
+0
+x2b dx =
+"x3b
+3
+#a
+0
+= 1
+3a3b.
+3

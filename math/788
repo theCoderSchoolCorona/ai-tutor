@@ -1,0 +1,32 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+For a narrow ‘strip’ of width, δx, and height, y, parallel to the y-axis, the volume of revolution
+will be a thin disc with volume πy2δx and all the elements of volume within it have the same
+perpendicular distance, x, from the plane about which moments are being taken.
+Hence the ﬁrst moment of this disc about the given plane is x times the volume of the disc;
+that is, x(πy2δx), implying that the total ﬁrst moment is given by
+lim
+δx→0
+x=b
+X
+x=a
+πxy2δx =
+Z b
+a
+πxy2 dx.
+Note:
+For the volume of revolution about the y-axis of a region in the ﬁrst quadrant, bounded by
+the y-axis, the lines y = c, y = d and the curve whose equation is
+x = g(y),
+we may reverse the roles of x and y so that the ﬁrst moment of the volume about a plane
+through the origin, perpendicular to the y-axis, is given by
+Z d
+c
+πyx2 dy.
+2

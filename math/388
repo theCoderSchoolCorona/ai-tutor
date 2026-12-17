@@ -1,0 +1,40 @@
+UNIT 8.1 - VECTORS 1 - INTRODUCTION TO VECTOR ALGEBRA
+8.1.1 DEFINITIONS
+1. A “scalar” quantity is one which has magnitude, but is not related to any direction in
+space.
+Examples: Mass, Speed, Area, Work.
+2. A “vector” quantity is one which is speciﬁed by both a magnitude and a direction in
+space.
+Examples: Velocity, Weight, Acceleration.
+3. A vector quantity with a ﬁxed point of application is called a “position vector”.
+4. A vector quantity which is restricted to a ﬁxed line of action is called a “line vector”.
+5. A vector quantity which is deﬁned only by its magnitude and direction is called a “free
+vector”.
+Note:
+Unless otherwise stated, all vectors in the remainder of these units will be free vectors.
+6. A vector quantity can be represented diagramatically by a directed straight line segment
+in space (with an arrow head) whose direction is that of the vector and whose length
+represents its magnitude according to a suitable scale.
+7. The symbols a, b, c, ...... will be used to denote vectors with magnitudes a,b,c.... but
+it is sometimes more convenient to use a notation such as AB which means the vector
+represented by the line segment drawn from the point A to the point B.
+Notes:
+(i) The magnitude of the vector AB, which is the length of the line AB can also be
+denoted by the symbol |AB|.
+(ii) The magnitude of the vector a, which is the number a, can also be denoted by the
+symbol |a|.
+
+>
+
+a
+A
+B
+8. A vector whose magnitude is 1 is called a “unit vector” and the symbol ba denotes a
+unit vector in the same direction as a. A vector whose magnitude is zero is called a
+“zero vector” and is denoted by O or O. It has indeterminate direction.
+9. Two (free) vectors a and b are said to be “equal” if they have the same magnitude
+and direction.
+Note:
+This means that two directed straight line segments which are parallel and equal in
+length may be regarded as representing exactly the same vector.
+1

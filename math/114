@@ -1,0 +1,32 @@
+UNIT 2.1 - SERIES 1 - ELEMENTARY PROGRESSIONS AND SERIES
+2.1.1 ARITHMETIC PROGRESSIONS
+The “sequence” of numbers,
+a, a + d, a + 2d, a + 3d, ...
+is said to form an “arithmetic progression”.
+The symbol a represents the “ﬁrst term”, the symbol d represents the “common diﬀer-
+ence” and the “n-th term” is given by the expression
+a + (n −1)d
+EXAMPLES
+1. Determine the n-th term of the arithmetic progression 15, 12, 9, 6,...
+Solution
+The n-th term is
+15 + (n −1)(−3) = 18 −3n.
+2. Determine the n-th term of the arithmetic progression
+8, 8.125, 8.25, 8.375, 8.5, ...
+Solution
+The n-th term is
+8 + (n −1)(0.125) = 7.875 + 0.125n.
+3. The 13th term of an arithmetic progression is 10 and the 25th term is 20; calculate
+(a) the common diﬀerence;
+(b) the ﬁrst term;
+(c) the 17th term.
+Solution
+Letting a be the ﬁrst term and d be the common diﬀerence, we have
+a + 12d = 10
+and
+a + 24d = 20.
+(a) Subtracting the ﬁrst of these from the second gives 12d = 10, so that the common
+diﬀerence d = 10
+12 = 5
+6 ≃0.83
+1

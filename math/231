@@ -1,0 +1,39 @@
+5.3.3 THE USE OF LOGARITHMIC GRAPH PAPER
+In Examples 4,5 and 6 in the previous section, it can be very tedious looking up on a
+calculator the logarithms of large sets of numbers. We may use, instead, a special kind of
+graph paper on which there is printed a logarithmic scale (see Unit 1.4) along one or both
+of the axis directions.
+0.1
+0.2
+0.3
+0.4
+1
+2
+3
+4
+10
+Eﬀectively, the logarithmic scale has already looked up the logarithms of the numbers as-
+signed to it provided these numbers are allocated to each “cycle” of the scale in successive
+powers of 10.
+Data which includes numbers spread over several diﬀerent successive powers of ten will need
+graph paper which has at least that number of cycles in the appropriate axis direction.
+For example, the numbers 0.03, 0.09, 0.17, 0.33, 1.82, 4.65, 12, 16, 20, 50 will need four
+cycles on the logarithmic scale.
+Accepting these restrictions, which make logarithmic graph paper less economical to use
+than ordinary graph paper, all we need to do is to plot the actual values of the variables
+whose logarithms we would otherwise have needed to look up. This will give the straight
+line graph from which we take the usual two sets of readings; these are then substituted into
+the form of the experimental equation which occurs immediately after taking logarithms of
+both sides.
+It will not matter which base of logarithms is being used since logarithms to two diﬀer-
+ent bases are proportional to each other anyway. The logarithmic graph paper does not,
+therefore, specify a base.
+EXAMPLES
+1. y = axb.
+Method
+(i) Taking logarithms (base 10), log10 y = log10 a + b log10 x.
+(ii) Plot a graph of y against x, both on logarithmic scales.
+(iii) Estimate the position of the “best straight line”.
+(iv) Read oﬀfrom the graph two sets of co-ordinates, (x1, y1) and (x2, y2), as far apart
+as possible.
+4

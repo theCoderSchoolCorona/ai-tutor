@@ -1,0 +1,54 @@
+Solution
+Z
+π
+2
+0
+cos xdx = [sin x]
+π
+2
+0 = sin π
+2 −sin 0 = 1.
+2. Evaluate the deﬁnite integral
+Z 3
+1 (2x + 1)2dx.
+Solution
+Using the method of integrating a function of a linear function, we obtain
+Z 3
+1 (2x + 1)2dx =
+"(2x + 1)3
+6
+#3
+1
+= 73
+6 −33
+6 ≃52.67
+Notes:
+(i) If we had decided to multiply out the integrand (2x + 1)2 before integrating, giving
+4x2 + 4x + 1,
+the integration process would have yielded the expression
+4x3
+3 + 2x2 + x,
+which diﬀers only from the previous result by the constant value 1
+6; students may like to
+check this. Hence the numerical result for the deﬁnite integral will be the same.
+(ii) An alternative method of evaluating the deﬁnite integral would be to make the substi-
+tution
+u = 2x + 1.
+But, whenever substitution is used for deﬁnite integrals, it is not necessary to return to the
+original variable at the end as long as the limits of integration are changed to the appropriate
+values for u.
+Replacing dx by dx
+dudu (that is, 1
+2du) and the limits x = 1 and x = 3 by u = 2 × 1 + 1 = 3
+and u = 2 × 3 + 1 = 7, respectively, we obtain
+Z 7
+3 u21
+2du =
+"u3
+6
+#7
+3
+= 73
+6 −33
+6 ≃52.67
+2

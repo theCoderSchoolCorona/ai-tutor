@@ -1,0 +1,110 @@
+which means that the determinant, J, is identically equal to zero.
+(b) Secondly, let us suppose that
+J ≡
+
+∂u
+∂x
+∂u
+∂y
+∂v
+∂x
+∂v
+∂y
+ ≡0,
+and attempt to prove that u(x, y) and v(x, y) are dependent.
+In theory, we could express v in terms of u and x by eliminating y between u(x, y) and
+v(x, y).
+We shall assume that
+v ≡A(u, x).
+By expressing ∂v
+∂x and ∂v
+∂y in terms of ∂u
+∂x and ∂u
+∂y, we may show that A(u, x) does not contain
+x.
+We have
+ ∂v
+∂x
+!
+y
+≡
+ ∂A
+∂u
+!
+x
+.
+ ∂u
+∂x
+!
+y
++
+ ∂A
+∂x
+!
+u
+and
+ ∂v
+∂y
+!
+x
+≡
+ ∂A
+∂u
+!
+x
+.
+ ∂u
+∂y
+!
+x
+.
+Hence, if the determinant, J, is identically equal to zero, we may say that
+
+
+∂u
+∂x
+
+y
+
+∂u
+∂y
+
+x
+
+∂A
+∂u
+
+x .
+
+∂u
+∂y
+
+y +
+
+∂A
+∂x
+
+u
+
+∂A
+∂u
+
+x .
+
+∂u
+∂y
+
+x
+ ≡0;
+and, on expansion, this gives
+ ∂u
+∂y
+!
+x
+.
+ ∂A
+∂x
+!
+u
+≡0.
+3

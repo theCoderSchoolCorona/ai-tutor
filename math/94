@@ -1,0 +1,40 @@
+UNIT 1.9 - ALGEBRA 9 - THE THEORY OF PARTIAL FRACTIONS
+1.9.1 INTRODUCTION
+The theory of partial fractions applies chieﬂy to the ratio of two polynomials in which the
+degree of the numerator is strictly less than that of the denominator. Such a ratio is called
+a “proper rational function”.
+For a rational function which is not proper, it is necessary ﬁrst to use long division of
+polynomials in order to express it as the sum of a polynomial and a proper rational function.
+RESULT
+A proper rational function whose denominator has been factorised into its irreducible factors
+can be expressed as a sum of proper rational functions, called “partial fractions”; the
+denominators of the partial fractions are the irreducible factors of the denominator in the
+original rational function.
+ILLUSTRATION
+From previous work on fractions, it can be veriﬁed that
+1
+2x + 3 +
+3
+x −1 ≡
+7x + 8
+(2x + 3)(x −1)
+and the expression on the left hand side may be interpretted as the decomposition into
+partial fractions of the expression on the right hand side.
+1.9.2 STANDARD TYPES OF PARTIAL FRACTION PROBLEM
+(a) Denominator of the given rational function has all linear factors.
+EXAMPLE
+Express the rational function
+7x + 8
+(2x + 3)(x −1)
+in partial fractions.
+Solution
+There will be two partial fractions each of whose numerator must be of lower degree than 1;
+i.e. it must be a constant
+We write
+7x + 8
+(2x + 3)(x −1) ≡
+A
+2x + 3 +
+B
+x −1.
+1

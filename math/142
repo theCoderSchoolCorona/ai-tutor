@@ -1,0 +1,37 @@
+Outline Proof:
+Suppose we think of ur and vr as the heights of two sets of rectangles, all with a common
+base-length of one unit.
+If the series
+∞
+X
+r=1
+vr
+is convergent it represents a ﬁnite total area of an inﬁnite number of rectangles.
+The series
+∞
+X
+r=1
+ur
+represents a smaller area and, hence, is also ﬁnite.
+A similar argument holds when
+∞
+X
+r=1
+wr
+is a divergent series and ur ≥wr.
+A divergent series of positive terms can diverge only to +∞so that the set of rectangles
+determined by ur generates an area that is greater than an area which is already inﬁnite.
+EXAMPLES
+1. Show that the series
+∞
+X
+r=1
+1
+r = 1 + 1
+2 + 1
+3 + 1
+4 + . .
+is divergent.
+Solution
+The given series may be written as
+6

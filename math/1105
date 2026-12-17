@@ -1,0 +1,37 @@
+which reduces to f(T), using note (ii) in the deﬁnition of the Dirac unit impulse function.
+16.6.2 THE LAPLACE TRANSFORM OF THE DIRAC UNIT IMPULSE
+FUNCTION
+RESULT
+L[δ(t −T)] = e−sT;
+and, in particular,
+L[δ(t)] = 1.
+Proof:
+From the deﬁnition of a Laplace Transform,
+L[δ(t −T) =
+Z ∞
+0
+e−stδ(t −T) dt.
+But, from the Theorem discussed above, with f(t) = e−st, we have
+L[δ(t −T)] = e−sT.
+EXAMPLES
+1. Solve the diﬀerential equation,
+3dx
+dt + 4x = δ(t),
+given that x = 0 when t = 0.
+Solution
+Taking the Laplace Transform of the diﬀerential equation,
+3sX(s) + 4X(s) = 1.
+That is,
+X(s) =
+1
+3s + 4 = 1
+3.
+1
+s + 4
+3
+.
+Hence,
+x(t) = 1
+3e−4t
+3 .
+3

@@ -1,0 +1,57 @@
+3. Determine the probability of obtaining exactly 2 ﬁves in 7 throws of a die.
+Solution
+q = 5
+6,
+p = 1
+6,
+n = 7,
+r = 2.
+Hence, the required probability is given by
+7C2.
+5
+6
+5
+.
+1
+6
+2
+= 7!
+5!2!.
+5
+6
+5
+.
+1
+6
+2
+≃0.234
+4. Determine the probability of throwing at most 2 sixes in 6 throws of a die.
+Solution
+The phrase “at most 2 sixes” means exactly 0, or exactly 1, or exactly 2. Hence, we
+add together the ﬁrst three terms in the expansion of (q + p)6, where q = 5
+6 and p = 1
+6.
+It may be shown that
+(q + p)6 = q6 + 6q5p + 15q4p2 + ......
+and, by substituting for q and p, the sum of the ﬁrst three terms turns out to be
+21875
+23328 ≃0.938
+5. It is known that 10% of certain components manufactured are defective. If a random
+sample of 12 such components is taken, what is the probability that at least 9 are
+defective ?
+Solution
+Firstly, we note how the information suggests that removal of components for exami-
+nation does not aﬀect the probability of 10%. This is reasonable, since our sample is
+almost certainly very small compared with all components in existence.
+Secondly, the probability of success in this example is 0.1, even though it refers to
+defective items, and hence the probability of failure is 0.9.
+Thirdly, using p = 0.1, q = 0.9, n = 12, we require the probabilities (added together)
+of exactly 9, 10, 11 or 12 defective items and these are the last four terms in the
+expansion of (q + p)n.
+That is,
+12C9.(0.9)3.(0.1)9 + 12C10.(0.9)2.(0.1)10 + 12C11.(0.9).(0.1)11 + (0.1)12 ≃1.658 × 10−7.
+Note:
+The use of the “binomial distribution” becomes very tedious when the number of trials
+is large and two other standard distributions (called the “normal distribution” and the
+“Poisson distribution”) can sometimes be used.
+3

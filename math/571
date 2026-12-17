@@ -1,0 +1,50 @@
+Diﬀerentiating both sides with respect to x and using the Product Rule gives
+1
+y
+dy
+dx = x.
+3
+3x + 2 + ln(3x + 2).1.
+Hence,
+dy
+dx = (3x + 2)x
+
+3x
+3x + 2 + ln(3x + 2)
+
+.
+(b) Products or Quotients with more than two elements
+We have already discussed the rules for diﬀerentiating products and quotients; but, in cer-
+tain cases, it is easier to make use of logarithmic diﬀerentiation. Essentially, we use this
+alternative method when a product or a quotient involves more than the two functions u(x)
+and v(x) mentioned earlier.
+We illustrate with examples:
+EXAMPLES
+1. Determine an expression for dy
+dx in the case when
+y = ex2. cos x.(x + 1)5.
+Solution
+Taking natural logarithms of both sides,
+ln y = x2 + ln(cos x) + 5 ln(x + 1).
+Diﬀerentiating both sides with respect to x,
+1
+y
+dy
+dx = 2x −sin x
+cos x +
+5
+x + 1.
+Hence,
+dy
+dx = ex2. cos x.(x + 1)5
+
+2x −tan x +
+5
+x + 1
+
+.
+2. Determine an expression for dy
+dx in the case when
+y = ex. sin x
+(7x + 1)4.
+6

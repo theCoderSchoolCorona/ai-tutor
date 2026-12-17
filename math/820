@@ -1,0 +1,47 @@
+6. Determine the radius of gyration about the x-axis of the arc of the circle given para-
+metrically by
+x = 5 cos θ,
+y = 5 sin θ,
+from θ = 0 to θ = π
+4.
+7. For the curve whose equation is
+9y2 = x(3 −x)2,
+show that
+dy
+dx = 1 −x
+2√x .
+Hence, determine, correct to three signiﬁcant ﬁgures, the radius of gyration, about the
+y-axis, of the ﬁrst quadrant arch of this curve.
+13.10.6 ANSWERS TO EXERCISES
+1.
+(a) 9
+√
+5
+2
+(b) 12
+√
+5.
+2.
+52
+9 ≃5.78
+3.
+1.29
+4.
+8.59
+5.
+Second moment =
+√
+10
+3
+Length =
+√
+10.
+6.
+k =
+s
+125(π −2)
+10π
+≃2.13
+7.
+k ≃1.68
+11

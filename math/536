@@ -1,0 +1,30 @@
+10.1.3 FUNCTIONS OF A LINEAR FUNCTION
+The notation
+f(ax + b),
+where a and b are constants, implies a known function, f(x), in which x has been replaced
+by the linear function ax + b.
+For example, if
+f(x) ≡3x2 −7x + 4,
+then,
+f(5x −1) ≡3(5x −1)2 −7(5x −1) + 4;
+but, in the applications of this kind of notation, it usually best to leave the expression in the
+bracketed form rather than to expand out the brackets and so lose any obvious connection
+between f(x) and f(ax + b).
+10.1.4 COMPOSITE FUNCTIONS (or Functions of a Function) IN GENERAL
+The symbol
+f[g(x)]
+implies a known function, f(x), in which x has been replaced by another known function,
+g(x).
+For example, if
+f(x) ≡x2 + 2x −5
+and
+g(x) ≡sin x,
+then,
+f[g(x)] ≡sin2x + 2 sin x −5;
+but we can observe also that
+g[f(x)] ≡sin(x2 + 2x −5),
+which is not identical to the ﬁrst result. Hence, in general,
+f[g(x)]̸ ≡g[f(x)].
+There are some exceptions to this, however, as in the case when
+f(x) ≡ex and g(x) ≡loge x,
+2

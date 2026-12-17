@@ -1,0 +1,41 @@
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+From an Example 1 in section 13.15.2, we know that the second moment of the surface
+about the x-axis is equal to 4πa4
+3 .
+Also, the total surface area is
+Z a
+0
+2πy
+s
+1 + x2
+y2 dx =
+Z a
+0
+2πa dx = 2πa2,
+which implies that
+k2 = 4πa4
+3
+×
+1
+2πa2
+= 2a2
+3 .
+The radius of gyration is thus given by
+k = a
+s
+2
+3.
+2. Determine the radius of gyration about the x-axis of the surface of revolution (about
+the x-axis) of the ﬁrst quadrant arc of the curve with parametric equations
+x = acos3θ,
+y = asin3θ.
+7

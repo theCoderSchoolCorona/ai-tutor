@@ -1,0 +1,40 @@
+UNIT 3.3 - TRIGONOMETRY
+APPROXIMATIONS AND INVERSE FUNCTIONS
+3.3.1 APPROXIMATIONS FOR TRIGONOMETRIC FUNCTIONS
+Three standard approximations for the functions sin θ, cos θ and tan θ respectively can be
+obtained from a set of results taken from the applications of Calculus. These are stated
+without proof as follows:
+sin θ = θ −θ3
+3! + θ5
+5! −θ7
+7! .....
+cos θ = 1 −θ2
+2! + θ4
+4! −θ6
+6! ......
+tan θ = θ + θ3
+3 + 2θ5
+15 + ......
+These results apply only if θ is in radians but, if θ is small enough for θ2 and higher
+powers of θ to be neglected, we conclude that
+sin θ ≃θ,
+cos θ ≃1,
+tan θ ≃θ.
+Better approximations are obtainable if more terms of the inﬁnite series are used.
+EXAMPLE
+Approximate the function
+5 + 2 cos θ −7 sin θ
+to a quartic polynomial in θ.
+Solution
+Using terms of the appropriate series up to and including the fourth power of θ, we deduce
+that
+5 + 2 cos θ −7 sin θ ≃5 + 2 −θ2 + θ4
+12 −7θ + 7θ3
+6
+= 1
+12
+h
+θ4 + 14θ3 −12θ2 −84θ + 84
+i
+.
+1

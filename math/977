@@ -1,0 +1,24 @@
+15.1.2 EXACT EQUATIONS
+The simplest kind of diﬀerential equation of the ﬁrst order is one which has the form
+dy
+dx = f(x).
+It is an elementary example of an “exact diﬀerential equation” because, to ﬁnd its
+solution, all that it is necessary to do is integrate both sides with respect to x.
+In other cases of exact diﬀerential equations, the terms which are not just functions of the
+independent variable only, need to be recognised as the exact derivative with respect to x of
+some known function (possibly involving both of the variables).
+The method will be illustrated by examples.
+EXAMPLES
+1. Solve the diﬀerential equation
+dy
+dx = 3x2 −6x + 5,
+subject to the boundary condition that y = 2 when x = 1.
+Solution
+By direct integration, the general solution is
+y = x3 −3x2 + 5x + C,
+where C is an arbitrary constant.
+From the boundary condition,
+2 = 1 −3 + 5 + C, so that C = −1.
+Thus the particular solution obeying the given boundary condition is
+y = x3 −3x2 + 5x −1.
+2

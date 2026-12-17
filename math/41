@@ -1,0 +1,40 @@
+(b) Negative Integer Indices
+Law No. 4
+a−1 = 1
+a
+Note:
+It has already been mentioned that a−1 means the same as
+1
+a; and the logic behind this
+statement is to maintain the basic Laws of Indices for negative indices as well as positive
+ones.
+For example
+am
+am+1 is clearly the same as 1
+a but, using Law No. 2 above, it could also be
+thought of as am−[m+1] = a−1.
+Law No. 5
+a−n = 1
+an
+Note:
+This time, we may observe that
+am
+am+n is clearly the same as
+1
+an; but we could also use Law
+No. 2 to interpret it as am−[m+n] = a−n
+Law No. 6
+a−∞= 0
+Note:
+Strictly speaking, no power of a number can ever be equal to zero, but Law No. 6 asserts that
+a very large negative power of a number a gives a very small value; the larger the negative
+power, the smaller will be the value.
+EXAMPLE
+Simplify the expression,
+x5y2z−3
+x−1y4z5 ÷ z2x2
+y−1 .
+Solution
+The expression becomes
+x5y2z−3xy−4z−5y−1z−2x−2 = x4y−3z−10.
+2

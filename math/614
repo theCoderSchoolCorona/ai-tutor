@@ -1,0 +1,27 @@
+-
+6
+x
+y
+O
+3
+2. Determine the stationary point on the graph whose equation is
+y = x2 −2x + 3.
+Solution:
+dy
+dx = 2x −2,
+which is equal to zero at the point where x = 1 and hence, y = 2.
+If x = 1 −ϵ, (for example, x = 1 −0.01 = 0.99), then dy
+dx < 0 and
+If x = 1 + ϵ, (for example, x = 1 + 0.01) = 1.01, then dy
+dx > 0.
+Hence, there is a local minimum at the point (1, 2).
+-
+6
+x
+y
+O
+1
+2
+3. Determine the stationary point on the graph whose equation is
+y = 5 + x3.
+5

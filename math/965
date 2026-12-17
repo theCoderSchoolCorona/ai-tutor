@@ -1,0 +1,36 @@
+(c) Determine the maximum value of the function,
+z ≡x2 + 3xy −5y2,
+subject to the constraint that 2x + 3y = 6.
+2. In the following exercises, use the Lagrange multiplier method:
+(a) Determine the maximum and minimum values of the function,
+w ≡x −2y + 5z,
+subject to the constraint that x2 + y2 + z2 = 30.
+(b) If x > 0, y > 0 and z > 0, determine the maximum value of the function,
+w ≡xyz,
+subject to the constraint that x + y + z2 = 16.
+(c) Determine the maximum value of the function,
+w ≡8x2 + 4yz −16z + 600,
+subject to the constraint that 4x2 + y2 + 4z2 = 16.
+14.11.4 ANSWERS TO EXERCISES
+1. (a) The minimum value is z = 1/2, and occurs when x = y = 1/2;
+(b) The maximum value is z ≃56.25, and occurs when x = y = 15/2;
+(c) The maximum value is z = 9, and occurs when x = 3 and y = 0.
+2. (a) The maximum value is 30, and occurs when x = 1, y = −2 and z = 5;
+The minimum value is −30, and occurs when x = −1, y = 2 and z = −5;
+(b) The maximum value is
+4096
+25
+√
+5 ≃73.27,
+and occurs when x = 32/
+√
+5, y = 32/
+√
+5 and z = 4/
+√
+5;
+(c) The maximum value is approximately 613.86, and occurs when x = 0, y = −2 and
+z =
+√
+3.
+10

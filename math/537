@@ -1,0 +1,41 @@
+whereupon we obtain
+f[g(x)] ≡eloge x ≡x
+and
+g[f(x)] ≡loge (ex) ≡x.
+The functions loge x and ex are said to be “inverses” of each other.
+10.1.5 INDETERMINATE FORMS
+Certain fractional expressions involving functions can become problematic if the values of
+the variable being substituted into them reduce them to either of the forms
+0
+0
+or
+∞
+∞.
+Both of these forms are meaningless or “indeterminate” and need to be dealt with using
+a concept called “limiting values”.
+(a) The Indeterminate Form 0
+0
+Suppose the fractional expression
+f(x)
+g(x)
+is such that both f(x) and g(x) take the value zero when x = α; that is, f(α) = 0 and
+g(α) = 0. It is impossible, therefore, to evaluate the fraction when x = α; but we may
+consider its values as x becomes increasingly close to α with out actually reaching it. The
+standard terminology is to say that “x tends to α”, written x →α, for short.
+We note that, by the Factor Theorem, discussed in Unit 1.8, (x −α) must be a factor of
+both numerator and denominator; and it turns out that, by cancelling this common factor
+(which is allowed if x is not going to reach α) we can assign a value to f(x)
+g(x) called a limiting
+value. It still will not be the value of this fraction at x = α, but represents the value it
+approaches as x tends to α. The result is denoted by
+lim
+x→α
+f(x)
+g(x).
+EXAMPLE
+Calculate
+lim
+x→1
+x −1
+x2 + 2x −3.
+3

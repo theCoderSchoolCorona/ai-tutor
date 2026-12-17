@@ -1,0 +1,38 @@
+13.14.2 THE RADIUS OF GYRATION OF A VOLUME
+Having calculated the second moment of a three-dimensional region about a certain axis, it
+is possible to determine a positive value, k, with the property that the second moment about
+the axis is given by V k2, where V is the total volume of the region.
+We simply divide the value of the second moment by V in order to obtain the value of k2
+and hence, the value of k.
+The value of k is called the “radius of gyration” of the given region about the given axis.
+Note:
+The radius of gyration eﬀectively tries to concentrate the whole volume at a single point
+for the purposes of considering second moments; but, unlike a centroid, this point has no
+speciﬁc location.
+EXAMPLES
+1. Determine the radius of gyration of a solid right-circular cylinder with height, h, and
+radius, a, about (a) its own axis and (b) one of its generators.
+Solution
+h
+r
+Using earlier examples, together with the volume, V = πa2h, the required radii of
+gyration are (a)
+q
+πa4h
+2
+÷ πa2h =
+a
+√
+2 and (b)
+q
+3πa4h
+2
+÷ πa2h = a
+q
+3
+2.
+2. Determine the radius of gyration of the volume of revolution about the x-axis of the
+region, bounded in the ﬁrst quadrant by the x-axis, the y-axis, the line x = 1 and the
+line whose equation is
+y = x + 1.
+3

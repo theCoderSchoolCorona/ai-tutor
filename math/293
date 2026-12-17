@@ -1,0 +1,89 @@
+EXAMPLES
+1. Sketch the graph of the equation
+r = 2 sin θ.
+Solution
+First we construct a table of values of r and θ, in steps of 15◦, from 0◦to 360◦.
+θ
+0◦
+15◦
+30◦
+45◦
+60◦
+75◦
+90◦
+105◦
+120◦
+135◦
+150◦
+165◦
+180◦
+195◦
+r
+0
+0.52
+1
+1.41
+1.73
+1.93
+2
+1.93
+1.73
+1.41
+1
+0.52
+0
+−0.52
+θ
+210◦
+225◦
+240◦
+255◦
+270◦
+285◦
+300◦
+315◦
+330◦
+345◦
+360◦
+r
+−1
+−1.41
+−1.73
+−1.93
+−2
+−1.93
+−1.73
+−1.41
+−1
+−0.52
+0
+  0.5
+  1
+  1.5
+  2
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Notes:
+(i) The curve, in this case, is a circle whose cartesian equation turns out to be
+x2 + y2 −2y = 0.
+(ii) The fact that half of the values of r are negative means, here, that the circle is
+described twice over. For example, the point (−0.52, 195◦) is the same as the point
+(0.52, 15◦).
+2. Sketch the graph of the following equations:
+(a)
+r = 2(1 + cos θ);
+(b)
+r = 1 + 2 cos θ;
+(c)
+r = 5 + 3 cos θ.
+2

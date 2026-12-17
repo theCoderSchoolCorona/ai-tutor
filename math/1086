@@ -1,0 +1,77 @@
+16.3.4 ANSWERS TO EXERCISES
+1. (a)
+X(s) =
+3s −5
+s2 −2s + 5,
+giving
+x(t) = et(3 cos 2t −sin 2t)
+t > 0;
+(b)
+X(s) =
+4
+s + 1
+2
++
+3
+(s + 1
+2)2,
+giving
+x(t) = 4e−1
+2t + 3te−1
+2t = e−1
+2 t[4 + 3t]
+t > 0;
+(c)
+X(s) = 27
+12.
+1
+s −2 + 39
+48.
+1
+s + 4 −1
+4. 1
+s2 −1
+16.1
+s,
+giving
+x(t) = 27
+12e2t + 39
+48e−4t −1
+4t −1
+16
+t > 0;
+(d)
+X(s) =
+1
+2
+(s −2)2 +
+3
+s −2 −
+2
+s + 2,
+giving
+x(t) = 1
+2te2t + 3e2t −2e−2t
+t > 0;
+(e)
+X(s) = 3
+2.
+s
+(s2 + 4)2 + 3
+8.1
+s + 5
+8.
+s
+s2 + 4 +
+2
+s2 + 4,
+giving
+x(t) = 3
+8t sin 2t + 3
+8 + 5
+8 cos 2t + sin 2t
+t > 0.
+2.
+x(t) = 3et −tet −1
+t > 0.
+7

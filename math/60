@@ -1,0 +1,27 @@
+UNIT 1.5 - ALGEBRA 5
+MANIPULATION OF ALGEBRAIC EXPRESSIONS
+1.5.1 SIMPLIFICATION OF EXPRESSIONS
+An algebraic expression will, in general, contain a mixture of alphabetical symbols together
+with one or more numerical quantities; some of these symbols and numbers may be bracketted
+together.
+Using the Language of Algebra and the Laws of Algebra discussed earlier, the method of
+simpliﬁcation is to remove brackets and collect together any terms which have the same
+format
+Some elementary illustrations are as follows:
+1. a + a + a + 3 + b + b + b + b + 8 ≡3a + 4b + 11.
+2. 11p2 + 5q7 −8p2 + q7 ≡3p2 + 6q7.
+3. a(2a −b) + b(a + 5b) −a2 −4b2 ≡2a2 −ab + ba + 5b2 −a2 −4b2 ≡a2 + b2.
+More frequently, the expressions to be simpliﬁed will involve symbols which represent both
+the constants and variables encountered in scientiﬁc work. Typical examples in pure math-
+ematics use symbols like x, y and z to represent the variable quantities.
+Further illustrations use this kind of notation and, for simplicity, we shall omit the full-stop
+type of multiplication sign between symbols.
+1. x(2x + 5) + x2(3 −x) ≡2x2 + 5x + 3x2 −x3 ≡5x2 + 5x −x3.
+2. x−1(4x −x2) −6(1 −3x) ≡4 −x −6 + 18x ≡17x −2.
+We need also to consider the kind of expression which involves two or more brackets multi-
+plied together; but the routine is just an extension of what has already been discussed.
+For example consider the expression
+(a + b)(c + d).
+Taking the ﬁrst bracket as a single item for the moment, the Distributive Law gives
+(a + b)c + (a + b)d.
+1

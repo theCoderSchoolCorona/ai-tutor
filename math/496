@@ -1,0 +1,51 @@
+|A −λI| =
+
+a1 −λ
+b1
+c1
+a2
+b2 −λ
+c2
+a3
+b3
+c3 −λ
+
+= 0.
+This equation will give, on expansion, a cubic equation in λ called the “characteristic
+equation” of A. Its left-hand side is called the “characteristic polynomial” of A.
+The characteristic equation of a 3 × 3 matrix, being a cubic equation, will (in general) have
+three solutions.
+EXAMPLES
+1. Determine the eigenvalues and eigenvectors of the matrix
+A =
+ 2
+4
+5
+3
+
+.
+Solution
+(a) The eigenvalues
+The characteristic equation is given by
+0 = |A −λI| =
+
+2 −λ
+4
+5
+3 −λ
+ = λ2 −5λ −14 = (λ + 2)(λ −7).
+The eigenvalues are therefore λ = −2 and λ = 7.
+(b) The eigenvectors
+Case 1. λ = −2
+We require to solve the equation x + y = 0,
+giving x : y = −1 : 1 and a corresponding eigenvector
+X = α
+ −1
+1
+
+,
+where α is any non-zero scalar.
+Case 2. λ = 7
+We require to solve the equation 5x −4y = 0,
+giving x : y = 4 : 5 and a corresponding eigenvector
+3

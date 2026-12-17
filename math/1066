@@ -1,0 +1,57 @@
+THE USE OF A TABLE OF LAPLACE TRANSFORMS AND RULES
+For the purposes of these Units, the following brief table may be used to determine the
+Laplace Transforms of functions of t without having to use integration:
+f(t)
+L[f(t)] = F(s)
+K (a constant)
+K
+s
+e−at
+1
+s+a
+tn
+n!
+sn+1
+sin at
+a
+s2+a2
+sinhat
+a
+s2−a2
+cos at
+s
+s2+a2
+coshat
+s
+s2−a2
+te−at
+1
+(s+a)2
+t sin at
+2as
+(s2+a2)2
+t cos at
+(s2−a2)
+(s2+a2)2
+sin at −at cos at
+2a3
+(s2+a2)2
+16.1.4 FURTHER LAPLACE TRANSFORM RULES
+1.
+L
+"dx
+dt
+#
+= sX(s) −x(0).
+2.
+L
+"d2x
+dt2
+#
+= s2X(s) −sx(0) −x′(0) or s[sX(s) −x(0)] −x′(0).
+3. The Initial Value Theorem
+lim
+t→0 f(t) = lim
+s→∞sF(s),
+provided that the indicated limits exist.
+7

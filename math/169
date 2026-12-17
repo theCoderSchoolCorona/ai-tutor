@@ -1,0 +1,33 @@
+and so cosθ, like sinθ, is a periodic function with primitive period 2π
+We may also observe that
+cos(−θ) ≡cos θ
+which makes cosθ what is called an “even function”.
+3. y = tan θ
+6
+π
+2
+π
+0
+−π
+2
+−π
+x -
+y
+This time, the graph illustrates that
+tan(θ + π) ≡tan θ
+which implies that tanθ is a periodic function with primitive period π.
+We may also observe that
+tan(−θ) ≡−tan θ
+which makes tanθ an “odd function”.
+3.2.2 GRAPHS OF MORE GENERAL TRIGONOMETRIC
+FUNCTIONS
+In scientiﬁc work, it is possible to encounter functions of the form
+Asin(ωθ + α) and Acos(ωθ + α)
+where ω and α are constants.
+We may sketch their graphs by using the information in the previous examples 1. and 2.
+EXAMPLES
+1. Sketch the graph of
+y = 5 cos(θ −π).
+Solution
+The important observations to make ﬁrst are that
+2

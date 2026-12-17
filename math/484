@@ -1,0 +1,84 @@
+UNIT 9.5 - MATRICES 5 - CONSISTENCY AND RANK
+9.5.1 THE CONSISTENCY OF SIMULTANEOUS LINEAR EQUATIONS
+Introduction
+Methods of solving simultaneous linear equations in earlier Units have already shown that
+some sets of equations cannot be solved to give a unique solution. The Gaussian Elimination
+method described in Unit 9.4 is able to detect such situations as illustrated in the work below:
+ILLUSTRATION 1.
+Suppose, ﬁrstly, that we were required to investigate the solution of the simultaneous linear
+equations
+3x −y + z
+=
+1,
+2x + 2y −5z
+=
+0,
+5x + y −4z
+=
+7.
+The Gaussian Elimination solution, with check column, proceeds as follows
+3
+-1
+1
+1
+4
+2
+2
+-5
+0
+-1
+5
+1
+-4
+7
+9
+R1 →R1 −R2
+1
+-3
+6
+1
+5
+2
+2
+-5
+0
+-1
+5
+1
+-4
+7
+9
+R2 →R2 −2R1 and R3 →R3 −5R1
+1
+-3
+6
+1
+5
+0
+8
+-17
+-2
+-11
+0
+16
+-34
+2
+-16
+R3 →R3 −2R2
+1
+-3
+6
+1
+5
+0
+8
+-17
+-2
+-11
+0
+0
+0
+6
+6
+The third line seems to imply that 0.z = 6; that is, 0 = 6 which is impossible.
+1

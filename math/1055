@@ -1,0 +1,58 @@
+whereupon, equating the matrix coeﬃcients of te−t and e−t, we obtain
+−Q = MQ and Q −P = MP + N.
+The ﬁrst of these conditions shows that Q is an eigenvector of the matrix M corresponding
+the eigenvalue −1 and so, from earlier work,
+Q = k
+ 1
+−1
+
+for any constant k.
+Also,
+(M + I)P = Q −N;
+or, in more detail,
+ 1
+1
+−4
+−4
+
+.
+ p1
+p2
+
+= k
+ 1
+−1
+
+−
+ 0
+1
+
+.
+Hence,
+p1 + p2
+=
+k,
+−4p1 −4p2
+=
+−k −1.
+Using p1 + p2 = k and p1 + p2 = k+1
+4 , we deduce that k = 1
+3 and that the matrix P is given
+by
+P =
+
+l
+1
+3 −l
+
+= 1
+3
+ 0
+1
+
++ l
+ 1
+−1
+
+for any number, l.
+7

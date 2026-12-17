@@ -1,0 +1,29 @@
+-
+6
+P0
+P1
+x0
+x1
+x
+y
+O
+The gradient, m0, at P0, is given by
+m0 = f(x0, y0).
+The gradient, m1, at P1, is given approximately by
+m1 = f(x0 + δx, y0 + δy0),
+where δy0 = f(x0, y0)δx.
+Note:
+We cannot call y0 +δy0 by the name y1, as we did with the unmodiﬁed method, because this
+label is now reserved for the new and better approximation at x = x0 + δx.
+The average gradient, between P0 and P1, is given by
+m∗
+0 = 1
+2(m0 + m1).
+Hence, our approximation to y at the point P1 is given by
+y1 = y0 + m∗
+0δx.
+Similarly, we proceed from y1 to y2, and so on until we reach yn.
+In general, the intermediate values of y are given by
+yi+1 = yi + m∗
+i δx.
+4

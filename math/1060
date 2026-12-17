@@ -1,0 +1,43 @@
+UNIT 16.1 - LAPLACE TRANSFORMS 1 - DEFINITIONS AND RULES
+16.1.1 INTRODUCTION
+The theory of “Laplace Transforms” to be discussed in the following notes will be for
+the purpose of solving certain kinds of “diﬀerential equation”; that is, an equation which
+involves a derivative or derivatives.
+The particular diﬀerential equation problems to be encountered will be limited to the two
+types listed below:
+(a) Given the “ﬁrst order linear diﬀerential equation with constant coeﬃcients”,
+adx
+dt + bx = f(t),
+together with the value of x when t = 0 (that is, x(0)), determine a formula for x in terms
+of t, which does not include any derivatives.
+(b) Given the “second order linear diﬀerential equation with constant coeﬃcients”,
+ad2x
+dt2 + bdx
+dt + cx = f(t),
+together with the values of x and dx
+dt when t = 0 (that is, x(0) and x′(0)), determine a formula
+for x in terms of t which does not include any derivatives.
+Roughly speaking, the method of Laplace Transforms is used to convert a calculus problem
+(the diﬀerential equation) into an algebra problem (frequently an exercise on partial fractions
+and/or completing the square).
+The solution of the algebra problem is then fed backwards through what is called an “Inverse
+Laplace Transform” and the solution of the diﬀerential equation is obtained.
+LAPLACE
+'
+&
+$
+%
+'
+&
+$
+%
+CALCULUS
+ALGEBRA
+-
+
+-
+
+The background to the development of Laplace Transforms would be best explained using
+certain other techniques of solving diﬀerential equations which may not have been part of
+earlier work. This background will therefore be omitted here.
+1

@@ -1,0 +1,52 @@
+(b)
+L[f ′′(t)] = s2L[f(t)] −sf(0) −f ′(0).
+Proof:
+Treating f ′′(t) as the ﬁrst derivative of f ′(t), we have
+L[f ′′(t)] = sL[f ′(t)] −f ′(0),
+which gives the required result on substituting from (a) the expression for L[f ′(t)].
+Alternative Forms (Using L[x(t)] = X(s)):
+(i)
+L
+"dx
+dt
+#
+= sX(s) −x(0).
+(ii)
+L
+"d2x
+dt2
+#
+= s2X(s) −sx(0) −x′(0) or s[sX(s) −x(0)] −x′(0).
+3. THE (First) SHIFTING THEOREM
+L[e−atf(t)] = F(s + a).
+Proof:
+L[e−atf(t)] =
+Z ∞
+0
+e−ste−atf(t) dt =
+Z ∞
+0
+e−(s+a)tf(t) dt,
+which can be regarded as the eﬀect of replacing s by s + a in L[f(t)]. In other words,
+F(s + a).
+Notes:
+(i) Sometimes, this result is stated in the form
+L[ebtf(t)] = F(s −b)
+but, in science and engineering, the exponential is more likely to be a decaying expo-
+nential.
+(ii) There is, in fact, a Second Shifting Theorem, encountered in more advanced courses;
+but we do not include it in this Unit (see Unit 16.5).
+EXAMPLE
+Determine the Laplace Transform of the function, e−2t sin 3t.
+Solution
+First of all, we note that
+L[sin 3t] =
+3
+s2 + 32 =
+3
+s2 + 9.
+Replacing s by (s + 2) in this result, the First Shifting Theorem gives
+L[e−2t sin 3t] =
+3
+(s + 2)2 + 9.
+5

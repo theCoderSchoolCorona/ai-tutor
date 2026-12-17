@@ -1,0 +1,117 @@
+3. Solve the linear diﬀerence equation
+un+2 + 2un = 0
+given that u0 = 1 and u1 =
+√
+2.
+Solution
+First of all, using the second shifting theorem,
+Z{un+2} = z2Z{un} −z2 −z
+√
+2.
+Taking the Z-Transform of the diﬀerence equation, we obtain
+z2Z{un} −z2 −z
+√
+2 + 2Z{un} = 0,
+which, on rearrangement, gives
+Z{un} = z2 + z
+√
+2
+z2 + 2
+≡z.z +
+√
+2
+z2 + 2 ≡z.
+z +
+√
+2
+(z + j
+√
+2)(z −j
+√
+2).
+Using partial fractions,
+Z{un} = z
+"
+√
+2(1 + j)
+j2
+√
+2(z −j
+√
+2) +
+√
+2(1 −j)
+−j2
+√
+2(z + j
+√
+2)
+#
+≡z.
+"
+(1 −j)
+2(z −j
+√
+2) +
+(1 + j)
+2(z + j
+√
+2)
+#
+,
+so that
+{un} ≡
+1
+2(1 −j)(j
+√
+2)n + 1
+2(1 + j)(−j
+√
+2)n
+
+≡
+1
+2(
+√
+2)n [(1 −j)(j)n + (1 + j)(−j)n]
+
+≡
+1
+2(
+√
+2)n h√
+2e−j π
+4 .ej nπ
+2 +
+√
+2ej π
+4 .e−j nπ
+2
+i
+≡
+1
+2(
+√
+2)n+1
+
+ej (2n−1)π
+4
++ e−j (2n−1)π
+4
+
+≡
+(1
+2(
+√
+2)n+1.2 cos (2n −1)π
+4
+)
+≡
+(
+(
+√
+2)n+1 cos (2n −1)π
+4
+)
+.
+5

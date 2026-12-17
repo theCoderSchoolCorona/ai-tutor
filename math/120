@@ -1,0 +1,34 @@
+The sum to inﬁnity of a geometric series.
+In a geometric series with n terms, suppose that the value of the common ratio, r, is numer-
+ically less than 1. Then the higher the value of n, the smaller the numerical value of rn, to
+the extent that, as n approaches inﬁnity, rn approaches zero.
+We conclude that, although it not possible to reach the end of a geometric series which has
+an inﬁnite number of terms, its sum to inﬁnity may be given by
+S∞=
+a
+1 −r.
+EXAMPLES
+1. Determine the sum to inﬁnity of the geometric series
+5 −1 + 1
+5 −. . .
+Solution
+The sum to inﬁnity is
+5
+1 + 1
+5
+= 25
+6 ≃4.17
+2. The yearly output of a silver mine is found to be decreasing by 25% of its previous
+year’s output. If, in a certain year, its output was £25,000, what could be reckoned as
+its total future output ?
+Solution
+The total output, in pounds, for subsequent years will be given by
+25000 × 0.75 + 25000 × (0.75)2 + 25000 × (0.75)3 + ... = 25000 × 0.75
+1 −0.75
+= 75000.
+2.1.5 MORE GENERAL PROGRESSIONS AND SERIES
+Introduction
+Not all progressions and series encountered in mathematics are either arithmetic or geometric.
+For instance:
+12, 22, 32, 42, ......, n2
+7

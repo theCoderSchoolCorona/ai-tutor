@@ -1,0 +1,34 @@
+The fourth term does not aﬀect the ﬁfth decimal place in the sum of the ﬁrst three terms;
+and so
+sin
+π
+4 + 0.01
+
+≃1
+√
+2 × 1.00995 ≃0.71414
+11.5.4 EXERCISES
+1. Determine the ﬁrst three non-vanishing terms of the Maclaurin’s series for the function
+sec x.
+2. Determine the Maclaurin’s series for the function tan x as far as the term in x5.
+3. Determine the Maclaurin’s series for the function ln(1 + ex) as far as the term in x4.
+4. Use the Maclaurin’s series for the function ex to deduce the expansion, in ascending
+powers of x of the function e−x and then use these two series to obtain the expansion,
+in ascending powers of x, of the functions
+(a)
+ex + e−x
+2
+(≡cosh x);
+(b)
+ex −e−x
+2
+(≡sinh x).
+5. Use the Maclaurin’s series for the function cos x and the Binomial Series for the function
+1
+1+x to obtain the expansion of the function
+cos x
+1 + x
+in ascending powers of x as far as the term in x4.
+6. From the Maclaurin’s series for the function cos x, deduce the expansions of the functions
+cos 2x and sin2x as far as the term in x4.
+8

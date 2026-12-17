@@ -1,0 +1,37 @@
+Proof:
+If λ is any eigenvalue of A, then AX = λX.
+Hence,
+(A + kI)X = AX + kX = λX + kX = (λ + k)X.
+(vii) A matrix is singular (|A| = 0) if and only if at least one eigenvalue is equal
+to zero.
+Proof:
+(a) If X is an eigenvector corresponding to an eigenvalue, λ = 0, then AX = λX = [0].
+From the theory of homogeneous linear equations (see Unit 7.4), it follows that |A| = 0.
+(b) Conversely, if |A| = 0, the homogeneous system AX = [0] has a solution for X other than
+X = [0]. Hence, at least one eigenvalue must be zero.
+(viii) If A is an orthogonal matrix (AAT = I), then every eigenvalue is either +1
+or −1.
+Proof:
+The statement AAT = I can be written A−1 = AT so that, by (i) and (ii), the eigenvalues
+of A are equal to their own reciprocals.
+That is, they must have values +1 or −1.
+(ix) If the elements of a matrix below the leading diagonal or the elements
+above the leading diagonal are all equal zero, then the eigenvalues are equal to
+the diagonal elements.
+ILLUSTRATION
+An “upper-triangular matrix”, A, of order 3 × 3, has the form
+A =
+
+
+a1
+b1
+c1
+0
+b2
+c2
+0
+0
+c3
+
+.
+3

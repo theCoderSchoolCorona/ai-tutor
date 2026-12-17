@@ -1,0 +1,61 @@
+Summary
+The curvature at any point of a circle is numerically equal to the reciprocal of the radius.
+11.3.2 CURVATURE IN CARTESIAN CO-ORDINATES
+Given a curve whose equation is y = f(x), suppose P(x, y) and Q(x + δx, y + δy) are two
+neighbouring points on it which are separated by a distance of δs along the curve.
+O
+-
+6
+P(x, y)
+Q(x + δx, y + δy)
+
+
+
+
+
+
+
+
+
+
+θ
+x
+y
+δx
+δy
+δs
+In this diagram, we may observe that
+dy
+dx = lim
+δx→0
+δy
+δx = tan θ
+and also that
+dx
+ds = lim
+δs→0
+δx
+δs = cos θ.
+The curvature may therefore be evaluated as follows:
+dθ
+ds = dθ
+dx.dx
+ds = dθ
+dx. cos θ.
+But,
+dθ
+dx = d
+dx
+"
+tan−1 dy
+dx
+#
+=
+1
+1 +
+
+dy
+dx
+2.d2y
+dx2.
+3

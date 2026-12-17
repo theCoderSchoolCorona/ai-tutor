@@ -1,0 +1,30 @@
+UNIT 12.1 - INTEGRATION 1 - ELEMENTARY INDEFINITE INTEGRALS
+12.1.1 THE DEFINITION OF AN INTEGRAL
+In Diﬀerential Calculus, we are given functions of x and asked to obtain their derivatives;
+but, in Integral Calculus, we are given functions of x and asked what they are the derivatives
+of. The process of answering this question is called “integration”.
+In other words integration is the reverse of diﬀerentiation.
+DEFINITION
+Given a function f(x), another function, z, such that
+dz
+dx = f(x)
+is called an integral of f(x) with respect to x.
+Notes:
+(i) The above deﬁnition refers to an integral of f(x) rather than the integral of f(x). This
+is because, having found a possible function, z, such that
+dz
+dx = f(x),
+z + C is also an integral for any constant value, C.
+(ii) We call z + C the “indeﬁnite integral of f(x) with respect to x” and we write
+Z
+f(x)dx = z + C.
+(iii) C is an arbitrary constant called the “constant of integration”.
+(iv) The symbol dx does not denote a number; it is to be taken as a label indicating the
+variable with respect to which we are integrating. It may seem obvious that this will be x,
+but it could happen, for instance, that x is already dependent upon some other variable, t, in
+which case it would be vital to indicate the variable with respect to which we are integrating.
+(v) In any integration problem, the function being integrated is called the “integrand”.
+Result:
+Two functions z1 and z2 are both integrals of the same function f(x) if and only if they diﬀer
+by a constant.
+1

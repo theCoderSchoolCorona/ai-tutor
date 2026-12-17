@@ -1,0 +1,38 @@
+and so
+X
+R
+r2
+l δV =
+X
+R
+r2
+gδV +
+X
+R
+d2δV + 2d
+X
+R
+hδV.
+Finally, the expression
+X
+R
+hδV
+represents the ﬁrst moment of R about a plane through the centroid, which is perpendicular
+to the plane containing l and g. Such ﬁrst moment will be zero and hence,
+Ml = Mg + V d2.
+EXAMPLE
+Determine the second moment of a solid right-circular cylinder about one of its generators
+(that is, a line in the surface, parallel to the central axis).
+Solution
+h
+r
+The second moment of the cylinder about the central axis was shown, in Unit 13.13, section
+13.13.2, to be πa4h
+2 ; and, since this axis and the generator are a distance a apart, the required
+second moment is given by
+πa4h
+2
++ (πa2h)a2 = 3πa4h
+2
+.
+2

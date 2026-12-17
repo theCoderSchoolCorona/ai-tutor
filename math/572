@@ -1,0 +1,43 @@
+Solution
+Taking natural logarithms of both sides,
+ln y = x + ln(sin x) −4 ln(7x + 1).
+Diﬀerentiating both sides with respect to x,
+1
+y
+dy
+dx = 1 + cos x
+sin x −4.
+7
+7x + 1.
+Hence,
+dy
+dx = ex. sin x
+(7x + 1)4
+
+1 + cot x −
+28
+7x + 1
+
+.
+Note:
+In all examples on logarithmic diﬀerentiation, the original function will appear as a factor
+at the beginning of its derivative.
+10.4.4 EXERCISES
+1. Diﬀerentiate the following functions with respect to x:
+(a)
+sin x. cos x;
+(b)
+(x2 + 3). sin 2x;
+(c)
+x.(x2 + 1)
+1
+2;
+(d)
+x2 ln(1 −2x).
+2. Diﬀerentiate the following functions with respect to x:
+(a)
+cos x
+sin x
+(that is,
+cot x);
+7

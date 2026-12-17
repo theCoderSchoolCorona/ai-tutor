@@ -1,0 +1,49 @@
+the equation of the curve. Then, in the polynomial equation obtained, we equate to zero
+the two leading coeﬃcents; (that is, the coeﬃecients of the highest two powers of x) and
+solve for m and c.
+EXAMPLE
+Determine the equations of the asymptotes to the hyperbola
+x2
+a2 −y2
+b2 = 1.
+Solution
+Substituting y = mx + c gives
+x2
+a2 −(mx + c)2
+b2
+= 1.
+That is,
+x2
+ 1
+a2 −m2
+b2
+!
+−2mcx
+b2
+−c2
+b2 −1 = 0.
+Equating to zero the two leading coeﬃcients; that is, the coeﬃcients of x2 and x, we obtain
+1
+a2 −m2
+b2 = 0 and
+2mc
+b2
+= 0.
+No solution is obtainable if we let m = 0 in the second of these statements since it would
+imply
+1
+a2 = 0 in the ﬁrst statement, which is impossible. Therefore we must let c = 0 in the
+second statement, and m = ± b
+a in the ﬁrst statement.
+The asymptotes are therefore
+y = ±b
+ax.
+In other words,
+x
+a −y
+b = 0 or
+x
+a + y
+b = 0,
+as used earlier in the section on the hyperbola.
+5

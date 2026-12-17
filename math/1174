@@ -1,0 +1,44 @@
+Using
+y0 = 1, x0 = 1, z0 = 1,
+we obtain
+y1 = 0.43, x1 = 1.4, z1 = 2.57,
+y2 = 0.59, x2 = 1.2, z2 = 2.91,
+y3 = 0.67, x3 = 1.1, z3 = 2.78
+This is now enough to conclude that x = 1, y = 1, z = 3 to the nearest whole number
+though, this time, they are not the exact solutions.
+17.5.3 THE GAUSS-SEIDEL ITERATION
+This method diﬀers from the Gauss-Jacobi Iteration in that successive approximations are
+used within each step as soon as they become available.
+It turns out that the rate of convergence of this method is usually faster than that of the
+Gauss-Jacobi method.
+The scheme of the calculations is according to the following pattern:
+xn+1
+=
+1
+a1
+(k1
+−b1yn −c1zn) ,
+yn+1
+=
+1
+b2
+(k2 −a2xn+1
+−c2zn) ,
+zn+1
+=
+1
+c3
+(k3 −a3xn+1 −b3yn+1
+) .
+EXAMPLES
+1. Use the Gauss-Seidel method to solve the simultaneous linear equations
+5x + y −z
+=
+4,
+x + 4y + 2z
+=
+15,
+x −2y + 5z
+=
+12.
+4

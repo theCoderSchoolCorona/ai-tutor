@@ -1,0 +1,63 @@
+This gives
+(s2 + 4s −3)X(s) =
+4
+s −1 + s + 2.
+Therefore,
+X(s) ≡
+4
+(s −1)(s2 + 4s −3) +
+s + 2
+s2 + 4s −3.
+Applying the principles of partial fractions,
+4
+(s −1)(s2 + 4s −3) ≡
+A
+s −1 +
+Bs + C
+s2 + 4s −3.
+Hence,
+4 ≡A(s2 + 4s −3) + (Bs + C)(s −1).
+Substituting s = 1, we obtain
+4 = 2A;
+that is, A = 2.
+Equating coeﬃcients of s2 on both sides,
+0 = A + B,
+so that B = −2.
+Equating constant terms on both sides,
+4 = −3A −C,
+so that C = −10.
+Thus, in total,
+X(s) ≡
+2
+s −1 +
+−s −8
+s2 + 4s −3 ≡
+2
+s −1 +
+−s −8
+(s + 2)2 −7
+or
+X(s) ≡
+2
+s −1 −
+s + 2
+(s + 2)2 −7 −
+6
+(s + 2)2 −7.
+Finally,
+x(t) = 2et −e−2tcosht
+√
+7 −6
+√
+7e−2tsinht
+√
+7
+t > 0.
+16.3.2 THE GENERAL SOLUTION OF A DIFFERENTIAL EQUATION
+On some occasions, we may either be given no boundary conditions at all; or else the bound-
+ary conditions given do not tell us the values of x(0) and x′(0).
+In such cases, we simply let x(0) = A and x′(0) = B to obtain a solution in terms of A and
+B called the ”general solution”.
+If any non-standard boundary conditions are provided, we then substitute them into the
+general solution to obtain particular values of A and B.
+4

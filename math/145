@@ -1,0 +1,43 @@
+us+1
+us
+< h, us+2
+us+1
+< h, us+3
+us+2
+< h, . . .
+That is,
+us+1 < hus, us+2 < hus+1, us+3 < hus+2, . . .,
+which gives
+us+1 < hus, us+2 < h2us, us+3 < h3us, . . .
+But, since L < h < 1,
+hus + h2us + h3us + . . .
+is a convergent geometric series; therefore, by the Comparison Test,
+us+1 + us+2 + us+3 + . . . =
+∞
+X
+r=1
+us+r converges,
+implying that the original series converges also.
+(iii) If L = 1, there will be no conclusion since we have already encountered examples of
+both a convergent series and a divergent series which give L = 1.
+In particular,
+∞
+X
+r=1
+1
+r
+is divergent and gives
+lim
+r→∞
+ur+1
+ur
+= lim
+r→∞
+r
+r + 1 = lim
+r→∞
+1
+1 + 1
+r
+= 1.
+9

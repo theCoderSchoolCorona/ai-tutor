@@ -1,0 +1,67 @@
+For example, suppose that
+A =
+
+
+a1
+b1
+a2
+b2
+a3
+b3
+
+.
+Then, post-multiplying by I2, it is easily checked that
+AI2 = A.
+Similarly, pre-multiplying by I3, it is easily checked that
+I3A = A.
+In general, if A is of order m × n, then
+AIn = ImA = A.
+9.2.5 EXERCISES
+1. If A =
+ 1
+−3
+2
+4
+0
+1
+
+, B =
+ 4
+3
+2
+−1
+0
+2
+
+and C =
+ −1
+4
+−2
+0
+1
+0
+
+,
+determine the elements of the following matrices:
+(a) A + 2B; (b) A + 2B - 3C; (c) 3AT −BT.
+2. Remove a common factor from each of the following matrices in order to express it as
+the product of a number and a matrix:
+(a)
+
+8
+−4
+−32
+16
+
+; (b)
+ −x3
+−x2
+x2
+−4x2
+
+.
+3. State the order of the product matrix in each of the following cases:
+(a) A1×2.B2×2; (b) A3×1.B1×2; (c) A4×3.B3×5.
+4. For the matrices A2×2, B2×3, C3×3 and D2×4, which of the following products are deﬁned.
+(a) A.B; (b) B.C; (c) C.D; (d) A.C; (e) A.D.
+5

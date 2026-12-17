@@ -1,0 +1,54 @@
+Solution
+Z
+sin3x dx =
+Z
+sin2x. sin x dx.
+That is,
+Z
+sin3xdx =
+Z
+
+1 −cos2x
+
+sin x dx
+=
+Z
+
+sin x −cos2x. sin x
+
+dx
+= −cos x + cos3x
+3
++ C.
+2. Determine the indeﬁnite integral
+Z
+cos7x dx.
+Solution
+Z
+cos7x dx =
+Z
+cos6x. cos x dx.
+That is,
+Z
+cos7x dx =
+Z
+
+1 −sin2x
+3. cos x dx
+=
+Z
+
+1 −3sin2x + 3sin4x −sin6x
+
+. cos x dx
+= sin x −sin3x + 3.sin5x
+5
+−sin7x
+7
++ C.
+(c) Even Powers of Sines and Cosines
+The method illustrated here becomes tedious if the even power is higher than 4. In such
+cases, it is best to use the complex number method in paragraph (a) above.
+In the examples which follow, we shall need the trigonometric identity
+cos 2A ≡1 −2sin2A ≡2cos2A −1.
+4

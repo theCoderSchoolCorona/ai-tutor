@@ -1,0 +1,49 @@
+f(x + h) = f(h) + xf ′(h) + x2
+2! f ′′(h) + x3
+3! f ′′′(h) + . . .
+Proof:
+To obtain this result from Maclaurin’s series, we simply let f(x + h) ≡F(x). Then,
+F(x) = F(0) + xF ′(0) + x2
+2! F ′′(0) + x3
+3! F ′′′(0) + . .
+But, F(0) = f(h), F ′(0) = f ′(h), F ′′(0) = f ′′(h), F ′′′(0) = f ′′′(h),. . . which proves the
+result.
+Note: An alternative form of Taylor’s series, often used for approximations, may be obtained
+by interchanging the symbols x and h to give
+f(x + h) = f(x) + hf ′(x) + h2
+2! f ′′(x) + h3
+3! f ′′′(x) + . . .
+EXAMPLE
+Given that sin π
+4 = cos π
+4 =
+1
+√
+2, use Taylor’s series to evaluate sin(x + h), correct to ﬁve
+places of decimals, in the case when x = π
+4 and h = 0.01.
+Solution
+Using the sequence of derivatives as in the Maclaurin’s series for sin x, we have
+sin(x + h) = sin x + h cos x −h2
+2! sin x −h3
+3! cos x + ......
+Subsituting x = π
+4 and h = 0.01, we obtain
+sin
+π
+4 + 0.01
+
+= 1
+√
+2
+ 
+1 + 0.01 −(0.01)2
+2!
+−(0.01)3
+3!
++ . . .
+!
+= 1
+√
+2(1 + 0.01 −0.00005 −0.000000017 + ......)
+7

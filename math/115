@@ -1,0 +1,37 @@
+(b) Substituting into the ﬁrst of the relationships between a and d gives
+a + 12 × 5
+6 = 10.
+That is,
+a + 10 = 10.
+Hence, a = 0.
+(c) The 17th term is
+0 + 16 × 5
+6 = 80
+6 = 40
+3 ≃13.3
+2.1.2 ARITHMETIC SERIES
+If the terms of an arithmetic progression are added together, we obtain what is called an
+“arithmetic series”. The total sum of the ﬁrst n terms of such a series can be denoted by
+Sn so that
+Sn = a + [a + d] + [a + 2d] + ... + [a + (n −2)d] + [a + (n −1)d];
+but this is not the most practical way of evaluating the sum of the n terms, especially when
+n is a very large number.
+A trick which provides us with a more convenient formula for Sn is to write down the existing
+formula backwards. That is,
+Sn = [a + (n −1)d] + [a + (n −2)d] + ... + [a + 2d] + [a + d] + a.
+Adding the two statements now gives
+2Sn = [2a + (n −1)d] + [2a + (n −1)d] + ... + [2a + (n −1)d] + [2a + (n −1)d],
+where, on the right hand side, there are n repetitions of the same expression.
+Hence,
+2Sn = n[2a + (n −1)d]
+or
+Sn = n
+2[2a + (n −1)d].
+This version of the formula is suitable if we know the values of a, n and d; but an alternative
+version can be used if we know only the ﬁrst term, the last term and the number of terms.
+In this case,
+Sn = n
+2[FIRST
++
+LAST]
+2

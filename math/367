@@ -1,0 +1,47 @@
+3. Obtain the values of λ for which the simultaneous linear equations
+3x + 5y + (λ −2)
+=
+0,
+2x + y −5
+=
+0,
+(λ −1)x + 2y −10
+=
+0,
+are consistent.
+4. Use Cramer’s Rule to solve, for x, y and z, the following simultaneous linear equations:
+5x + 3y −z + 10
+=
+0,
+−2x −y + 4z −1
+=
+0,
+−x + 2y −7z −17
+=
+0.
+5. Show that the simultaneous linear equations
+x −y + 7z −1
+=
+0,
+x + 2y −3z + 5
+=
+0,
+5x + 4y + 5z + 13
+=
+0
+are linearly dependent and obtain the common solution for which z = −1.
+7.2.6 ANSWERS TO EXERCISES
+1.
+x = 5 y = −7.
+2.
+∆0̸ = 0.
+3.
+λ = 5 or λ = −23.
+4.
+x = −4 y = 3 z = −1.
+5.
+x = 8
+3 y = −16
+3
+z = −1.
+10

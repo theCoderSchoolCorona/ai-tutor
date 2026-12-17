@@ -1,0 +1,56 @@
+Solution
+The characteristic equation is
+
+−4 −λ
+5
+−1
+2 −λ
+ = 0.
+That is,
+λ2 + 2λ −3 = 0 or (λ −1)(λ + 3) = 0.
+When λ = 1, we need to solve the homogeneous equations
+−5k1 + 5k2
+=
+0,
+−k1 + k2
+=
+0,
+both of which give k1 : k2 = 1 : 1.
+When λ = −3, we need to solve the homogeneous equations
+−k1 + 5k2
+=
+0,
+−k1 + 5k2
+=
+0,
+both of which give k1 : k2 = 1 : 1
+5.
+The general solution is therefore
+ x1
+x2
+
+= A
+ 1
+1
+
+et + B
+ 1
+1
+5
+
+e−3t
+or, alternatively,
+ x1
+x2
+
+= A
+ 1
+1
+
+et + B
+ 5
+1
+
+e−3t,
+where A and B are arbitrary constants.
+4

@@ -1,0 +1,70 @@
+EXAMPLE
+Solve the diﬀerential equation,
+d2x
+dt2 −10dx
+dt + 21x = e9t,
+given that x = 0 and dx
+dt = 0 when t = 0.
+Solution
+Supposing that there might be an integrating factor for this equation, we shall take it to be
+est where s, at present, is unknown, but assumed to be positive.
+Multiplying throughout by est and integrating from 0 to t, as in the previous example,
+Z t
+0
+est
+"d2x
+dt2 −10dx
+dt + 21x
+#
+dt =
+Z t
+0
+e(s+9)t dt =
+"e(s+9)t
+s + 9
+#t
+0
+.
+Now, using integration by parts, with the boundary condition,
+Z t
+0
+estdx
+dt dt = estx −s
+Z t
+0
+estx dt
+and
+Z t
+0
+estd2x
+dt2 dt = estdx
+dt −s
+Z t
+0
+estdx
+dt dt = estdx
+dt −sestx + s2
+Z t
+0
+estx dt.
+On substituting these results into the diﬀerential equation, we may collect together (on the
+left hand side) terms which involve
+R t
+0 estx dt and est as follows:
+(s2 + 10s + 21)
+Z t
+0
+estx dt + est
+"dx
+dt −(s + 10)x
+#
+= e(s+9)t
+s + 9 −
+1
+s + 9.
+(v) OBSERVATIONS
+(a) If we had used e−st instead of est, the quadratic expression in s, above, would have had
+the same coeﬃcients as the original diﬀerential equation; that is, (s2 −10s + 21).
+(b) Using e−st with s > 0, if we had integrated from 0 to ∞instead of 0 to t, the second
+term on the left hand side above would have been absent, since e−∞= 0.
+3

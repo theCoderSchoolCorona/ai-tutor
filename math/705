@@ -1,0 +1,38 @@
+UNIT 12.8 - INTEGRATION 8
+THE TANGENT SUBSTITUTIONS
+There are two types of integral, involving sines and cosines, which require a special substi-
+tution using a tangent function. They are described as follows:
+12.8.1 THE SUBSTITUTION t = tan x
+This substitution is used for integrals of the form
+Z
+1
+a + bsin2x + ccos2x dx,
+where a, b and c are constants; though, in most exercises, at least one of these three constants
+will be zero.
+A simple right-angled triangle will show that, if t = tan x, then
+sin x ≡
+t
+√
+1 + t2 and
+cos x ≡
+1
+√
+1 + t2.
+
+x
+√
+1 + t2
+1
+t
+Furthermore,
+dt
+dx ≡sec2x ≡1 + t2 so that dx
+dt ≡
+1
+1 + t2.
+EXAMPLES
+1. Determine the indeﬁnite integral
+Z
+1
+4 −3sin2x dx.
+1

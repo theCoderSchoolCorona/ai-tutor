@@ -1,0 +1,32 @@
+Solution
+-
+6
+x
+y
+O
+We know from Example 2 of Section 13.9.2 that that the ﬁrst moment of the surface
+about a plane through the origin, perpendicular to the x-axis is equal to 9πa3
+128 .
+Also, the total surface area is given by
+−
+Z 0
+π
+2
+2πasin3θ.3a cos θ sin θ dθ =
+Z
+π
+2
+0
+3a2sin4θ cos θ dθ = 3πa2
+"sin5θ
+5
+# π
+2
+0
+= 3πa2
+5
+.
+Thus,
+x = 15a
+128.
+9

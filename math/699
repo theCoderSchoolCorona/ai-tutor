@@ -1,0 +1,40 @@
+16sin4x ≡z4 −4z2 + 6 −4
+z2 + 1
+z4 ≡z4 + 1
+z4 −4
+
+z2 + 1
+z2
+
++ 6,
+which gives
+16sin4x ≡2 cos 4x −8 cos 2x + 6,
+or
+sin4x ≡1
+8[cos 4x −4 cos 2x + 3].
+Hence,
+Z
+sin4x dx = 1
+8
+sin 4x
+4
+−4sin 2x
+2
++ 3x
+
++ C
+= 1
+32[sin 4x −8 sin 2x + 12x] + C.
+(b) Odd Powers of Sines and Cosines
+The following method uses the facts that
+d
+dx[sin x] = cos x and
+d
+dx[cos x] = sin x.
+We illustrate with examples in which use is made of the trigonometric identity
+cos2A + sin2A ≡1.
+EXAMPLES
+1. Determine the indeﬁnite integral
+Z
+sin3x dx.
+3

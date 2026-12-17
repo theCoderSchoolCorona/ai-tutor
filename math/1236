@@ -1,0 +1,41 @@
+(a) What is the probabiity of getting a particular sequence of numbers ?
+(b) What is the probability of getting three stars ?
+(c) What is the probability of getting the same number on each reel ?
+6. Three balls in succession are drawn, without replacement, from a bag containing 8
+black, 8 white and 8 red balls. If a prize of £5 is awarded for drawing no black balls,
+what is the expectation ?
+7. Three persons A,B and C take turns to throw three dice once. If the ﬁrst one to throw
+a total of 11 is awarded a prize of £200, what are the expectations of A,B and C ?
+19.1.8 ANSWERS TO EXERCISES
+1.
+4
+13.
+2. 1
+3.
+3.
+5
+18.
+4. (a)
+1
+45;
+(b)
+28
+45.
+5. (a)
+1
+113 ≃0.00075;
+(b)
+1
+113 ≃0.00075;
+(c)
+10
+113 ≃0.0075
+6. The expectation is £1.38
+7. For A,B and C, the expectations are £25, £21.88 and £19.14 respectively since the
+probabilities are 1
+8,
+7
+82 and
+7
+83 respectively.
+5

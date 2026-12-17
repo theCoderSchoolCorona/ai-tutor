@@ -1,0 +1,51 @@
+Then, since the triangle ORP1 has exactly the same shape as the triangle P2SQ, the
+co-ordinates of Q must be (x1 + x2, y1 + y2).
+But, by the Parallelogram Law, OQ is the sum of OP1 and OP2.
+That is,
+(x1i + y1j) + (x2i + y2j) = (x1 + x2)i + (y1 + y2)j,
+showing that the sum of two vectors may be found by adding together their separate com-
+ponents.
+It can be shown that this result applies in three dimensions also and that, to ﬁnd the
+diﬀerence of two vectors, we calculate the diﬀerence of their separate components.
+EXAMPLE
+Two points P and Q in space have cartesian co-ordinates (−3, 1, 4) and (2, −2, 5) respectively.
+Determine the vector PQ.
+Solution
+We are given that
+OP = −3i + j + 4k and OQ = 2i −2j + 5k.
+A
+A
+A
+A
+A
+A
+A
+A
+AK
+
+
+*
+
+
+
+
+
+
+
+
+
+
+
+
+O
+P
+Q
+By the triangle Law,
+PQ = OQ −OP = 5i −3j + k.
+Note:
+The vector PQ is, of course, the vector drawn from the point P to the point Q and it may
+seem puzzling that the result just obtained appears to be a vector drawn from the origin to
+the point (5, −3, 1). However, we need to use again the fact that we are dealing with free
+vectors and the vector drawn from the origin to the point (5, −3, 1) is parallel and equal in
+length to PQ; in other words, it is the same as PQ.
+3

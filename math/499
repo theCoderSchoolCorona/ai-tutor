@@ -1,0 +1,67 @@
+Notes:
+(i) Similar results in Case 2 could be obtained by choosing diﬀerent pairs of the three
+variables at random.
+(ii) Other special cases arise if the three homogeneous equations reduce to a single equation
+in which one or even two of the variables is absent.
+For example, if they reduced to y = 0, the corresponding eigenvectors could be given by
+X = α
+
+
+1
+0
+0
+
++ γ
+
+
+0
+0
+1
+
+,
+allowing x = α and z = γ to be chosen at random, assuming that α and γ are not both zero
+simultaneously.
+Alternatively, if the homogeneous equations reduced to 3x + 5z = 0, then the corresponding
+eigenvectors could be given by
+X = α
+
+
+1
+0
+−3
+5
+
++ β
+
+
+0
+1
+0
+
+,
+allowing x = α and y = β to be chosen at random, assuming that α and β are not both zero
+simultaneously.
+9.6.3 EXERCISES
+Determine the eigenvalues and eigenvectors of the following matrices:
+1.
+ 1
+3
+2
+6
+
+.
+2.
+
+
+1
+0
+−1
+1
+2
+1
+2
+2
+3
+
+.
+6

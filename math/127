@@ -1,0 +1,25 @@
+UNIT 2.2 - SERIES 2 - BINOMIAL SERIES
+INTRODUCTION
+In this section, we shall be concerned with the methods of expanding (multiplying out) an
+expression of the form
+(A + B)n,
+where A and B are either mathematical expressions or numerical values, and n is a given
+number which need not be a positive integer. However, we shall deal ﬁrst with the case when
+n is a positive integer, since there is a useful aid to memory for obtaining the result.
+2.2.1 PASCAL’S TRIANGLE
+Initially, we consider some simple illustrations obtainable from very elementary algebraic
+techniques in earlier work:
+1. (A + B)1 ≡
+A + B.
+2. (A + B)2 ≡
+A2 + 2AB + B2.
+3. (A + B)3 ≡
+A3 + 3A2B + 3AB2 + B3.
+4. (A + B)4 ≡
+A4 + 4A3B + 6A2B2 + 4AB3 + B4.
+OBSERVATIONS
+(i) We notice that, in each result, the expansion begins with the maximum possible
+power of A and ends with the maximum possible power of B.
+(ii) In the sequence of terms from beginning to end, the powers of A decrease in steps
+of 1 while the powers of B increase in steps of 1.
+1

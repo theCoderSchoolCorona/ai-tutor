@@ -1,0 +1,20 @@
+3. Verify that the expression,
+exy[y sin zdx + x sin zdy + cos zdz],
+is an exact diﬀerential and obtain the function of which it is the total diﬀerential.
+14.4.5 ANSWERS TO EXERCISES
+1. (a) Not exact;
+(b)
+6x2 + 5xy −9x + y2 −4y + constant;
+(c)
+x3 + 2xy + x + 2y3 + 2y + constant;
+(d)
+xy −ex + constant;
+(e) Not exact;
+(f) Not exact;
+(g)
+y(1 −cos 2x) + constant.
+2.
+x3 + y2z;
+3.
+exy sin z.
+9

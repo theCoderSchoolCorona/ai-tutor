@@ -1,0 +1,48 @@
+or
+x = e2t
+5 + Ce−3t.
+Putting x = 0 and t = 0, we have
+0 = 1
+5 + C.
+Hence, C = −1
+5 and the complete solution becomes
+x = e2t
+5 −e−3t
+5 .
+(iii) As a lead up to what follows, we shall now examine a diﬀerent way of setting out the
+above working in which we do not leave the substitution of the boundary condition until the
+very end.
+We multiply both sides of the diﬀerential equation by e3t as before, but we then integrate
+both sides of the new “exact” equation from 0 to t.
+Z t
+0
+d
+dt
+h
+xe3ti
+dt =
+Z t
+0
+e5t dt.
+That is,
+h
+xe3tit
+0 =
+"e5t
+5
+#t
+0
+,
+giving
+xe3t −0 = e5t
+5 −1
+5.
+since x = 0 when t = 0.
+In other words,
+x = e2t
+5 −e−3t
+5 ,
+as before.
+(iv) Now let us consider whether an example of a second order linear diﬀerential equation
+could be solved by a similar method.
+2

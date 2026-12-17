@@ -1,0 +1,59 @@
+2. Determine the second moment about the y-axis of the semi-circular region, bounded in
+the ﬁrst and fourth quadrants, by the y-axis and the circle whose equation is
+x2 + y2 = a2.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Since there will be equal contributions from the upper and lower halves of the region,
+the second moment about the y-axis is given by
+2
+Z a
+0
+x2√
+a2 −x2 dx = 2
+Z
+π
+2
+0
+a2sin2θ.a cos θ.a cos θdθ,
+if we substitute x = a sin θ.
+This simpliﬁes to
+2a4
+Z
+π
+2
+0
+sin22θ
+4
+dθ = a4
+2
+Z
+π
+2
+0
+1 −cos 4θ
+2
+dθ
+= a4
+4
+"
+θ −sin 4θ
+4
+# π
+2
+0
+= πa4
+8 .
+13.11.3 THE SECOND MOMENT OF AN AREA ABOUT THE X-AXIS
+In the ﬁrst example of the previous section, a formula was established for the second moment
+of a rectangular region about one of its sides. This result may now be used to determine the
+second moment about the x-axis, of a region enclosed, in the ﬁrst quadrant, by the x-axis,
+the lines x = a, x = b and the curve whose equation is y = f(x).
+4

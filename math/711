@@ -1,0 +1,31 @@
+UNIT 12.9 - INTEGRATION 9
+REDUCTION FORMULAE
+INTRODUCTION
+For certain integrals, both deﬁnite and indeﬁnite, the function being integrated (that is, the
+“integrand”) consists of a product of two functions, one of which involves an unspeciﬁed inte-
+ger, say n. Using the method of integration by parts, it is sometimes possible to express such
+an integral in terms of a similar integral where n has been replaced by (n −1), or sometimes
+(n −2). The relationship between the two integrals is called a “reduction formula” and,
+by repeated application of this formula, the original integral may be determined in terms of
+n.
+12.9.1 INDEFINITE INTEGRALS
+The method will be illustrated by examples.
+EXAMPLES
+1. Obtain a reduction formula for the indeﬁnite integral
+In =
+Z
+xnex dx
+and, hence, determine I3.
+Solution
+Using integration by parts with u = xn and dv
+dx = ex, we obtain
+In = xnex −
+Z
+ex.nxn−1 dx.
+That is,
+In = xnex −nIn−1.
+Substituting n = 3,
+I3 = x3ex −3I2,
+where
+I2 = x2ex −2I1
+1

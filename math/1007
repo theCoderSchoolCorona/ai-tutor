@@ -1,0 +1,27 @@
+We conclude that d2z
+dx2 = 0 with the result that z = Ax + B, where A and B are arbitrary
+constants.
+The general solution of the diﬀerential equation in the case of coincident solutions to the
+auxiliary equation is therefore
+y = (Ax + B)em1x.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+4d2y
+dx2 + 4dy
+dx + y = 0.
+Solution
+The auxilary equation is
+4m2 + 4m + 1 = 0 or (2m + 1)2 = 0
+and it has coincident solutions at m = −1
+2.
+The general solution is therefore
+y = (Ax + B)e−1
+2x.
+(b) The auxiliary equation has complex solutions
+If the auxiliary equation has complex solutions, they will automatically appear as a pair of
+“complex conjugates”, say m = α ± jβ.
+Using these two solutions instead of the previous m1 and m2, the general solution of the
+diﬀerential equation will be
+y = Pe(α+jβ)x + Qe(α−jβ)x,
+where P and Q are arbitrary constants.
+6

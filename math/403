@@ -1,0 +1,38 @@
+UNIT 8.3 - VECTORS 3
+MULTIPLICATION OF ONE VECTOR BY ANOTHER
+8.3.1 THE SCALAR PRODUCT (or “Dot” Product)
+DEFINITION
+The “Scalar Product” of two vectors a and b is deﬁned as ab cos θ, where θ is the angle
+between the directions of a and b, drawn so that they have a common end-point and are
+directed away from that point. The Scalar Product is denoted by a • b so that
+a • b = ab cos θ
+-
+
+*
+θ
+0 ≤θ ≤π
+b
+a
+A
+A
+A
+A
+A
+A
+Scientiﬁc Application
+If b were a force of magnitude b, then bcos θ would be its resolution (or component) along
+the vector a. Hence, a•b would represent the work done by b in moving an object along the
+vector a. Similarly, if a were a force of magnitude a, then acos θ would be its resolution (or
+component) along the vector b. Hence, a • b would represent the work done by a in moving
+an object along the vector b.
+8.3.2 DEDUCTIONS FROM THE DEFINITION OF DOT PRODUCT
+(i) a • a = a2.
+Proof:
+Clearly, the angle between a and itself is zero so that
+a • a = a.a cos 0 = a2.
+(ii) a • b can be interpreted as the magnitude of one vector times the perpendicular projection
+of the other vector onto it.
+Proof:
+bcos θ is the perpendicular projection of b onto a and acos θ is the perpendicular projection
+of a onto b.
+1

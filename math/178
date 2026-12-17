@@ -1,0 +1,56 @@
+We require that 3x be any one of the angles (within an interval −540◦≤3x ≤540◦)
+whose cosine is equal to −0.432. Using a calculator, the simplest angle which satisﬁes
+this condition is 115.59◦; but the complete set is
+±115.59◦
+± 244.41◦
+± 475.59◦
+Thus, on dividing by 3, the possibilities for x are
+±38.5◦
+± 81.5◦
+± 158.5◦
+Note: The graphs of inverse trigonometric functions are discussed fully in Unit 10.6, but
+we include them here for the sake of completeness
+6
+6
+y = Sin−1x
+y = Cos−1x
+x
+x
+O
+O
+π
+2π
+q
+q π
+2
+q
+−π
+2
+q
+-
+-
+−1
+1
+−1
+1
+-
+6
+x
+y = Tan−1x
+O
+π
+2
+−π
+2
+r
+r
+Of all the possible values obtained for an inverse trigonometric function, one particular one
+is called the “Principal Value”. It is the unique value which lies in a speciﬁed range
+described below, the explanation of which is best dealt with in connection with diﬀerential
+calculus.
+To indicate such a principal value, we use the lower-case initial letter of each inverse function.
+(a) θ = sin−1x lies in the range −π
+2 ≤θ ≤π
+2.
+(b) θ = cos−1x lies in the range 0 ≤θ ≤π.
+3

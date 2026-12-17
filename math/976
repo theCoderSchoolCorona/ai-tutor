@@ -1,0 +1,39 @@
+UNIT 15.1 - ORDINARY DIFFERENTIAL EQUATIONS 1
+FIRST ORDER EQUATIONS (A)
+15.1.1 INTRODUCTION AND DEFINITIONS
+1. An ordinary diﬀerential equation is a relationship between an independent variable
+(such as x), a dependent variable (such as y) and one or more ordinary derivatives of y
+with respect to x.
+There is no discussion, in Units 15, of partial diﬀerential equations, which involve
+partial derivatives (see Units 14).
+Hence, in what follows, we shall refer simply to
+“diﬀerential equations”.
+For example,
+dy
+dx = xe−2x,
+xdy
+dx = y,
+x2 dy
+dx + y sin x = 0 and dy
+dx = x + y
+x −y
+are diﬀerential equations.
+2. The “order” of a diﬀerential equation is the order of the highest derivative which
+appears in it.
+3. The “general solution” of a diﬀerential equation is the most general algebraic relation-
+ship between the dependent and independent variables which satisﬁes the diﬀerential
+equation.
+Such a solution will not contain any derivatives; but we shall see that it will contain one
+or more arbitrary constants (the number of these constants being equal to the order of
+the equation). The solution need not be an explicit formula for one of the variables in
+terms of the other.
+4. A “boundary condition” is a numerical condition which must be obeyed by the
+solution. It usually amounts to the substitution of particular values of the dependent
+and independent variables into the general solution.
+5. An “initial condition” is a boundary condition in which the independent variable
+takes the value zero.
+6. A “particular solution” (or “particular integral”) is a solution which contains no
+arbitrary constants.
+Particular solutions are usually the result of appplying a boundary condition to a general
+solution.
+1

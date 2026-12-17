@@ -1,0 +1,99 @@
+Similarly, the ﬁrst moment of the arc about the y-axis is given by
+Z
+π
+2
+0
+x
+v
+u
+u
+t
+ dx
+dθ
+!2
++
+ dy
+dθ
+!2
+dθ =
+Z
+π
+2
+0
+acos3θ.(3a cos θ sin θ) dθ
+= 3a2
+Z
+π
+2
+0
+cos4θ sin θ dθ = 3a2
+"
+−cos5θ
+5
+# π
+2
+0
+= 3a2
+5 ,
+though, again, this second result could be deduced, by symmetry, from the ﬁrst.
+13.6.4 THE CENTROID OF AN ARC
+Having calculated the ﬁrst moments of an arc about both the x-axis and the y-axis it is
+possible to determine a point, (x, y), in the xy-plane with the property that
+(a) The ﬁrst moment about the y-axis is given by sx, where s is the total length of the arc;
+and
+(b) The ﬁrst moment about the x-axis is given by sy, where s is the total length of the arc.
+The point is called the “centroid” or the “geometric centre” of the arc and, for an arc
+of the curve with equation y = f(x), between x = a and x = b, its co-ordinates are given by
+x =
+R b
+a x
+r
+1 +
+
+dy
+dx
+2 dx
+R b
+a
+r
+1 +
+
+dy
+dx
+2dx
+and y =
+R b
+a y
+r
+1 +
+
+dy
+dx
+2dx
+R b
+a
+r
+1 +
+
+dy
+dx
+2 dx
+.
+Notes:
+(i) The ﬁrst moment of an arc about an axis through its centroid will, by deﬁnition, be zero.
+In particular, if we take the y-axis to be parallel to the given axis, with x as the perpendicular
+distance from an element, δs, to the y-axis, the ﬁrst moment about the given axis will be
+X
+C
+(x −x)δs =
+X
+C
+xδs −x
+X
+C
+δs = sx −sx = 0.
+(ii) The centroid eﬀectively tries to concentrate the whole arc at a single point for the
+purposes of considering ﬁrst moments.
+In practice, it corresponds, for example, to the
+position of the centre of mass of a thin wire with uniform density.
+7

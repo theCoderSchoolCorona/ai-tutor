@@ -1,0 +1,57 @@
+-
+6
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SS
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SS
+x
+y
+O
+The further the straight line is from the origin, the greater is the value of the constant,
+c.
+The maximum and minimum values of 3x+4y, subject to the constraint that x2+y2 = 1
+will occur where the straight line touches the circle; and we have shown that these are
+the points, (3/5, 4/5) and (−3/5, −4/5).
+3. Determine any local maxima or local minima of the function,
+w ≡x2 + y2 + z2,
+subject to the constraint that x + 2y + 3z = 1.
+Solution
+Firstly, we write
+φ(x, y, z, λ) ≡x2 + y2 + z2 + λ(x + 2y + 3z −1).
+Then,
+∂φ
+∂x ≡2x + λ,
+∂φ
+∂y ≡2y + 2λ,
+∂φ
+∂z ≡2z + 3λ and ∂φ
+∂λ ≡x + 2y + 3z −1.
+The fourth of these is already equal to zero; but we equate the ﬁrst three to zero, giving
+2x + λ
+=
+0,
+y + λ
+=
+0,
+2z + 3λ
+=
+0.
+8

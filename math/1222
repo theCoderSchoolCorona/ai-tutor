@@ -1,0 +1,154 @@
+EXAMPLE
+The following grouped frequency distribution table shows the diameter of 98 rivets:
+Class
+Cls. Mid
+Freq.
+Cum.
+(xi −6.61) ÷ 0.02
+fixi′
+xi′2
+fixi′2
+fi|xi′ −x′|
+Intvl.
+Pt. xi
+fi
+Freq.
+= xi′
+6.60 −6.62
+6.61
+1
+1
+0
+0
+0
+0
+0.58
+6.62 −6.64
+6.63
+4
+5
+1
+4
+1
+4
+2.40
+6.64 −6.66
+6.65
+6
+11
+2
+12
+4
+24
+3.72
+6.66 −6.68
+6.67
+12
+23
+3
+36
+9
+108
+7.68
+6.68 −6.70
+6.69
+5
+28
+4
+20
+16
+80
+3.30
+6.70 −6.72
+6.71
+10
+38
+5
+50
+25
+250
+6.80
+6.72 −6.74
+6.73
+17
+55
+6
+102
+36
+612
+11.90
+6.74 −6.76
+6.75
+10
+65
+7
+70
+49
+490
+7.20
+6.76 −6.78
+6.77
+14
+79
+8
+112
+64
+896
+10.36
+6.78 −6.80
+6.79
+9
+88
+9
+81
+81
+729
+6.84
+6.80 −6.82
+6.81
+7
+95
+10
+70
+100
+700
+5.46
+6.82 −6.84
+6.83
+2
+97
+11
+22
+121
+242
+1.60
+6.84 −6.86
+6.85
+1
+98
+12
+12
+144
+144
+0.82
+Totals
+98
+591
+4279
+68.66
+Estimate the arithmetic mean, the standard deviation and the mean (absolute) deviation of
+these diameters.
+Solution
+Fictitious arithmetic mean = 591
+98 ≃6.03
+Actual arithmetic mean = 6.03 × 0.02 + 6.61 ≃6.73
+Fictitious standard deviation =
+s
+4279
+98
+−6.032 ≃2.70
+Actual standard deviation = 2.70 × 0.02 ≃0.054
+Fictitious mean deviation = 68.66
+98
+≃0.70
+5

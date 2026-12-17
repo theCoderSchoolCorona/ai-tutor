@@ -1,0 +1,29 @@
+=
+
+i
+j
+k
+a1
+a2
+a3
+(b2c3 −b3c2)
+(b3c1 −b1c3)
+(b1c2 −b2c1)
+
+.
+The i component of this vector is equal to
+a2(b1c2 −b2c1) −a3(b3c1 −b1c3) = b1(a2c2 + a3c3) −c1(a2b2 + a3b3);
+but, by adding and subtracting a1b1c1, the right hand side can be rearranged in the form
+(a1c1 + a2c2 + a3c3)b1 −(a1b1 + a2b2 + a3b3)c1,
+which is the i component of the vector (a • c)b −(a • b)c.
+Similar expressions can be obtained for the j and k components and we may conclude that
+a x (b x c) = (a • c)b −(a • b)c.
+EXAMPLE
+Determine the triple vector product of a with b and c, where
+a = i + 2j −k,
+b = −2i + 3j and c = 3k.
+Solution
+a • c = −3 and a • b = 4.
+Hence,
+a x (b x c) = −3b −4c = 6i −9j −12k.
+5

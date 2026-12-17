@@ -1,0 +1,34 @@
+UNIT 5.3 - GEOMETRY 3
+STRAIGHT LINE LAWS
+5.3.1 INTRODUCTION
+In practical work, the theory of an experiment may show that two variables, x and y, are
+connected by a straight line equation (or “straight line law”) of the form
+y = mx + c.
+In order to estimate the values of m and c, we could use the experimental data to plot a
+graph of y against x and obtain the “best straight line” passing through (or near) the
+plotted points to average out any experimental errors. Points which are obviously out of
+character with the rest are usually ignored.
+O
+-
+6
+
+x
+y
+x
+x
+x
+x
+x
+x
+x
+It would seem logical, having obtained the best straight line, to measure the gradient, m,
+and the intercept, c, on the y-axis. However, this not always the wisest way of proceeding
+and should be avoided in general. The reasons for this are as follows:
+(i) Economical use of graph paper may make it impossible to read the intercept, since this
+part of the graph may be “oﬀthe page”.
+(ii) The use of symbols other than x or y in scientiﬁc work may leave doubts as to which
+is the equivalent of the y-axis and which is the equivalent of the x-axis. Consequently, the
+gradient may be incorrectly calculated from the graph.
+The safest way of ﬁnding m and c is to take two sets of readings, (x1, y1) and (x2, y2), from
+the best straight line drawn then solve the simultaneous linear equations
+1

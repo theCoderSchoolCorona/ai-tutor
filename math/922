@@ -1,0 +1,45 @@
+Then, regarding f(x, y, z) as a function of x, y and z, where x, y and z are all functions of
+x and y, the chain rule gives
+∂f
+∂x
+∂x
+∂x + ∂f
+∂y .∂y
+∂x + ∂f
+∂z .∂z
+∂x = 0.
+But,
+∂x
+∂x = 1 and ∂y
+∂x = 0.
+Hence,
+∂f
+∂x + ∂f
+∂z .∂z
+∂x = 0,
+giving
+∂z
+∂x = −
+∂f
+∂x
+∂f
+∂z
+;
+and, similarly,
+∂z
+∂y = −
+∂f
+∂y
+∂f
+∂z
+.
+EXAMPLES
+1. If
+f(x, y, z) ≡z2xy + zy2x + x2 + y2 = 5,
+determine expressions for dz
+dx and dz
+dy.
+Solution
+∂f
+∂x = z2y + zy2 + 2x,
+3

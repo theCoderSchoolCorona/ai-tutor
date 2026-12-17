@@ -1,0 +1,46 @@
+which may be interpreted as
+dX
+dt = MX + Ng(t) where X =
+ x1
+x2
+
+,
+M =
+ 0
+1
+−4
+−5
+
+and N =
+ 0
+1
+
+.
+(ii) Secondly, we consider the corresponding “homogeneous” system
+dX
+dt = MX,
+for which the characteristic equation is
+
+0 −λ
+1
+−4
+−5 −λ
+ = 0,
+and gives
+λ(5 + λ) + 4 = 0 or λ2 + 5λ + 4 = 0 or (λ + 1)(λ + 4) = 0.
+(iii) The eigenvectors of M are obtained from the homogeneous equations
+−λk1 + k2
+=
+0,
+−4k1 −(5 + λ)k2
+=
+0.
+Hence, in the case when λ = −1, we solve
+k1 + k2
+=
+0,
+−4k1 −4k2
+=
+0,
+and these are satisﬁed by any two numbers in the ratio k1 : k2 = 1 : −1.
+2

@@ -1,0 +1,34 @@
+On rearrangement,
+(ey)2 −2xey + 1 = 0,
+which is a quadratic equation in ey having solutions, from the quadratic formula, given by
+ey = 2x ±
+√
+4x2 −4
+2
+= x ±
+√
+x2 −1.
+Taking natural logarithms of both sides gives
+y = ln(x ±
+√
+x2 −1).
+However, the two values x +
+√
+x2 −1 and x −
+√
+x2 −1 are reciprocals of each other, since
+their product is the value, 1; and so
+y = ± ln(x +
+√
+x2 −1).
+(b) Inverse Hyperbolic Sine
+If we let y = Sinh−1x, then
+x = sinh y = ey −e−y
+2
+.
+Hence,
+2x = ey −e−y,
+or
+(ey)2 −2xey −1 = 0,
+which is a quadratic equation in ey having solutions, from the quadratic formula, given by
+2

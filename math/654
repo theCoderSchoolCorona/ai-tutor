@@ -1,0 +1,36 @@
+Summary
+We conclude that, if x is too large by an amount δx, then y is too large by approximately
+dy
+dxδx; though, ofcourse, if dy
+dx itself is negative, y will be too small when x is too large and
+vice versa.
+EXAMPLES
+1. If
+y = x2 sin x,
+calculate, approximately, the error in y when x is measured as 3, but this measurement
+is subsequently discovered to be too large by 0.06.
+Solution
+We have
+dy
+dx = x2 cos x + 2x sin x
+and, hence,
+δy ≃(x2 cos x + 2x sin x)δx,
+where x = 3 and δx = 0.06.
+The error in y is therefore given approximately by
+δy ≃(32 cos 3 + 6 sin 3) × 0.06 ≃−0.4838
+That is, y is too small by approximately 0.4838.
+2. If
+y =
+x
+1 + x,
+determine approximately, in terms of x, the percentage error in y when x is subject to
+an error of 5%.
+Solution
+We have
+dy
+dx = 1 + x −x
+(1 + x)2 =
+1
+(1 + x)2,
+so that
+6

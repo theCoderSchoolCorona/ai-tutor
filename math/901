@@ -1,0 +1,27 @@
+UNIT 14.4 - PARTIAL DIFFERENTIATION 4
+EXACT DIFFERENTIALS
+14.4.1 TOTAL DIFFERENTIALS
+In Unit 14.3, use was made of expressions of the form,
+∂f
+∂xδx + ∂f
+∂y δy + . . .,
+as an approximation for the increment (or error), δf, in the function, f(x, y, ...), when x, y
+etc. are subject to increments (or errors) of δx, δy etc., respectively.
+The expression may be called the “total diﬀerential” of f(x, y, ...) and may be denoted
+by df, giving
+df ≃δf.
+OBSERVATIONS
+Consider the formula,
+df = ∂f
+∂xδx + ∂f
+∂y δy + . . .
+(a) In the special case when f(x, y, ...) ≡x, we may conclude that df = δx or, in other
+words,
+dx = δx.
+(b) In the special case when f(x, y, ...) ≡y, we may conclude that df = δy or, in other
+words,
+dy = δy.
+(c) Observations (a) and (b) imply that the total diﬀerential of each independent variable
+is the same as the small increment (or error) in that variable; but the total diﬀerential of the
+dependent variable is only approximately equal to the increment (or error) in that variable.
+1

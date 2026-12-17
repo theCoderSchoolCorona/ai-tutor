@@ -1,0 +1,61 @@
+We also note that a single algebraic fraction may sometimes be simpliﬁed by the cancellation
+of common factors between the numerator and the denominator.
+EXAMPLES
+1.
+5
+25 + 15x ≡
+1
+5 + 3x,
+assuming that x̸ = −5
+3.
+2.
+4x
+3x2 + x ≡
+4
+3x + 1,
+assuming that x̸ = 0 or
+−1
+3.
+3.
+x + 2
+x2 + 3x + 2 ≡
+x + 2
+(x + 2)(x + 1) ≡
+1
+x + 1,
+assuming that x̸ = −1 or
+−2.
+These elementary principles may now be used with more advanced combinations of algebraic
+fractions
+EXAMPLES
+1. Simplify the expression
+3x + 6
+x2 + 3x + 2 × x + 1
+2x + 8.
+Solution
+Using factorisation where possible, together with the rule for multiplying fractions, we
+obtain
+3(x + 2)(x + 1)
+2(x + 4)(x + 1)(x + 2) ≡
+3
+2(x + 4),
+assuming that x̸ = −1, −2 or −4.
+2. Simplify the expression
+3
+x + 2 ÷
+x
+2x + 4.
+Solution
+Using factorisation where possible together with the rule for dividing fractions, we
+obtain
+3
+x + 2 × 2x + 4
+x
+≡
+3
+x + 2 × 2(x + 2)
+x
+≡6
+x,
+assuming that x̸ = 0 or −2.
+7

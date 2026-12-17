@@ -1,0 +1,43 @@
+(b) Composite Functions (or Functions of a Function)
+(i) Functions of a Linear Function
+Expressions such as (5x + 2)16, sin(2x + 3) and ln(7 −4x) may be called “functions of a
+linear function” and have the general form
+f(ax + b),
+where a and b are constants. The function f(x) would, of course, be the one obtained on
+replacing ax + b by a single x; hence, in the above illustrations, f(x) would be x16, sin x and
+ln x, respectively.
+Functions of a linear function may be diﬀerentiated as easily as f(x) itself on the strength
+of the following argument:
+Suppose we write
+y = f(u) where u = ax + b.
+Suppose, also, that a small increase of δx in x gives rise to increases (positive or negative)
+of δy in y and δu in u. Then:
+dy
+dx = lim
+δx→0
+δy
+δx = lim
+δx→0
+δy
+δu
+δu
+δx.
+Assuming that δy and δu tend to zero as δx tends to zero, we can say that
+dy
+dx = lim
+δu→0
+δy
+δu × lim
+δx→0
+δu
+δx.
+That is,
+dy
+dx = dy
+du.du
+dx.
+This rule is called the “Function of a Function Rule” or “Composite Function Rule”
+or “Chain Rule” and has applications to a much wider class of composite functions than
+has so far been discussed. But, for the moment we restrict the discussion to functions of a
+linear function.
+3

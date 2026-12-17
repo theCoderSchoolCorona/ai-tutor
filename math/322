@@ -1,0 +1,62 @@
+Alternatively,
+Argz = −3π
+4 + k2π,
+where k may be any integer.
+Hence, in polar form,
+z =
+√
+2(cos[−135◦+ k360◦] + j sin[−135◦+ k360◦]) =
+√
+2̸ [−135◦+ k360◦]
+or
+z =
+√
+2
+
+cos
+
+−3π
+4 + k2π
+
++ j sin
+
+−3π
+4 + k2π
+
+=
+√
+2̸
+
+−3π
+4 + k2π
+
+.
+Note:
+If it is required that the polar form should contain only the principal value of the argument,
+θ, then, provided −180◦< θ ≤180◦or −π < θ ≤π, the component k360◦or k2π of the
+result is simply omitted.
+6.3.2 THE EXPONENTIAL FORM
+Using some theory from the diﬀerential calculus of complex variables (not included here) it
+is possible to show that, for any complex number, z,
+ez = 1 + z
+1! + z2
+2! + z3
+3! + z4
+4! + ...,
+sin z = z −z3
+3! + z5
+5! −z7
+7! + ...
+and
+cos z = 1 −z2
+2! + z4
+4! −z6
+6! + ...
+These are, in fact, taken as the deﬁnitions of the functions ez, sin z and cos z.
+Students who are already familiar with the diﬀerential calculus of a real variable, x, may
+recognise similarities between the above formulae and the “MacLaurin Series” for the func-
+tions ex, sin x and cos x. In the case of the series for sin x and cos x, the value, x, must be
+expressed in radians and not degrees.
+A useful deduction can be made from the three formulae if we make the substitution z = jθ
+into the ﬁrst one, obtaining:
+3

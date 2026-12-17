@@ -1,0 +1,35 @@
+Hence,
+I2 = −2π.
+Also, substituting n = 3,
+I3 = −3π2 −3.2.I1,
+where
+I1 =
+Z π
+0 x cos x dx = [x sin x + cos x]π
+0 = −2.
+Therefore,
+I3 = −3π2 + 12.
+12.9.3 EXERCISES
+1. Obtain a reduction formula for
+In =
+Z
+xne2x dx
+when n ≥1 and, hence, determine I3.
+2. Obtain a reduction formula for
+In =
+Z 1
+0
+xne2xdx
+when n ≥1 and, hence, evaluate I4.
+3. Obtain a reduction formula for
+In =
+Z
+xn sin x dx
+when n ≥1 and, hence, determine I4.
+4. Obtain a reduction formula for
+In =
+Z π
+0
+xn sin x dx
+when n ≥1 and, hence, evaluate I3.
+5

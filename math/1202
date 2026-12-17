@@ -1,0 +1,74 @@
+Here, we use the convention that the lower boundary of the class is included while the upper
+boundary is excluded.
+Each item in a particular class is considered to be approximately equal to the “class mid-
+point”; that is, the average of the two “class boundaries”.
+A “grouped frequency distribution table” normally has columns which show the class
+intervals, class mid-points, class frequencies, and “cumulative frequencies”, the last of
+these being a running total of the frequencies themselves. There may also be a column of
+“tallied frequencies”, if the table is being constructed from the raw data without having
+ﬁrst arranged the values in rank order.
+TABLE 4 - Grouped Frequency Distribution
+Class Interval
+Class Mid-point
+Tallied Frequency
+Frequency
+Cumulative Frequency
+7.5 −10.5
+9
+////| ////| //
+12
+12
+10.5 −13.5
+12
+////| ////|
+10
+22
+13.5 −16.5
+15
+////| ////| ////|
+15
+37
+16.5 −19.5
+18
+////| ////| ////| ////
+19
+56
+19.5 −22.5
+21
+////| ////| //
+12
+68
+22.5 −25.5
+24
+////| ////| ////
+14
+82
+25.5 −28.5
+27
+///
+3
+85
+28.5 −31.5
+30
+0
+85
+31.5 −34.5
+33
+////
+4
+89
+34.5 −37.5
+36
+/
+1
+90
+Notes:
+(i) The cumulative frequency shows, at a glance, how many items in the data are less than
+a speciﬁed value. In the above table, for example, 82 items are less than 25.5
+(ii) It is sometimes more useful to use the ratio of the cumulative frequency to the total
+number of observations. This ratio is called the “relative cumulative frequency” and,
+in the above table, for example, the percentage of items in the data which are less than 25.5
+is
+82
+90 × 100 ≃91%
+4

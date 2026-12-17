@@ -1,0 +1,26 @@
+(b) Vertex at (h, k) with focus at (h + a, k)
+-
+6
+x
+y
+O
+(h, k)
+(h + a, k)
+r
+If we were to consider a temporary change of origin to the point (h, k), with X-axis and
+Y -axis, the parabola would have equation
+Y 2 = 4aX.
+With reference to the original axes, therefore, the parabola has equation
+(y −k)2 = 4a(x −h).
+Notes:
+(i) Such a parabola will often be encountered in the expanded form of this equation, contain-
+ing quadratic terms in y and linear terms in x. Conversion to the stated form by completing
+the square in the y terms will make it possible to identify the vertex and focus.
+(ii) With reference to the new axes with origin at the point (h, k), the parametric equations
+of the parabola would be
+X = at2,
+Y = 2at.
+Hence, with reference to the original axes, the parametric equations are
+x = h + at2,
+y = k + 2at.
+3

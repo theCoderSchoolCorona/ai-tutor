@@ -1,0 +1,35 @@
+UNIT 11.2 - APPLICATIONS OF DIFFERENTIATION 2
+LOCAL MAXIMA, LOCAL MINIMA AND POINTS OF INFLEXION
+11.2.1 INTRODUCTION
+(a) Let us ﬁrst suppose that the formula
+s = f(t)
+represents the distance s, travelled in time t, by a moving object from some previously chosen
+point on its journey.
+The derivative , ds
+dt, of s with respect to t gives the speed of the object at time t and can
+be represented by the slope of the tangent at the point (t, s) to the curve whose equation is
+s = f(t).
+For any instant, t0, of time, at which the object is stationary, the value of the derivative will
+be zero and hence, the slope of the tangent will be zero.
+The corresponding point (t0, s0), on the graph may thus be called a “stationary point”.
+(b) More generally, any relationship,
+y = f(x),
+between two variable quantities, x and y, can usually be represented by a graph of y against
+x and any point (x0, y0) on the graph at which dy
+dx takes the value zero is called a “stationary
+point”. The tangent to the curve at the point (x0, y0) will be parallel to x-axis.
+-
+6
+x
+y
+O
+r
+r
+r
+r
+r
+r
+r
+In the paragraphs which follow, we shall discuss the deﬁnitions and properties
+of particular kinds of stationary point.
+1

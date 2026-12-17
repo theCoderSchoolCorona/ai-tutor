@@ -1,0 +1,35 @@
+10.4.3 LOGARITHMIC DIFFERENTIATION
+The algebraic properties of natural logarithms (see Unit 1.4), together with the standard
+derivative of ln x and the rules of diﬀerentiation, enable us to diﬀerentiate two speciﬁc kinds
+of function as described below:
+(a) Functions containing a variable index
+The most familiar function with which to introduce this technique is the
+“exponential function”, ex.
+Suppose we let
+y = ex;
+then, by properties of natural logarithms, we can write
+ln y = x;
+and, if we diﬀerentiate both sides with respect to x, we obtain
+1
+y
+dy
+dx = 1.
+That is,
+dy
+dx = y = ex.
+Hence,
+d
+dx [ex] = ex.
+Notes:
+(i) After taking logarithms, we could have diﬀerentiated the statement x = ln y with respect
+to y, obtaining
+dx
+dy = 1
+y.
+But it can be shown that, for most functions,
+dy
+dx = 1
+dx
+dy
+so that the same result is obtained as before.
+4

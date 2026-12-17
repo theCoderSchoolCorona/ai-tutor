@@ -1,0 +1,31 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+The volume of revolution about the x-axis of a narrow strip, of width δx and height y, is a
+cylindrical ‘disc’ whose second moment about the x-axis is πy4δx
+2
+. Hence the second moment
+of the whole region about the x-axis is given by
+lim
+δx→0
+x=b
+X
+x=a
+πy4
+2 δx =
+Z b
+a
+πy4
+2
+dx.
+EXAMPLE
+Determine the second moment about the x-axis for the volume of revolution about this axis
+of the region bounded in the ﬁrst quadrant by the x-axis, the y-axis, the line x = 1 and the
+line whose equation is
+y = x + 1.
+6

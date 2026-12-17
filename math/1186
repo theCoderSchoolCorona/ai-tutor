@@ -1,0 +1,31 @@
+UNIT 17.7 - NUMERICAL MATHEMATICS 7
+NUMERICAL SOLUTION OF ORDINARY DIFFERENTIAL
+EQUATIONS (B)
+17.7.1 PICARD’S METHOD
+This method of solving a diﬀerential equation approximately is one of successive approxi-
+mation; that is, it is an iterative method in which the numerical results become more and
+more accurate, the more times it is used.
+An approximate value of y (taken, at ﬁrst, to be a constant) is substituted into the right
+hand side of the diﬀerential equation
+dy
+dx = f(x, y).
+The equation is then integrated with respect to x giving y in terms of x as a second approx-
+imation, into which given numerical values are substituted and the result rounded oﬀto an
+assigned number of decimal places or signiﬁcant ﬁgures.
+The iterative process is continued until two consecutive numerical solutions are the same
+when rounded oﬀto the required number of decimal places.
+A hint on notation
+Imagine, for example, that we wished to solve the diﬀerential equation
+dy
+dx = 3x2,
+given that y = y0 = 7 when x = x0 = 2.
+This ofcourse can be solved exactly to give
+y = x3 + C,
+which requires that
+7 = 23 + C.
+Hence,
+y −7 = x3 −23;
+or, in more general terms
+y −y0 = x3 −x3
+0.
+1

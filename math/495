@@ -1,0 +1,58 @@
+Notes:
+(i) The German word “eigen” (meaning “hidden”) gives rise to the above names, but other
+alternatives are “latent values and latent vectors” or “characteristic values and characteristic
+vectors”.
+(ii) In the discussion which follows, A will be, mostly, a matrix of order 3 × 3, but the ideas
+involved will apply to square matrices of other orders also (see Example 1 and
+Exercises 9.6.3, question 1).
+9.6.2 THE SOLUTION OF THE PROBLEM
+Assuming that
+A =
+
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+
+and X =
+
+
+x
+y
+z
+
+,
+the matrix equation, AX = λX, may be written out fully in the following form:
+a1x + b1y + c1z
+=
+λx,
+a2x + b2y + c2z
+=
+λy,
+a3x + b3y + c3z
+=
+λz;
+or, on rearrangement,
+(a1 −λ)x + b1y + c1z
+=
+0,
+a2x + (b2 −λ)y + c2z
+=
+0,
+a3x + b3y + (c3 −λ)z
+=
+0,
+which is a set of homogeneous linear equations in x, y and z and may be written, for short,
+in the form
+(A −λI)X = [0],
+where I denotes the identity matrix of order 3 × 3.
+From the results of Unit 7.4, the condition that the three homogeneous linear equations have
+a solution other than x = 0, y = 0, z = 0 is
+2

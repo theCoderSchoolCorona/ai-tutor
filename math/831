@@ -1,0 +1,65 @@
+UNIT 13.12 - INTEGRATION APPLICATIONS 12
+SECOND MOMENTS OF AN AREA (B)
+13.12.1 THE PARALLEL AXIS THEOREM
+Suppose that Mg denotes the second moment of a given region, R, about an axis, g, through
+its centroid.
+Suppose also that Ml denotes the second moment of R about an axis, l, which is parallel to
+the ﬁrst axis, in the same plane as R and having a perpendicular distance of d from the ﬁrst
+axis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQ δA
+h
+h
+l
+d
+
+
+
+
+
+
+
+
+
+
+
+
+
+g
+• centroid
+R
+e
+We have
+Ml =
+X
+R
+(h + d)2δA =
+X
+R
+(h2 + 2hd + d2).
+That is,
+Ml =
+X
+R
+h2δA + 2d
+X
+R
+hδA + d2 X
+R
+δA = Mg + Ad2,
+since the summation, P
+R hδA, is the ﬁrst moment about the an axis through the centroid
+and therefore zero; (see Unit 13.7, section 13.7.4).
+1

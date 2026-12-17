@@ -1,0 +1,27 @@
+10x = 20 or x = 2.
+Similarly, if we subtract equation (4) from equation (5), x will be eliminated to give
+2y = 2 or y = 1.
+Finally, if we substitute our values of x and y into one of the original equations [say equation
+(3)] we obtain
+z = 8 −3x + 2y = 8 −6 + 2 = 4.
+Thus,
+x = 2,
+y = 1 and z = 4.
+1.7.3 ILL-CONDITIONED EQUATIONS
+In the simultaneous linear equations of genuine scientiﬁc problems, the coeﬃcients will often
+be decimal quantitities that have already been subjected to rounding errors; and the solving
+process will tend to amplify these errors. The result may be that such errors swamp the
+values of the variables being solved for; and we have what is called an “ill-conditioned”
+set of equations. The opposite of this is a “well-conditioned” set of equations and all of
+those so far discussed have been well-conditioned. But let us consider, now, the following
+example:
+EXAMPLE
+The simultaneous linear equations
+x + y
+=
+1,
+1.001x + y
+=
+2
+have the common solution x = 1000, y = −999.
+4

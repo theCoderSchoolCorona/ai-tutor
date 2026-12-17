@@ -1,0 +1,29 @@
+2. (a)
+Z−1[F(z)] =
+ 0
+when n = 0;
+1
+when n > 0;
+The ﬁrst ﬁve terms are 0,1,1,1,1
+(b)
+Z−1[F(z)] =
+ 1
+when n = 0;
+(−1)n−1
+when n > 0.
+The ﬁrst ﬁve terms are 1,1,−1,1,−1
+(c)
+Z−1[F(z)] =
+ 0
+when n = 0;
+2 −(2)n−1
+when n > 0.
+The ﬁrst ﬁve terms are 0,1,0,−2,−6
+(d)
+Z−1[F(z] =
+ 0
+when n = 0;
+3 −2n + (2)n−1
+when n > 0.
+The ﬁrst ﬁve terms are 0,2,1,1,3
+5

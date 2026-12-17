@@ -1,0 +1,64 @@
+Solution
+-
+6
+x
+y
+O
+Firstly, we have
+dx
+dθ = −3acos2θ sin θ and dy
+dθ = 3asin2θ cos θ.
+Hence, the ﬁrst moment about the x-axis is given by
+−
+Z 0
+π
+2
+2πxy
+q
+9a2cos4θsin2θ + 9a2sin4θcos2θ dθ,
+which, on using cos2θ + sin2θ ≡1, becomes
+Z
+π
+2
+0
+2πa2cos3θsin3θ.3a cos θ sin θ dθ =
+Z
+π
+2
+0
+6πa3cos4θsin4θ dθ.
+Using 2 sin θ cos θ ≡sin 2θ, the integral reduces to
+3πa3
+8
+Z
+π
+2
+0
+sin42θ dθ,
+which, by the methods of Unit 12.7, gives
+3πa3
+32
+Z
+π
+2
+0
+ 
+1 −2 cos 4θ + 1 + cos 8θ
+2
+!
+dθ = 3πa3
+32
+"3θ
+2 −sin 4θ
+2
++ sin 8θ
+16
+# π
+2
+0
+= 9πa3
+128 .
+By symmetry, or by direct integration, the ﬁrst moment about a plane through the
+origin, perpendicular to the y-axis is also 9πa3
+128 .
+6

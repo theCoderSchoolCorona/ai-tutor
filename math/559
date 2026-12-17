@@ -1,0 +1,46 @@
+EXAMPLES
+1. Determine dy
+dx when y = (5x + 2)16.
+Solution
+First, we write y = u16 where u = 5x + 2.
+Then, dy
+du = 16u15 and du
+dx = 5.
+Hence, dy
+dx = 16u15.5 = 80(5x + 2)15.
+2. Determine dy
+dx when y = sin(2x + 3).
+Solution
+First, we write y = sin u where u = 2x + 3.
+Then, dy
+du = cos u and du
+dx = 2.
+Hence, dy
+dx = cos u.2 = 2 cos(2x + 3).
+3. Determine dy
+dx when y = ln(7 −4x).
+Solution
+First, we write y = ln u where u = 7 −4x.
+Then, dy
+du = 1
+u and du
+dx = −4.
+Hence, dy
+dx = 1
+u.(−4) =
+−4
+7−4x.
+Note:
+It is hoped that the student will quickly appreciate how the fastest way to obtain the deriva-
+tive of a function of a linear function is to treat the expression ax + b initially as if it were
+a single x; then, multiply the ﬁnal result by the constant value, a.
+(ii) Functions of a Function in general
+The formula
+dy
+dx = dy
+du.du
+dx
+is in no way dependent on the fact that the examples so far used to illustrate it have involved
+functions of a linear function. Exactly the same formula may be used for the composite
+function
+4

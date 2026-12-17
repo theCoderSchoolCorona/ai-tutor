@@ -1,0 +1,31 @@
+11.1.2 NORMALS
+The normal to a curve at a point on it is deﬁned to be a straight line passing through this
+point and perpendicular to the tangent there.
+Using previous work on perpendicular lines (Unit 5.2), if the gradient of the tangent is m,
+then the gradient of the normal will be −1
+m.
+EXAMPLES
+In the examples of section 11.1.1, therefore, the normals to each curve at the point given
+will have equations as follows:
+1.
+y −2 = 1
+6(x + 1).
+That is,
+6y = x + 13.
+2.
+y + 2 = 1
+2(x −2).
+That is,
+2y = x −6.
+3.
+y −4
+3 = −3
+8(x −2).
+That is,
+24y + 9x = 50.
+Note:
+It may occasionally be required to determine the angle, θ, between two curves at one of
+their points of intersection. This is deﬁned to be the angle between the tangents at this
+point; and, if the gradients of the tangents are m1 = tan θ1 and m2 = tan θ2, then the angle
+θ ≡θ2 −θ1 and is given by
+3

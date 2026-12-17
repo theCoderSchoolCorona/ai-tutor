@@ -1,0 +1,81 @@
+(c) The table of values is as follows:
+θ
+0◦
+15◦
+30◦
+45◦
+60◦
+75◦
+90◦
+105◦
+120◦
+135◦
+150◦
+165◦
+180◦
+r
+8
+7.90
+7.60
+7.12
+6.5
+5.78
+5
+4.22
+3.5
+2.88
+2.40
+2.10
+2
+θ
+195◦
+210◦
+225◦
+240◦
+255◦
+270◦
+285◦
+300◦
+315◦
+330◦
+345◦
+360◦
+r
+2.10
+2.40
+2.88
+3.5
+4.22
+5
+5.78
+6.5
+7.12
+7.60
+7.90
+8
+  2
+  4
+  6
+  8
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Note:
+Each of the three curves in the above example is known as a “limacon” and they illustrate
+special cases of the more general curve, r = a + b cos θ, as follows:
+(i) If a = b, the limacon may also be called a “cardioid”; that is, a heart-shape. At the
+pole, the curve possesses a “cusp”.
+(ii) If a < b, the limacon contains a “re-entrant loop”.
+(iii) If a > b, the limacon contains neither a cusp nor a re-entrant loop.
+Other well-known polar curves, together with any special titles associated with them, may
+be found in the answers to the exercises at the end of this unit.
+4

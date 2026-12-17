@@ -1,0 +1,64 @@
+(iv) Four Coins
+32
+1
+2 + 1
+2
+4
+= 32
+ 1
+2
+4
++ 4
+1
+2
+3 1
+2
+
++ 6
+1
+2
+21
+2
+2
++ 4
+1
+2
+ 1
+2
+3
++
+1
+2
+4!
+= 2+8+12+8+2.
+-
+2
+12
+8
+6
+0
+1
+2
+3
+4
+No. of heads in 32 tosses of 4 coins
+Freq.
+It is apparent that, as the number of coins increases, the frequency polygon (consisting of the
+straight lines joining the midpoints of the tops of each rectangle) approaches a symmetrical
+bell-shaped curve.
+This, of course, is true only when the histogram itself is either symmetrical or nearly sym-
+metrical.
+DEFINITION
+As the number of trials increases indeﬁnitely, the limiting position of the frequency polygon
+is called the “normal frequency curve”.
+THEOREM
+In a binomial distribution for N samples of n trials each, where the probability of success in
+a single trial is p, it may be shown that, as n increases indeﬁnitely, the frequency polygon
+approaches a smooth curve, called the “normal curve”, whose equation is
+y =
+N
+σ
+√
+2πe−(x−x)2
+2σ2 .
+3

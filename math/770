@@ -1,0 +1,56 @@
+Solution
+-
+6
+x
+y
+O
+From an earlier example in this unit, we know that
+dx
+dθ = −3acos2θ sin θ and dy
+dθ = 3asin2θ cos θ
+and that the ﬁrst moments of the arc about the x-axis and the y-axis are both equal to
+3a2
+5 .
+Also, the length of the arc is given by
+−
+Z a
+π
+2
+v
+u
+u
+t
+ dx
+dθ
+!2
++
+ dy
+dθ
+!2
+dθ =
+Z
+π
+2
+0
+q
+9a2cos4θsin2θ + 9a2sin4θcos2θ dθ.
+This simpliﬁes to
+3a
+Z
+π
+2
+0
+cos θ sin θ dθ = 3a
+"sin2θ
+2
+# π
+2
+0
+= 3a
+2 .
+Thus,
+x = 2a
+5
+and y = 2a
+5 .
+9

@@ -1,0 +1,30 @@
+Then,
+∂φ
+∂x ≡3 + 2λx,
+∂φ
+∂y ≡4 + 2λy and ∂φ
+∂λ ≡x2 + y2 −1.
+The third of these is already equal to zero; but we equate the ﬁrst two to zero, giving
+3 + 2λx
+=
+0,
+2 + λy
+=
+0.
+Thus,
+x = −3
+2λ and y = 2
+λ,
+which we may substitute into the constraint to give
+9
+4λ2 + 4
+λ2 = 1.
+That is,
+9 + 16 = 4λ2 and hence λ = ±5
+2.
+We may deduce that x = ±3
+5 and y = ±4
+5, giving stationary values, ±5, of z.
+Finally, the geometrical conditions suggest that we consider a straight line with equation
+3x + 4y = c (a constant) moving across the circle with equation x2 + y2 = 1.
+7

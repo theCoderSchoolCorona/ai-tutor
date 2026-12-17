@@ -1,0 +1,28 @@
+UNIT 14.9 - PARTIAL DIFFERENTIATION 9
+TAYLOR’S SERIES FOR FUNCTIONS OF SEVERAL VARIABLES
+14.9.1 THE THEORY AND FORMULA
+Initially, we shall consider a function, f(x, y), of two independent variables, x, y, and obtain
+a formula for f(x + h, y + k) in terms of f(x, y) and its partial derivatives.
+Suppose that P,Q and R denote the points with cartesian co-ordinates, (x, y), (x + h, y) and
+(x + h, y + k), respectively.
+-
+6
+P
+Q
+R
+x
+y
+O
+(a) As we move in a straight line from P to Q, y remains constant so that f(x, y) behaves
+as a function of x only.
+Hence, by Taylor’s theorem for one independent variable,
+f(x + h, y) = f(x, y) + fx(x, y) + h2
+2! fxx(x, y) + . . .,
+where fx(x, y) and fxx(x, y) mean ∂f
+∂x and ∂2f
+∂x2 respectively, with similar notations encountered
+in what follows.
+In abbreviated notation,
+f(Q) = f(P) + hfx(P) + h2
+2! fxx(P) + . .
+1

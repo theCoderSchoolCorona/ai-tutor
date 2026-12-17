@@ -1,0 +1,53 @@
+we have
+
+ur+1
+ur
+ =
+
+(−1)rxr+1
+r + 1
+.
+r
+(−1)r−1xr
+ =
+
+r
+r + 1x
+ ,
+which tends to |x| as r tends to inﬁnity.
+Thus, the series converges absolutely when |x| < 1 and diverges when |x| > 1.
+If x = 1, we have the series
+1 −1
+2 + 1
+3 −1
+4 + . . ,
+which converges by the Alternating Series Test; while, if x = −1, we have the series
+−1 −1
+2 −1
+3 −1
+4 −. . ,
+which diverges.
+The precise range of convergence for the given series is therefore −1 < x ≤1.
+2.4.5 EXERCISES
+1. Show that the following alternating series are convergent:
+(a)
+1 −1
+2 + 1
+4 −1
+8 + . . .;
+(b)
+1
+32 −2
+33 + 3
+34 −4
+35 + . .
+2. Show that the following series are conditionally convergent:
+(a)
+1 −1
+√
+2 + 1
+√
+3 −1
+√
+4 + . . ;
+7

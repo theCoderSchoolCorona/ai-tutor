@@ -1,0 +1,39 @@
+UNIT 16.3 - LAPLACE TRANSFORMS 3 - DIFFERENTIAL EQUATIONS
+16.3.1 EXAMPLES OF SOLVING DIFFERENTIAL EQUATIONS
+In the work which follows, the problems considered will usually take the form of a linear
+diﬀerential equation of the second order with constant coeﬃcients.
+That is,
+ad2x
+dt2 + bdx
+dt + cx = f(t).
+However, the method will apply equally well to the corresponding ﬁrst order diﬀerential
+equation,
+adx
+dt + bx = f(t).
+The technique will be illustrated by examples.
+EXAMPLES
+1. Solve the diﬀerential equation
+d2x
+dt2 + 4dx
+dt + 13x = 0,
+given that x = 3 and dx
+dt = 0 when t = 0.
+Solution
+Taking the Laplace Transform of the diﬀerential equation,
+s[sX(s) −3] + 4[sX(s) −3] + 13X(s) = 0.
+Hence,
+(s2 + 4s + 13)X(s) = 3s + 12,
+giving
+X(s) ≡
+3s + 12
+s2 + 4s + 13.
+The denominator does not factorise, therefore we complete the square to obtain
+X(s) ≡
+3s + 12
+(s + 2)2 + 9 ≡3(s + 2) + 6
+(s + 2)2 + 9 ≡3.
+s + 2
+(s + 2)2 + 9 + 2.
+3
+(s + 2)2 + 9.
+1

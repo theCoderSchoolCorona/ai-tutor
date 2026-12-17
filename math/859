@@ -1,0 +1,42 @@
+where t = t1 when y = c and t = t2 when y = d, then the second moment about the y-axis
+is given by
+second moment = ±
+Z t2
+t1
+2πx3
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dy
+dt is positive or negative.
+EXAMPLES
+1. Determine the second moment about the x-axis of the hemispherical surface of revolu-
+tion (about the x-axis) of the arc of the circle whose equation is
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Using implicit diﬀerentiation, we have
+2x + 2y dy
+dx = 0
+and, hence, dy
+dx = −x
+y.
+4

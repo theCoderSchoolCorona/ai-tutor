@@ -1,0 +1,38 @@
+UNIT 11.4 DIFFERENTIATION APPLICATIONS 4
+CIRCLE, RADIUS AND CENTRE OF CURVATURE
+11.4.1 INTRODUCTION
+At a point, P, on a given curve, suppose we were to draw a circle which just touches the
+curve and has the same value of the curvature (including its sign). This circle is called the
+“circle of curvature at P”. Its radius, ρ, is called the “radius of curvature at P” and
+its centre is called the “centre of curvature at P”.
+@
+@
+@
+ρ
+O
+- x
+6
+y
+C
+P
+11.4.2 RADIUS OF CURVATURE
+Using the earlier examples on the circle (Unit 11.3), we conclude that, if the curvature at P
+is κ, then ρ = 1
+κ and, hence,
+ρ = ds
+dθ.
+Furthermore, in cartesian co-ordinates,
+ρ =
+
+1 +
+
+dy
+dx
+2 3
+2
+d2y
+dx2
+.
+Note:
+If we are interested in the radius of curvature simply as a length, then, for curves with
+1

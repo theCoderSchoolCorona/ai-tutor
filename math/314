@@ -1,0 +1,32 @@
+-
+6
+x
+y
+
+A
+A
+A
+A
+A
+A
+A
+B
+O
+But OB is in the position which would be occupied by OA if it were rotated through 90◦in
+a counter-clockwise direction.
+We conclude that, in the Argand Diagram, multiplication by j of a complex number rotates,
+through 90◦in a counter-clockwise direction, the straight line segment joining the origin to
+the point representing the complex number.
+6.2.4 MODULUS AND ARGUMENT
+-
+6
+
+*P(x, y)
+x
+y
+θ
+r
+O
+(a) Modulus
+If a complex number, z = x + jy is represented in the Argand Diagram by the point, P,
+3

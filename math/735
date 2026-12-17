@@ -1,0 +1,29 @@
+UNIT 13.2 - INTEGRATION APPLICATIONS 2
+MEAN AND ROOT MEAN SQUARE VALUES
+13.2.1 MEAN VALUES
+-
+6
+y1
+yn
+a
+b
+x
+y
+O
+On the curve whose equation is
+y = f(x),
+suppose that y1, y2, y3, ......, yn are the y-coordinates which correspond to n diﬀerent
+x-coordinates, a = x1, x2, x3, ......, xn = b.
+The average (that is, the arithmetic mean) of these n y-coordinates is
+y1 + y2 + y3 + ...... + yn
+n
+.
+But now suppose that we wished to determine the average (arithmetic mean) of all the
+y-coordinates, from x = a to x = b on the curve whose equation is y = f(x).
+We could make a reasonable approximation by taking a very large number, n, of y-coordinates
+separated in the x-direction by very small distances. If these distances are typically repre-
+sented by δx, then the required mean value could be written
+y1δx + y2δx + y3δx + ...... + ynδx
+nδx
+,
+1

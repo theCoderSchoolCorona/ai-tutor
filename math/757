@@ -1,0 +1,64 @@
+2. A curve is given parametrically by
+x =
+√
+2 cos θ,
+y =
+√
+2 sin θ.
+Determine the surface area obtained when the arc of the curve between the point (0,
+√
+2)
+and the point (1, 1) is rotated through 2π radians about the x-axis.
+Solution
+The parameters of the two points are π
+2 and π
+4, respectively; and, since
+dx
+dθ = −
+√
+2 sin θ and dy
+dθ =
+√
+2 cos θ,
+we have
+S = −
+Z
+π
+4
+π
+2
+2
+√
+2π sin θ
+q
+2sin2θ + 2cos2θ dθ = −
+Z
+π
+4
+π
+2
+4π sin θ dθ.
+Thus,
+S = −[−4π cos θ]
+π
+4π
+2 = 4π
+√
+2 ≃8.89
+13.5.2 SURFACES OF REVOLUTION ABOUT THE Y-AXIS
+For a curve whose equation is of the form x = g(y), the surface of revolution about the y-axis
+of an arc joining the two points at which y = c and y = d is given by
+S =
+Z b
+a
+2πx
+v
+u
+u
+t1 +
+ dx
+dy
+!2
+dy.
+We simply reverse the roles of x and y in the previous section.
+4

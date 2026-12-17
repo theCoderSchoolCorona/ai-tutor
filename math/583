@@ -1,0 +1,47 @@
+UNIT 10.6 - DIFFERENTIATION 6
+DERIVATIVES OF INVERSE TRIGONOMETRIC FUNCTIONS
+10.6.1 SUMMARY OF RESULTS
+The derivatives of inverse trigonometric functions should be considered as standard results.
+They will be stated here ﬁrst, before their proofs are discussed.
+1.
+d
+dx[sin−1x] =
+1
+√
+1 −x2,
+where −π
+2 ≤sin−1x ≤π
+2.
+2.
+d
+dx[cos−1x] = −
+1
+√
+1 −x2,
+where 0 ≤cos−1x ≤π.
+3.
+d
+dx[tan−1x] =
+1
+1 + x2,
+where −π
+2 ≤tan−1x ≤π
+2.
+10.6.2 THE DERIVATIVE OF AN INVERSE SINE
+We shall consider the formula
+y = Sin−1x
+and determine an expression for dy
+dx.
+Note:
+There is a special signiﬁcance in using the upper-case S in the formula; the reason will be
+explained later.
+The formula is equivalent to
+x = sin y,
+so we may say that
+dx
+dy = cos y ≡±
+q
+1 −sin2y ≡±
+√
+1 −x2.
+1

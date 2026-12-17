@@ -1,0 +1,56 @@
+Substituting into the ﬁrst diﬀerential equation gives
+1
+2
+"d2y
+dx2 −1
+#
++ 2y = ex
+or
+d2y
+dx2 + 4y = 2ex + 1.
+The auxiliary equation is therefore m2 +4 = 0, having solutions m = ±j2, which means
+that the complementary function is
+A cos 2x + B sin 2x,
+where A and B are arbitrary constants.
+The particular integral will be of the form y = pex + q,
+where
+pex + 4pex + 4q = 2ex + 1.
+We require, then, that 5p = 2 and 4q = 1; and so the general solution for y is
+y = A cos 2x + B sin 2x + 2
+5ex + 1
+4.
+Using the earlier formula for z, we obtain
+z = 1
+2
+
+−2A sin 2x + 2B cos 2x + 2
+5ex −1 −x
+
+= B cos 2x −A sin 2x + 1
+5ex −1
+2 −x
+2.
+Applying the boundary conditions,
+1 = A + 2
+5 + 1
+4 giving A = 7
+20
+and
+2 = B + 1
+5 −1
+2 giving B = 23
+10.
+The required solutions are therefore
+y = 7
+20 cos 2x + 23
+10 sin 2x + 2
+5ex + 1
+4
+and
+z = 23
+10 cos 2x −7
+20 sin 2x + 1
+5ex −1
+2 −x
+2.
+3

@@ -1,0 +1,44 @@
+UNIT 6.4 - COMPLEX NUMBERS 4
+POWERS OF COMPLEX NUMBERS
+6.4.1 POSITIVE WHOLE NUMBER POWERS
+As an application of the rule for multiplying together complex numbers in polar form, it is
+a simple matter to multiply a complex number by itself any desired number of times.
+Suppose that
+z = r̸ θ.
+Then,
+z2 = r.r̸ (θ + θ) = r2̸ 2θ;
+z3 = z.z2 = r.r2̸ (θ + 2θ) = r3̸ 3θ;
+and, by continuing this process,
+zn = rn̸ nθ.
+This result is due to De Moivre, but other aspects of it will need to be discussed before we
+may formalise what is called “De Moivre’s Theorem”.
+EXAMPLE
+ 1
+√
+2 + j 1
+√
+2
+!19
+= (1̸
+π
+4
+
+)19 = 1̸
+19π
+4
+
+= 1̸
+3π
+4
+
+= −1
+√
+2 + j 1
+√
+2.
+6.4.2 NEGATIVE WHOLE NUMBER POWERS
+If n is a negative whole number, we shall suppose that
+n = −m,
+where m is a positive whole number.
+Thus, if z = r̸ θ,
+1

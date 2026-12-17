@@ -1,0 +1,31 @@
+UNIT 4.2 - HYPERBOLIC FUNCTIONS 2
+INVERSE HYPERBOLIC FUNCTIONS
+4.2.1 - INTRODUCTION
+The three basic inverse hyperbolic functions are Cosh−1x, Sinh−1x and Tanh−1x.
+It may be shown that they are given by the following formulae:
+(a)
+Cosh−1x = ± ln(x +
+√
+x2 −1);
+(b)
+Sinh−1x = ln(x +
+√
+x2 + 1);
+(c)
+Tanh−1x = 1
+2 ln 1 + x
+1 −x.
+Notes:
+(i) The positive value of Cosh−1x is called the ‘principal value” and is denoted by cosh−1x
+(using a lower-case c).
+(ii) Sinh−1x and Tanh−1x have only one value but, for uniformity, we customarily denote
+them by sinh−1x and tanh−1x.
+4.2.2 THE PROOFS OF THE STANDARD FORMULAE
+(a) Inverse Hyperbolic Cosine
+If we let y = Cosh−1x, then
+x = cosh y = ey + e−y
+2
+.
+Hence,
+2x = ey + e−y.
+1

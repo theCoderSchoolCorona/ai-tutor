@@ -1,0 +1,34 @@
+zn = z−m = 1
+zm =
+1
+rm̸ mθ.
+In more detail,
+zn =
+1
+rm(cos mθ + j sin mθ),
+giving
+zn = 1
+rm.(cos mθ −j sin mθ)
+cos2mθ + sin2mθ
+= r−m(cos[−mθ] + j sin[−mθ]).
+But −m = n, and so
+zn = rn(cos nθ + j sin nθ) = rn̸ nθ,
+showing that the result of the previous section remains true for negative whole number
+powers.
+EXAMPLE
+(
+√
+3 + j)−3 = (2̸ 30◦)−3 = 1
+8̸ (−90◦) = −j
+8.
+6.4.3 FRACTIONAL POWERS AND DE MOIVRE’S THEOREM
+To begin with, here, we consider the complex number
+z
+1
+n,
+where n is a positive whole number and z = r̸ θ.
+We deﬁne z
+1
+n to be any complex number which gives z itself when raised to the power n.
+Such a complex number is called “an n-th root of z”.
+2

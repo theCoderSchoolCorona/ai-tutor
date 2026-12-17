@@ -1,0 +1,31 @@
+9.5.2 THE ROW-ECHELON FORM OF A MATRIX
+In the Gaussian Elimination method to solve a set of simltaneous linear equations,
+MX = K,
+we begin with the augmented matrix M|K and use elementary row operations to obtain more
+zeros at the beginning of each row than at the beginning of the previous row.
+If desired, the ﬁrst non-zero element in each row could be reduced to 1 by simply dividing
+that row throughout by the value of the ﬁrst non-zero element. This leads to the following
+deﬁnition:
+DEFINITION
+The “row echelon form” of a matrix is that for which the ﬁrst non-zero element in each
+row is 1 and occurs to the right of the ﬁrst non-zero element in the previous row.
+Note:
+When using the term “row echelon form” in future, we shall not insist that the ﬁrst non-zero
+element in each row has actually been reduced to 1.
+9.5.3 THE RANK OF A MATRIX
+The two illustrations of Gaussian Elimination discussed in section 9.5.1 may be used to imply
+that special conclusions are reached when, in the ﬁnal row echelon form, either a complete
+row of M has reduced to zero (Illustration 1.) or a complete row of M|K has reduced to zero
+(Illustration 2.) This leads to another deﬁnition as follows:
+DEFINITION
+The “rank” of a matrix is the number or rows which do not reduce to a complete row of
+zeros when the matrix has been converted to row echelon form.
+ILLUSTRATIONS
+1. In our previous Illustration 1, M had rank 2 but M|K had rank 3. The equations were
+inconsistent.
+2. In our previous Illustration 2, M had rank 2 and M|K also had rank 2. The equations
+had an inﬁnite number of solutions.
+3. In the examples of Unit 9.4 both M and M|K had rank 3. There was a unique solution
+to the simultaneous equations.
+A general summary of these observations may be set out as follows:
+6

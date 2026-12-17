@@ -1,0 +1,26 @@
+having solutions m = −2 and m = −5.
+(iii) The complementary function is
+Ae−2x + Be−5x,
+where A and B are arbitrary constants.
+(iv) The general solution is
+y = 2 + Ae−2x + Be−5x.
+(b) Particular integrals, when f(x) is of the form px + q.
+For the diﬀerential equation
+ad2y
+dx2 + bdy
+dx + cy = px + q,
+it is possible to determine a particular integral by assuming one which has the same form
+as the right hand side; that is, in this case, another expression consisting of a multiple of x
+and constant term. The method is, again, illustrated by an example.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2y
+dx2 −11dy
+dx + 28y = 84x −5.
+Solution
+(i) First, we assume a particular integral of the form
+y = αx + β,
+which implies that dy
+dx = α and d2y
+dx2 = 0.
+3

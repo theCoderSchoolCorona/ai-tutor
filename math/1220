@@ -1,0 +1,78 @@
+Notes:
+(i) The root mean square deviation is usually denoted by the symbol, σ.
+(ii) The quantity σ2 is called the “variance”.
+18.3.5 PRACTICAL CALCULATION OF THE STANDARD DEVIATION
+In calculating a standard deviation, the following short-cuts usually turn out to be useful,
+especially for larger collections of values:
+(a) If a constant, k, is subtracted from each of the values xi (i = 1,2,3...n), and also we use
+the “ﬁctitious” arithmetic mean, x −k, in the formula, then σ is unaﬀected.
+Proof:
+v
+u
+u
+t1
+n
+n
+X
+i=1
+(xi −x)2 =
+v
+u
+u
+t1
+n
+n
+X
+i=1
+[(xi −k) −(x −k)]2.
+(b) If we divide each of the values xi (i = 1,2,3,...n) by a constant, l, and also we use the
+“ﬁctitious” arithmetic mean x
+l , then σ will be divided by l.
+Proof:
+1
+l
+v
+u
+u
+t1
+n
+n
+X
+i=1
+(xi −x)2 =
+v
+u
+u
+t1
+n
+n
+X
+i=1
+xi
+l −x
+l
+2
+.
+Summary
+If we code the data using both a subtraction by k and a division by l, the value obtained
+from the standard deviation formula needs to multiplied by l to give the correct value, σ.
+(c) For the calculation of the standard deviation, whether by coding or not, a more convenient
+formula may be obtained by expanding out the expression (xi −x)2 as follows:
+σ2 = 1
+n
+" n
+X
+i=1
+x2
+i −2x
+n
+X
+i=1
+xi +
+n
+X
+i=1
+x2
+#
+.
+3

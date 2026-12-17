@@ -1,0 +1,75 @@
+APPENDIX - A Table of Standard Integrals
+f(x)
+R f(x) dx
+a (const.)
+ax
+xn
+xn+1/(n + 1) n̸ = −1
+1/x
+ln x
+sin ax
+−(1/a) cos ax
+cos ax
+(1/a) sin ax
+sec2ax
+(1/a) tan ax
+cosec2 ax
+−(1/a) cot ax
+sec ax. tan ax
+(1/a)secax
+cosec ax. cot ax
+−(1/a)cosecax
+eax
+(1/a)eax
+ax
+ax/ ln a
+sinh ax
+(1/a) cosh ax
+cosh ax
+(1/a) sinh ax
+sech2 ax
+(1/a) tanh ax
+sech ax. tanh ax
+−(1/a)sechax
+cosech ax. coth ax
+−(1/a)cosechax
+cot ax
+(1/a) ln(sin ax)
+tan ax
+−(1/a) ln(cos ax)
+tanh ax
+(1/a) ln(cosh ax)
+coth ax
+(1/a) ln(sinh ax)
+1/√(a2 −x2)
+sin−1(x/a)
+1/(a2 + x2)
+(1/a)tan−1(x/a)
+1/√(x2 + a2)
+sinh−1(x/a)
+or ln(x +
+√
+x2 + a2)
+1/√(x2 −a2)
+cosh−1(x/a)
+or ln(x +
+√
+x2 −a2)
+1/(a2 −x2)
+(1/a)tanh−1(x/a)
+or
+1
+2a ln
+
+a+x
+a−x
+
+when |x| < a,
+1
+2a ln
+
+x+a
+x−a
+
+when |x| > a.
+11

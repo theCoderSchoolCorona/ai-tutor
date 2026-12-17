@@ -1,0 +1,32 @@
+UNIT 15.6 - ORDINARY DIFFERENTIAL EQUATIONS 6
+SECOND ORDER EQUATIONS (C)
+15.6.1 RECAP
+For the diﬀerential equation
+ad2y
+dx2 + bdy
+dx + cy = f(x),
+it was seen, in Unit 15.5, that
+(a) when f(x) ≡k, a given constant, a particular integral is y = k
+c;
+(b) when f(x) ≡px+q, a linear function in which p and q are given constants, it is possible
+to obtain a particular integral by assuming that y also has the form of a linear function; that
+is, we make a “trial solution”, y = αx + β.
+15.6.2 FURTHER TYPES OF PARTICULAR INTEGRAL
+We now examine particular integrals for other cases of f(x), the method being illustrated
+by examples. Also, for reasons relating to certain problematic cases discussed in Unit 15.7,
+we shall determine the complementary function before determining the particular integral.
+1. f(x) ≡px2 + qx + r, a quadratic function in which p, q and r are given constants;
+p̸ = 0.
+Trial solution :
+y = αx2 + βx + γ.
+Note:
+This is the trial solution even if q or r (or both) are zero.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+2d2y
+dx2 −7dy
+dx −4y = 4x2 + 10x −23.
+Solution
+The auxilary equation is
+2m2 −7m −4 = 0 or (2m + 1)(m −4) = 0,
+1

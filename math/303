@@ -1,0 +1,36 @@
+UNIT 6.1 - COMPLEX NUMBERS 1 - DEFINITIONS AND ALGEBRA
+6.1.1 THE DEFINITION OF A COMPLEX NUMBER
+Students who are already familiar with the Diﬀerential Calculus may appreciate that equa-
+tions of the form
+ad2y
+dx2 + bdy
+dx + cy = f(x),
+which are called “Diﬀerential Equations”, have wide-reaching applications in science and
+engineering. They are particularly applicable to problems involving either electrical circuits
+or mechanical vibrations.
+It is possible to show that, in order to determine a formula (without derivatives) giving the
+variable y in terms of the variable x, one method is to solve, ﬁrst, the quadratic equation
+whose coeﬃcents are a, b and c and whose solutions are therefore
+−b ±
+√
+b2 −4ac
+2a
+.
+Note:
+Students who are not already familiar with the Diﬀerential Calculus should consider only
+the quadratic equation whose coeﬃcients are a, b and c, ignoring references to diﬀerential
+equations.
+ILLUSTRATION
+One method of solving the diﬀerential equation
+d2y
+dx2 −6dy
+dx + 13 = 2 sin x
+would be to solve, ﬁrst, the quadratic equation whose coeﬃcients are 1, −6 and 13.
+Its solutions are
+6 ± √36 −52
+2
+= 6 ± √−16
+2
+which clearly do not exist since we cannot ﬁnd the square root of a negative number in
+elementary arithmetic.
+1

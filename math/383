@@ -1,0 +1,68 @@
+(b) It can always be arranged, in a set of ratios α : β : γ, that any of the quantities
+which does not have to be equal to zero may be given the value 1. For example, α
+γ : β
+γ : 1
+is the same set of ratios as long as γ is not zero.
+Let us now suppose that z = 1, giving
+2x + y −1
+=
+0,
+x −3y + 2
+=
+0,
+x + 4y −3
+=
+0
+On solving any pair of these equations, we obtain x = 1
+7 and y = 5
+7, which means that
+x : y : z = 1
+7 : 5
+7 : 1
+That is,
+x : y : z = 1 : 5 : 7
+and any three numbers in these ratios form a solution.
+2. Determine the values of λ for which the homogeneous linear equations
+(1 −λ)x + y −2z
+=
+0,
+−x + (2 −λ)y + z
+=
+0,
+y −(1 −λ)z
+=
+0
+have non-trivial solutions.
+Solution
+First we solve the equation
+0 =
+
+1 −λ
+1
+−2
+−1
+2 −λ
+1
+0
+1
+−1 −λ)
+
+R1
+−→
+R1 −R3
+=
+
+1 −λ
+0
+−1 + λ
+−1
+2 −λ
+1
+0
+1
+−1 −λ
+
+R1
+−→
+R1 ÷ (1 −λ)
+4

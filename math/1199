@@ -1,0 +1,29 @@
+UNIT 18.1 - STATISTICS 1 - THE PRESENTATION OF DATA
+18.1.1 INTRODUCTION
+(i) The collection of numerical information often leads to large masses of data which, if they
+are to be understood, or presented eﬀectively, must be summarised and analysed in some
+way. This is the purpose of the subject of “Statistics”.
+(ii) The source from which a set of data is collected is called a “population”. For example,
+a population of 1000 ball-bearings could provide data relating to their diameters.
+(iii) Statistical problems may be either “descriptive problems” (in which all the data is
+known and can be analysed) or “inference problems” (in which data collected from a
+“sample” population is used to infer properties of a larger population). For example, the
+annual pattern of rainfall over several years in a particular place could be used to estimate
+the rainfall pattern in other years.
+(iv) The variables measured in a statistical problem may be either “discrete” (in which
+case they may take only certain values) or “continuous” (in which case they make take
+any values within the limits of the problem itself. For example, the number of students
+passing an examination from a particular class of students is a discrete variable; but the
+diameter of ball-bearings from a stock of 1000 is a continuous variable.
+(v) Various methods are seen in the commercial presentation of data but, in this series of
+Units, we shall be concerned with just two methods, one of which is tabular and the other
+graphical.
+18.1.2 THE TABULATION OF DATA
+(a) Ungrouped Data
+Suppose we have a collection of measurements given by numbers. Some may occur only
+once, while others may be repeated several times.
+If we write down the numbers as they appear, the processing of them is likely to be cum-
+bersome. This is known as “ungrouped (or raw) data”, as, for example, in the following
+table which shows rainfall ﬁgures (in inches), for a certain location, in speciﬁed months over
+a 90 year period:
+1

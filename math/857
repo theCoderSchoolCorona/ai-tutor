@@ -1,0 +1,99 @@
+From Pythagoras’ Theorem,
+δs ≃
+q
+(δx)2 + (δy)2 =
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx
+so that, for the surface of revolution of the arc about the x-axis, the second moment becomes
+lim
+δx→0
+x=b
+X
+x=a
+2πy3
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx =
+Z b
+a
+2πy3
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx.
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+then
+dy
+dx =
+dy
+dt
+dx
+dt
+.
+Hence,
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+=
+r
+dx
+dt
+2 +
+
+dy
+dt
+2
+dx
+dt
+,
+provided that dx
+dt is positive on the arc being considered. If not, then the above line needs
+to be preﬁxed by a negative sign.
+From the technique of integration by substitution,
+Z b
+a
+2πy3
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx =
+Z t2
+t1
+2πy3
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+.dx
+dt dt,
+where t = t1 when x = a and t = t2 when x = b.
+2

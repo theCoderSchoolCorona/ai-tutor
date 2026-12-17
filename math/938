@@ -1,0 +1,27 @@
+14.8.2 EXERCISES
+1. Determine which of the following pairs of functions are independent:
+(a)
+u ≡x cos y and v ≡x sin y;
+(b)
+u ≡x + y and v ≡
+y
+x + y;
+(c)
+u ≡x −2y and v ≡x2 + 4y2 −4xy + 3x −6y;
+(d)
+u ≡x + 2y and v ≡x2 −y2 + 2xy −x.
+2. Show that
+u ≡x + y + z,
+v ≡x2 + y2 + z2 −2xy −2yz −2zx
+and
+w ≡x3 + y3 + z3 −3xyz
+are dependent.
+Show also that w may be expressed as a linear combination of u3 and uv.
+3. Given that
+x + y + z ≡u,
+y + z ≡uv and z ≡uvw,
+express x and y in terms of u, v and w.
+Hence, show that
+∂(x, y, z)
+∂(u, v, w) ≡u2v.
+6

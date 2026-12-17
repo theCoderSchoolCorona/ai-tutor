@@ -1,0 +1,40 @@
+Solution
+-
+6
+x
+y
+O
+1
+First moment =
+Z 1
+0
+1
+2(x2 + 1)2 dx = 1
+2
+Z 1
+0 (x4+2x2+1) dx = 1
+2
+"x5
+5 + 2x3
+3 + x
+#1
+0
+= 28
+15.
+2. Determine the ﬁrst moment about the x-axis of the region, bounded in the ﬁrst quad-
+rant, by the x-axis, the lines x = 1, x = 2 and the curve
+y = xex.
+Solution
+-
+6
+x
+y
+O
+1
+2
+First moment =
+Z 2
+1
+1
+2x2e2x dx
+6

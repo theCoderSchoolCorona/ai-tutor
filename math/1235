@@ -1,0 +1,50 @@
+19.1.6 CONDITIONAL PROBABILITIES
+For dependent events, the multiplication rule requires a knowledge of the new probabilities
+of successive events in the trial, after the previous ones have been dealt with. These are
+called “conditional probabilitities”.
+EXAMPLE
+From a box, containing 6 white balls and 4 black balls, 3 balls are drawn at random without
+replacing them. What is the probability that there will be 2 white and 1 black ?
+Solution
+The cases to consider, together with their probabilities are as follows:
+(a) White, White, Black..............Probability =
+6
+10 × 5
+9 × 4
+8 = 120
+720 = 1
+6.
+(b) Black, White, White..............Probability =
+4
+10 × 6
+9 × 5
+8 = 120
+720 = 1
+6.
+(c) White, Black, White..............Probability =
+6
+10 × 4
+9 × 5
+8 = 120
+720 = 1
+6.
+The probability of any one of these three outcomes is therefore
+1
+6 + 1
+6 + 1
+6 = 1
+2.
+19.1.7 EXERCISES
+1. A card is drawn at random from a deck of 52 playing cards. What is the probability
+that it is either an Ace or a picture card ?
+2. If a die is rolled, what is the probability that the roll yields either a 3 or a 4 ?
+3. In a single throw of two dice, what is the probability that a 9 or a doublet will be
+thrown ?
+4. Ten balls, numbered 1 to 10, are placed in a bag. One ball is drawn and not replaced;
+and then a second ball is drawn. What are the probabilities that
+(a) the balls numbered 3 and 7 are drawn;
+(b) neither of these two balls are drawn ?
+5. On a gaming machine, there are three reels with ten digits 0,1,2,3,4,5,6,7,8,9 plus a star
+on each reel. When a coin is inserted, and the machine started, the three reels revolve
+independently before coming to rest.
+4

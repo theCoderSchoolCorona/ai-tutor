@@ -1,0 +1,28 @@
+Using Example 1 from the previous section, the second moment is
+1
+3ab(a2 + b2)
+and, since the area itself is ab, we obtain
+k =
+√
+a2 + b2.
+2. Determine the radius of gyration of a circular region, R, about an axis through its
+centre, perpendicular to the plane of R.
+Solution
+- x
+6
+y
+
+
+
+
+
+a
+R
+O
+From Example 2 in the previous section, the second moment about the given axis is πa4
+2
+and, since the area itself is πa2, we obtain
+k = a
+√
+2.
+7

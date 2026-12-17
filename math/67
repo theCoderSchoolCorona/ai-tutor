@@ -1,0 +1,46 @@
+3. Express
+4
+x + y −3
+y
+as a single fraction.
+Solution
+From the basic rule for adding and subtracting fractions, we obtain
+4y −3(x + y)
+(x + y)y
+≡y −3x
+(x + y)y,
+assuming that y̸ = 0 and x̸ = −y.
+4. Express
+x
+x + 1 +
+4 −x2
+x2 −x −2
+as a single fraction.
+Solution
+This example could be tackled in the same way as the previous one but it is worth
+noticing that x2 −x −2 ≡(x + 1)(x −2). Consequently, it is worth putting both
+fractions over the simplest common denominator, namely (x + 1)(x −2). Hence we
+obtain, if x̸ = 2 or
+−1,
+x(x −2)
+(x + 1)(x −2) +
+4 −x2
+(x + 1)(x −2) ≡x2 −2x + 4 −x2
+(x + 1)(x −2)
+≡
+2(2 −x)
+(x + 1)(x −2) ≡−
+2
+x + 1.
+1.5.5 EXERCISES
+1. Write down in their simplest forms
+(a) 5a −2b −3a + 6b; (b) 11p + 5q −2q + p.
+2. Simplify the following expressions:
+(a) 3x2 −2x + 5 −x2 + 7x −2; (b) x3 + 5x2 −2x + 1 + x −x2.
+3. Expand and simplify the following expressions:
+(a) x(x2 −3x) + x2(4x + 7); (b) (2x −1)(2x + 1) −x2 + 5x;
+(c) (x + 3)(2x2 −5); (d) 2(3x + 1)2 + 5(x −7)2.
+4. Factorise the following expressions:
+(a) xy + 4x2y; (b) 2abc −6ab2;
+(c) πr2 + 2πrh; (d) 2xy2z + 4x2z.
+8

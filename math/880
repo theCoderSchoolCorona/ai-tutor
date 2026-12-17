@@ -1,0 +1,49 @@
+2. If
+z = f(x2 + y2),
+show that
+x∂z
+∂y −y ∂z
+∂x = 0.
+Solution
+∂z
+∂x = 2xf ′(x2 + y2)
+and
+∂z
+∂y = 2yf ′(x2 + y2).
+Hence,
+x∂z
+∂y −y ∂z
+∂x = 0.
+3. Given the formula
+cos(x + 2z) + 3y2 + 2xyz = 0
+as an implicit relationship between two independent variables x and y and a dependent
+variable z, determine expressions for ∂z
+∂x and ∂z
+∂y in terms of x, y and z.
+Solution
+Diﬀerentiating the formula partially with respect to x and y in turn, we obtain
+−sin(x + 2z).
+ 
+1 + 2∂z
+∂x
+!
++ 2y
+ 
+x∂z
+∂x + y
+!
+= 0
+and
+−sin(x + 2z).2∂z
+∂y + 6y + 2x
+ 
+y∂z
+∂y + z
+!
+= 0,
+respectively.
+Thus,
+∂z
+∂x = sin(x + 2z) −2y2
+2yx −2 sin(x + 2z)
+5

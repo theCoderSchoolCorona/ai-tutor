@@ -1,0 +1,26 @@
+UNIT 19.7 - PROBABILITY 7
+THE POISSON DISTRIBUTION
+19.7.1 THE THEORY
+We recall that, in a binomial distribution of n trials, the probability, Pr, that an event occurs
+exactly r times out of a possible n is given by
+Pr =
+n!
+(n −r)!r!prqn−r,
+where p is the probability of success in a single trial and q = 1 −p is the probability of
+failure.
+Now suppose that n is very large compared with r and that p is very small compared with
+1.
+Then,
+(a)
+n!
+(n −r)! = n(n −1)(n −2).....(n −r + 1) ≃nr.
+ILLUSTRATION
+If n = 120 and r = 3, then
+n!
+(n −r)! = 120!
+117! = 120 × 119 × 118 ≃1203.
+(b)
+qr = (1 −p)r ≃1,
+so that
+qn−r ≃qn = (1 −p)n.
+1

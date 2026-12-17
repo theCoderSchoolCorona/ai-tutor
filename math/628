@@ -1,0 +1,54 @@
+Finally,
+cos θ =
+1
+secθ = ±
+1
+√
+1 + tan2θ = ±
+1
+r
+1 +
+
+dy
+dx
+2;
+and so,
+κ = ±
+d2y
+dx2
+
+1 +
+
+dy
+dx
+2 3
+2 .
+Notes:
+(i) For a curve which is concave upwards at a particular point, the gradient, dy
+dx, will increase
+as x increases through the point. Hence, d2y
+dx2 will be positive at the point.
+(ii) For a curve which is concave downwards at a particular point, the gradient,
+dy
+dx, will
+decrease as x increases through the point. Hence, d2y
+dx2 will be negative at the point.
+(ii) In future, therefore, we may allow the value of the curvature to take the same sign as
+d2y
+dx2, giving the formula
+κ =
+d2y
+dx2
+h
+1 + dy
+dx
+2i 3
+2 .
+EXAMPLE
+Use the cartesian formula to determine the curvature at any point on the circle, centre (0, 0)
+with radius a.
+Solution
+The equation of the circle is
+x2 + y2 = a2,
+which means that, for the upper half,
+4

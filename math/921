@@ -1,0 +1,32 @@
+EXAMPLES
+1. If
+f(x, y) ≡x3 + 4x2y −3xy + y2 = 0,
+determine an expression for dy
+dx.
+Solution
+∂f
+∂x = 3x2 + 8xy −3y and ∂f
+∂y = 4x2 −3x + 2y.
+Hence,
+dy
+dx = −3x2 + 8xy −3y
+4x2 −3x + 2y .
+2. If
+f(x, y) ≡x sin(2x −3y) + y cos(2x −3y),
+determine and expression for dy
+dx.
+Solution
+∂f
+∂x = sin(2x −3y) + 2x cos(2x −3y) −2y sin(2x −3y)
+and
+∂f
+∂y = −3x cos(2x −3y) + cos(2x −3y) + 3y sin(2x −3y).
+Hence,
+dy
+dx = sin(2x −3y) + 2x cos(2x −3y) −2y sin(2x −3y)
+3x cos(2x −3y) −cos(2x −3y) −3y sin(2x −3y).
+14.6.2 FUNCTIONS OF THREE VARIABLES
+For relationships of the form,
+f(x, y, z) = constant,
+let us suppose that x and y are independent of each other.
+2

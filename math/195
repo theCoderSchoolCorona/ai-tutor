@@ -1,0 +1,50 @@
+3.5.3 EXERCISES
+1. Simplify the following expressions:
+(a)
+(1 + cos x)(1 −cos x);
+(b)
+(1 + sin x)2 −2 sin x(1 + sin x).
+2. Show that
+cos
+
+θ −π
+2
+
+≡sin θ
+3. Express 2 sin 4x sin 5x as the diﬀerence of two cosines.
+4. Use the table of trigonometric identities to show that
+(a)
+sin 5x + sin x
+cos 5x + cos x ≡tan 3x;
+(b)
+1 −cos 2x
+1 + cos 2x ≡tan2x;
+(c)
+tan x. tan 2x + 2 ≡tan 2x. cot x;
+(d)
+cot(x + y) ≡cot x. cot y −1
+cot y + cot x .
+5. Solve the following equations by writing the trigonometric expression on the left-hand-
+side in the form suggested, being careful to see whether the phase angle is required in
+degrees or radians and ensuring that your ﬁnal answers are in the range given:
+(a) cos t + 7 sin t = 5,
+0◦≤t ≤360◦, (transposed to the form A cos(t −α), with α in
+degrees.
+(b)
+√
+2 cos t −sin t = 1,
+0◦≤t ≤360◦, (transposed to the form A cos(t + α), with α
+in degrees.
+(c) 2 sin t −cos t = 1,
+0 ≤t ≤2π, (transposed to the form A sin(t −α), with α in
+radians.
+(d) 3 sin t −4 cos t = 0.6,
+0◦≤t ≤360◦, (transposed to the form A sin(t −α), with α
+in degrees.
+6. Determine the amplitude and phase-angle which will express the trigonometric function
+a cos ωt + b sin ωt in the form A cos(ωt + α).
+Apply the result to the expression 4 cos 5t −4
+√
+3 sin 5t stating α in degrees and lying in
+the interval from −180◦to 180◦.
+7

@@ -1,0 +1,52 @@
+2. A curve is given parametrically by
+x = t2 −1,
+y = t3 + 1.
+Determine the length of the arc of the curve between the point where t = 0 and the
+point where t = 1.
+Solution
+Since
+dx
+dt = 2t and dy
+dt = 3t2,
+we have
+s =
+Z 1
+0
+√
+4t2 + 6t4 dt =
+Z 1
+0
+t
+√
+4 + 6t2 dt =
+ 1
+18
+
+4 + 6t2 3
+2
+1
+0 = 1
+18
+
+10
+3
+2 −8
+
+≃1.31
+13.4.2 EXERCISES
+1. A straight line has equation
+y = 3x + 2.
+Use (a) elementary trigonometry and (b) deﬁnite integration to determine the length
+of the line segment joining the point where x = 3 and the point where x = 7.
+2. A curve has equation
+y = 1
+2x2 −1
+4 ln x.
+Determine the length of the arc of the curve between x = 1 and x = e.
+3. A curve has equation
+x = 2(y + 3)
+3
+2.
+Determine the length of the arc of the curve between y = −2 and y = 1, stating your
+answer in decimals correct to four signiﬁcant ﬁgures.
+4

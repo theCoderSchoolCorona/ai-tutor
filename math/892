@@ -1,0 +1,21 @@
+For example, if
+w = F(x, y, z),
+then
+δw ≃∂w
+∂x δx + ∂w
+∂y δy + ∂w
+∂z δz.
+EXAMPLES
+1. A rectangle has sides of length xcms. and ycms.
+Determine, approximately, in terms of x and y, the increment in the area, A, of the
+rectangle when x and y are subject to increments of δx and δy, respectively.
+Solution
+The area, A, is given by
+A = xy,
+so that
+δA ≃∂A
+∂x δx + ∂A
+∂y δy = yδx + xδy.
+Note:
+The exact value of δA may be seen in the following diagram:
+3

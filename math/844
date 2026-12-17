@@ -1,0 +1,55 @@
+The total second moment is given by
+2
+Z a
+0
+2πx3√
+a2 −x2 dx = 4π
+Z
+π
+2
+0
+a3sin3θ.a cos θ.a cos θdθ,
+if we substitute x = a sin θ.
+This simpliﬁes to
+4πa5
+Z
+π
+2
+0
+sin3θ cos2θdθ = 4π
+Z
+π
+2
+0
+
+cos2θ −cos4θ
+
+sin θdθ,
+if we make use of the trigonometric identity
+sin2θ ≡1 −cos2θ.
+The total second moment is now given by
+4πa5
+"
+−cos3θ
+3
++ cos5θ
+5
+# π
+2
+0
+= 4πa5
+1
+3 −1
+5
+
+= 8πa5
+15 .
+13.13.3 THE SECOND MOMENT OF A VOLUME OF REVOLUTION ABOUT
+THE X-AXIS
+In the introduction to this Unit, a formula was established for the second moment of a solid
+right-circular cylinder about its own axis. This result may now be used to determine the
+second moment about the x-axis for the volume of revolution about this axis of a region
+enclosed in the ﬁrst quadrant by the x-axis, the lines x = a, x = b and the curve whose
+equation is
+y = f(x).
+5

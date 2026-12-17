@@ -1,0 +1,68 @@
+Plot a grap of the probability distribution function, F(x), and determine the probability
+that success will be achieved by
+(a) less than four independent attempts;
+(b) more than three but less than or equal to ﬁve independent attempts.
+4. The probability density function of a random variable, x, is given by
+f(x) ≡
+
+
+
+c
+√x
+for 0 < x < 4;
+0
+elswhere,
+where c is a constant.
+Determine
+(a) the value of c;
+(b) the probability distribution function, F(x);
+(c) the probability that x > 1.
+5. The shelf life (in hours) of a certain perishable packaged food is a random variable, x,
+with probability density function, f(x) given by
+f(x) ≡
+ 20000(x + 100)−3
+when x > 0;
+0
+otherwise.
+Determine the probabilities that one of these packages will have a shelf life of
+(a) at least 200 hours;
+(b) at most 200 hours;
+(c) more than 80 hours but less than or equal to 120 hours.
+19.3.4 ANSWERS TO EXERCISES
+1. (a)
+F(x) ≡
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+8
+for −3 ≤x < −1;
+1
+2
+for −1 ≤x < 1;
+7
+8
+for 1 ≤x < 3;
+1
+for x ≥3.
+8

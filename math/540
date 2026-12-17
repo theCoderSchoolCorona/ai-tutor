@@ -1,0 +1,33 @@
+
+
+
+
+
+B
+A
+x
+1
+C
+O
+In the diagram, the length of line AB = sin x and the length of arc BC = x. Furthermore, as
+x decreases almost to zero, the two lengths become closer and closer to each other in value.
+That is,
+sin x →x as x →0
+or
+lim
+x→0
+sin x
+x
+= 1
+10.1.6 EVEN AND ODD FUNCTIONS
+It is easy to see that any even power of x will be unchanged in value if x is replaced by
+−x. In a similar way, any odd power of x will be unchanged in numerical value, though
+altered in sign, if x is replaced by −x. These two powers of x are examples of an “even
+function” and an “odd function” respectively; but the true deﬁnition includes a wider
+range of functions as follows:
+DEFINITION
+A function f(x) is said to be “even” if it satisﬁes the identity
+f(−x) ≡f(x).
+ILLUSTRATIONS:
+x2, 2x6 −4x2 + 5, cos x.
+6

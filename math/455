@@ -1,0 +1,90 @@
+A table of data to represent this information could be
+Type
+Materials
+Labour
+Standard
+12
+15
+Luxury
+16
+20
+The manufacturer receives an order from another country to supply 400 standard cars and
+900 luxury cars; but he distributes the export order amongst his three factories as follows:
+Location
+Standard
+Luxury
+Factory A
+100
+400
+Factory B
+200
+200
+Factory C
+100
+300
+The number of units of material and the number of units of labour needed by each factory
+to complete the order may be given by another table, namely
+Location
+Materials
+Labour
+Factory A
+100 × 12 + 400 × 16
+100 × 15 + 400 × 20
+Factory B
+200 × 12 + 200 × 16
+200 × 15 + 200 × 20
+Factory C
+100 × 12 + 300 × 16
+100 × 15 + 300 × 20
+If we now replace each table by the corresponding matrix, the calculations appear as the
+product of a 3 × 2 matrix and a 2 × 2 matrix. That is,
+
+
+100
+400
+200
+200
+100
+300
+
+.
+ 12
+15
+16
+20
+
+=
+
+
+100 × 12 + 400 × 16
+100 × 15 + 400 × 20
+200 × 12 + 200 × 16
+200 × 15 + 200 × 20
+100 × 12 + 300 × 16
+100 × 15 + 300 × 20
+
+=
+
+
+7600
+9500
+5600
+7000
+6000
+7500
+
+
+3 × 2
+2 × 2
+3 × 2
+3 × 2
+OBSERVATIONS
+(i) The product matrix has 3 rows because the ﬁrst matrix on the left has 3 rows.
+(ii) The product matrix has 2 columns because the second matrix on the left has 2 columns.
+(iii) The product cannot be worked out unless the number of columns in the ﬁrst matrix
+matches the number of rows in the second matrix with no elements left over in the pairing-up
+process.
+(iv) The elements of the product matrix are systematically obtained by multiplying (in pairs)
+the corresponding elements of each row in the ﬁrst matrix with each column in the second
+matrix. To pair up the correct elements, we read each row of the ﬁrst matrix from left to
+2

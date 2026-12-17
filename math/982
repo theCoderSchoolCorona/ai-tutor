@@ -1,0 +1,32 @@
+15.1.4 EXERCISES
+1. Determine the general solution of the diﬀerential equation
+dy
+dx = x5 + 3e−2x.
+2. Given that diﬀerential equation
+x2 dy
+dx + 2xy = sin x
+is exact, determine its general solution.
+3. Given that the diﬀerential equation
+tan xdy
+dx + ysec2x = cos 2x
+is exact, determine the particular solution for which y = 1 when x = π
+4.
+4. Use the method of separation of the variables to determine the general solution of each
+of the following diﬀerential equations:
+(a)
+dx
+dy = (x −1)(x + 2);
+(b)
+x(y −3)dy
+dx = 4y.
+5. Use the method of separation of the variables to solve the following diﬀerential equations
+subject to the given boundary condition:
+(a)
+(1 + x3)dy
+dx = x2y,
+where y = 2 when x = 1;
+(b)
+x3 + (y + 1)2 dy
+dx = 0,
+where y = 0 when x = 0.
+7

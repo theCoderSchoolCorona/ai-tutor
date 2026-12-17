@@ -1,0 +1,74 @@
+That is,
+AM = [ AX1
+AX2
+AX3 ] = [ λ1X1
+λ2X2
+λ3X3 ]
+or
+AM =
+
+
+x1
+x2
+x3
+y1
+y2
+y3
+z1
+z2
+z3
+
+.
+
+
+λ1
+0
+0
+0
+λ2
+0
+0
+0
+λ3
+
+= MS.
+We conclude that
+M−1AM = S.
+Notes:
+(i) M−1 exists only because X1, X2 and X3 are linearly independent.
+(ii) The similarity transformation in the above theorem reduces the matrix, A, to “diagonal
+form” or “canonical form” and the process is often referred to as the “diagonalisation”
+of the matrix, A.
+EXAMPLE
+Verify the above Theorem for the matrix
+A =
+
+
+1
+1
+−2
+−1
+2
+1
+0
+1
+−1
+
+.
+Solution
+From an earlier example, a modal matrix for A may be given by
+M =
+
+
+1
+3
+1
+3
+2
+0
+1
+1
+1
+
+.
+5

@@ -1,0 +1,28 @@
+11.2.6 EXERCISES
+1. Determine the local maxima, local minima and points of inﬂexion (including ordinary
+points of inﬂexion) on the curves whose equations are given in the following:
+(a)
+y = x3 −6x2 + 9x + 6;
+(b)
+y = x + 1
+x.
+In each case, give also a sketch of the curve.
+2. Show that the curve whose equation is
+y =
+1
+2x + 1 + ln(2x + 1)
+has a local minimum at a point on the y-axis.
+3. The horse-power, P, transmitted by a belt is given by
+P = k
+"
+Tv −wv3
+g
+#
+,
+where k is a constant, v is the speed of the belt, T is the tension on the driving side
+and w is the weight per unit length of the belt. Determine the speed for which the
+horse-power is a maximum.
+4. For x lying in the interval −3 ≤x ≤5, determine the least and greatest values of the
+function
+x3 −12x + 20
+13

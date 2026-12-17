@@ -1,0 +1,38 @@
+In other words,
+The average rate of increase is equal to
+(new value of y)
+minus
+(old value of y)
+(new value of x)
+minus
+(old value of x)
+EXAMPLE
+Determine the average rate of increase of the function
+y = x2
+between the following pairs of points on its graph:
+(a) (3, 9) and (3.3, 10.89);
+(b) (3, 9) and (3.2, 10.24);
+(c) (3, 9) and (3.1, 9.61).
+Solution
+The results are
+(a) δy
+δx = 1.89
+0.3 = 6.3;
+(b) δy
+δx = 1.24
+0.2 = 6.2;
+(c) δy
+δx = 0.61
+0.1 = 6.1
+10.2.3 INSTANTANEOUS RATES OF CHANGE
+The results of the example at the end of the previous section seem to suggest that, by
+letting the second point become increasingly close to the ﬁrst point along the curve, we
+could determine the actual rate of increase of y with respect to x at the ﬁrst point only,
+rather than the average rate of increase between the two points.
+In the above example, the indications are that the rate of increase of y = x2 with respect to
+x at the point (3, 9) is equal to 6; and this is called the “instantaneous rate of increase
+of y with respect to x” at the chosen point.
+The instantaneous rate of increase in this example has been obtained by guesswork on the
+strength of just three points approaching (3, 9). In general, we need to consider a limiting
+process in which an inﬁnite number of points approach the chosen one along the curve.
+3

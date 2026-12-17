@@ -1,0 +1,48 @@
+Solution
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7m
+15m
+θ
+From Pythagoras’ Theorem, the length of the cable will be
+√
+72 + 152 ≃16.55m.
+The angle of inclination to the horizontal will be θ, where
+tanθ = 15
+7 .
+Hence,
+θ ≃65◦.
+3.4.3 THE SINE AND COSINE RULES
+Two powerful tools for the solution of triangles in general may be stated in relation to the
+earlier diagram as follows:
+(a) The Sine Rule
+a
+sin bA =
+b
+sin bB =
+c
+sin bC .
+(b) The Cosine Rule
+a2 = b2 + c2 −2bc cos bA;
+b2 = c2 + a2 −2ca cos bB;
+c2 = a2 + b2 −2ab cos bC.
+Clearly, the last two of these are variations of the ﬁrst.
+2

@@ -1,0 +1,30 @@
+UNIT 17.1 - NUMERICAL MATHEMATICS 1
+THE APPROXIMATE SOLUTION OF ALGEBRAIC EQUATIONS
+17.1.1 INTRODUCTION
+In the work which follows, we shall consider the solution of the equation
+f(x) = 0,
+where f(x) is a given function of x.
+It is assumed that examples of such equations will have been encountered earlier at an
+elementary level; as, for instance, with quadratic equations where there is simple formula for
+obtaining solutions.
+However, the equation
+f(x) = 0
+cannot, in general, be solved algebraically to give exact solutions and we have to be satisﬁed,
+at most, with approximate solutions. Nevertheless, it is often possible to ﬁnd approximate
+solutions which are correct to any speciﬁed degree of accuracy; and this is satisfactory for
+the applications of mathematics to science and engineering.
+It is certainly possible to consider graphical methods of solving the equation
+f(x) = 0,
+where we try to plot a graph of the equation
+y = f(x),
+then determine where the graph crosses the x-axis. But this method can be laborious and
+inaccurate and will not be discussed, here, as a viable method.
+Three so called “iterative” methods will be included, below, where repeated use of the
+method is able to improve the accuracy of an approximate solution, already obtained.
+17.1.2 THE BISECTION METHOD
+Suppose a and b are two numbers such that f(a) < 0 and f(b) > 0. We may obtain these
+by trial and error or by sketching, roughly, the graph of the equation
+y = f(x),
+in order to estimate convenient values a and b between which the graph crosses the x-axis;
+whole numbers will usually suﬃce.
+1

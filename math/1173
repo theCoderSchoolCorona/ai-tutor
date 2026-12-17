@@ -1,0 +1,47 @@
+Using
+x0 = 1, y0 = 1, z0 = 1,
+we obtain
+x1 = 0.8, y1 = 3.0, z1 = 2.6,
+x2 = 0.72, y2 = 2.25, z2 = 3.44,
+x3 = 1.038, y3 = 1.85, z3 = 3.156
+The results of the last two iterations both give
+x = 1, y = 2, z = 3,
+when rounded to the nearest whole number.
+In fact, these whole numbers are clearly seen to be the exact solutions.
+2. Use the Gauss-Jacobi method to solve the simultaneous linear equations
+x + 7y −z
+=
+3,
+5x + y + z
+=
+9,
+−3x + 2y + 7z
+=
+17,
+obtaining x, y and z correct to the nearest whole number.
+Solution
+This set of equations is not diagonally dominant; but they can be rewritten as
+7y + x −z
+=
+3,
+y + 5x + z
+=
+9,
+2y −3x + 7z
+=
+17,
+which is a diagonally dominant set. We could also interchange the ﬁrst two of the
+original equations.
+We have now
+yn+1
+=
+0.43 −0.14xn
++ 0.14zn,
+xn+1
+=
+1.8
+−0.2yn −0.2zn,
+zn+1
+=
+2.43 + 0.43xn −0.29yn.
+3

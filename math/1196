@@ -1,0 +1,42 @@
+PRACTICAL LAYOUT
+If
+dy
+dx = f(x, y)
+and y = y0 when x = x0, then the value of y when x = x0 + h is determined by the following
+sequence of calculations:
+1. k1 = hf(x0, y0).
+2. k2 = hf(x0 + h, y0 + k1).
+3. k3 = hf(x0 + h, y0 + k2).
+4. k4 = hf
+
+x0 + h
+2, y0 + k1
+2
+
+.
+5. k = 1
+6(k1 + k3 + 4k4).
+6. y ≃y0 + k.
+EXAMPLE
+Solve the diﬀerential equation
+dy
+dx = 5 −3y
+at x = 0.1, given that y = 1 when x = 0.
+Solution
+We use x0 = 0, y0 = 1 and h = 0.1.
+1. k1 = 0.1(5 −3) = 0.2
+2. k2 = 0.1(5 −3[1.2]) = 0.14
+3. k3 = 0.1(5 −3[1.14]) = 0.158
+4. k4 = 0.1(5 −3[1.1]) = 0.17
+5. k = 1
+6(0.2 + 0.158 + 4[0.17]) = 0.173
+6. y ≃1.173 at x = 0.1
+Note:
+It can be shown that the error in the result is of the order h5; that is, the error is equivalent
+to some constant multiplied by h5.
+17.8.2 EXERCISES
+1. Use Runge’s Method to solve the diﬀerential equation
+dy
+dx = x + y2
+at x = 0.3, given that y = 0 when x = 0.
+4

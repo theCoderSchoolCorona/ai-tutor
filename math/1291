@@ -1,0 +1,48 @@
+Then, the area of the histogram from x = a −1
+2 to x = b + 1
+2 represents the number of times
+which we can expect values of x, between x = a and x = b inclusive, to occur.
+Consequently, for a large number of trials, we may use the area under the normal curve
+between x = a −1
+2 and x = b + 1
+2.
+In a similar way, the probability that x will lie between x = a and x = b is represented by
+the area under the normal probability curve from x = a −1
+2 and x = b + 1
+2. We note that
+the total area under this curve must be 1, since it represents the probability that any value
+of x will occur (a certainty).
+In order to make use of a standard normal probabilty curve for the same purpose, the
+conversion formulae from x to X and P to Y must be used.
+Note:
+Tables are commercially available for the area under a standard normal probability curve;
+and, in using such tables, the above conversions will usually be necessary. A sample table is
+given in an appendix at the end of this unit.
+EXAMPLE
+If 12 dice are thrown, determine the probability, using the normal probability curve approx-
+imation, that 7 or more dice will show a 5.
+Solution
+For this example, we use p = 1
+6, q = 5
+6, n = 12 and we need the area under the normal
+probability curve from x = 6.5 to x = 12.5.
+The mean of the binomial distribution, in this case, is x = 12 × 1
+6 = 2.
+The standard deviation is σ =
+q
+2 × 1
+6 × 5
+6 ≃
+√
+1.67 ≃1.29.
+The required area under the standard normal probability curve will be that lying between
+X = 6.5 −2
+1.29
+≃3.49 and X = 12.5 −2
+1.29
+≃8.14
+In practice, we take the whole area to the right of X = 3.49 since the area beyond X = 8.14
+is negligible.
+Also, the total area to the right of X = 0 is 0.5; and, hence, the required area is 0.5 minus
+the area from X = 0 to X = 3.49.
+6

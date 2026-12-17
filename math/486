@@ -1,0 +1,46 @@
+x −3y + 6z
+=
+1,
+8y −17z
+=
+−2.
+To state a suitable form of the conclusion, we could use the fact that any one of the three
+variables may be chosen at random, the other two being expressed in terms of it.
+For
+instance, if we choose z at random, then
+x = 3z + 2
+8
+and y = 17z −2
+8
+.
+However, there is a neater way of arriving at the conclusion.
+Neater form of solution
+Suppose that x = x0, y = y0, z = z0 is any known solution to the equations. It could be
+determined, for instance, by starting with z = 0; in this case, z = 0, y = −1
+4 and x = 1
+4.
+Let us now substitute
+x
+=
+x1 + x0,
+y
+=
+y1 + y0,
+z
+=
+z1 + z0,
+from which we obtain
+(x1 + x0) −3(y1 + y0) + 6(z1 + z0)
+=
+1,
+8(y1 + y0) −17(z1 + z0)
+=
+−2.
+But, because (x0, y0, z0) is a known solution, this reduces to
+x1 −3y1 + 6z1
+=
+0,
+8y1 −17z1
+=
+0.
+3

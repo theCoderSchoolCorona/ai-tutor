@@ -1,0 +1,29 @@
+For example, suppose that we wish to solve the diﬀerence equation,
+un+1 −(n + 1)un = 0,
+subject to the boundary condition that u0 = 1.
+We may rewrite the diﬀerence equation as
+un+1 = (n + 1)un
+and, by using this formula repeatedly, we obtain
+u1 = u0 = 1,
+u2 = 2u1 = 2,
+u3 = 3u2 = 3 × 2,
+u4 = 4u3 = 4 × 3 × 2,
+. . . .
+In general, for this illustration, un = n!.
+However, not all diﬀerence equations can be solved as easily as this and we shall now discuss
+the Z-Transform method of solving more advanced types.
+16.8.2 STANDARD DEFINITION AND RESULTS
+THE DEFINITION OF A Z-TRANSFORM (WITH EXAMPLES)
+The Z-Transform of the sequence of numbers, {un} ≡u0, u1, u2, u3, . . . ., is deﬁned by
+the formula,
+Z{un} =
+∞
+X
+r=0
+urz−r,
+provided that the series converges (allowing for z to be a complex number if necessary).
+EXAMPLES
+1. Determine the Z-Transform of the sequence,
+{un} ≡{an},
+where a is a non-zero constant.
+2

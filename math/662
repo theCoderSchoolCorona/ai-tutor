@@ -1,0 +1,50 @@
+3. Determine the indeﬁnite integral
+Z
+e4x+1dx.
+Solution
+In order to arrive at the function e4x+1 by a diﬀerentiation process, we would have to
+begin with a function related to e4x+1 itself because the derivative of a power of e always
+contains the same power of e.
+In fact
+d
+dx
+h
+e4x+1i
+= e4x+1.4.
+Since this is 4 times the function we are trying to integrate, we may say that
+Z
+e4x+1dx = e4x+1
+4
++ C.
+4. Determine the indeﬁnite integral
+Z
+1
+7x + 3dx.
+Solution
+In order to arrive at the function
+1
+7x+3 by a diﬀerentiation process, we would have to
+begin with a function related to ln(7x + 3).
+In fact,
+d
+dx[ln(7x + 3)] =
+1
+7x + 3.7 =
+7
+7x + 3
+Since this is 7 times the function we are trying to integrate, we may say that
+Z
+1
+7x + 3dx = ln(7x + 3)
+7
++ C.
+Note:
+In each of these examples, we are essentially treating the linear function as if it were a single
+x, then dividing the result by the coeﬃcient of x in that linear function.
+(ii) Substitution Method
+The method to be discussed here will eventually be applied to functions other than functions
+of a linear function; but the latter serve as a useful way of introducing the technique of
+“Integration by Substitution”.
+In the integral of the form
+R f(ax+b)dx, we may substitute u = ax+b proceeding as follows:
+5

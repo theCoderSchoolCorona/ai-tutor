@@ -1,0 +1,38 @@
+2. Rewrite the expression
+4x + log10(x + 1) −log10 x −1
+2 log10(x3 + 2x2 −x)
+as the common logarithm of a single mathematical expression.
+Solution
+The secret here is to make sure that every term in the given expression is converted,
+where necessary, to a logarithm with no multiple in front of it or behind it. In this case,
+we need ﬁrst to write 4x = log10 104x and 1
+2 log10(x3 + 2x2 −x) = log10 (x3 + 2x2 −x)
+1
+2.
+We can then use the results for the logarithms of a product and a quotient to give
+log10
+104x(x + 1)
+x
+q
+(x3 + 2x2 −x)
+.
+3. Rewrite without logarithms the equation
+2x + ln x = ln(x −7).
+Solution
+This time, we need to convert both sides to the natural logarithm of a single mathe-
+matical expression in order to remove the logarithms completely.
+2x + ln x = ln e2x + ln x = ln xe2x.
+Hence,
+xe2x = x −7.
+4. Solve for x the equation
+6 ln 4 + ln 2 = 3 + ln x.
+Solution
+In view of the facts that 6 ln 4 = ln 46 and 3 = ln e3, the equation can be written
+ln 2(46) = ln xe3.
+Hence,
+2(46) = xe3,
+so that
+x = 2(46)
+e3
+≃407.856
+6

@@ -1,0 +1,66 @@
+Similarly,
+∂2V
+∂y2 = sin2θ∂2V
+∂r2 −2 sin θ cos θ
+r2
+∂V
+∂θ + 2 sin θ cos θ
+r
+∂2V
+∂r∂θ + cos2θ
+r
+∂V
+∂r + cos2θ
+r2
+∂2V
+∂θ2 .
+Adding these together gives the diﬀerential equation, (b), in the form
+∂2V
+∂r2 + 1
+r
+∂V
+∂r + 1
+r2
+∂2V
+∂θ2 = 0.
+2. Express the diﬀerential equation,
+∂2V
+∂x2 + ∂2V
+∂y2 + ∂2V
+∂z2 = 0,
+(a) in cylindrical polar co-ordinates,
+and
+(b) in spherical polar co-ordinates.
+Solution
+(a) Using
+x = r cos θ,
+y = r sin θ and z = z,
+we may use the results of the previous example to give
+∂2V
+∂r2 + 1
+r
+∂V
+∂r + 1
+r2
+∂2V
+∂θ2 + ∂2V
+∂z2 = 0.
+(b) Using
+x = u sin φ cos θ,
+y = u sin φ sin θ,
+and z = u cos φ,
+we could write out three formulae for ∂V
+∂u , ∂V
+∂θ and ∂V
+∂φ and then solve for ∂V
+∂x , ∂V
+∂y and ∂V
+∂z ;
+but this is complicated.
+However, the result in part (a) provides a shorter method as follows:
+Cylindrical polar co-ordinates are expressible in terms of spherical polar co-ordinates
+by the formulae
+z = u cos φ,
+r = u sin φ,
+θ = θ.
+3

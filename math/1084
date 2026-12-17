@@ -1,0 +1,35 @@
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2x
+dt2 + 4x = 0
+and, hence, determine the particular solution in the case when x(π
+2) = −3 and x′(π
+2) = 10.
+Solution
+Taking the Laplace Transform of the diﬀerential equation,
+s(sX(s) −A) −B + 4X(s) = 0.
+That is,
+(s2 + 4)X(s) = As + B.
+Hence,
+X(s) ≡As + B
+s2 + 4 ≡A.
+s
+s2 + 4 + B.
+1
+s2 + 4.
+This gives
+x(t) = A cos 2t + B
+2 sin 2t
+t > 0;
+but, since A and B are arbitrary constants, this may be written in the simpler form
+x(t) = A cos 2t + B sin 2t
+t > 0,
+in which B
+2 has been rewritten as B.
+To apply the boundary conditions, we require also the formula for x′(t), namely
+x′(t) = −2A sin 2t + 2B cos 2t.
+Hence, −3 = −A and 10 = −2B giving A = 3 and B = - 5.
+Therefore, the particular solution is
+x(t) = 3 cos 2t −5 sin 2t
+t > 0.
+5

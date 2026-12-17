@@ -1,0 +1,87 @@
+= 1
+2
+
+
+"
+x2e2x
+2
+#2
+1
+−
+Z 2
+1
+xe2x dx
+
+
+= 1
+2
+
+
+"
+x2e2x
+2
+#2
+1
+−
+"
+xe2x
+2
+#2
+1
++
+Z 2
+1
+e2x
+2
+dx
+
+.
+That is,
+1
+2
+"
+x2e2x
+2 −xe2x
+2 + e2x
+4
+#2
+1
+= 5e4 −e2
+8
+≃33.20
+13.7.4 THE CENTROID OF AN AREA
+Having calculated the ﬁrst moments of a two dimensional region about both the x-axis and
+the y-axis, it is possible to determine a point, (x, y), in the xy-plane with the property that
+(a) The ﬁrst moment about the y-axis is given by Ax, where A is the total area of the region;
+and
+(b) The ﬁrst moment about the x-axis is given by Ay, where A is the toal area of the region.
+The point is called the “centroid” or the “geometric centre” of the region and, in the
+case of a region bounded, in the ﬁrst quadrant, by the x-axis, the lines x = a, x = b and the
+curve y = f(x), its co-ordinates are given by
+x =
+R b
+a xy dx
+R b
+a ydx
+and y =
+R b
+a
+1
+2y2 dx
+R b
+a y dx .
+Notes:
+(i) The ﬁrst moment of an area, about an axis through its centroid will, by deﬁnition, be
+zero. In particular, if we take the y-axis to be parallel to the given axis, with x as the
+perpendicular distance from an element, δA, to the y-axis, the ﬁrst moment about the given
+axis will be
+X
+R
+(x −x)δA =
+X
+R
+xδA −x
+X
+R
+δA = Ax −Ax = 0.
+7

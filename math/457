@@ -1,0 +1,69 @@
+Notes:
+(i) If we simply wanted to show that AB̸ = BA, we would need only to demonstrate that
+one pair of corresponding elements were unequal in value.
+(ii) If such a basic rule of elementary arithmetic is false for matrices, we should, strictly
+speaking, be prepared to justify other basic rules of arithmetic. But it turns out that the
+non-commutativity of matrix products is the only one which causes problems.
+For instance, it can be shown that, provided the matrices involved are compatible for addition
+or multiplication,
+A + B ≡B + A; the “Commutative Law of Addition”.
+A + (B + C) ≡(A + B) + C; the “Associative Law of Addition”.
+A(BC) ≡(AB)C; the “Associative Law of Multiplication”.
+A(B + C) ≡AB + BC or (A + B)C ≡AC + BC; the “Distributive Laws”.
+(iii) In the matrix product, AB, we say either that B is “pre-multiplied” by A or that A
+is “post-multiplied” by B.
+9.2.4 MULTIPLICATIVE IDENTITY MATRICES
+In connection with matrix multiplication and, subsequently, the solution of simultaneous
+linear equations, an important type of matrix is a square matrix with the number 1 in each
+position of the leading diagonal, but zeros everywhere else. Such a matrix is denoted by In
+if there are n rows and (of course) n columns. If it is not necessary to specify the number of
+rows and columns, the notation I, without a subscript, is suﬃcient.
+ILLUSTRATIONS
+I2 ≡
+ 1
+0
+0
+1
+
+I3 ≡
+
+
+1
+0
+0
+0
+1
+0
+0
+0
+1
+
+
+and
+I4 ≡
+
+
+1
+0
+0
+0
+0
+1
+0
+0
+0
+0
+1
+0
+0
+0
+0
+1
+
+.
+Any matrix of the type In multiplies another matrix (with an appropriate number of rows
+or columns) to leave it identically the same as it was to start with. For this reason, In is
+called a “multiplicative identity matrix”, although we normally call it just an “identity
+matrix” (unless it becomes necessary to distinguish it from the additive identity matrix
+referred to earlier). Another common name for it is a “unit matrix”.
+4

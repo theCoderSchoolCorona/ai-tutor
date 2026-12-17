@@ -1,0 +1,32 @@
+UNIT 19.2 - PROBABILITY 2 - PERMUTATIONS AND COMBINATIONS
+19.2.1 INTRODUCTION
+In Unit 19.1, we saw that, in the type of problem known as “descriptive”, we can work out
+the probability that an event will occur by counting up the total number of possible trials
+and the number of successful ones amongst them. But this can often be a tedious process
+without the results of the work which is included in the present Unit.
+DEFINITION 1.
+Each diﬀerent arrangement of all or part of a set of objects is called a “permutation”.
+DEFINITION 2.
+Any set which can be made by using all or part of a given collection of objects, without
+regard to order, is called a “combination”.
+EXAMPLES
+1. Nine balls, numbered 1 to 9, are put into a bag, then emptied into a channel which
+guides them into a line of pockets. What is the probability of obtaining a particular
+nine digit number ?
+Solution
+We require the total number of arrangements of the nine digits and this is evaluated as
+follows:
+There are nine ways in which a digit can appear in the ﬁrst pocket and, for each of these
+ways, there are then eight choices for the second pocket. Hence, the ﬁrst two pockets
+can be ﬁlled in 9 × 8 = 72 ways.
+Continuing in this manner, the total number of arrangements will be
+9 × 8 × 7 × 6 × ...... × 3 × 2 × ×1 = 362880 = T, (say).
+This is the number of permutations of the ten digits and the required probability is
+therefore equal to 1
+T .
+2. A box contains ﬁve components of identical appearance but diﬀerent qualities. What
+is the probability of choosing a pair of components from the highest two qualities ?
+Solution
+Method 1.
+Let the components be A, B, C, D, E in order of descending quality.
+1

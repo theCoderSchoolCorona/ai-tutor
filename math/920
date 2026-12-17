@@ -1,0 +1,31 @@
+UNIT 14.6 - PARTIAL DIFFERENTIATION 6
+IMPLICIT FUNCTIONS
+14.6.1 FUNCTIONS OF TWO VARIABLES
+The chain rule, encountered earlier, has a convenient application to implicit relationships of
+the form,
+f(x, y) = constant,
+between two independent variables, x and y.
+It provides a means of determining the total derivative of y with respect to x.
+Explanation
+Taking x as the single independent variable, we may interpret f(x, y) as a function of x and
+y in which both x and y are functions of x.
+Diﬀerentiating both sides of the relationship, f(x, y) = constant, with respect to x gives
+∂f
+∂x.dx
+dx + ∂f
+∂y .dy
+dx = 0.
+In other words,
+∂f
+∂x + ∂f
+∂y .dy
+dx = 0.
+Hence,
+dy
+dx = −
+∂f
+∂x
+∂f
+∂y
+.
+1

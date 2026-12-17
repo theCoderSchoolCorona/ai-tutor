@@ -1,0 +1,124 @@
+The eigenvalues of A−1 are 1
+3,
+1
+2 and 1, with corresponding normalised eigenvectors the
+same as for A.
+2. The eigenvalues are 3, 2 and −1, with corresponding linearly independent normalised
+eigenvectors,
+1
+√
+17
+
+
+4
+−1
+0
+
+,
+
+
+1
+0
+0
+
+
+and
+1
+3
+
+
+2
+2
+−2
+
+.
+3. The eigenvalues are 6, 0 and −10, with corresponding linearly independent normalised
+eigenvectors,
+1
+√
+1305
+
+
+32
+16
+5
+
+,
+1
+√
+101
+
+
+0
+10
+1
+
+
+and
+
+
+0
+0
+1
+
+.
+4. The eigenvalues of B are the same as those of A, namely 0 and 7.
+Also,
+P−1 =
+ 2
+−7
+−1
+4
+
+.
+Hence, a set of linearly independent eigenvectors for B is
+ −13
+7
+
+and
+ −12
+7
+
+.
+5. The eigenvalues of B are the same as those of A which, from question 1, are 3, 2 and 1.
+Also,
+P−1 = −1
+22
+
+
+−16
+9
+2
+20
+−3
+−8
+10
+−7
+−4
+
+,
+so that a set of linearly independent eigenvectors for B are
+
+
+−17
+13
+12
+
+,
+
+
+−27
+31
+21
+
+
+and
+
+
+−1
+4
+2
+
+.
+6. CCT = I and the eigenvalues are 1 (repeated) and −1.
+8

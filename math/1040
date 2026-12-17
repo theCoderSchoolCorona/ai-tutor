@@ -1,0 +1,55 @@
+UNIT 15.9 - ORDINARY DIFFERENTIAL EQUATIONS 9
+SIMULTANEOUS EQUATIONS (B)
+15.9.1 INTRODUCTION
+For students who have studied the principles of eigenvalues and eigenvectors (see Unit 9.6), a
+second method of solving two simultaneous linear diﬀerential equations is to interpret them
+as a single equation using matrix notation. The discussion will be limited to the simpler
+kinds of example, and we shall ﬁnd it convenient to use t, x1 and x2 rather than x, y and z.
+15.9.2 MATRIX METHODS FOR HOMOGENEOUS SYSTEMS
+To introduce the technique, we begin by considering two simultaneous diﬀerential equations
+of the form
+dx1
+dt
+=
+ax1 + bx2,
+dx2
+dt
+=
+cx1 + dx2.
+which are of the “homogeneous” type, since no functions of t, other than x1 and x2, appear
+on the right hand sides.
+(i) First, we write the diﬀerential equations in matrix form as
+d
+dt
+ x1
+x2
+
+=
+ a
+b
+c
+d
+
+.
+ x1
+x2
+
+,
+which may be interpreted as
+dX
+dt = MX where X =
+ x1
+x2
+
+,
+and M =
+ a
+b
+c
+d
+
+.
+(ii) Secondly, in a similar way to the method appropriate to a single diﬀerential equation,
+we make a trial solution of the form
+X = Keλt,
+1

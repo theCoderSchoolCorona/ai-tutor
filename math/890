@@ -1,0 +1,25 @@
+UNIT 14.3 - PARTIAL DIFFERENTIATION 3
+SMALL INCREMENTS AND SMALL ERRORS
+14.3.1 FUNCTIONS OF ONE INDEPENDENT VARIABLE - A RECAP
+For functions of one independent variable, a discussion of small increments and small errors
+has already taken place in Unit 11.6.
+It was established that, if a dependent variable, y, is related to an independent variable, x,
+by means of the formula
+y = f(x),
+then
+(a) The increment, δy, in y, due to an increment of δx, in x is given (to the ﬁrst order of
+approximation) by
+δy ≃dy
+dxδx;
+and, in much the same way,
+(b) The error, δy, in y, due to an error of δx in x, is given (to the ﬁrst order of approximation)
+by
+δy ≃dy
+dxδx.
+14.3.2 FUNCTIONS OF MORE THAN ONE INDEPENDENT VARIABLE
+Let us consider, ﬁrst, a function, z, of two independent variables, x and y, given by the
+formula
+z = f(x, y).
+If x is subject to a small increment (or a small error) of δx, while y remains constant, then
+the corrresponding increment (or error) of δz in z will be given approximately by
+1

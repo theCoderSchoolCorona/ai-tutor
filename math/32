@@ -1,0 +1,29 @@
+1.2.2 DECIMAL NUMBERS
+(a) Rounding to a speciﬁed number of decimal places
+Most decimal quantities used in scientiﬁc work need to be approximated by “rounding”
+them (up or down as appropriate) to a speciﬁed number of decimal places, depending on the
+accuracy required.
+When rounding to n decimal places, the digit in the n-th place is left as it is when the one
+after it is below 5; otherwise it is taken up by one digit.
+EXAMPLES
+1. 362.5863 = 362.586 to 3 decimal places;
+362.5863 = 362.59 to 2 decimal places;
+362.5863 = 362.6 to 1 decimal place;
+362.5863 = 363 to the nearest whole number.
+2. 0.02158 = 0.0216 to 4 decimal places;
+0.02158 = 0.022 to three decimal places;
+0.02158 = 0.02 to 2 decimal places.
+(b) Rounding to a speciﬁed number of signiﬁcant ﬁgures
+The ﬁrst signiﬁcant ﬁgure of a decimal quantity is the ﬁrst non-zero digit from the left,
+whether it be before or after the decimal point.
+Hence when rounding to a speciﬁed number of signiﬁcant ﬁgures, we use the same principle
+as in (a), but starting from the ﬁrst signiﬁcant ﬁgure, then working to the right.
+EXAMPLES
+1. 362.5863 = 362.59 to 5 signiﬁcant ﬁgures;
+362.5863 = 362.6 to 4 signiﬁcant ﬁgures;
+362.5863 = 363 to 3 signiﬁcant ﬁgures;
+362.5863 = 360 to 2 signiﬁcant ﬁgures;
+362.5863 = 400 to 1 signiﬁcant ﬁgure.
+2. 0.02158 = 0.0216 to 3 signiﬁcant ﬁgures; 0.02158 = 0.022 to 2 signiﬁcant ﬁgures;
+0.02158 = 0.02 to 1 signiﬁcant ﬁgure.
+2

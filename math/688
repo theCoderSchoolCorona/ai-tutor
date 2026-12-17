@@ -1,0 +1,50 @@
+We obtain
+I = [xsin−1x]1
+0 −
+Z 1
+0
+x.
+1
+√
+1 −x2 dx.
+That is,
+I = [xsin−1x +
+√
+1 −x2]1
+0 = π
+2 −1.
+5. Determine
+I =
+Z
+e2x cos x dx.
+Solution
+In this example, it makes little diﬀerence whether we choose e2x or cos x to be u; but
+we shall set
+u = e2x and dv
+dx = cos x.
+Hence,
+I = e2x sin x −
+Z
+(sin x).2e2x dx.
+That is,
+I = e2x sin x −2
+Z
+e2x sin x dx.
+Now we need to integrate by parts again, setting
+u = e2x and dv
+dx = sin x.
+Therefore,
+I = e2x sin x −2
+
+−e2x cos x −
+Z
+(−cos x).2e2x dx
+
+.
+In other words, the original integral has appeared again on the right hand side to give
+I = e2x sin x −2
+h
+−e2x cos x + 2I
+i
+.
+4

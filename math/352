@@ -1,0 +1,40 @@
+provided that ∆0̸ = 0.
+This determinant rule for solving two simultaneous linear equations is called “Cramer’s
+Rule” and has equivalent forms for a larger number of equations.
+Note:
+The interpretation of Cramer’s Rule in the case when a1b2 −a2b1 = 0 will be dealt with as
+a special case after some elementary examples:
+Observations
+In Cramer’s Rule,
+1. The determinant underneath x can be remembered by covering up the x terms in the
+original simultaneous equations, then using the coeﬃcients of y and the constant terms
+in the pattern which they occupy on the page.
+2. The determinant underneath y can be remembered by covering up the y terms in the
+original simultaneous equations, then using the coeﬃcients of x and the constant terms
+in the pattern they occupy on the page.
+3. The determinant underneath 1 can be remembered by covering up the constant terms
+in the original simultaneous equations, then using the coeﬃcients of x and y in the
+pattern they occupy on the page.
+4. The ﬁnal determinant is labelled ∆0 as a reminder to evaluate it ﬁrst; because, if it
+happens to be zero, there is no point in evaluating ∆1 and ∆2.
+EXAMPLES
+1. Evaluate the determinant
+∆=
+
+7
+−2
+4
+5
+ .
+Solution
+∆= 7 × 5 −4 × (−2) = 35 + 8 = 43
+2. Express the value of the determinant
+∆=
+
+−p
+−q
+p
+−q
+
+in terms of p and q.
+3

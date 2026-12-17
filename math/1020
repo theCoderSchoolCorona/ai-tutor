@@ -1,0 +1,30 @@
+having solutions m = 4 and m = −1
+2.
+Thus, the complementary function is
+Ae4x + Be−1
+2x,
+where A and B are arbitrary constants.
+To determine a particular integral, we may make a trial solution of the form
+y = αx2 + βx + γ, giving dy
+dx = 2αx + β and d2y
+dx2 = 2α.
+We thus require that
+4α −14αx −7β −4αx2 −4βx −4γ ≡4x2 + 10x −23.
+That is,
+−4αx2 −(14α + 4β)x + 4α −7β −4γ ≡4x2 + 10x −23.
+Comparing corresponding coeﬃcents on both sides, this means that
+−4α = 4,
+−(14α + 4β) = 10 and 4α −7β −4γ = −23,
+which give α = −1, β = 1 and γ = 3.
+Hence, the particular integral is
+y = 3 + x −x2.
+Finally, the general solution is
+y = 3 + x −x2 + Ae4x + Be−1
+2x.
+2. f(x) ≡p sin kx + q cos kx, a trigonometric function in which p, q and k are given
+constants.
+Trial solution :
+y = α sin kx + β cos kx.
+Note:
+This is the trial solution even if p or q is zero.
+2

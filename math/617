@@ -1,0 +1,22 @@
+EXAMPLE
+For the curve whose equation is
+y = 3 −x2,
+we have
+dy
+dx = −2x and d2y
+dx2 = −2.
+The second derivative is negative everywhere, so it is certainly negative at the stationary
+point (0, 3) obtained in the previous method. Hence, (0, 3) is a local maximum.
+(b) Local Minima
+-
+6
+x
+y
+O
+x0
+y0
+As x passes from values below x0 to values above x0, the corresponding values of dy
+dx steadily
+increase from large negative values to large positive values, passing through zero when x = x0.
+This suggests that the ﬁrst derived curve exhibits a “going upwards” tendency at x = x0.
+8

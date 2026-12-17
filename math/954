@@ -1,0 +1,54 @@
+14.10.4 ANSWERS TO EXERCISES
+1.
+
+2
+3, −1, −34
+9
+
+is a local minimum;
+
+−2
+3, 1, 34
+9
+
+is a local maximum;
+
+2
+3, 1, 2
+9
+
+is a saddle-point;
+
+−2
+3, −1, −2
+9
+
+is a saddle-point.
+2. The smallest value is −18, since there is a single local minimum at the point (1, −4, −18).
+3. (0, 0, 0) is a saddle-point;
+(2, 1, −8) is a local minimum;
+(Hint: try x ∂z
+∂x −y ∂z
+∂y)
+(−2, −1, −8) is a local minimum.
+4. (0, 0, 0) is a local minimum;
+(−10, −10, 1000) is a local maximum;
+(Hint: try ∂z
+∂x −∂z
+∂y)
+(−4, 2, 28) is a saddle-point;
+(2, −4, 28) is a saddle-point.
+5. (a) Points (α, α, 0) are such that ∂z
+∂x = 0 and ∂z
+∂y = 0; but ∂2z
+∂x2. ∂2z
+∂y2 −
+
+∂2z
+∂x∂y
+2 = 0. In fact
+the surface is a “parabolic cylinder” which contains the straight line x = y, z = 0
+and is symmetrical about the plane x = y.
+(b) (0, 0, 0) is a saddle-point since z may have both positive and negative values in the
+neighbourhood of this point.
+8

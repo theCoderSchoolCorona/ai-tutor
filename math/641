@@ -1,0 +1,55 @@
+3. The Cosine Series
+(i) f(x) ≡cos x;
+hence, f(0) = cos 0 = 1.
+(ii) f ′(x) = −sin x;
+hence, f ′(0) = −sin 0 = 0.
+(iii) f ′′(x) = −cos x;
+hence, f ′′(0) = −cos 0 = −1.
+(iv) f ′′′(x) = sin x;
+hence, f ′′′(0) = sin 0 = 0.
+(v) f (iv)(x) = cos x;
+hence, f (iv)(0) = cos 0 = 1.
+Thus,
+cos x = 1 −x2
+2! + x4
+4! −. . .
+and it may be shown that this series is valid for all values of x.
+4. The Logarithmic Series
+It is not possible to ﬁnd a Maclaurin’s series for the function ln x, since neither the
+function nor its derivatives exist at x = 0.
+As an alternative, we may consider the function ln(1 + x) instead.
+(i) f(x) ≡ln(1 + x);
+hence, f(0) = ln 1 = 0.
+(ii) f ′(x) =
+1
+1+x;
+hence, f ′(0) = 1.
+(iii) f ′′(x) = −
+1
+(1+x)2;
+hence, f ′′(0) = 1.
+(iv) f ′′′(x) =
+2
+(1+x)3;
+hence, f ′′′(0) = 2.
+(v) f (iv)(x) = −
+2×3
+(1+x)4;
+hence, f (iv)(0) = −(2 × 3).
+Thus,
+ln(1 + x) = x −x2
+2! + 2x3
+3! −(2 × 3)x4
+4! + . . .
+which simpliﬁes to
+ln(1 + x) = x −x2
+2 + x3
+3 −x4
+4 + . . .
+and it may be shown that this series is valid for −1 < x ≤1.
+5. The Binomial Series
+The statement of the Binomial Formula has already appeared in Unit 2.2; and it was
+seen there that
+(a) When n is a positive integer, the expansion of (1 + x)n in ascending powers of x is
+a ﬁnite series;
+4

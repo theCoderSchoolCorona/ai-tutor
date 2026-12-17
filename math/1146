@@ -1,0 +1,24 @@
+O
+-
+6
+x
+y
+If we let c = (a + b)/2, there are three possibilities;
+(i) f(c) = 0, in which case we have solved the equation;
+(ii) f(c) < 0, in which case there is a solution between c and b enabling us repeat the
+procedure with these two numbers;
+(iii) f(c) > 0, in which case there is a solution between c and a enabling us to repeat the
+procedure with these two numbers.
+Each time we apply the method, we bisect the interval between the two numbers being used
+so that, eventually, the two numbers used will be very close together. The method stops
+when two consecutive values of the mid-point agree with each other to the required number
+of decimal places or signiﬁcant ﬁgures.
+Convenient labels for the numbers used at each stage (or iteration) are
+a0, b0, c0, a1, b1, c1, a2, b2, c2, a3, b3, c3, ..., an, bn, cn, ....
+EXAMPLE
+Determine, correct to three decimal places, the positive solution of the equation
+ex = x + 2.
+Solution
+We could ﬁrst observe, from a rough sketch of the graphs of
+y = ex and y = x + 2,
+2

@@ -1,0 +1,65 @@
+DEFINITION
+The Laplace Transform of a given function f(t), deﬁned for t > 0, is deﬁned by the deﬁnite
+integral
+Z ∞
+0
+e−stf(t) dt,
+where s is an arbitrary positive number.
+Notes
+(i) The Laplace Transform is usually denoted by L[f(t)] or F(s), since the result of the
+deﬁnite integral in the deﬁnition will be an expression involving s.
+(ii) Although s is an arbitrary positive number, it is occasionally necessary to assume that it
+is large enough to avoid diﬃculties in the calculations; (see the note to the second standard
+result below).
+16.1.2 LAPLACE TRANSFORMS OF SIMPLE FUNCTIONS
+The following is a list of standard results on which other Laplace Transforms will be based:
+1. f(t) ≡tn.
+F(s) =
+Z ∞
+0
+e−sttn dt = In say.
+Hence,
+In =
+"tne−st
+−s
+#∞
+0
++ n
+s
+Z ∞
+0
+e−sttn−1 dt = n
+s .In−1,
+using the fact that e−st tends to zero much faster than any other function of t can tend
+to inﬁnity. That is, a decaying exponential will always have the dominating eﬀect.
+We conclude that
+In = n
+s .(n −1)
+s
+.(n −2)
+s
+....2
+s.1
+s.I0 = n!
+sn.I0.
+But,
+I0 =
+Z ∞
+0
+e−st dt =
+"e−st
+−s
+#∞
+0
+= 1
+s.
+Thus,
+L[tn] =
+n!
+sn+1.
+Note:
+This result also shows that
+L[1] = 1
+s,
+since 1 = t0.
+2

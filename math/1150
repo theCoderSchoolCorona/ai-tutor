@@ -1,0 +1,35 @@
+-
+6
+x
+y
+O
+
+
+
+
+
+In the diagram,
+f ′(x0) = AB
+AC = f(x0)
+h
+.
+Hence,
+h = f(x0)
+f ′(x0),
+so that a better approximation to the exact solution at point D is given by
+x1 = x0 −h.
+Repeating the process, gives rise to the following iterative formula:
+xn+1 = xn −f(xn)
+f ′(xn).
+Notes:
+(i) To guess the starting approximation, x0, it is normally suﬃcient to use a similar technique
+to that in the Bisection Method; that is, we ﬁnd a pair of whole numbers, a and b, such
+that f(a) < 0 and f(b) > 0; then we take x0 = (a + b)/2. In some exercises, however,
+an alternative starting approximation may be suggested in order to speed up the rate of
+convergence to the ﬁnal solution.
+(ii) There are situations where the Newton-Raphson Method fails to give a better approx-
+imation; as, for example, when the tangent to the curve has a very small gradient, and
+consequently meets the x-axis at a relatively great distance from the previous approxima-
+tion. In this Unit, we shall consider only examples in which the successive approximations
+converge rapidly to the required solution.
+6

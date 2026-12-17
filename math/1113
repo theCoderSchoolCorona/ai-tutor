@@ -1,0 +1,39 @@
+4. The impulse response function of a system is known to be u(t) = e3t.
+Determine the response, x(t), of the system to an input of f(t) ≡6 cos 3t.
+5. Determine the steady-state response to the system
+3dx
+dt + x = f(t)
+in the cases when
+(a)
+f(t) ≡ej2t;
+(b)
+f(t) ≡3 cos 2t.
+16.6.6 ANSWERS TO EXERCISES
+1.
+4e−8.
+2. (a)
+x = sin 2t t > 0;
+(b)
+x = sin t + H(t −2) sin(t −2) t̸ = 2.
+3.
+U(s) =
+1
+2s2 −3s + 1 and u(t) = [et −e
+1
+2t].
+4.
+1
+13
+h
+18e3t −18 cos 2t + 12 sin 2t
+i
+t > 0.
+5. (a)
+(1 −j6)ej2t
+37
+t > 0;
+(b)
+1
+37(cos 2t + 6 sin 2t)
+t > 0.
+11

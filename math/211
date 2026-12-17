@@ -1,0 +1,43 @@
+4.2.4 ANSWERS TO EXERCISES
+1. (a)
+ln(7 +
+√
+49 + 1) ≃2.644;
+(b)
+ln(9 +
+√
+81 −1) ≃2.887
+2.
+
+e2x2 −4e2x + 3 = 0,
+which gives e2x = 1 or 3 and hence x = 0 or
+1
+2 ln 3 ≃0.549.
+3. If x > 0, then
+cosech−1x = ln 1 +
+√
+1 + x2
+x
+.
+If x < 0, then
+cosech−1x = ln 1 −
+√
+1 + x2
+x
+.
+4. Use
+sinh x ≡2 tanh(x/2)
+sech2(x/2)
+and
+cosh x ≡
+
+1 + tanh2(x/2)
+
+sech2(x/2)
+.
+This gives t = −1
+2 or t =
+2
+11 and hence x ≃−1.099 or 0.368 which agrees with the
+solution obtained using exponentials.
+6

@@ -1,0 +1,28 @@
+am2 + bm + c = 0,
+a quadratic equation, called the “auxiliary equation”, having the same (constant) coeﬃ-
+cients as the orginal diﬀerential equation.
+In general, it will have two solutions, say m = m1 and m = m2, giving corresponding
+solutions y = Aem1x and y = Bem2x of the diﬀerential equation.
+However, the linearity of the diﬀerential equation implies that the sum of any two solutions
+is also a solution, so that
+y = Aem1x + Bem2x
+is another solution; and, since this contains two arbitrary constants, we shall take it to be
+the general solution.
+Notes:
+(i) It may be shown that there are no solutions other than those of the above form though
+special cases are considered later.
+(ii) It will be possible to determine particular values of A and B if an appropriate number
+of boundary conditions for the diﬀerential equation are speciﬁed. These will usually be a set
+of given values for y and dy
+dx at a certain value of x.
+EXAMPLE
+Determine the general solution of the diﬀerential equation
+d2y
+dx2 + 5dy
+dx + 6y = 0
+and also the particular solution for which y = 2 and dy
+dx = −5 when x = 0.
+Solution
+The auxiliary equation is m2 + 5m + 6 = 0,
+which can be factorised as
+3

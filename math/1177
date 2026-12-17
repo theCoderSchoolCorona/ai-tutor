@@ -1,0 +1,18 @@
+3. Use an appropriate number of iterations of the Gauss-Seidel method to solve accurately,
+to three places of decimals, the simultaneous linear equations
+7x + y + z
+=
+5,
+−2x + 9y + 3z
+=
+4,
+x + 4y + 8z
+=
+3.
+17.5.5 ANSWERS TO EXERCISES
+1. (a) x4 ≃1.014, y4 ≃0.850, z4 ≃1.199, which are accurate to one decimal place.
+(b) x4 ≃0.999, y4 ≃0.900, z4 ≃1.200, which are accurate to two decimal places.
+2. On interchanging the ﬁrst two equations, x4 ≃0.98, y4 ≃2.00, z4 ≃2.99, which are
+accurate to the nearest whole number. The exact solutions are x = 1, y = 2, z = 3.
+3. x ≃0.630, y ≃0.582, z ≃0.004.
+7

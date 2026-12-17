@@ -1,0 +1,33 @@
+UNIT 5.9 - GEOMETRY 9
+CURVE SKETCHING IN GENERAL
+Introduction
+The content of the present section is concerned with those situations where it is desirable to
+ﬁnd out the approximate shape of a curve whose equation is known, but not necessarily to
+determine an accurate “plot” of the curve.
+In becoming accustomed to the points discussed below, the student should not feel that
+every one has to be used for a particular curve; merely enough of them to give a satisfactory
+impression of what the curve looks like.
+5.9.1 SYMMETRY
+A curve is symmetrical about the x-axis if its equation contains only even powers of y. It is
+symmetrical about the y-axis if its equation contains only even powers of x.
+We say also that a curve is symmetrical with respect to the origin if its equation is unaltered
+when both x and y are changed in sign. In other words, if a point (x, y) lies on the curve,
+so does the point (−x, −y).
+ILLUSTRATIONS
+1. The curve whose equation is
+x2 
+y2 −2
+
+= x4 + 4
+is symmetrical about to both the x-axis and the y axis. This means that, once the
+shape of the curve is known in the ﬁrst quadrant, the rest of the curve is obtained from
+this part by reﬂecting it in both axes.
+The curve is also symmetrical with respect to the origin.
+2. The curve whose equation is
+xy = 5
+is symmetrical with respect to the origin but not about either of the co-ordinate axes.
+5.9.2 INTERSECTIONS WITH THE CO-ORDINATE AXES
+Any curve intersects the x-axis where y = 0 and the y-axis where x = 0; but sometimes the
+curve has no intersection with one or more of the co-ordinate axes. This will be borne out
+by an inability to solve for x when y = 0 or for y when x = 0 (or both).
+1

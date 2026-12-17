@@ -1,0 +1,60 @@
+From elementary calculus, the increase in y, when x increases by δx, is given approximately
+by dy
+dxδx; and since, in our case, dy
+dx = f(x, y), we have
+y1 = y0 + f(x0, y0)δx,
+y2 = y1 + f(x1, y1)δx,
+y3 = y2 + f(x2, y2)δx,
+...,
+...,
+yn = yn−1 + f(xn−1, yn−1)δx,
+each stage using the previously calculated y value.
+Note:
+The method will be the same if d < x0, except that δx will be negative.
+In general, each intermediate value of y is given by the formula
+yi+1 = yi + f(xi, yi)δx.
+EXAMPLE
+Use Euler’s method with 5 sub-intervals to continue, to x = 0.5, the solution of the diﬀerential
+equation,
+dy
+dx = xy,
+given that y = 1 when x = 0; (that is, y(0) = 1).
+Solution
+i
+xi
+yi
+f(xi, yi)
+yi+1 = yi + f(xi, yi)δx
+0
+0
+1
+0
+1
+1
+0.1
+1
+0.1
+1.01
+2
+0.2
+1.01
+0.202
+1.0302
+3
+0.3
+1.0302
+0.30906
+1.061106
+4
+0.4
+1.061106
+0.4244424
+1.1035524
+5
+0.5
+1.1035524
+-
+-
+Accuracy
+The diﬀerential equation in the above example is simple to solve by an elementary method,
+2

@@ -1,0 +1,32 @@
+2.1.3 GEOMETRIC PROGRESSIONS
+The sequence of numbers
+a, ar, ar2, ar3, ...
+is said to form a “geometric progression”.
+The symbol a represents the “ﬁrst term”, the symbol r represents the “common ratio”
+and the “n-th term” is given by the expression
+arn−1.
+EXAMPLES
+1. Determine the n-th term of the geometric progression
+3, −12, 48, −192, ...
+Solution
+The progression has n-th term
+3(−4)n−1
+which will always be positive when n is an odd number and negative when n is an even
+number.
+2. Determine the seventh term of the geometric progression
+3, 6, 12, 24, ...
+Solution
+The seventh term is
+3(26) = 192.
+3. The third term of a geometric progression is 4.5 and the ninth term is 16.2. Determine
+the common ratio.
+Solution
+Firstly, we have
+ar2 = 4.5
+and
+ar8 = 16.2
+Dividing the second of these by the ﬁrst gives
+ar8
+ar2 = 16.2
+4.5 .
+4

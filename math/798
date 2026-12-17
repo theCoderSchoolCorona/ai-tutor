@@ -1,0 +1,33 @@
+UNIT 13.9 - INTEGRATION APPLICATIONS 9
+FIRST MOMENTS OF A SURFACE OF REVOLUTION
+13.9.1 INTRODUCTION
+Suppose that C denotes an arc (with length s) in the xy-plane of cartesian co-ordinates, and
+suppose that δs is the length of a small element of this arc.
+Then, for the surface obtained when the arc is rotated through 2π radians about the x-axis,
+the “ﬁrst moment” about a plane through the origin, perpendicular to the x-axis, is given
+by
+lim
+δs→0
+X
+C
+2πxyδs,
+where x is the perpendicular distance, from the plane of moments, of the thin band, with
+surface area 2πyδs, so generated.
+13.9.2 INTEGRATION FORMULAE FOR FIRST MOMENTS
+(a) Let us consider an arc of the curve whose equation is
+y = f(x),
+joining two points, P and Q, at x = a and x = b, respectively.
+-
+6
+δx
+a
+b
+x
+y
+O
+P
+Q
+δs
+δy rr
+The arc may be divided up into small elements of typical length, δs, by using neighbouring
+1

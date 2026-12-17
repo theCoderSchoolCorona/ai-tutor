@@ -1,0 +1,36 @@
+2. Determine an expression for dy
+dx in terms of θ in the case when
+x = sin3θ and y = cos3θ.
+Solution
+dx
+dθ = 3sin2θ. cos θ and
+dy
+dθ = −3cos2θ. sin θ.
+Hence,
+dy
+dx = −3cos2θ. sin θ
+3sin2θ. cos θ .
+That is,
+dy
+dx = −cos θ
+sin θ = −cot θ.
+10.5.3 EXERCISES
+1. Determine an expression for dy
+dx in the following cases:
+(a)
+x2 + y2 = 10x;
+(b)
+x3 + y3 −3xy2 = 8;
+(c)
+x4 + 2x2y2 + y4 = x;
+(d)
+xey = cos y.
+2. Determine an expression for dy
+dx in terms of the appropriate parameter in the following
+cases:
+(a)
+x = 3 sin θ and y = 4 cos θ;
+(b)
+x = 4t and y = 4
+t ;
+4

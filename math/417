@@ -1,0 +1,35 @@
+8.4.3 EXERCISES
+1. Evaluate the triple scalar product, a • (b x c), in the case when
+a = 2i + j −3k,
+b = i −2j + k and c = −i + j −4k.
+2. Determine the volume of the parallelepiped with adjacent edges deﬁned by the vectors
+a = −i + j + 3k,
+b = 2i −j and c = i + j + k.
+3. Determine the triple vector product of a with b and c in the cases where
+(a)
+a = −i + j + 3k,
+b = 2i + j and c = i + j + k;
+(b)
+a = 4i −k,
+b = 3i + 5j −k and c = i −j −k;
+(c)
+a = 4i + 2j + k,
+b = 5i and c = −j + 3k.
+4. Show that the following three vectors are coplanar:
+a = −i + 3j −2k,
+b = 4i −6j + 2k and c = −3i + 12j −9k.
+5. Show that
+[(a + b), (b + c), (c + a)] = 2[a, b, c].
+6. Show that
+(a x b) x(c x d) = [a, c, d]b −[b, c, d]a = [a, b, d]c −[a, b, c]d.
+7. Show that
+a x (b x c) + b x (c x a) + c x (a x b) = O.
+8. Show that
+(a x b) • (c x d) =
+
+a • c
+a • d
+b • c
+b • d
+ .
+6

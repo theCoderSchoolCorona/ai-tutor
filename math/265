@@ -1,0 +1,39 @@
+with associated parametric equations
+x = asecθ,
+y = b tan θ
+although, for students who meet “hyperbolic functions”, a better set of parametric equations
+would be
+x = acosht,
+y = bsinht.
+The curve clearly intersects the x-axis at (±a, 0) but does not intersect the y-axis at all.
+For the sake of completeness, it may further be shown that the eccentricity, ϵ, is obtainable
+from the formula
+b2 = a2 
+ϵ2 −1
+
+and, having done so, the foci lie at (±aϵ, 0) with directrices at x = ±a
+ϵ. However, in these
+units, students will not normally be expected to determine the eccentricity, foci or directrices
+of a hyperbola
+Note:
+A similar hyperbola to the one above, but intersecting the y-axis rather than the x-axis, has
+equation
+y2
+b2 −x2
+a2 = 1.
+The roles of x and y are simply reversed.
+6y
+- x
+O
+5.8.2 ASYMPTOTES
+A special property of the hyperbola is that, at inﬁnity, it approaches two straight lines
+through the centre of the hyperbola called “asymptotes”.
+It can be shown that both of the hyperbolae
+x2
+a2 −y2
+b2 = 1 and
+y2
+b2 −x2
+a2 = 1
+have asymptotes whose equations are:
+2

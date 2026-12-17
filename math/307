@@ -1,0 +1,26 @@
+(c) MULTIPLICATION
+The deﬁnition of multiplication essentially treats j in the same way as any other algebraic
+symbol, but uses the fact that j2 = −1.
+Thus,
+(a + jb)(c + jd) = (ac −bd) + j(bc + ad);
+but this is not so much a formula to be learned oﬀ-by-heart as a technique to be applied in
+future examples.
+EXAMPLES
+1.
+(5 + j9)(2 + j6) = (10 −54) + j(18 + 30) = −44 + j48.
+2.
+(3 −j8)(1 + j4) = (3 + 32) + j(−8 + 12) = 35 + j4.
+3.
+(a + jb)(a −jb) = a2 + b2.
+Note:
+The third example above will be useful in the next section. It shows that the product of
+a complex number and its complex conjugate is always a real number consisting
+of the sum of the squares of the real and imaginary parts.
+(d) DIVISION
+The objective here is to make a deﬁnition which provides the real and imaginary parts of
+the complex expression
+a + jb
+c + jd.
+Once again, we make this deﬁnition in accordance with what would be obtained algebraically
+by treating j in the same way as any other algebraic symbol, but using the fact that j2 = −1.
+5

@@ -1,0 +1,49 @@
+in partial fractions.
+Solution
+Using the cover-up rule inside the square brackets,
+9
+(x + 1)2(x −2) ≡
+1
+x + 1
+ −3
+x + 1 +
+3
+x −2
+
+≡−
+3
+(x + 1)2 +
+3
+(x + 1)(x −2);
+and, again by cover-up rule,
+≡−
+3
+(x + 1)2 −
+1
+x + 1 +
+1
+x −2
+as before.
+Warning
+Care must be taken with Keily’s method when, even though the original rational function
+is proper, the resulting expression inside the square brackets is improper. This would have
+occurred, for instance, if the problem given had been
+9x2
+(x + 1)2(x −2),
+leading to
+1
+x + 1
+"
+9x2
+(x + 1)(x −2)
+#
+.
+In this case, long division would have to be used inside the square brackets before proceeding
+with Keily’s method.
+For such examples, it is probably better to use the method of paragraph (c).
+1.9.3 EXERCISES
+Express the following rational functions in partial fractions:
+1.
+3x + 5
+(x + 1)(x + 2).
+6

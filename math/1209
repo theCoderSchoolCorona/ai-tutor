@@ -1,0 +1,47 @@
+Solution
+(i) Direct Calculation
+By adding together the eleven numbers, then dividing by 11, we obtain
+x = 49840 ÷ 11 ≃4530.91
+(ii) Using Frequencies
+We could ﬁrst make a frequency table having a column of distinct values xi, (i = 1, 2, 3, ......, 11),
+a column of frequencies fi, (i = 1, 2, 3......, 11) and a column of corresponding values fixi.
+The arithmetic mean is then calculated from the formula
+x = 1
+11
+11
+X
+i=1
+fixi.
+In the present example, the table would be
+xi
+fi
+fixi
+4490
+1
+4490
+4500
+2
+9000
+4520
+4
+18080
+4540
+1
+4540
+4570
+2
+9140
+4590
+1
+4590
+Total
+49840
+The arithmetic mean is then x = 49840 ÷ 11 ≃4530.91 as before.
+(iii) Reduction by a constant
+With such large data-values, as in the present example, it can be convenient to reduce all of
+the values by a constant, k, before calculating the arithmetic mean.
+It is easy to show that, by adding the constant, k, to the arithmetic mean of the reduced
+data, we obtain the arithmetic mean of the original data.
+Proof:
+For n values, x1, x2, x3, .........., xn, the arithmetic mean is given by
+2

@@ -1,0 +1,47 @@
+it is possible to eliminate dx1
+dt and dx2
+dt in turn, in order to obtain two equivalent equations
+of the form discussed in the above examples.
+15.9.3 EXERCISES
+1. Determine the general solution of the simultaneous diﬀerential equations
+dx1
+dt
+=
+x1 + 3x2,
+dx2
+dt
+=
+3x1 + x2.
+2. Solve completely, the simultaneous diﬀerential equations
+dx1
+dt
+=
+3x1 + 2x2,
+dx2
+dt
+=
+4x1 + x2,
+given that x1 = 3 and x2 = −3 when t = 0.
+3. Solve completely, the simultaneous diﬀerential equations
+dx1
+dt
+=
+−x1 + 9x2,
+dx2
+dt
+=
+11x1 + x2,
+given that x1 = 20 and x2 = 20 when t = 0.
+4. Solve completely, the simultaneous diﬀerential equations
+dx1
+dt −dx2
+dt + 2x1 −2x2
+=
+0,
+dx1
+dt + 2dx2
+dt −7x1 −5x2
+=
+0,
+given that x1 = 2 and x2 = 0 when t = 0.
+7

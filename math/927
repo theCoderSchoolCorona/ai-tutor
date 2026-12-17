@@ -1,0 +1,41 @@
+UNIT 14.7 - PARTIAL DIFFERENTIATON 7
+CHANGE OF INDEPENDENT VARIABLE
+14.7.1 ILLUSTRATIONS OF THE METHOD
+In the theory of “partial diﬀerential equations” (that is, equations which involve partial
+derivatives) it is sometimes required to express a given equation in terms of a new set of
+independent variables. This would be necessary, for example, in changing a discussion from
+one geometrical reference system to another. The method is an application of the chain rule
+for partial derivatives and we illustrate it with examples.
+EXAMPLES
+1. Express, in plane polar co-ordinates, r and θ, the following partial diﬀerential equations:
+(a)
+∂V
+∂x + 5∂V
+∂y = 1;
+(b)
+∂2V
+∂x2 + ∂2V
+∂y2 = 0.
+Solution
+Both diﬀerential equations involve a function, V (x, y), where
+x = r cos θ and y = r sin θ.
+Hence,
+∂V
+∂r = ∂V
+∂x .∂x
+∂r + ∂V
+∂y .∂y
+∂r ,
+or
+∂V
+∂r = ∂V
+∂x cos θ + ∂V
+∂y sin θ
+and
+∂V
+∂θ = ∂V
+∂x .∂x
+∂θ + ∂V
+∂y .∂y
+∂θ,
+1

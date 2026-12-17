@@ -1,0 +1,23 @@
+For example, in the formula
+z = xy2 + sin(x −y),
+suppose it is also known that x = t −1 and y = 3t + 2.
+Then the variables x and y are not independent of each other. In fact, by eliminating t, we
+obtain
+y = 3(x + 1) + 2 = 3x + 5.
+14.1.2 THE DEFINITION OF A PARTIAL DERIVATIVE
+ILLUSTRATION
+Consider the formulae for the volume, V , and the surface area, S, of a solid right-circular
+cylinder with radius, r, and height, h.
+h
+r
+The relevant formulae are
+V = πr2h and S = 2πr2 + 2πrh,
+so that both V and S are functions of the two variables, r and h.
+But suppose it were possible for r to be held constant while h is allowed to vary. Then the
+corresponding rates of increase of V and S with respect to h are given by
+"dV
+dh
+#
+r const.
+= πr2
+2

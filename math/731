@@ -1,0 +1,89 @@
+lim
+δx→0
+x=b
+X
+x=a
+f(x)δx.
+Since this new expression represents the same area as before, we may conclude that
+lim
+δx→0
+x=b
+X
+x=a
+f(x)δx =
+Z b
+a
+f(x)δx.
+Notes:
+(i) The above result shows that an area which lies wholly below the x-axis will be negative
+and so care must be taken with curves which cross the x-axis between x = a and x = b.
+(ii) If c is any value of x between x = a and x = b, the above result shows that
+Z b
+a
+f(x) dx =
+Z c
+a
+f(x) dx +
+Z b
+c
+f(x) dx.
+(iii) To calculate the TOTAL area contained between the x-axis and a curve which crosses
+the x-axis between x = a and x = b, account must be taken of any parts of the area which
+are negative.
+(iv) It is usually a good idea to sketch the area under consideration before evaluating the
+appropriate deﬁnite integrals.
+(v) It will be seen shortly that the formula obtained for deﬁnite integration as a summation
+has a wider ﬁeld of application than simply the calculation of areas.
+EXAMPLES
+1. Determine the total area between the x-axis and the curve whose equation is y = sin 2x,
+from x = 3π
+8 and x = 3π
+4 .
+Solution
+Z
+π
+2
+3π
+8
+sin 2x dx −
+Z
+3π
+4
+π
+2
+sin 2x dx.
+That is,
+
+−cos 2x
+2
+ π
+2
+3π
+8
+−
+
+−cos 2x
+2
+ 3π
+4
+π
+2
+=
+ 1
+2 −
+1
+2
+√
+2
+!
+−
+
+0 −1
+2
+
+= 1 −
+1
+2
+√
+2.
+4

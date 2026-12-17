@@ -1,0 +1,33 @@
+Solution
+- x
+6
+y
+R
+b
+a
+O
+Using Example 1 in the previous Unit, section 13.11.2, the required
+second moment is
+1
+3a3b + 1
+3b3a = 1
+3ab(a2 + b2).
+2. Determine the second moment of a circular region, R, with radius a, about an axis
+through its centre, perpendicular to the plane of R.
+Solution
+- x
+6
+y
+
+
+
+
+
+a
+R
+O
+The second moment of R about a diameter is, from Example 2 in the previous Unit,
+section 13.11.2, equal to πa4
+4 ; that is, twice the value of the second moment of a semi-
+circular region about its diameter.
+5

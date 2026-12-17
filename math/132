@@ -1,0 +1,45 @@
+(c) Approximate Values
+The Binomial Series may be used to calculate simple approximations, as illustrated by the
+following example:
+EXAMPLE
+Evaluate
+√
+1.02 correct to ﬁve places of decimals.
+Solution
+Using 1.02 = 1 + 0.02, we may say that
+√
+1.02 = (1 + 0.02)
+1
+2.
+That is,
+√
+1.02 = 1 + 1
+2(0.02) +
+1
+2
+
+−1
+2
+
+1.2
+(0.02)2 +
+1
+2
+
+−1
+2
+ 
+−3
+2
+
+1.2.3
+(0.02)3 + . . .
+= 1 + 0.01 −1
+8(0.0004) + 1
+16(0.000008) −. . .
+= 1 + 0.01 −0.00005 + 0.0000005 −. . .
+≃1.010001 −0.000050 = 1.009951
+Hence
+√
+1.02 ≃1.00995
+6

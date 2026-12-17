@@ -1,0 +1,50 @@
+x
+a −y
+b = 0 and
+x
+a + y
+b = 0.
+These are easily obtained by factorising the left hand side of the equation of the hyperbola,
+then equating each factor to zero.
+5.8.3 MORE GENERAL FORMS FOR THE EQUATION OF A HYPERBOLA
+The equation of a hyperbola, with centre (h, k) and axes of symmetry parallel to Ox and Oy
+respectively, is easily obtainable from one of the standard forms of equation by a temporary
+change of origin to the point (h, k). We obtain either
+(x −h)2
+a2
+−(y −k)2
+b2
+= 1,
+with associated parametric equations
+x = h + asecθ,
+y = k + b tan θ
+or
+(y −k)2
+b2
+−(x −h)2
+a2
+= 1,
+with associated parametric equations
+x = h + a tan θ,
+y = k + bsecθ.
+Hyperbolae will usually be encountered in the expanded form of the above cartesian equations
+and it will be necessary to complete the square in both the x terms and the y terms in order
+to locate the centre of the hyperbola. The expanded form will be similar in appearance to
+that of a circle but the coeﬃcients of x2 and y2 will be diﬀerent numerically and opposite in
+sign.
+EXAMPLE
+Determine the co-ordinates of the centre and the equations of the asymptotes of the hyperbola
+whose equation is
+4x2 −y2 + 16x + 6y + 6 = 0.
+Solution
+Completing the square in the x terms gives
+4x2 + 16x ≡4
+h
+x2 + 4x
+i
+≡4
+h
+(x + 2)2 −4
+i
+≡4(x + 2)2 −16.
+3

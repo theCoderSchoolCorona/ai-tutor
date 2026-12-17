@@ -1,0 +1,77 @@
+Notes:
+(i) The equivalent of this result for a function of three variables would be
+f(x + h, y + k, z + l) = f(x, y, z) +
+ 
+h ∂
+∂x + k ∂
+∂y + l ∂
+∂z
+!
+f(x, y, z)+
+1
+2!
+ 
+h ∂
+∂x + k ∂
+∂y + l ∂
+∂z
+!2
+f(x, y, z) + 1
+3!
+ 
+h ∂
+∂x + k ∂
+∂y + l ∂
+∂z
+!3
+f(x, y, z) + . . .
+(ii) Alternative versions of Taylor’s theorem may be obtained by interchanging x, y, z... with
+h, k, l....
+For example,
+f(x + h, y + k) = f(h, k) +
+ 
+x ∂
+∂x + y ∂
+∂y
+!
+f(h, k)+
+1
+2!
+ 
+x ∂
+∂x + y ∂
+∂y
+!2
+f(h, k) + 1
+3!
+ 
+x ∂
+∂x + y ∂
+∂y
+!3
+f(h, k) + . . .
+(iii) Replacing x with x −h and y with y −k in (ii) gives the formula,
+f(x, y) = f(h, k) +
+ 
+(x −h) ∂
+∂x + (y −k) ∂
+∂y
+!
+f(h, k)+
+1
+2!
+ 
+(x −h) ∂
+∂x + (y −k) ∂
+∂y
+!2
+f(h, k) + 1
+3!
+ 
+(x −h) ∂
+∂x + (y −k) ∂
+∂y
+!3
+f(h, k) + . . .
+This is called the “Taylor expansion of f(x, y) about the point (a, b)”
+3

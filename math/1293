@@ -1,0 +1,30 @@
+EXAMPLE
+Given a normal distribution of a continuous variable, x, with N = 2000, x = 20 and σ = 5,
+determine
+(a) the number of x-values lying between 12 and 22;
+(b) the number of x-values larger than 30.
+Solution
+(a) The area under the normal probability curve between x = 12 and x = 22 is the area
+under the standard normal probability curve from
+X = 12 −20
+5
+= −1.6 to X = 22 −20
+5
+= 0.4
+and, from tables, this is 0.4452 + 0.1554 = 0.6006
+Hence, the required number of values is approximately 0.6006 × 2000 ≃1201.
+(b) The total area under the normal probability curve to the right of x = 30 is the area
+under the standard normal probability curve to the right of
+X = 30 −20
+5
+= 2
+and, from tables, this is 0.0227
+Hence, the required number of values is approximately 0.0227 × 2000 ≃45.
+19.8.4 EXERCISES
+1. Use a normal probability curve approximation to determine the probability that, in a
+toss of 9 coins, 3 to 6 heads are shown.
+2. A coin is tossed 100 times. Use a normal probability curve approximation to determine
+the probability of obtaining
+(a) exactly 50 heads;
+(b) 60 or more heads.
+8

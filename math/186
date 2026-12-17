@@ -1,0 +1,57 @@
+EXAMPLES
+1. Solve the triangle ABC in the case when bA = 20◦, bB = 30◦and c = 10cm.
+Solution
+Firstly, the angle bC = 130◦since the interior angles must add up to 180◦.
+Thus, by the Sine Rule, we have
+a
+sin 20◦=
+b
+sin 30◦=
+10
+sin 130◦.
+That is,
+a
+0.342 = b
+0.5 =
+10
+0.766
+These give the results
+a = 10 × 0.342
+0.766
+∼= 4.47cm
+b = 10 × 0.5
+0.766
+∼= 6.53cm
+2. Solve the triangle ABC in the case when b = 9cm, c = 5cm and bA = 70◦.
+Solution
+In this case, the information prevents us from using the Sine Rule immediately, but the
+Cosine Rule can be applied as follows:
+a2 = 25 + 81 −90 cos 70◦
+giving
+a2 = 106 −30.782 = 75.218
+Hence
+a ≃8.673cm ≃8.67cm
+Now we can use the Sine Rule to complete the solution
+8.673
+sin 70◦=
+9
+sin bB =
+5
+sin bC .
+Thus,
+sin bB = 9 × sin 70◦
+8.673
+= 9 × 0.940
+8.673
+≃0.975
+This suggests that bB ≃77.19◦in which case bC ≃180◦−70◦−77.19◦≃32.81◦but,
+for the moment, we must also allow the possibility that bB ≃102.81◦which would give
+bC ≃7.19◦
+However, we can show that the alternative solution is unacceptable because it is not
+consistent with the whole of the Sine Rule statement for this example. Thus the only
+solution is the one for which
+a ≃8.67cm,
+bB ≃77.19◦,
+bC ≃32.81◦
+Note: It is possible to encounter examples for which more than one solution does exist.
+4

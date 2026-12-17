@@ -1,0 +1,22 @@
+O
+-
+6
+x
+dy
+dx
+x0
+It may be expected, therefore, that the slope at x = x0 on the ﬁrst derived curve is positive.
+In other words,
+d2y
+dx2 > 0 at x = x0.
+This is the second derivative test for a local minimum.
+EXAMPLE
+For the curve whose equation is
+y = x2 −2x + 3,
+we have
+dy
+dx = 2x −2 and d2y
+dx2 = 2.
+The second derivative is positive everywhere, so it is certainly positive at the stationary
+point (1, 2) obtained in the previous method. Hence, (1, 2) is a local minimum.
+9

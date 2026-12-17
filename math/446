@@ -1,0 +1,58 @@
+ILLUSTRATIONS
+1. The equations
+x1
+=
+−x0,
+y1
+=
+y0
+represent a reﬂection in the y-axis.
+2. The equations
+x1
+=
+kx0,
+y1
+=
+ky0
+represent a magniﬁcation when | k |> 1 and a contraction when | k |< 1.
+3. The equations
+x1
+=
+x0 cos θ −y0 sin θ,
+y1
+=
+x0 sin θ + y0 cos θ
+represent a rotation of OP0 through an angle θ in a counter-clockwise direction.
+Such an operation is called a “linear transformation” and is completely speciﬁed by the
+coeﬃcients a, b, c, d in the correct positions. When referring to a linear transformation, it is
+therefore more convenient to write the matrix symbol
+ a
+b
+c
+d
+
+.
+Sometimes, we want to show that a transformation
+ a
+b
+c
+d
+
+operates on the vector OP0, transforming it into the vector OP1. We write
+ x1
+y1
+
+=
+ a
+b
+c
+d
+
+.
+ x0
+y0
+
+.
+The two new symbols are still called matrices but can be given a special name as we see
+later.
+2

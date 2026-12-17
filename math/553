@@ -1,0 +1,77 @@
+which, from Trigonometric Identities (Unit 3.5), becomes
+d
+dx[sin x] = lim
+δx→0
+2 cos
+
+x + δx
+2
+
+sin
+
+δx
+2
+
+δx
+= lim
+δx→0 cos
+ 
+x + δx
+2
+! sin
+
+δx
+2
+
+δx
+2
+.
+Finally, using the standard limit (Unit 10.1),
+lim
+x→0
+sin x
+x
+= 1,
+we conclude that
+d
+dx[sin x] = cos x.
+Note:
+The derivative of cos x may be obtained in the same way (see EXERCISES 10.2.5,
+question 2) but it will also be possible to obtain this later (Unit 10.3) by regarding
+cos x as sin
+
+π
+2 −x
+
+.
+3. Diﬀerentiate from ﬁrst principles the function
+logbx
+where b is any base of logarithms.
+Solution
+d
+dx [logbx] = lim
+δx→0
+logb(x + δx) −logbx
+δx
+= lim
+δx→0
+logb
+
+1 + δx
+x
+
+δx
+.
+But writing
+δx
+x = r
+that is
+δx = rx,
+we have
+d
+dx [logbx] = 1
+x lim
+r→0
+logb(1 + r)
+r
+6

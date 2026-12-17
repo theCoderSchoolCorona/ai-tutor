@@ -1,0 +1,32 @@
+Work to four places of decimals throughout.
+2. Use Runge’s Method to solve the diﬀerential equation
+dy
+dx =
+y
+y + x
+at x = 1.1, given that y(1) = 1.
+Work to three places of decimals throughout.
+3. Use Runge’s Method with successive increments of h = 0.1 to ﬁnd the solution at
+x = 0.5 of the diﬀerential equation
+dy
+dx = xy,
+given that y(0) = 1. Work to four decimal places throughout.
+Compare your results with those given by the exact solution
+y = e
+1
+2 x2.
+4. Use Runge’s Method with h = 0.2 to determine the solution at x = 1 of the diﬀerential
+equation,
+dy
+dx = y + e−x,
+given that y(0) = 0. Work to four decimal places throughout.
+17.8.3 ANSWERS TO EXERCISES
+1.
+y(0.3) ≃0.0454
+2.
+y(1.1) ≃1.049
+3.
+y(0.5) ≃1.3318
+4.
+y(1) ≃1.1752
+5

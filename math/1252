@@ -1,0 +1,27 @@
+determine the proportion of components which last longer than 3000 hours but less than or
+equal to 6000 hours.
+Solution
+The probability that components have lifetimes up to and including 3000 hours is given by
+F(3) = 1 −e−3
+2.
+The probability that components have lifetimes up to and including 600 hours is given by
+F(6) = 1 −e−6
+2 = 1 −e−3.
+The probability that components last longer than 3000 hours but less than or equal to 6000
+hours is thus given by
+F(6) −F(3) = e−3
+2 −e−3 ≃0.173
+The required proportion is thus approximately one in six.
+19.3.3 EXERCISES
+1. A coin is tossed three times and the random variable, x, represents the number of heads
+minus the number of tails.
+Construct a deﬁnition for the probability distribution function, F(x),
+(a) if the coin is ‘fair’ (perfectly balanced);
+(b) if the coin is biased so that a head is twice as likely to occur as a tail.
+2. Construct a deﬁnition for the probability distribution function, F(x), for the sum, x,
+of numbers obtained when a pair of dice is tossed.
+3. A certain assembly process is such that the probability of success at each attempt is
+0.2. The probability, P(x) that x independent attempts are needed to achieve success
+is given by
+P(x) ≡(0.2)(0.8)x−1 x = 1, 2, 3, . . .
+7

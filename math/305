@@ -1,0 +1,27 @@
+discussion at the same time, it is convenient to denote real and imaginary parts by the
+symbols x and y respectively, rather than a and b. It is also convenient, on some occasions,
+to denote the whole complex number x + jy by the symbol z in which case the conjugate,
+x −jy, will be denoted by z.
+6.1.2 THE ALGEBRA OF COMPLEX NUMBERS
+INTRODUCTION
+An “Algebra” (coming from the Arabic word AL-JABR) refers to any mathematical system
+which uses the concepts of equality, addition, subtraction, multiplication and division. For
+example, the algebra of real numbers is what we normally call “arithmetic”; but algebraical
+concepts can be applied to other mathematical systems of which the system of complex
+numbers is one.
+In meeting a new mathematical system for the ﬁrst time, the concepts of equality, addition,
+subtraction, multiplication and division need to be properly deﬁned, and that is the purpose
+of the present section. In some cases, the deﬁnitions are fairly obvious, but need to be made
+without contradicting ideas already established in the system of real numbers which complex
+numbers include.
+(a) EQUALITY
+Unlike a real number, a complex number does not have a “value”; and so the word “equality”
+must take on a meaning, here, which is diﬀerent from that used in elementary arithmetic.
+In fact two complex numbers are deﬁned to be equal if they have the same real part and the
+same imaginary part.
+That is
+a + jb = c + jd if and only if a = c and b = d
+EXAMPLE
+Determine x and y such that
+(2x −3y) + j(x + 5y) = 11 −j14.
+3

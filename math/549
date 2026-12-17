@@ -1,0 +1,31 @@
+-
+6
+x
+y
+P(a, b)
+Q(c, d)
+O
+Between the two points P(a, b) and Q(c, d) an increase of c −a in x gives rise to an increase
+of d −b in y. Therefore, the average rate of increase of y with respect to x from P to Q is
+d −b
+c −a.
+If it should happen that y decreases as x increases (between P and Q), this quantity will
+automatically turn out negative; hence,
+all rates of increase which are POSITIVE correspond to
+an INCREASING function,
+and
+all rates of increase which are NEGATIVE correspond to
+a DECREASING function.
+Note:
+For the purposes of later work, the two points P and Q will need to be considered as very
+close together on the graph, and another way of expressing a rate of increase is to consider
+notations such as P(x, y) and Q(x + δx, y + δy) for the pair of points.
+Here, we are using the symbols δx and δy to represent “a small fraction of x” and “a
+small fraction of y”, respectively. We do not mean δ times x and δ times y. We normally
+consider that δx is positive, but δy may turn out to be negative.
+The average rate of increase in this alternative notation is given by
+δy
+δx = f(x + δx) −f(x)
+δx
+.
+2

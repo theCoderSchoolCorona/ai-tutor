@@ -1,0 +1,49 @@
+8.2.2 THE MAGNITUDE OF A VECTOR IN COMPONENT FORM
+Referring to the diagram in section 8.2.1, Pythagoras’ Theorem gives
+(OP)2 = (OQ)2 + (QP)2 = (OR)2 + (RQ)2 + (QP)2.
+That is,
+r = |xi + yj + zk| =
+q
+x2 + y2 + z2.
+EXAMPLE
+Determine the magnitude of the vector
+a = 5i −2j + k
+and hence obtain a unit vector in the same direction.
+Solution
+|a| = a =
+q
+52 + (−2)2 + 12 =
+√
+30.
+Hence, a unit vector in the same direction as a is obtained by normalising a; that is, dividing
+it by its own magnitude.
+The required unit vector is
+ba = 1
+a.a = 5i −2j + k
+√
+30
+.
+8.2.3 THE SUM AND DIFFERENCE OF VECTORS IN COMPONENT FORM
+We consider, ﬁrst, a situation in two dimensions where two vectors are added together.
+6
+y
+- x
+
+
+
+
+
+P1
+
+1P2
+Q
+R
+S
+
+
+
+
+
+O
+In the diagram, suppose P1 has co-ordinates (x1, y1) and suppose P2 has co-ordinates (x2, y2).
+2

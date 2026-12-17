@@ -1,0 +1,42 @@
+Completing the square in the y terms gives
+−y2 + 6y ≡−
+h
+y2 −6y
+i
+≡−
+h
+(y −3)2 −9
+i
+≡−(y −3)2 + 9.
+Hence the equation of the hyperbola becomes
+4(x + 2)2 −(y −3)2 = 1
+or
+(x + 2)2
+
+1
+2
+2
+−(y −3)2
+12
+= 1.
+The centre is thus located at the point (−2, 3).
+The asymptotes are best obtained by factorising the left hand side of the penultimate version
+of the equation of the hyperbola, then equating each factor to zero. We obtain
+2(x + 2) −(y −3) = 0 and 2(x + 2) + (y −3) = 0.
+In other words,
+2x −y + 7 = 0 and 2x + y + 1 = 0.
+To sketch the graph of a hyperbola, it is not always enough to have the position of the centre
+and the equations of the asymptotes. It may also be necessary to investigate some of the
+intersections of the curve with the co-ordinate axes. In the current example, by substituting
+ﬁrst y = 0 and then x = 0 into the equation of the hyperbola, it is possible to determine
+intersections at (−0.84, 0), (−7.16, 0), (0, −0.87) and (0, 6.87).
+6
+y
+- x
+O
+5.8.4 THE RECTANGULAR HYPERBOLA
+For some hyperbolae, it will turn out that the asymptotes are at right-angles to each other;
+in which case, the asymptotes themselves could be used as the x-axis and y-axis. When
+this choice of reference system is made for a hyperbola with centre at the origin, it can be
+shown that hyperbola has the simpler equation xy = C, where C is a constant.
+4

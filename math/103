@@ -1,0 +1,38 @@
+EXAMPLES
+1. Simplify the inequality
+2x + 3y > 5x −y + 7.
+Solution
+We simply deal with this in the same way as we would deal with an equation by adding
+appropriate quantities to both sides or subtracting appropriate quantities from both
+sides. We obtain
+−3x + 4y > 7
+or
+3x −4y + 7 < 0.
+2. Solve the inequality
+1
+x −1 < 2,
+assuming that x̸ = 1.
+Solution
+Here we must be careful in case x−1 is negative; the argument is therefore in two parts:
+(a) If x > 1, i.e. x −1 is positive, then the inequality can be rewritten as
+1 < 2(x −1)
+or
+x −1 > 1
+2.
+Hence,
+x > 3
+2.
+(b) If x < 1, i.e. x −1 is negative, then the inequality is automatically true since a
+negative number is bound to be less than a positive number.
+Conclusion:
+The given inequality is satisﬁed when x < 1 and when x > 3
+2.
+3. Solve the inequality
+2x −7 ≤3.
+Solution
+Adding 7 to both sides, then dividing both sides by 2 gives
+x ≤5.
+4. Solve the inequality
+x −1
+x −6 ≥0.
+2

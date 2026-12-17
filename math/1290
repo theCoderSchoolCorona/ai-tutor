@@ -1,0 +1,31 @@
+(v) Symmetrical curves are easier to deal with if the vertical axes of co-ordinates is the line
+of symmetry.
+The normal probability curve can be simpliﬁed if we move the origin to the point (x, 0) and
+plot Pσ on the vertical axis instead of P.
+Letting Pσ = Y and x−x
+σ
+= X the equation of the normal probability curve becomes
+Y =
+1
+√
+2πe−X2
+2 ,
+which represents the “standard normal probability curve”.
+From any point on it, we may obtain the values of the original P and x values by using the
+formulae
+x = σX + x and P = Y
+σ .
+-
+6
+X
+Y
+O
+(vi) If the probability of success, p, in a single trial is not equal to, or approximately equal
+to, 1
+2, then the distribution given by the normal frequency curve and the two subsequent
+curves will be a poor approximation and is seldom used for such cases.
+19.8.2 AREA UNDER THE NORMAL CURVE
+For the histogram of a binomial distribution, corresponding to values of x, suppose that
+x = a and x = b are the values of x at the base-centres of two particular rectangles, where
+b > a and all rectangles have width 1.
+5

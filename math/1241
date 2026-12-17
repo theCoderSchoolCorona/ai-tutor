@@ -1,0 +1,39 @@
+EXAMPLES
+1. How many four digit numbers can be formed from the numbers 1,2,3,4,5,6,7,8,9 if no
+digit can be repeated ?
+Solution
+This is the number of permutations of 9 objects four at a time; that is,
+9!
+5! = 9.8.7.6. = 3, 024.
+2. In how many ways can a team of nine people be selected from twelve ?
+Solution
+The required number is
+12C9 = 12!
+3!9! = 12.11.10
+3.2.1
+= 220.
+3. In how many ways can we select a group of three men and two women from ﬁve men
+and four women ?
+Solution
+The number of ways of selecting three men from ﬁve men is
+5C3 = 5!
+2!3! = 5.4.
+2.1 = 10.
+For each of these ways, the number of ways of selecting two women from four women is
+4C2 −4!
+2!2! = 4.3
+2.1 = 6.
+The total number of ways is therefore 10 × 6 = 60.
+4. What is the probability that one of four bridge players will obtain a thirteen
+card suit ?
+Solution
+The number of possible suits for each player is
+N = 52C13 =
+52!
+39!13!
+The probabilty that any one of the four players will obtain a thirteen card suit is thus
+4 × 1
+N = 4.(39!)(13!)
+52!
+≃6.29 × 10−10.
+4

@@ -1,0 +1,29 @@
+9.3.3 THE DEFINITION OF A MULTIPLICATIVE INVERSE
+The “multiplicative inverse” of a square matrix, M, is another matrix, denoted by M−1,
+which has the property
+M−1.M = I.
+Notes:
+(i) It is certainly possible for the product of two matrices to be an identity matrix, as
+illustrated, for example, in the exercises on matrix products in Unit 9.2.
+(ii) It is usually acceptable to call M−1 the “inverse” of M rather than the “multiplicative
+inverse”, unless we wish to distinguish this kind of inverse from the additive inverse deﬁned
+in Unit 9.1.
+(iii) It can be shown that, when M−1.M = I, it is also true that
+M.M−1 = I,
+even though matrices do not normally commute in multiplication.
+(iv) It is easily shown that a square matrix cannot have more than one inverse; for, suppose
+a matrix A had two inverses, B and C.
+Then,
+C = CI = C(AB) = (CA)B = IB = B,
+which means that C and B are the same matrix.
+9.3.4 THE FORMULA FOR A MULTIPLICATIVE INVERSE
+So far, we have established the fact that a set of simultaneous linear equations is expressible
+in the form
+MX = K
+and their solution is expressible in the form
+X = M−1K.
+We therefore need to establish a method for determining the inverse, M−1, in order to solve
+the equations for the values of the variables involved.
+Development of this method will be dependent on the result known as “Cramer’s Rule” for
+solving simultaneous equations by determinants. (see Units 7.2 and 7.3)
+3

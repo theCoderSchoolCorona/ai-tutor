@@ -1,0 +1,40 @@
+Hence there is a local minimum value,
+1
+14, of x2 + y2 + z2, subject to the constraint that
+x + 2y + 3z = 1, at the point where
+x = 1
+14,
+y = 1
+7,
+and z = 3
+14.
+Note:
+Geometrically, this example is calculating the square of the shortest distance from the
+origin onto the plane whose equation is x + 2y + 3z = 1.
+14.11.2 THE METHOD OF LAGRANGE MULTIPLIERS
+In determining the local maxima and local minima of a function, f(x, y, ...), subject to the
+constraint that g(x, y, ...) = 0, it may be inconvenient (or even impossible) to eliminate one
+of the variables, x, y, ....
+An alternative method may be illustrated by means of the following steps for a function of
+two independent variables:
+(a) Suppose that the function, z ≡f(x, y), is subject to the constraint that g(x, y) = 0.
+Then, since z is eﬀectively a function of x only, its stationary values will be determined by
+the equation
+dz
+dx = 0.
+(b) From Unit 14.5 (Exercise 2), the total derivative of z ≡f(x, y) with respect to x, when
+x and y are not independent of each other, is given by the formula,
+dz
+dx = ∂f
+∂x + ∂f
+∂y
+dy
+dx.
+(c) From the constraint that g(x, y) = 0, the process used in (b) gives
+∂g
+∂x + ∂g
+∂y
+dy
+dx = 0
+and, hence, for all points on the surface with equation, g(x, y) = 0,
+3

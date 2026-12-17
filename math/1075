@@ -1,0 +1,55 @@
+The quadratic denominator will not factorise conveniently, so we complete the square
+to give
+F(s) = 1
+s +
+−s + 4
+(s + 2)2 + 4,
+which, on rearrangement, becomes
+F(s) = 1
+s −
+s + 2
+(s + 2)2 + 22 +
+6
+(s + 2)2 + 22.
+Thus, from the First Shifting Theorem,
+f(t) = 1 −e−2t cos 2t + 3e−2t sin 2t
+t > 0.
+10. Determine the Inverse Laplace Transform of
+F(s) =
+s + 10
+s2 −4s −12.
+Solution
+This time, the denominator will factorise, into (s + 2)(s −6), and partial fractions give
+s + 10
+(s + 2)(s −6) ≡
+A
+s + 2 +
+B
+s −6.
+Hence,
+s + 10 ≡A(s −6) + B(s + 2).
+Putting s = −2,
+8 = −8A giving A = −1.
+Putting s = 6,
+16 = 8B giving B = 2.
+We conclude that
+F(s) =
+−1
+s + 2 +
+2
+s −6.
+Finally,
+f(t) = −e−2t + 2e6t
+t > 0.
+However, if we did not factorise the denominator, a diﬀerent form of solution could be
+obtained as follows:
+F(s) = (s −2) + 12
+(s −2)2 −42 =
+s −2
+(s −2)2 −42 + 3.
+4
+(s −2)2 + 42.
+Hence,
+f(t) = e2t[cosh4t + 3sinh4t]
+t > 0.
+5

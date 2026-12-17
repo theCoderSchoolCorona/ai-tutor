@@ -1,0 +1,28 @@
+EXAMPLE
+Determine the volume obtained when the area, bounded in the ﬁrst quadrant by the x-axis,
+the y-axis, the straight line, x = 2, and the parabola, y2 = 8x, is rotated through 2π radians
+about the x-axis.
+Solution
+-
+6
+x
+y
+O
+2
+V =
+Z 2
+0
+π × 8x dx = [4πx2]2
+0 = 16π.
+13.3.2 VOLUMES OF REVOLUTION ABOUT THE Y-AXIS
+First we consider the same diagram as in the previous section:
+-
+6
+δx
+a
+b
+x
+y
+O
+This time, if the narrow strip of width, δx, is rotated through 2π radians about the y-axis,
+2

@@ -1,0 +1,53 @@
+(b) By Completing the square
+By looking at some numerical examples of this method, we shall be led naturally to a third
+method involving a universal formula for solving any quadratic equation.
+EXAMPLES
+1. Solve the quadratic equation
+x2 −4x −1 = 0.
+Solution
+On completing the square, the equation can be written
+(x −2)2 −5 = 0.
+Thus,
+x −2 = ±
+√
+5.
+That is,
+x = 2 ±
+√
+5.
+Left as it is, this is an answer in “surd form” but it could, of course, be expressed in
+decimals as 4.236 and −0.236.
+2. Solve the quadratic equation
+4x2 + 4x −2 = 0.
+Solution
+The equation may be written
+4
+
+x2 + x −1
+2
+
+= 0
+and, on completing the square,
+4
+"
+x + 1
+2
+2
+−3
+4
+#
+= 0.
+Hence,
+
+x + 1
+2
+2
+= 3
+4,
+giving
+x + 1
+2 = ±
+s
+3
+4.
+4

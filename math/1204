@@ -1,0 +1,49 @@
+6
+-
+
+
+
+
+
+
+QQ
+
+
+
+A
+A
+AAC
+C
+C
+C
+C
+C
+CQQ
+@@PP
+6.0
+39
+18
+5
+10
+15
+20
+Notes:
+(i) Although the frequency polygon oﬃcially plots only the class mid-points against their
+frequencies, it is sometimes convenient to read-oﬀintermediate points in order to estimate
+additional data. For example, we might estimate that the value 11.0 occurred 11 times when,
+in fact, it did not occur at all.
+We may use this technique only for continuous variables.
+(ii) Frequency polygons are more useful than histograms if we wish to compare two or more
+frequency distributions. A clearer picture is obtained if we plot them on the same diagram.
+(iii) If the class intervals are made smaller and smaller while, at the same time, the total
+number of items in the data is increased more and more, the points of the frequency polygon
+will be very close together. The smooth curve joining them is called the “frequency curve”
+and is of greater use for estimating intermediate values.
+(c) The Cumulative Frequency Polygon (or Ogive)
+The earlier use of the cumulative frequency to estimate the number (or proportion) of values
+less than a certain amount may be applied graphically by plotting the upper class-boundary
+against the cumulative frequency, then joining up the points plotted with straight line seg-
+ments. The graph obtained is called the “cumulative frequency polygon” or “ogive”.
+We may also use a second vertical axis at the right-hand end of the diagram showing the
+relative cumulative frequency. The range of this axis will always be 0 to 1.
+6

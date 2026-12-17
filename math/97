@@ -1,0 +1,36 @@
+suitable coeﬃcients to ﬁnd B and C; usually, the coeﬃcients of the highest and lowest powers
+of x.
+Equating coeﬃcients of x2, 3 = A + B and hence B = 1.
+Equating constant terms (the coeﬃcients of x0), 9 = 7A −5C = 14 −5C and hence C = 1.
+The result is therefore
+3x2 + 9
+(x −5)(x2 + 2x + 7) ≡
+2
+x −5 +
+x + 1
+x2 + 2x + 7.
+Observations
+It is easily veriﬁed that the value of A may be calculated by means of the cover-up rule,
+as in paragraph (a); and, having found A, the values of B and C could be found by cross
+multiplying the numerators and denominators in the expression
+2
+x −5 +
+?x+?
+x2 + 2x + 7
+in order to arrive at the numerator of the original rational function. This process essentially
+compares the coeﬃcients of x2 and x0 as before.
+(c) Denominator of the given rational function contains a repeated linear factor
+In general, examples of this kind will not be more complicated than for a rational func-
+tion with one repeated linear factor together with either a non-repeated linear factor or a
+quadratic factor.
+EXAMPLE
+Express the rational function
+9
+(x + 1)2(x −2)
+in partial fractions.
+Solution
+First we observe that, from paragraph (b), the partial fraction corresponding to the repeated
+linear factor would be of the form
+Ax + B
+(x + 1)2;
+4

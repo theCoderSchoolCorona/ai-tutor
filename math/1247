@@ -1,0 +1,23 @@
+(iii) It is usually necessary to distinguish between random variables which are “discrete”
+and those which are “continuous”.
+Discrete random variables may take only certain speciﬁed values, while continuous random
+variables may take any value with in a certain speciﬁed range.
+Examples of discrete random variables include those associated with the tossing of coins, the
+throwing of dice and numbers of defective components in a batch from a production line.
+Examples of continuous variables include those associated with persons’ height or weight,
+lifetimes of manufactured components and rainfall ﬁgures.
+Note:
+For a random variable, x, the associated probabilities form a function, P(x), called the
+“probability function”.
+19.3.2 PROBABILITY DISTRIBUTION AND
+PROBABILITY DENSITY FUNCTIONS
+(a) Probability Distribution Functions
+A “probability distribution function”, which will normally be denoted here by F(x), is
+the relationship between a random variable, x, and the probability of obtaining any outcome
+for which the random variable can take values up to and including x. In other words, it is
+the probability, P(≤x), that the random variable for the outcome is less than or equal to x.
+(i) Probability distribution functions for discrete variables
+By way of illustration, suppose that the number of ships arriving at a container terminal
+during any one day can be 0,1,2,3 or 4, with respective probabilites 0.1, 0.3, 0.35, 0.2 and
+0.05. The probabilites for outcomes other than those speciﬁed is taken to be zero.
+2

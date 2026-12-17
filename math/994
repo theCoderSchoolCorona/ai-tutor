@@ -1,0 +1,35 @@
+But this requirement can be interpreted as a diﬀerential equation in which the variables R(x)
+and x may be separated as follows:
+Z
+1
+R(x) dR(x) =
+Z
+P(x) dx.
+Hence,
+ln R(x) =
+Z
+P(x) dx.
+That is,
+R(x) = e
+R
+P(x) dx,
+as required.
+The solution is obtained by integrating the formula
+d
+dx[y × R(x)] = R(x)P(x).
+Note:
+There is no need to include an arbitrary constant, C, when P(x) is integrated, since it
+would only serve to introduce a constant factor of eC in the above result, which would then
+immediately cancel out on multiplying the diﬀerential equation by R(x).
+EXAMPLES
+1. Determine the general solution of the diﬀerential equation
+dy
+dx + 1
+xy = x2.
+Solution
+An integrating factor is
+e
+R
+1
+x dx = eln x = x.
+3

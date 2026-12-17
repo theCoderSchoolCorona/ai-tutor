@@ -1,0 +1,39 @@
+dA
+dx = f(x).
+Hence, on integrating both sides with respect to x,
+A(x) =
+Z
+f(x) dx.
+The constant of integration would need to be such that A = 0 when x = 0; but, in fact, we
+do not need to know the value of this constant because the required area, from x = a to
+x = b, is given by
+A(b) −A(a) =
+Z b
+a
+f(x) dx.
+EXAMPLES
+1. Determine the area contained between the x-axis and the curve whose equation is
+y = sin 2x, from x = 0 to x = π
+4.
+Solution
+Z
+π
+4
+0
+sin 2x dx =
+
+−cos 2x
+2
+ π
+4
+0 = 1
+2.
+-
+6
+x
+y
+O
+π
+4
+Area
+2

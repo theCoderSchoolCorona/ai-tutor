@@ -1,0 +1,36 @@
+The graph of the probability density function is as follows:
+-
+6
+0.2
+0.4
+0.6
+0.8
+1
+0
+2
+f(x)
+4
+6
+8
+x
+We may observe that most components have short lifetimes, while a small number can survive
+for much longer.
+(c) Properties of probability distribution and probability density functions
+The following properties are a consequence of the appropriate deﬁnitions:
+(i)
+lim
+x→−∞F(x) = 0 and
+lim
+x→∞F(x) = 1.
+Proof:
+It is impossible for a random variable to have a value less than −∞and it is certain to have
+a value less than ∞.
+(ii) If x1 < x2, then F(x1) ≤F(x2).
+Proof:
+The outcomes of an experiment with random variable values up to and including x2 includes
+those outcomes with random variable values up to and including x1 so that F(x2) is as least
+as great as F(x1).
+Note:
+Results (i) and (ii) imply that, for any value of x, the probability distribution function is
+either constant or increasing between 0 and 1.
+5

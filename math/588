@@ -1,0 +1,46 @@
+3.
+d
+dx[tan−1(sin x)] =
+cos x
+1 + sin2x.
+4.
+d
+dx[sin−1 
+x5
+] =
+5x4
+√
+1 −x10 (real only if
+−1 < x < 1).
+10.6.5 EXERCISES
+1. Determine an expression for dy
+dx in the following cases, assuming any necessary restric-
+tions on the values of x:
+(a)
+y = cos−17x;
+(b)
+y = tan−1(cos x);
+(c)
+y = sin−1(3 −2x).
+2. Show that
+d
+dx
+
+tan−1
+1 + tan x
+1 −tan x
+
+= 1.
+3. If
+y = sin−1x
+√
+1 −x2,
+show that
+(a)
+(1 −x2)dy
+dx = xy + 1;
+(b)
+(1 −x2)d2y
+dx2 −3xdy
+dx = y.
+6

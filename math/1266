@@ -1,0 +1,46 @@
+19.5.2 EXERCISES
+1. A coin is tossed six times. What is the probability of getting exactly four heads ?
+2. What is the probability of throwing at least four 7’s in ﬁve throws of a pair of dice ?
+3. In a roll of ﬁve dice, what is the probability of getting exactly four faces alike ?
+4. If three dice are thrown, determine the probability that
+(a) all three will show the number 4;
+(b) all three will be alike;
+(c) two will show the number 4 and the third, something else;
+(d) all three will be diﬀerent;
+(e) only two will be alike.
+5. Hospital records show that 10% of the cases of a certain disease are fatal. If ﬁve patients
+suﬀer from this disease, determine the probability that
+(a) all will recover;
+(b) at least three will die;
+(c) exactly three will die;
+(d) a particular three will die and the others survive.
+6. A particular student can solve, on average, half of the problems given to him. In order
+to pass the course, he is required to solve seven out of ten problems on an examination
+paper. What is the probability that he will pass ?
+19.5.3 ANSWERS TO EXERCISES
+1.
+15 × (0.5)4 × 0.5 ≃0.47
+2.
+1
+6
+5
++ 5 ×
+1
+6
+4
+×
+5
+6
+
+≃0.0032
+3.
+6 × 5 ×
+1
+6
+4
+×
+5
+6
+
+≃0.019
+4

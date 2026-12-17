@@ -1,0 +1,30 @@
+13.11.7 EXERCISES
+Determine the second moment of each of the following regions of the xy-plane about the axis
+speciﬁed:
+1. Bounded in the ﬁrst quadrant by the x-axis, the y-axis and the curve whose equation is
+y = 1 −2x2.
+Axis: The y-axis.
+2. Bounded in the ﬁrst quadrant by the x-axis and the curve whose equation is
+y = sin x.
+Axis: The x-axis.
+3. Bounded in the ﬁrst quadrant by the x-axis, the y-axis, the line x = 1 and the curve
+whose equation is
+y = e−2x.
+Axis: The x-axis
+4. Bounded in the ﬁrst quadrant by the x-axis, the y-axis, the line x = 1 and the curve
+whose equation is
+y = e−2x.
+Axis: The y-axis.
+13.11.8 ANSWERS TO EXERCISES
+1.
+√
+2
+30 .
+2.
+4
+9.
+3.
+0.055, approximately.
+4.
+0.083, approximately.
+8

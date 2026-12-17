@@ -1,0 +1,36 @@
+Certainly one such possibility is
+r
+1
+n̸
+θ
+n,
+by virtue of the paragraph dealing with positive whole number powers.
+But the general expression for z is given by
+z = r̸ (θ + k360◦),
+where k may be any integer; and this suggests other possibilities for z
+1
+n, namely
+r
+1
+n̸ θ + k360◦
+n
+.
+However, this set of n-th roots is not an inﬁnite set because the roots which are given by
+k = 0, 1, 2, 3............n −1 are also given by k = n, n + 1, n + 2, n + 3, ......., 2n −1, 2n,
+2n + 1, 2n + 2, 2n + 3, ..... and so on, respectively.
+We conclude that there are precisely n n-th roots given by k = 0, 1, 2, 3........., n −1.
+EXAMPLE
+Determine the cube roots (i.e. 3rd roots) of the complex number j8.
+Solution
+We ﬁrst write
+j8 = 8̸ (90◦+ k360◦).
+Hence,
+(j8)
+1
+3 = 8
+1
+3̸ (90◦+ k360◦)
+3
+,
+where k = 0, 1, 2
+3

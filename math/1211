@@ -1,0 +1,93 @@
+(v) The approximate arithmetic mean for a grouped distribution
+For a large number of items of data, we may (without losing too much accuracy) take all
+items within a class interval to be equal to the class mid-point.
+A calculation similar to that in the previous paragraph may then be performed if we reduce
+each mid-point by the ﬁrst mid-point and divide by the class width (or other convenient
+number).
+EXAMPLE
+Calculate, approximately, the arithmetic mean of the data in TABLE 4 on page 4 of
+Unit 18.1
+Solution
+Class Interval
+Class Mid-point
+xi −9
+(xi −9) ÷ 3
+Frequency
+fix′
+i
+xi
+= x′
+i
+fi
+7.5 −10.5
+9
+0
+0
+12
+0
+10.5 −13.5
+12
+3
+1
+10
+10
+13.5 −16.5
+15
+6
+2
+15
+30
+16.5 −19.5
+18
+9
+3
+19
+57
+19.5 −22.5
+21
+12
+4
+12
+48
+22.5 −25.5
+24
+15
+5
+14
+70
+25.5 −28.5
+27
+18
+6
+3
+18
+28.5 −31.5
+30
+21
+7
+0
+0
+31.5 −34.5
+33
+24
+8
+4
+32
+34.5 −37.5
+36
+27
+9
+1
+9
+Totals
+90
+274
+Fictitious arithmetic mean
+x′ = 274
+90 ≃3.0444
+Actual arithmetic mean = 3.044 × 3 + 9 ≃18.13.
+Notes:
+(i) By direct calculation from TABLE 1 in Unit 18.1, it may be shown that the arithmetic
+mean is 17.86 correct to two places of decimals; and this indicates an error of about 1.5%.
+(ii) The arithmetic mean is widely used where samples are taken of a larger population. It
+4

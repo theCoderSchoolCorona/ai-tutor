@@ -1,0 +1,40 @@
+and
+∂z
+∂y =
+2xz + 6y
+2 sin(x + 2z) −2xy =
+xz + 3y
+sin(x + 2z) −xy.
+14.1.3 EXERCISES
+1. Determine ∂z
+∂x and ∂z
+∂y in the following cases:
+(a)
+z = 2x2 −4xy + y3;
+(b)
+z = cos(5x −3y);
+(c)
+z = ex2+2y2;
+(d)
+z = x sin(y −x).
+2. If
+z = (x + y) ln
+ x
+y
+!
+,
+show that
+x∂z
+∂x + y∂z
+∂y = z.
+3. Determine ∂w
+∂x , ∂w
+∂y and ∂w
+∂z in the following cases:
+(a)
+w = x5 + 3xyz + z2;
+(b)
+w = ze2x−3y;
+(c)
+w = sin(x2 −yz).
+6

@@ -1,0 +1,73 @@
+2πyδs = 2πy
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx.
+The total surface area, S, is thus given by
+S = lim
+δx→0
+x=b
+X
+x=a
+2πy
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx.
+That is,
+S =
+Z b
+a
+2πy
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx.
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+then,
+dy
+dx =
+dy
+dt
+dx
+dt
+.
+Hence,
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+=
+r
+dx
+dt
+2 +
+
+dy
+dt
+2
+dx
+dt
+,
+provided dx
+dt is positive on the arc being considered. If not, then the above line needs to be
+preﬁxed by a negative sign.
+2

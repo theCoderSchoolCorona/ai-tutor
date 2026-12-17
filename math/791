@@ -1,0 +1,45 @@
+13.8.3 THE CENTROID OF A VOLUME
+Suppose R denotes a volume of revolution about the x-axis of a region of the xy-plane,
+bounded by the x-axis, the lines x = a, x = b and the curve whose equation is
+y = f(x).
+Having calculated the ﬁrst moment of R about a plane through the origin, perpendicular
+to the x-axis (assuming that this is not a plane of symmetry), it is possible to determine a
+point, (x, 0), on the x-axis with the property that the ﬁrst moment is given by V x, where V
+is the total volume of revolution about the x-axis.
+The point is called the “centroid” or the “geometric centre” of the volume, and x is
+given by
+x =
+R b
+a πxy2 dx
+R b
+a πy2dx
+=
+R b
+a xy2 dx
+R b
+a y2dx .
+Notes:
+(i) The centroid eﬀectively tries to concentrate the whole volume at a single point for the
+purposes of considering ﬁrst moments. It will always lie on the line of intersection of any
+two planes of symmetry.
+(ii) In practice, the centroid corresponds to the position of the centre of mass for a solid
+with uniform density, whose shape is that of the volume of revolution which we have been
+considering.
+(iii) For a volume of revolution about the y-axis, from y = c to y = d, the centroid will lie
+on the y-axis, and its distance, y, from the origin will be given by
+y =
+R d
+c πyx2 dy
+R d
+c πx2dy
+=
+R d
+c yx2 dy
+R d
+c x2dy .
+(iv) The ﬁrst moment of a volume about a plane through its centroid will, by deﬁnition, be
+zero. In particular, if we take the plane through the y-axis, perpendicular to the x-axis to
+be parallel to the plane through the centroid, with x as the perpendicular distance from an
+element, δV , to the plane through the y-axis, the ﬁrst moment about the plane through the
+centroid will be
+5

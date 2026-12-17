@@ -1,0 +1,36 @@
+(iii) The probability that an outcome will have a random variable value, x, within the range
+x1 < x ≤x2 is given by the expression
+F(x2) −F(x1).
+Proof:
+From, the outcomes of an experiment with random variable values up to and including x2,
+suppose we exclude those outcomes with random variable values up to and including x1.
+The residue will be those outcomes with random variable values which lie within the range
+x1 < x ≤x2.
+Thus, the diﬀerence between the values of the probability distribution function at two par-
+ticular points is the probability that the value of the random variable will either lie between
+those two points or will be equal to the higher of the two.
+Note:
+For a continuous random variable, this is also equal to the area under the graph of the
+probability density function between the two given points, by virtue of the deﬁnition that
+f(x) ≡
+d
+dx[F(x)].
+That is,
+Z x2
+x1
+f(x) dx.
+(iv)
+Z ∞
+−∞f(x) dx = 1.
+Proof:
+The total area under the probability density function must be 1 since the random variable
+must have a value somewhere.
+EXAMPLE
+For the distribution of component lifetimes (in thousands of hours) given earlier by
+F(x) ≡
+ 1 −e−x
+2
+when x ≥0;
+0
+when x < 0,
+6

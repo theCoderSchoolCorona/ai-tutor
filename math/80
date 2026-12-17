@@ -1,0 +1,39 @@
+1.7.2 THREE SIMULTANEOUS LINEAR EQUATIONS IN THREE UNKNOWNS
+Here, we consider three simultaneous equations of the general form
+a1x + b1y + c1z
+=
+k1,
+a2x + b2y + c2z
+=
+k2,
+a3x + b3y + c3z
+=
+k3;
+but the method will be illustrated by a particular example.
+The object of the method is to eliminate one of the variables from two diﬀerent pairs of
+the three equations so that we are left with a pair of simultaneous equations from which to
+calculate the other two variables.
+EXAMPLE
+Solve, for x, y and z, the simultaneous linear equations
+x −y + 2z
+=
+9,
+(1)
+2x + y −z
+=
+1,
+(2)
+3x −2y + z
+=
+8.
+(3)
+Solution
+Firstly, we may eliminate z from equations (2) and (3) by adding them together. We obtain
+5x −y = 9.
+(4)
+Secondly, we may eliminate z from equations (1) and (2) by doubling equation (2) and adding
+it to equation (1). We obtain
+5x + y = 11.
+(5)
+If we now add equation (4) to equation (5), y will be eliminated to give
+3

@@ -1,0 +1,41 @@
+DEFINITION
+If n is a positive integer, the product
+1.2.3.4.5..........n
+is denoted by the symbol n! and is called “n factorial”.
+Note:
+This deﬁnition could not be applied to the case when n = 0, but it is convenient to give a
+meaning to 0! We deﬁne it separately by the statement
+0! = 1
+and the logic behind this separate deﬁnition can be made plain in the applications of calculus.
+There is no meaning to n! when n is a negative integer.
+(a) Binomial formula for (A + B)n when n is a positive integer.
+It can be shown that
+(A + B)n ≡An + nan−1B + n(n −1)
+2!
+An−2B2 + n(n −1)(n −2)
+3!
+An−3B3 + ...... + Bn.
+Notes:
+(i) This is the same as the result which would be given by Pascal’s Triangle.
+(ii) The last term in the expansion is really
+n(n −1)(n −2)(n −3).......3.2.1
+n!
+An−nBn = A0Bn = Bn.
+(iii) The coeﬃcient of An−rBr in the expansion is
+n(n −1)(n −2)(n −3).......(n −r + 1)
+r!
+=
+n!
+(n −r)!r!
+and this is sometimes denoted by the symbol
+ n
+r
+
+.
+(iv) A commonly used version of the result is given by
+(1 + x)n ≡1 + nx + n(n −1)
+2!
+x2 + n(n −1)(n −2)
+3!
+x3 + ... + xn.
+3

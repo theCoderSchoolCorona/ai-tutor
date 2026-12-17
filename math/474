@@ -1,0 +1,75 @@
+=
+
+
+1
+0
+0
+0
+1
+−1
+0
+0
+1
+
+.
+
+
+a1
+b1
+a2
+b2
+2a3
+2b3
+
+=
+
+
+a1
+b1
+a2 −2a3
+b2 −2b3
+a3
+b3
+
+.
+DEFINITION
+An “elementary matrix” is a matrix obtained from an identity matrix by performing upon
+it one elementary row operation.
+RESULT 2.
+If a certain sequence of elementary row operations converts a given square matrix, M, into
+the corresponding identity matrix, then the same sequence of elementary row operations in
+the same order will convert the identity matrix into M−1.
+Proof:
+Suppose that
+En.En−1....E4.E3.E2.E1.M = I
+where E1, E2, E3, E4, ...., En−1, En are elementary matrices.
+Then, by post-multiplying both sides with M−1, we obtain
+En.En−1....E4.E3.E2.E1.M.M−1 = I.M−1.
+In other words,
+En.En−1....E4.E3.E2.E1.I = M−1,
+which proves the result.
+EXAMPLES
+1. Use elementary row operations to determine the inverse of the matrix
+ 3
+7
+2
+5
+
+.
+Solution
+First we write down the given matrix side-by-side with the corresponding identity matrix
+in the following format:
+
+3
+7
+...
+1
+0
+2
+5
+...
+0
+1
+
+.
+2

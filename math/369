@@ -1,0 +1,61 @@
+UNIT 7.3 - DETERMINANTS 3
+FURTHER EVALUATION OF
+THIRD ORDER DETERMINANTS
+7.3.1 EXPANSION BY ANY ROW OR COLUMN
+For the numerical evaluation of a third order determinant, the Rule of Sarrus is the easiest
+rule to apply; but we examine here some alternative versions of the original deﬁnition formula
+which will lead us to important standard properties of determinants.
+Let us ﬁrst re-state the original deﬁnition formula as follows:
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+= a1
+
+b2
+c2
+b3
+c3
+ −b1
+
+a2
+c2
+a3
+c3
+ + c1
+
+a2
+b2
+a3
+b3
+ .
+The question naturally arises as to whether the three elements of other rows (or even columns)
+may multiplied by their minors and the results combined in such a way as to give the same
+result as in the above formula. It turns out that any row or any column may be used in this
+way.
+In order to illustrate this fact, we state again the more algebraic formula for a third order
+determinant, namely
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+= a1(b2c3 −b3c2) −b1(a2c3 −a3c2) + c1(a2b3 −a3b2).
+ILLUSTRATION 1 - Expansion by the second row.
+It may be observed that the expression
+−a2(b1c3 −b3c1) + b2(a1c3 −a3c1) −c2(a1b3 −a3b1)
+gives exactly the same result as in the original formula.
+1

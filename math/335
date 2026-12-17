@@ -1,0 +1,32 @@
+UNIT 6.5 - COMPLEX NUMBERS 5
+APPLICATIONS TO TRIGONOMETRIC IDENTITIES
+6.5.1 INTRODUCTION
+It will be useful for the purposes of this section to restate the result known as “Pascal’s
+Triangle” previously discussed in Unit 2.2.
+If n is a positive whole number, the diagram
+1
+1
+1
+2
+1
+1
+3
+3
+1
+1
+4
+6
+4
+1
+provides the coeﬃcients in the expansion of (A + B)n which contains the sequence of terms
+An, An−1B, An−2B2, An−3B3, ........., Bn.
+6.5.2 EXPRESSIONS FOR cos nθ AND sin nθ IN TERMS OF cos θ AND sin θ.
+From De Moivre’s Theorem
+(cos θ + j sin θ)n ≡cos nθ + j sin nθ,
+from which we may deduce that, in the expansion of the left-hand-side, using Pascal’s Trian-
+gle, the real part will coincide with cos nθ and the imaginary part will coincide with sin nθ.
+EXAMPLE
+(cos θ + j sin θ)3 ≡cos3θ + 3cos2θ.(j sin θ) + 3 cos θ.(j sin θ)2 + (j sin θ)3.
+That is,
+cos 3θ ≡cos3θ −3 cos θ.sin2θ or 4cos3θ −3 cos θ,
+1

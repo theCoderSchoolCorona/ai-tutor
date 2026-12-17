@@ -1,0 +1,39 @@
+5.4.3 EXERCISES
+1. Sketch, on separate diagrams, the regions of the xy-plane which correspond to the
+following inequalities (assuming that x ≥0 and y ≥0):
+(a)
+x + y ≤6;
+(b)
+x + y ≥4;
+(c)
+3x + y ≥6;
+(d)
+x + 3y ≥6.
+2. Sketch the feasible region for which all the inequalities in question 1 are satisﬁed.
+3. Maximise the objective function 5x +7y subject to the simultaneous linear inequalities
+x ≥0, y ≥0, 3x + 2y ≥6 and x + y ≤4.
+4. A mine manager has contracts to supply, weekly,
+100 tons of grade 1 coal,
+700 tons of grade 2 coal,
+2000 tons of grade 3 coal,
+4500 tons of grade 4 coal.
+Two seams, A and B, are being worked at a cost of £4000 and £10,000, respectively,
+per shift, and the yield, in tons per shift, from each seam is given by the following
+table:
+Grade 1
+Grade 2
+Grade 3
+Grade 4
+A
+200
+100
+200
+400
+B
+100
+100
+500
+1500
+How many shifts per week should each seam be worked, in order to fulﬁll the contracts
+most economically ?
+5

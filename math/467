@@ -1,0 +1,79 @@
+y =
+1
+| M | (k1B1 + k2B2 + k3B3) ;
+z =
+1
+| M | (k1C1 + k2C2 + k3C3) ;
+or, in matrix format,
+
+
+x
+y
+z
+
+=
+1
+| M |
+
+
+A1
+A2
+A3
+B1
+B2
+B3
+C1
+C2
+C3
+
+
+
+
+k1
+k2
+k3
+
+.
+Comparing this statement with the statement
+X = M−1K,
+we conclude that
+M−1 =
+1
+| M |
+
+
+A1
+A2
+A3
+B1
+B2
+B3
+C1
+C2
+C3
+
+.
+Summary
+Since it is known that Cramer’s Rule is applicable to any number of equations in the same
+number of unknowns, similar working would occur for larger or smaller systems of equations.
+In general, the inverse of a square matrix is the transpose of the matrix of cofactors
+times the reciprocal of the determinant of the matrix.
+Notes:
+(i) If it should happen that | M |= 0, then the matrix M does not have an inverse and is said
+to be “singular”. In all other cases, it is said to be “non-singular”.
+(ii) The transpose of the matrix of cofactors is called the “adjoint” of M, denoted by AdjM.
+There is always an adjoint though not always an inverse; but, when the inverse does exist,
+we can say that
+M−1 =
+1
+| M |AdjM.
+(iii) The inverse of a matrix of order 2 × 2 ﬁts the above scheme also. The cofactor of each
+element will be a single number associated with a “place-sign” according to the following
+pattern:
+
++
+−
+−
++
+ .
+7

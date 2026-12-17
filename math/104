@@ -1,0 +1,35 @@
+Solution
+We ﬁrst observe that the fraction on the left of the inequality can equal zero only when
+x = 1.
+Secondly, the only way in which a fraction can be positive is for both numerator and
+denominator to be positive or both numerator and denominator to be negative.
+(a) Suppose x −1 > 0 and x −6 > 0; these two are covered by x > 6.
+(b) Suppose x −1 < 0 and x −6 < 0; these two are covered by x < 1.
+Note:
+The value x = 6 is problematic because the given expression becomes inﬁnite; in fact,
+as x passes through 6 from values below it to values above it, there is a sudden change
+from −∞to +∞.
+Conclusion:
+The inequality is satisﬁed when either x > 6 or x ≤1.
+1.10.3 INTERVALS
+In scientiﬁc calculations, a variable quantity x may be restricted to a certain range of values
+called an “interval” which may extend to ∞or −∞; but, in many cases, such intervals
+have an upper and a lower “bound”. The standard types of interval are as follows:
+(a) a < x < b denotes an “open interval” of all the values of x between a and b but
+excluding a and b themselves. The symbol (a, b) is also used to mean the same thing. For
+example, if x is a purely decimal quantity, it must lie in the open interval
+−1 < x < 1.
+(b) a ≤x ≤b denotes a “closed interval” of all the values of x from a to b inclusive. The
+symbol [a, b] is also used to mean the same thing. For example, the expression
+√
+1 −x2 has
+real values only when
+−1 ≤x ≤1.
+Note:
+It is possible to encounter intervals which are closed at one end but open at the other; they
+may be called either “half open” or “half closed”. For example
+a < x ≤b
+or
+a ≤x < b,
+which can also be denoted respectively by (a, b] and [a, b).
+3

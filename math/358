@@ -1,0 +1,78 @@
+UNIT 7.2 - DETERMINANTS 2
+CONSISTENCY AND THIRD ORDER DETERMINANTS
+7.2.1 CONSISTENCY FOR THREE SIMULTANEOUS LINEAR EQUATIONS
+IN TWO UNKNOWNS
+In a genuine scientiﬁc problem involving simultaneous equations, it is not necessarily true
+that there will be the same number of equations to solve as there are unknowns to be
+determined. We examine, here, an elementary situation in which there are three equations,
+but only two unknowns.
+Consider the set of equations
+a1x + b1y + c1
+=
+0, −−−−−−−−(1)
+a2x + b2y + c2
+=
+0, −−−−−−−−(2)
+a3x + b3y + c3
+=
+0, −−−−−−−−−(3)
+where we shall assume that any pair of the three equations has a unique common solution
+which may be calculated by Cramer’s Rule.
+In order that the three equations shall be consistent, the common solution of any pair must
+also satisfy the remaining equation. In particular, the common solution of equations (2) and
+(3) must also satisfy equation (1).
+By Cramer’s Rule in equations (2) and (3),
+x
+
+b2
+c2
+b3
+c3
+
+=
+−y
+
+a2
+c2
+a3
+c3
+
+=
+1
+
+a2
+b2
+a3
+b3
+
+.
+This solution will satisfy equation (1) provided that
+a1
+
+b2
+c2
+b3
+c3
+
+
+a2
+b2
+a3
+b3
+
+−b1
+
+a2
+c2
+a3
+c3
+
+
+a2
+b2
+a3
+b3
+
++ c1 = 0.
+In other words,
+1

@@ -1,0 +1,55 @@
+(c) θ = tan−1x lies in the range −π
+2 ≤θ ≤π
+2.
+EXAMPLES
+1. Evaluate sin−1(1
+2).
+Solution
+sin−1(1
+2) = 30◦or π
+6.
+2. Evaluate tan−1(−
+√
+3).
+Solution
+tan−1(−
+√
+3) = −60◦or −π
+3.
+3. Write down a formula for u in terms of v in the case when
+v = 5 cos(1 −7u).
+Solution
+Dividing by 5 gives
+v
+5 = cos(1 −7u).
+Taking the inverse cosine gives
+Cos−1
+v
+5
+
+= 1 −7u.
+Subtracting 1 from both sides gives
+Cos−1
+v
+5
+
+−1 = −7u.
+Dividing both sides by −7 gives
+u = −1
+7
+
+Cos−1
+v
+5
+
+−1
+
+.
+3.3.3 EXERCISES
+1. If powers of θ higher then three can be neglected, ﬁnd an approximation for the function
+6 sin θ + 2 cos θ + 10 tan θ
+in the form of a polynomial in θ.
+2. If powers of θ higher than ﬁve can be neglected, ﬁnd an approximation for the function
+2 sin θ −θ cos θ
+in the form of a polynomial in θ.
+4

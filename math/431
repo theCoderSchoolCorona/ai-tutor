@@ -1,0 +1,46 @@
+r2 = −6i −5j + 10k,
+a2 = −3i + 2j + 4k.
+Solution
+r2 −r1 = −6i −14j + 8k
+and
+a1 x a2 =
+
+i
+j
+k
+3
+−1
+1
+−3
+2
+4
+
+= −6i −15j + 3k,
+so that
+d = (−6)(−6) + (−14)(−15) + (8)(3)
+√36 + 225 + 9
+= 270
+√
+270 =
+√
+270 = 3
+√
+30.
+8.5.7 EXERCISES
+1. Determine the vector equation, and hence the parametric equations, of the straight line
+which passes through the point, (5, −2, 1), and is parallel to the vector i −3j + 2k.
+2. The equations
+−x + 2
+7
+= 3y −1
+5
+= 2z + 1
+3
+determine a straight line. Determine the equation of the line in vector form, and state
+a set of direction ratios for this line.
+3. Show that there is a point common to the two straight lines
+r = r1 + ta1 and r = r2 + ta2,
+where
+r1 = 3j + 2k,
+r2 = −2i + 2j + 3k,
+12

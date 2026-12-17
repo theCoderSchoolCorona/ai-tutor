@@ -1,0 +1,32 @@
+-
+6
+a
+b
+x
+y
+O
+Each narrow strip of width h may be considered approximately as a trapezium whose parallel
+sides are of lengths yi and yi+1, where i = 1, 2, 3, ......, n −1.
+Thus, the area under the curve, and hence the value of the deﬁnite integral, approximates
+to
+h
+2[(y1 + y2) + (y2 + y3) + (y3 + y4) + ...... + (yn−1 + yn)].
+That is,
+Z b
+a f(x) dx ≃h
+2[y1 + yn + 2(y2 + y3 + y4 + ...... + yn−1)];
+or, what amounts to the same thing,
+Z b
+a f(x) dx = h
+2[First + Last + 2 × The Rest].
+Note:
+Care must be taken at the beginning to ascertain whether or not the curve y = f(x) crosses
+the x-axis between x = a and x = b. If it does, then allowance must be made for the fact that
+areas below the x-axis are negative and should be calculated separately from those above
+the x-axis.
+EXAMPLE
+Use the trapezoidal rule with ﬁve divisions of the x-axis in order to evaluate, approximately,
+the deﬁnite integral:
+Z 1
+0 ex2 dx.
+2

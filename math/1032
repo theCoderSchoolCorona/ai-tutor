@@ -1,0 +1,42 @@
+3.
+d2y
+dx2 −10dy
+dx + 25y = 8e3x + 25x2 −20x + 27,
+where y = 5 and dy
+dx = 13 when x = 0.
+4.
+d2y
+dx2 −3dy
+dx + 2y = cosh x,
+where y =
+7
+12 and dy
+dx = 1
+2 when x = 0.
+5.
+4d2y
+dx2 + 4dy
+dx + y = 24e−1
+2 x
+where y = 6 and dy
+dx = 2 when x = 0.
+15.7.3 ANSWERS TO EXERCISES
+1.
+y = 1
+2xe−x + Ae−x + Be−3x.
+2.
+y = −1
+3x cos 3x + 2 cos 3x + sin 3x.
+3.
+y = 2e3x + x2 + 1 + (2 −3x)e5x.
+4.
+y = 1
+12
+
+e−x −6xex −ex + 7e2x
+.
+5.
+y = 3x2e−1
+2x + (5x + 6)e−1
+2 x.
+6

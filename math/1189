@@ -1,0 +1,75 @@
+Solution
+(a) First Iteration
+Z x
+x0
+dy
+dxdx =
+Z x
+x0
+
+2 −y
+x
+
+dx,
+where x0 = 1.
+That is,
+y −y0 =
+Z x
+x0
+
+2 −y
+x
+
+dx,
+where y0 = 2.
+Hence,
+y −2 =
+Z x
+1
+
+2 −y
+x
+
+dx.
+Replacing y by y0 = 2 in the function being integrated, we have
+y −2 =
+Z x
+1
+
+2 −2
+x
+
+dx.
+Therefore,
+y = 2 + [2x −2 ln x]x
+1
+= 2 + 2x −2 ln x −2 + 2 ln 1 = 2(x −ln x).
+The result of the ﬁrst iteration is thus given by
+y1 = 2(x −ln x) ≃2.0354,
+when x = 1.2.
+(b) Second Iteration
+In this case we use
+dy
+dx = 2 −y1
+x = 2 −2(x −ln x)
+x
+= 2 ln x
+x
+.
+Hence,
+Z x
+1
+dy
+dxdx =
+Z x
+1
+2lnx
+x dx.
+That is,
+y −2 =
+h
+(ln x)2ix
+1 = (ln x)2.
+The result of the second iteration is thus given by
+y2 = 2 + (ln x)2 ≃2.0332,
+4

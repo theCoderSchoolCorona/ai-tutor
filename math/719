@@ -1,0 +1,40 @@
+UNIT 12.10 - INTEGRATION 10
+FURTHER REDUCTION FORMULAE
+INTRODUCTION
+As an extension to the idea of reduction formulae, there are two particular deﬁnite integrals
+which are worthy of special consideration. They are
+Z
+π
+2
+0
+sinnx dx and
+Z
+π
+2
+0
+cosnx dx.
+But, ﬁrst, we shall establish the reduction formulae for the equivalent indeﬁnite integrals.
+12.10.1 INTEGER POWERS OF A SINE
+Suppose that
+In =
+Z
+sinnx dx;
+then, by writing the integrand as the product of two functions, we have
+In =
+Z
+sinn−1x sin x dx.
+Using integration by parts, with u = sinn−1x and dv
+dx = sin x, we obtain
+In = sinn−1x(−cos x) +
+Z
+(n −1)sinn−2xcos2x dx.
+But, since cos2x ≡1 −sin2x, this becomes
+In = −sinn−1x cos x + (n −1)[In−2 −In].
+Thus,
+In = 1
+n
+h
+−sinn−1x cos x + (n −1)In−2
+i
+.
+1

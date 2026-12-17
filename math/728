@@ -1,0 +1,27 @@
+UNIT 13.1 - INTEGRATION APPLICATIONS 1
+THE AREA UNDER A CURVE
+13.1.1 THE ELEMENTARY FORMULA
+We shall consider, here, a method of calculating the area contained between the x-axis of a
+cartesian co-ordinate system and the arc, from x = a to x = b, of the curve whose equation
+is
+y = f(x).
+Suppose that A(x) represents the area contained between the curve, the x-axis, the y-axis
+and the ordinate at some arbitrary value of x.
+-
+6
+A(x)
+δx
+a
+b
+x
+y
+O
+A small increase of δx in x will lead to a corresponding increase of δA in A approximating
+in area to that of a narrow rectangle whose width is δx and whose height is f(x).
+Thus,
+δA ≃f(x)δx,
+which may be written
+δA
+δx ≃f(x).
+By allowing δx to tend to zero, the approximation disappears to give
+1

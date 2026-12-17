@@ -1,0 +1,32 @@
+UNIT 13.15 - INTEGRATION APPLICATIONS 15
+SECOND MOMENTS OF A SURFACE OF REVOLUTION
+13.15.1 INTRODUCTION
+Suppose that C denotes an arc (with length s) in the xy-plane of cartesian co-ordinates, and
+suppose that δs is the length of a small element of this arc.
+Then, for the surface obtained when the arc is rotated through 2π radians about the x-axis,
+the “second moment” about the x-axis, is given by
+lim
+δs→0
+X
+C
+y2.2πyδs.
+13.15.2 INTEGRATION FORMULAE FOR SECOND MOMENTS
+(a) Let us consider an arc of the curve whose equation is
+y = f(x),
+joining two points, P and Q, at x = a and x = b, respectively.
+-
+6
+δx
+a
+b
+x
+y
+O
+P
+Q
+δs
+δy rr
+The arc may be divided up into small elements of typical length, δs, by using neighbouring
+points along the arc, separated by typical distances of δx (parallel to the x-axis) and δy
+(parallel to the y-axis).
+1

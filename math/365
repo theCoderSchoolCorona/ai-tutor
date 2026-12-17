@@ -1,0 +1,46 @@
+y = ∆2
+∆0
+= 4
+4 = 1;
+z = −∆3
+∆0
+= −−16
+4
+= 4.
+Special Cases
+If it should happen that ∆0 = 0 when solving a set of three simultaneous linear equations
+by Cramer’s Rule, earlier work has demonstrated that the rows of ∆0 must be linearly
+dependent. That is the three groups of x, y and z terms must be linearly dependent.
+Diﬀerent situations arise according to whether or not the constant terms can also be brought
+in to the linear dependence relationship and we illustrate with examples as follows:
+EXAMPLES
+1. For the simultaneous linear equations
+2x −y + 3z −5
+=
+0,
+x + 2y −z −1
+=
+0,
+x −3y + 4z −4
+=
+0,
+the third equation is the diﬀerence between the ﬁrst two and hence it is redundant.
+Any solution common to the ﬁrst two equations will thus be an acceptable solution.
+In this case, there will be an inﬁnite number of solutions since, for example, we may
+choose the variable z at random, solving for x and y to obtain
+x = 11 −5z
+5
+and y = 5z −3
+5
+.
+2. For the simultaneous linear equations
+2x −y + 3z −5
+=
+0,
+x + 2y −z −1
+=
+0,
+x −3y + 4z −7
+=
+0,
+8

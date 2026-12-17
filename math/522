@@ -1,0 +1,49 @@
+The spectral matrix is given by
+S =
+
+
+2
+0
+0
+0
+1
+0
+0
+0
+−1
+
+.
+9.9.2 DIAGONALISATION OF A MATRIX
+Since the eigenvalues of a diagonal matrix are equal to its diagonal elements, it is clear that
+a matrix, A, and its spectral matrix, S, have the same eigenvalues.
+From the Theorem in Unit 9.8, therefore, it seems reasonable that A and S could be similar
+matrices; and this is the content of the following result which will be illustrated rather than
+proven.
+THEOREM
+The matrix, A, is similar to its spectral matrix, S, the similarity transformation being
+M−1AM = S,
+where M is a modal matrix for A.
+ILLUSTRATION:
+Suppose that X1, X2 and X3 are linearly independent eigenvectors of a 3 × 3 matrix, A,
+corresponding to eigenvalues λ1, λ2 and λ3, respectively.
+Then,
+AX1 = λ1X1,
+AX2 = λ2X2,
+and AX3 = λ3X3.
+Also,
+M =
+
+
+x1
+x2
+x3
+y1
+y2
+y3
+z1
+z2
+z3
+
+.
+If M is premultiplied by A, we obtain a 3×3 matrix whose columns are AX1, AX2, and AX3.
+4

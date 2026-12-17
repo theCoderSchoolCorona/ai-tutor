@@ -1,0 +1,23 @@
+Solution
+From the deﬁnition of equality, we may
+EQUATE REAL AND IMAGINARY PARTS.
+Thus,
+2x −3y
+=
+11,
+x + 5y
+=
+−14
+These simultaneous linear equations are satisﬁed by x = 1 and y = −3.
+(b) ADDITION AND SUBTRACTION
+These two concepts are very easily deﬁned. We simply add (or subtract) the real parts and
+the imaginary parts of the two complex numbers whose sum (or diﬀerence) is required.
+That is,
+(a + jb) + (c + jd) = (a + c) + j(b + d)
+and
+(a + jb) −(c + jd) = (a −c) + j(b −d).
+EXAMPLE
+(−7 + j2) + (10 −j5) = 3 −j3 = 3(1 −j)
+and
+(−7 + j2) −(10 −j5) = −17 + j7.
+4

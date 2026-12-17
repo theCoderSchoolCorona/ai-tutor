@@ -1,0 +1,40 @@
+Note:
+cb −ad = 0 relates to a degenerate case in which the left hand sides of the two equations are
+proportional to each other. Such cases will not be dealt with at this stage.
+EXAMPLE
+Solve the simultaneous linear equations
+6x −2y
+=
+1,
+(1)
+4x + 7y
+=
+9.
+(2)
+Solution
+Multiplying the ﬁrst equation by 4 and the second equation by 6,
+24x −8y
+=
+4,
+(4)
+24x + 42y
+=
+54.
+(5)
+Subtracting the second of these from the ﬁrst, we obtain −50y = −50 and hence y = 1.
+Substituting back into equation (1), 6x −2 = 1, giving 6x = 3, and, hence, x = 1
+2.
+Alternative Method
+Multiplying the ﬁrst equation by 7 and the second equation by −2, we obtain
+42x −14y
+=
+7,
+(5)
+−8x −14y
+=
+−18.
+(6)
+Subtracting equation (6) from equation (5) gives 50x = 25 and hence, x = 1
+2.
+Substituting into equation (1) gives 3 −2y = 1 and hence, −2y = −2; that is y = 1.
+2

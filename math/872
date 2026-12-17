@@ -1,0 +1,60 @@
+EXAMPLE
+Determine the depth of the centre of pressure for the second example of the previous section.
+Solution
+Surface
+Surface
+QQQQQQQQQQQQ
+QQQQQQQQQQQQ
+30◦
+d1
+6
+?
+d1
+6
+?
+z
+6
+?G
+·G
+b
+QQQQQ
+Q
+s
+Q
+Q
+Q
+Q
+Q
+Q
+k
+d2
+d2
+6
+?
+6
+?
+a
+
+-
+The depth of the centroid is
+d1 + b
+4
+and the square of the radius of gyration of the plate about an axis through the centroid,
+parallel to the side with length a is a2
+12.
+Furthermore, the perpendicular distance between this axis and the line of intersection of the
+plane of the plate with the surface of the liquid is
+b
+2 +
+d1
+sin 30◦= b
+2 + 2d1.
+Hence, the square of the radius of gyration of the plate about the line in the surface is
+a2
+12 +
+ b
+2 + 2d1
+!2
+,
+using the Theorem of Parallel Axes.
+7

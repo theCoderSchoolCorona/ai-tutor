@@ -1,0 +1,33 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+The region may divided up into small elements by using a network, consisting of neighbouring
+lines parallel to the y-axis and neighbouring lines parallel to the x-axis.
+But all of the elements in a narrow ‘strip’ of width δx and height y (parallel to the y-axis)
+have the same perpendicular distance, x, from the y-axis.
+Hence the ﬁrst moment of this strip about the y-axis is x times the area of the strip; that
+is, x(yδx), implying that the total ﬁrst moment of the region about the y-axis is given by
+lim
+δx→0
+x=b
+X
+x=a
+xyδx =
+Z b
+a
+xy dx.
+Note:
+First moments about the x-axis will be discussed mainly in the next section of this Unit;
+but we note that, for a region of the ﬁrst quadrant, bounded by the y-axis, the lines y = c,
+y = d and the curve whose equation is
+x = g(y),
+we may reverse the roles of x and y so that the ﬁrst moment about the x-axis is given by
+Z d
+c
+yx dy.
+2

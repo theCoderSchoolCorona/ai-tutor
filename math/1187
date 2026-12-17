@@ -1,0 +1,52 @@
+Thus,
+Z y
+y0
+dy =
+Z x
+x0
+3x2dx.
+In other words,
+Z x
+x0
+dy
+dxdx =
+Z x
+x0
+3x2dx.
+The rule, in future, therefore, will be to integrate both sides of the given diﬀerential equation
+with respect to x, from x0 to x.
+EXAMPLES
+1. Given that
+dy
+dx = x + y2,
+and that y = 0 when x = 0, determine the value of y when x = 0.3, correct to four
+places of decimals.
+Solution
+To begin the solution, we proceed as follows:
+Z x
+x0
+dy
+dxdx =
+Z x
+x0
+(x + y2)dx,
+where x0 = 0.
+Hence,
+y −y0 =
+Z x
+x0
+(x + y2)dx,
+where y0 = 0.
+That is,
+y =
+Z x
+0 (x + y2)dx.
+(a) First Iteration
+We do not know y in terms of x yet, so we replace y by the constant value y0 in the
+function to be integrated.
+The result of the ﬁrst iteration is thus given, at x = 0.3, by
+y1 =
+Z x
+0 xdx = x2
+2 ≃0.0450
+2

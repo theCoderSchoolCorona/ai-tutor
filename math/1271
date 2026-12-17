@@ -1,0 +1,36 @@
+Proof:
+(a) The Mean
+From the binomial expansion formula,
+(q + p)n = qn + nqn−1p + n(n −1)
+2!
+qn−2p2 + n(n −1)(n −2)
+3!
+qn−3p3 + . . . + nqpn−1 + pn.
+Hence, if the n trials are made N times, the average number of successes is equal to the
+following expression, multiplied by N, then divided by N:
+0 × qn + 1 × nqn−1p + 2 × n(n −1)
+2!
+qn−2p2+
+3 × n(n −1)(n −2)
+3!
+qn−3p3 + . .(n −1) × nqpn−1 + npn.
+That is, the mean is
+np
+ 
+qn−1 + (n −1)qn−2p + (n −1)(n −2)
+2
+qn−3p2 + . . . + (n −1)qpn−2 + pn−1
+!
+= np(q + p)n−1 = np since q + p = 1.
+(b) The Standard Deviation
+For the standard deviation, we observe that, if fr is the frequency of r successes when the n
+trials are conducted N times, then
+fr = N
+n!
+(n −r)!r!qn−rpr.
+We use this, ﬁrst, to establish a result for
+n
+X
+r=0
+r2fr.
+3

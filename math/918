@@ -1,0 +1,28 @@
+2.
+dz
+dx = y2 + 2xy + 1 + x.
+3. The volume is decreasing at a rate of approximately 0.42 cubic centimetres per second.
+4. The diagonal is increasing at a rate of approximately 0.42 centimetres per second.
+5.
+∂z
+∂r = 8(r2 −s2 + 3rs)(2r + 3s) and ∂z
+∂s = 8(r2 −s2 + 3rs)(3r −2s).
+6. Results follow immediately from the formulae
+∂z
+∂u = ∂f
+∂x.∂x
+∂u + ∂f
+∂y .∂y
+∂u and ∂z
+∂v = ∂f
+∂x.∂x
+∂v + ∂f
+∂y .∂y
+∂v.
+7.
+∂w
+∂s = 1344s2 + 672st + 84t2 −6s + 6t + 10
+and
+∂w
+∂t = 336s2 + 168st + 21t2 + 6s −6t + 15.
+8

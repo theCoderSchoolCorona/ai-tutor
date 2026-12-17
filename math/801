@@ -1,0 +1,44 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+δs
+δx
+rr
+R
+S
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+where t = t1 when y = c and t = t2 when y = d, then the ﬁrst moment about a plane
+through the origin, perpendicular to the y-axis, is given by
+First moment = ±
+Z t2
+t1
+2πyx
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dy
+dt is positive or negative.
+EXAMPLES
+1. Determine the ﬁrst moment about a plane through the origin, perpendicular to the
+x-axis, for the hemispherical surface of revolution (about the x-axis) of the arc of the
+circle whose equation is
+x2 + y2 = a2,
+lying in the ﬁrst quadrant.
+4

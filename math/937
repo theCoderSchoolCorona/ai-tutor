@@ -1,0 +1,59 @@
+ILLUSTRATIONS
+1.
+u ≡x + y
+x
+and v ≡x −y
+y
+are not independent, since
+J ≡
+
+−y
+x2
+1
+x
+1
+y
+−x
+y2
+ ≡1
+xy −1
+xy ≡0
+2.
+u ≡x + y and v ≡x2 + 2xy + y2
+are not independent, since
+J ≡
+
+1
+1
+2x + 2y
+2x + 2y
+ ≡0.
+3.
+u ≡x2 + 2y and v ≡xy
+are independent, since
+J ≡
+
+2x
+2
+y
+x
+ ≡2x2 −2y̸ ≡0.
+4.
+u ≡x2 −2y + z,
+v ≡x + 3y2 −2z,
+and w ≡5x + y + z2
+are not independent, since
+J ≡
+
+2x
+−2
+1
+1
+6y
+−2
+5
+1
+2z
+
+≡24xyz + 4x −30y + 4z + 25̸ ≡0.
+5

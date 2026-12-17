@@ -1,0 +1,29 @@
+4.
+6x + 3x2 + 9xy ≡x(6 + 3x + 9y) ≡3x(2 + x + 3y).
+Note:
+When none of the factors can be broken down into simpler factors, the original expression
+is said to have been factorised into “irreducible factors”.
+Factorisation of quadratic expressions
+A “quadratic expression” is an expression of the form
+ax2 + bx + c,
+where, usually, a, b and c are ﬁxed numbers (constants) while x is a variable number. The
+numbers a and b are called, respectively, the “coeﬃcients” of x2 and x while c is called
+the “constant term”; but, for brevity, we often say that the quadratic expression has
+coeﬃcients a, b and c.
+Note:
+It is important that the coeﬃcient a does not have the value zero otherwise the expression
+is not quadratic but “linear”.
+The method of factorisation is illustrated by examples:
+(a) When the coeﬃcient of x2 is 1
+EXAMPLES
+1.
+x2 + 5x + 6 ≡(x + m)(x + n) ≡x2 + (m + n)x + mn.
+This implies that 5 = m + n and 6 = mn which, by inspection gives m = 2 and n = 3.
+Hence
+x2 + 5x + 6 ≡(x + 2)(x + 3).
+2.
+x2 + 4x −21 ≡(x + m)(x + n) ≡x2 + (m + n)x + mn.
+This implies that 4 = m + n and −21 = mn which, by inspection, gives m = −3 and
+n = 7. Hence
+x2 + 4x −21 ≡(x −3)(x + 7).
+3

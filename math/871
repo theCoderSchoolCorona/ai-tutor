@@ -1,0 +1,31 @@
+Next, we deﬁne the depth, Cp, of the centre of pressure to be such that
+Total thrust × Cp = sum of ﬁrst moments of strips like PQ.
+That is,
+w
+Z d2
+d1
+az dz × Cp = w
+Z d2
+d1
+az2 dz
+and, hence,
+Cp =
+R d2
+d1 az2 dz
+R d2
+d1 az dz ,
+which may be interpreted as
+Cp = Ak2
+Az = k2
+z ,
+where A is the area of the plate, k is the radius of gyration of the plate about the line in the
+surface of the liquid and z is the depth of the centroid of the plate.
+Notes:
+(i) It may be shown that the formula
+Cp = k2
+z
+holds for any shape of plate immersed at any angle.
+(ii) The phrase, “centre of pressure” suggests a particular point at which the total thrust is
+considered to act; but this is simply for convenience. The calculation is only for the depth
+of the centre of pressure.
+6

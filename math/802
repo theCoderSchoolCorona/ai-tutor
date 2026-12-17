@@ -1,0 +1,41 @@
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Using implicit diﬀerentiation, we have
+2x + 2y dy
+dx = 0
+and hence, dy
+dx = −x
+y.
+The ﬁrst moment about the speciﬁed plane is therefore given by
+Z a
+0
+2πxy
+s
+1 + x2
+y2 dx =
+Z a
+0
+2πxy
+s
+x2 + y2
+y2
+dx.
+But x2 + y2 = a2, and so the ﬁrst moment becomes
+Z a
+0
+2πax dx = [πax2]a
+0 = πa3.
+2. Determine the ﬁrst moments about planes through the origin, (a) perpendicular to the
+x-axis and (b) perpendicular to the y-axis, of the ﬁrst quadrant arc of the curve with
+parametric equations
+x = acos3θ,
+y = asin3θ.
+5

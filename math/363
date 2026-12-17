@@ -1,0 +1,109 @@
+have a common solution, given in symmetrical form, by
+x
+
+b1
+c1
+d1
+b2
+c2
+d2
+b3
+c3
+d3
+
+=
+−y
+
+a1
+c1
+d1
+a2
+c2
+d2
+a3
+c3
+d3
+
+=
+z
+
+a1
+b1
+d1
+a2
+b2
+d2
+a3
+b3
+d3
+
+=
+−1
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+or
+x
+∆1
+= −y
+∆2
+= z
+∆3
+= −1
+∆0
+,
+which is called the “Key” to the solution and requires that ∆0̸ = 0.
+Again the rule itself is known as “Cramer’s Rule”.
+EXAMPLE
+Using the Rule of Sarrus, obtain the common solution of the simultaneous linear equations
+x + 4y −z + 2
+=
+0,
+−x −y + 2z −9
+=
+0,
+2x + y −3z + 15
+=
+0.
+Solution
+The “Key” is
+x
+∆1
+= −y
+∆2
+= z
+∆3
+= −1
+∆0
+,
+where
+(i)
+∆0 =
+
+1
+4
+−1
+−1
+−1
+2
+2
+1
+−3
+
+1
+4
+−1
+−1
+2
+1
+.
+Hence,
+6

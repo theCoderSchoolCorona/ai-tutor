@@ -1,0 +1,45 @@
+From the basic formula for scalar product, this becomes
+a • (b x c) =
+
+a1
+a2
+a3
+b1
+b2
+b3
+c1
+c2
+c3
+
+.
+Notes:
+(i) From Unit 7.3, if two rows of a determinant are interchanged, the determinant remains
+unchanged in numerical value but is altered in sign.
+Hence,
+a • (b x c) = −a • (c x b) = c • (a x b) = −c • (b x a) = b • (c x a) = −b • (a x c).
+In other words, the “cyclic permutations” of a • (b x c) are all equal in numerical value
+and in sign, while the remaining permutations are equal to a • (b x c) in numerical value,
+but opposite in sign.
+(ii) The triple scalar product, a • (b x c), is often denoted by [a, b, c].
+EXAMPLE
+Evaluate the triple scalar product, a • (b x c), in the case when
+a = 2i + k,
+b = i + j + 2k and c = −i + j
+Solution
+a • (b x c) =
+
+2
+0
+1
+1
+1
+2
+−1
+1
+0
+
+= 2.(−2) −0.(2) + 1.(2) = −2.
+A geometrical application of the triple scalar product
+Suppose that the three vectors a, b and c lie along three adjacent edges of a parallelepiped
+(correct pronunciation, “parallel-epi-ped” ) as shown in the following diagram:
+2

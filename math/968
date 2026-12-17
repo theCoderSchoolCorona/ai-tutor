@@ -1,0 +1,57 @@
+and these will be zero when
+n
+X
+i=1
+[yi −(a + bxi] = 0
+−−−(1)
+and
+n
+X
+i=1
+xi[yi + bxi] = 0
+−−−(2).
+From (1),
+n
+X
+i=1
+yi −
+n
+X
+i=1
+a −
+n
+X
+i=1
+bxi = 0.
+That is,
+n
+X
+i=1
+yi = na + b
+n
+X
+i=1
+xi
+−−−(3).
+From (2),
+n
+X
+i=1
+xiyi = a
+n
+X
+i=1
+xi + b
+n
+X
+i=1
+x2
+i
+−−−(4).
+The statements (3) and (4) are two simultaneous equations which may be solved for a and
+b.
+They are called the “normal equations”
+A simpler notation for the normal equations is
+Σ y = na + bΣ x;
+Σxy = aΣx + bΣ x2.
+2

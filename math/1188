@@ -1,0 +1,71 @@
+(b) Second Iteration
+Now we use
+dy
+dx = x + y2
+1 = x + x4
+4 .
+Therefore,
+Z x
+0
+dy
+dxdx =
+Z x
+0
+ 
+x + x4
+4
+!
+dx,
+which gives
+y −0 = x2
+2 + x5
+20.
+The result of the second iteration is thus given by
+y2 = x2
+2 + x5
+20 ≃0.0451
+at x = 0.3.
+(c) Third Iteration
+Now we use
+dy
+dx = x + y2
+2
+= x + x4
+4 + x7
+20 + x10
+400.
+Therefore,
+Z x
+0
+dy
+dxdx =
+Z x
+0
+ 
+x + x4
+4 + x7
+20 + x10
+400
+!
+dx,
+which gives
+y −0 = x2
+2 + x5
+20 + x8
+160 + x11
+4400.
+The result of the third iteration is thus given by
+y3 = x2
+2 + x5
+20 + x8
+160 + x11
+4400 ≃0.0451 at x = 0.3
+Hence, y = 0.0451, correct to four decimal places, at x = 0.3.
+2. If
+dy
+dx = 2 −y
+x
+and y = 2 when x = 1, perform three iterations of Picard’s method to estimate a value
+for y when x = 1.2. Work to four places of decimals throughout and state how accurate
+is the result of the third iteration.
+3

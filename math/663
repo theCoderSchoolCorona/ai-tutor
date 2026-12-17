@@ -1,0 +1,50 @@
+Suppose
+z =
+Z
+f(ax + b)dx.
+Then,
+dz
+dx = f(ax + b).
+That is,
+dz
+dx = f(u).
+But,
+dz
+du = dz
+dx.dx
+du = f(u).dx
+du.
+Hence,
+z =
+Z
+f(u)dx
+dudu.
+Note:
+The secret of this integration by substitution formula is that, apart from putting u = ax + b
+into f(ax + b), we replace the symbol dx with dx
+du.du; almost as if we had divided dx by du
+then immediately multiplied by it again, though, strictly, this would not be allowed since dx
+and du are not numbers.
+EXAMPLES
+1. Determine the indeﬁnite integral
+z =
+Z
+(2x + 3)12dx.
+Solution
+Putting u = 2x + 3 gives du
+dx = 2 and, hence, dx
+du = 1
+2.
+Thus,
+z =
+Z
+u12.1
+2du = u13
+13 × 1
+2 + C.
+That is,
+z = (2x + 3)13
+26
++ C,
+as before.
+6

@@ -1,0 +1,44 @@
+16.4.2 EXERCISES
+Use Laplace Transforms to solve the following pairs of simultaneous diﬀerential equations,
+subject to the given boundary conditions:
+1.
+dx
+dt + 2y
+=
+e−t,
+dy
+dt + 3y
+=
+x,
+given that x = 1 and y = 0 when t = 0.
+2.
+dx
+dt −y
+=
+sin t,
+dy
+dt + x
+=
+cos t,
+given that x = 3 and y = 4 when t = 0.
+3.
+dx
+dt + 2x −3y
+=
+1,
+dy
+dt −x + 2y
+=
+e−2t,
+given that x = 0 and y = 0 when t = 0.
+4.
+dx
+dt
+=
+2y,
+dy
+dt
+=
+8x,
+given that x = 1 and y = 0 when t = 0.
+3

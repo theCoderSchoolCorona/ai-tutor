@@ -1,0 +1,29 @@
+On multiplying throughout by the integrating factor, we obtain
+d
+dx[y × x] = x3;
+and so,
+yx = x4
+4 + C,
+where C is an arbitrary constant.
+2. Determine the general solution of the diﬀerential equation
+dy
+dx + 2xy = 2e−x2.
+Solution
+An integrating factor is
+e
+R
+2x dx = ex2.
+Hence,
+d
+dx
+h
+y × ex2i
+= 2,
+giving
+yex2 = 2x + C,
+where C is an arbitrary constant.
+15.3.2 BERNOUILLI’S EQUATION
+A similar type of diﬀerential equation to that in the previous section has the form
+dy
+dx + P(x)y = Q(x)yn.
+4

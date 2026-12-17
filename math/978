@@ -1,0 +1,32 @@
+2. Solve the diﬀerential equation
+xdy
+dx + y = x3,
+subject to the boundary condition that y = 4 when x = 2.
+Solution
+The left hand side of the diﬀerential equation may be recognised as the exact derivative
+with respect to x of the function xy.
+Hence, we may write
+d
+dx(xy) = x3;
+and, by direct integration, this gives
+xy = x4
+4 + C,
+where C is an arbitrary constant.
+That is,
+y = x3
+4 + C
+x .
+Applying the boundary condition,
+4 = 2 + C
+2 ,
+which implies that C = 4 and the particular solution is
+y = x3
+4 + 4
+x.
+3. Determine the general solution to the diﬀerential equation
+sin x + sin y + x cos y dy
+dx = 0.
+Solution
+The second and third terms on the right hand side may be recognised as the exact
+derivative of the function x sin y; and, hence, we may write
+3

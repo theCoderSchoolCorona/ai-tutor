@@ -1,0 +1,27 @@
+(a) Local Maxima
+-
+6
+x
+y
+O
+x0
+y0
+As x passes from values below x0 to values above x0, the corresponding values of dy
+dx steadily
+decrease from large positive values to large negative values, passing through zero when
+x = x0.
+This suggests that the ﬁrst derived curve exhibits a “going downwards” tendency at
+x = x0.
+O
+-
+6
+x
+dy
+dx
+x0
+It may be expected, therefore, that the slope at x = x0 on the ﬁrst derived curve is negative.
+In other words,
+d2y
+dx2 < 0 at x = x0.
+This is the second derivative test for a local maximum.
+7

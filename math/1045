@@ -1,0 +1,53 @@
+Solution
+The characteristic equation is
+
+1 −λ
+−5
+2
+3 −λ
+ = 0.
+That is,
+λ2 −4λ + 13 = 0,
+which gives λ = 2 ± j3.
+When λ = 2 + j3, we need to solve the homogeneous equations
+(−1 −j3)k1 −5k2
+=
+0,
+2k1 + (1 −j3)k2 = 0,
+both of which give k1 : k2 = 1 : −1−j3
+5
+.
+When λ = 2 −j3, we need to solve the homogeneous equations
+(−1 + j3)k1 −5k2
+=
+0,
+2k1 + (1 + j3)k2
+= 0,
+both of which give k1 : k2 = 1 : −1+j3
+5
+.
+The general solution is therefore
+e2t
+5
+
+A
+−A + 3B
+
+cos 3t +
+
+B
+−B −3A
+
+sin 3t
+
+,
+where A and B are arbitrary constants.
+Note:
+From any set of simultaneous diﬀerential equations of the form
+adx1
+dt + bdx2
+dt + cx1 + dx2 = 0,
+a′dx1
+dt + b′dx2
+dt + b′x1 + c′x2 = 0,
+6

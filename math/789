@@ -1,0 +1,23 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+EXAMPLES
+1. Determine the ﬁrst moment of a solid right-circular cylinder with height, a and radius
+b, about one end.
+Solution
+- x
+6
+y
+b
+a
+O
+Let us consider the volume of revolution about the x-axis of the region, bounded in the
+ﬁrst quadrant of the xy-plane, by the x-axis, the y-axis and the lines x = a, y = b.
+The ﬁrst moment of the volume about a plane through the origin, perpendicular to the
+x-axis, is given by
+3

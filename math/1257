@@ -1,0 +1,36 @@
+The median for a discrete random variable may not be unique (see Example 1, on page 3).
+(ii) For Continuous Random Variables
+The median for a continuous random variable is a value of the random variable, x, for which
+there are equal chances of x being greater than or less than the median itself. More precisely,
+it may be deﬁned as the value, m, for which P(x ≤m) = F(m) = 1
+2.
+Note:
+Other measures of location are sometimes used, such as “quartiles”, “deciles” and “per-
+centiles”, which divide the range of x values into four, ten and one hundred equal parts,
+respectively. For example, the third quartile of a distribution function, F(x), may be deﬁned
+as a value, q3, of the random variable, x, such that
+F(q3) = 3
+4.
+(c) The Mode
+The mode is a measure of the most likely value occurring of the random variable, x.
+(i) For Discrete Random Variables
+In this case, the mode is any value of x with the highest probability, and, again, it may not
+be unique (see Example 1, on page 3).
+(ii) For Continuous Random Variables
+In this case, we require a value of x for which the probability density function (measuring
+the concentration of x values) has a maximum.
+(d) The Standard Deviation
+The most common meaure of dispersion (or scatter) for a probability distribution is the
+“standard deviation”, σ.
+(i) For Discrete Random Variables
+In this case, the standard deviation is deﬁned by the formula
+σ =
+v
+u
+u
+t
+n
+X
+i=1
+(xi −µ)2P(x).
+2

@@ -1,0 +1,67 @@
+(d) The standard deviation is given by
+σ2 =
+Z ∞
+0
+1
+2(x −2)2e−x
+2 dx,
+which, on integration by parts, gives
+σ2 = −
+h
+(x −2)2e−x
+2
+i∞
+0 +
+Z ∞
+0
+2(x −2)e−x
+2 dx
+= 4 −
+h
+4(x −2)e−x
+2
+i∞
+0
+4e−x
+2 dx = 4.
+Thus σ = 2.
+19.4.2 EXERCISES
+1. A probability function, P(x), is deﬁned by the following table:
+x
+0
+1
+2
+3
+4
+5
+6
+P(x)
+0.17
+0.29
+0.27
+0.16
+0.07
+0.03
+0.01
+Determine (a) the mean, (b) the median, (c) the mode and (d) the standard deviaton
+of this distribution.
+2. A certain assembly process is such that the probability of success at each attempt is
+0.2. The probability, P(x) that x independent attempts are needed to achieve success
+is given by
+P(x) ≡(0.2)(0.8)x−1 x = 1, 2, 3, . . .
+Determine (a) the mean, (b) the median and (c) the standard deviation of this distri-
+bution.
+3. The running distance (in thousands of kilometres) which car owners achieve from a
+certain type of tyre is a random variable with probability density function, f(x), where
+f(x) ≡
+
+
+
+
+
+1
+30e−x/30
+when x > 0;
+0
+when x ≤0,
+5

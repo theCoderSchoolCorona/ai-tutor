@@ -1,0 +1,50 @@
+(a) the graph will have the same shape as the basic cosine wave but will lie between
+y = −5 and y = 5 instead of between y = −1 and y = 1; we say that the graph has an
+“amplitude” of 5.
+(b) the graph will cross the θ-axis at the points for which
+θ −π = ±π
+2 , ±3π
+2 , ±5π
+2 , ......
+that is
+θ = −3π
+2 , −π
+2 , π
+2 , 3π
+2 , 5π
+2 , ......
+(c) The y-axis must be placed between the smallest negative intersection with the
+θ-axis and the smallest positive intersection with the θ - axis (in proportion to their
+values). In this case, the y-axis must be placed half way between θ = −π
+2 and θ = π
+2.
+6
+5
+−5
+π
+2π
+3π
+0
+−π
+−2π
+−3π
+−4π
+x
+y
+-
+Of course, in this example, from earlier trigonometry results, we could have noticed
+that
+5 cos(θ −π) ≡−5 cos θ
+so that graph consists of an “upsidedown” cosine wave with an amplitude of 5. However,
+not all examples can be solved in this way.
+2. Sketch the graph of
+y = 3 sin(2θ + 1).
+Solution
+This time, the graph will have the same shape as the basic sine wave, but will have an
+amplitude of 3. It will cross the θ-axis at the points for which
+2θ + 1 = 0, ±π, ±2π, ±3π, ±4π, ......
+and by solving for θ in each case, we obtain
+θ = ... −6.78, −5.21, −3.64, −2.07, −0.5, 1.07, 2.64, 4.21, 5.78...
+Hence, the y-axis must be placed between θ = −0.5 and θ = 1.07 but at about one
+third of the way from θ = −0.5
+3

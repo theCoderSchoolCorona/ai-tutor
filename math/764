@@ -1,0 +1,60 @@
+then, using the same principles as in Unit 13.4, we may conclude that the ﬁrst moment of
+the arc about the y-axis is given by
+±
+Z t2
+t1
+x
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dx
+dt is positive or negative.
+13.6.3 FIRST MOMENT OF AN ARC ABOUT THE X-AXIS
+(a) For an arc whose equation is
+y = f(x),
+contained between x = a and x = b, the ﬁrst moment about the x-axis will be
+Z b
+a
+y
+v
+u
+u
+t1 +
+ dy
+dx
+!2
+dx.
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+then, using the same principles as in Unit 13.4, the ﬁrst moment of the arc about the x-axis
+is given by
+±
+Z t2
+t1
+y
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dx
+dt is positive or negative.
+3

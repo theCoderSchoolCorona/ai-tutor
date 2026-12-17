@@ -1,0 +1,82 @@
+Hence the equations have no solution and are said to be “inconsistent”.
+ILLUSTRATION 2.
+Secondly, let us consider the simultaneous linear equations
+3x −y + z
+=
+1,
+2x + 2y −5z
+=
+0,
+5x + y −4z
+=
+1,
+which diﬀer from the ﬁrst illustration in one number only, the constant term of the third
+equation; but the conclusion will be very diﬀerent.
+This time, the Gaussian Elimination method gives the following sequence of steps:
+3
+-1
+1
+1
+4
+2
+2
+-5
+0
+-1
+5
+1
+-4
+1
+3
+R1 →R1 −R2
+1
+-3
+6
+1
+5
+2
+2
+-5
+0
+-1
+5
+1
+-4
+1
+3
+R2 →R2 −2R1 and R3 →R3 −5R1
+1
+-3
+6
+1
+5
+0
+8
+-17
+-2
+-11
+0
+16
+-34
+-4
+-22
+R3 →R3 −2R2
+1
+-3
+6
+1
+5
+0
+8
+-17
+-2
+-11
+0
+0
+0
+0
+0
+The third line here implies that the third equation is redundant since any set of x, y and z
+values would satisfy it. Hence, the original set of equations is equivalent to two equations in
+three unknowns, namely
+2

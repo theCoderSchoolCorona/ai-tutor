@@ -1,0 +1,25 @@
+Solution
+h
+r
+In a thin cylindrical shell with internal radius, r, and thickness, δr, all of the elements of
+volume have the same perpendicular distance, r, from the axis of moments.
+Hence the second moment of this shell will be the product of its volume and r2; that is,
+r2(2πrhδr).
+The total second moment is therefore given by
+lim
+δr→0
+r=a
+X
+r=0
+r2(2πrhδr) =
+Z a
+0
+2πhr3 dr = πa4h
+2
+.
+13.13.2 THE SECOND MOMENT OF A VOLUME OF REVOLUTION ABOUT
+THE Y-AXIS
+Let us consider a region in the ﬁrst quadrant of the xy-plane, bounded by the x-axis, the
+lines x = a, x = b and the curve whose equation is
+y = f(x).
+2

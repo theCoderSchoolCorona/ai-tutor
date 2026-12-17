@@ -1,0 +1,44 @@
+9. The graph is as follows:
+  1
+  2
+  3
+  4
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Note:
+This is an example of the more general curve, r2 = a2 sin 2θ. It is another example of
+a “lemniscate”; but, since r2 cannot be negative, there are no points on the curve in
+the intervals π
+2 < θ < π and 3π
+2 < θ < 2π.
+10. The graph is as follows:
+  5
+  10
+  15
+  20
+30
+210
+60
+240
+90
+270
+120
+300
+150
+330
+180
+0
+Note:
+This is an example of the more general curve, r = aθ, a > 0, which is called an
+“Archimedean spiral”.
+10

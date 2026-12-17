@@ -1,0 +1,47 @@
+and
+∂4z
+∂x2∂y2,
+which means
+∂
+∂x
+ ∂
+∂x
+" ∂
+∂y
+ ∂z
+∂y
+!#!
+.
+EXAMPLES
+Determine all the ﬁrst and second order partial derivatives of the following functions:
+1.
+z = 7x3 −5x2y + 6y3.
+Solution
+∂z
+∂x = 21x2 −10xy;
+∂z
+∂y = −5x2 + 18y2;
+∂2z
+∂x2 = 42x −10y;
+∂2z
+∂y2 = 36y;
+∂2z
+∂y∂x = −10x;
+∂2z
+∂x∂y = −10x.
+2.
+z = y sin x + x cos y.
+Solution
+∂z
+∂x = y cos x + cos y;
+∂z
+∂y = sin x −x sin y;
+∂2z
+∂x2 = −y sin x;
+∂2z
+∂y2 = −x cos y;
+∂2z
+∂y∂x = cos x −sin y;
+∂2z
+∂x∂y = cos x −sin y.
+2

@@ -1,0 +1,44 @@
+14.5.2 SEVERAL INDEPENDENT VARIABLES
+We may now extend the work of the previous section to functions, f(x, y..), of two or more
+variables in which x, y.. are each dependent on two or more variables, s, t..
+Since the function, f(x, y..), is dependent on s, t.., we may wish to determine its partial
+derivatives with respect to any one of these (independent) variables.
+The result previously established for a single independent variable may easily be adapted
+as follows:
+∂f
+∂s = ∂f
+∂x.∂x
+∂s + ∂f
+∂y .∂y
+∂s + . . .
+∂f
+∂t = ∂f
+∂x.∂x
+∂t + ∂f
+∂y .∂y
+∂t + . . .
+Again, this is referred to as the “chain rule”.
+EXAMPLES
+1. Determine the ﬁrst-order partial derivatives of z with respect to r and θ in the case
+when
+z = x2 + y2,
+where x = r cos θ and y = r sin 2θ.
+Solution
+We may use the formulae
+∂z
+∂r = ∂z
+∂x.∂x
+∂r + ∂z
+∂y.∂y
+∂r
+and
+∂z
+∂θ = ∂z
+∂x.∂x
+∂θ + ∂z
+∂y.∂y
+∂θ.
+These give
+(i) ∂z
+∂r = 2x cos θ + 2y sin 2θ
+4

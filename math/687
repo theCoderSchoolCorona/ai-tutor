@@ -1,0 +1,42 @@
+I = (ln x)x2
+2 −
+Z
+x2
+2 .1
+x dx.
+That is,
+I = 1
+2x2 ln x −
+Z
+x
+2 dx,
+giving
+I = 1
+2x2 ln x −x2
+4 + C.
+3. Determine
+I =
+Z
+ln x dx.
+Solution
+It is possible to regard this as an integration by parts problem if we set
+u = ln x and dv
+dx = 1.
+We obtain
+I = x ln x −
+Z
+x.1
+x dx,
+giving
+I = x ln x −x + C.
+4. Evaluate
+I =
+Z 1
+0
+sin−1x dx.
+Solution
+In a similar way to the previous example, it is possible to regard this as an integration
+by parts problem if we set
+u = sin−1x and dv
+dx = 1.
+3

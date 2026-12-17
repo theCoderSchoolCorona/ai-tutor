@@ -1,0 +1,44 @@
+2. Determine any local maxima or local minima of the function,
+f(x, y, z) ≡x2 + y2 + z2,
+subject to the constraint that x + 2y + 3z = 1.
+Solution
+Eliminating x, we may write f(x, y, z) as a function, F(y, z), of y and z only.
+In fact,
+f(x, y, z) ≡F(y, z) ≡(1 −2y −3z)2 + y2 + z2.
+That is,
+F(y, z) ≡1 −4y −6z + 12yz + 5y2 + 10z2.
+Using the principles of maxima and minima for functions of two independent variables
+we have,
+∂F
+∂y ≡−4 + 12z + 10y and ∂F
+∂z ≡−6 + 12y + 20z,
+and a stationary value will occur when these are both equal to zero.
+Thus,
+5y + 6z
+=
+2,
+6y + 10z
+=
+3,
+which give y = 1/7 and z = 3/14, on solving simultaneously.
+The corresponding value of x is 1/14, which gives a stationary value, for f(x, y, z), of
+14/(14)2 =
+1
+14.
+Also, we have
+∂2F
+∂y2 ≡10 > 0,
+∂2F
+∂z2 ≡20 > 0,
+and
+∂2F
+∂y∂z ≡12,
+which means that
+∂2F
+∂y2 .∂2F
+∂z2 −
+ ∂2F
+∂y∂z
+!2
+= 200 −144 > 0.
+2

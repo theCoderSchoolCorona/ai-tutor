@@ -1,0 +1,47 @@
+z
+constant
+Σ
+11
+5
+33
+5
+44
+5
+We conclude that
+11z = 33 and, hence, z = 3 .
+Substituting into the second table (either line will do), we have
+5y −3 = 7 and, hence, y = 2 .
+Substituting into the original table (any line will do), we have
+x −2 + 6 = 5, so that x = 1 .
+Notes:
+(i) In questions which involve decimal quantities stated to n decimal places, the calculations
+should be carried out to n + 2 decimal places to allow for rounding up.
+(ii) A ﬁnal check on accuracy in the above example is obtained by adding the original three
+equations together and verifying that the solution obtained also satisﬁes the further equation
+4x + 3y = 10.
+(iii) It is not essential to set out the solution in the form of separate tables (at each step)
+with their own headings. A continuation of the ﬁrst table is acceptable.
+17.4.2 EXERCISES
+1. Use Gaussian Elimination by Partial Pivoting with a check column to solve the following
+sets of simultaneous linear equations:
+(a)
+x1 + 2x2 + 3x3
+=
+5,
+3x1 −x2 + 2x3
+=
+8,
+4x1 −6x2 −4x3
+=
+−2.
+(b)
+5i1 −i2 + 2i3
+=
+3,
+2i1 + 4i2 + i3
+=
+8,
+i1 + 3i2 −3i3
+=
+2;
+3

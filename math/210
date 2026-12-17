@@ -1,0 +1,26 @@
+(c) y = Tanh−1x
+-
+6
+O
+y
+x
+−1
+1
+4.2.3 EXERCISES
+1. Use the standard formulae to evaluate (a) sinh−17 and (b) cosh−19.
+2. Express cosh 2x and sinh 2x in terms of exponentials and hence solve, for x, the equation
+2 cosh 2x −sinh 2x = 2.
+3. Obtain a formula which equates cosech−1x to the natural logarithm of an expression in
+x, distinguishing between the two cases x > 0 and x < 0.
+4. If t = tanh(x/2), prove that
+(a)
+sinh x =
+2t
+1 −t2
+and
+(b)
+cosh x = 1 + t2
+1 −t2.
+Hence solve, for x, the equation
+7 sinh x + 20 cosh x = 24.
+5

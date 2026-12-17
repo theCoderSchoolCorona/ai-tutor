@@ -1,0 +1,34 @@
+16.10.3 EXERCISES
+1. Solve the following ﬁrst-order linear diﬀerence equations:
+(a)
+3un+1 + 2un = (−1)n,
+given that u0 = 0;
+(b)
+un+1 −5un = 3(2)n,
+given that u0 = 1;
+(c)
+un+1 + un = n,
+given that u0 = 1;
+(d)
+un+1 + 2un = f(n),
+where
+f(n) ≡
+ 3
+when n = 0;
+0
+when n > 0;
+and u0 = 2;
+(e)
+un+1 −3un = sin nπ
+2 + 1
+2 cos nπ
+2 ,
+given that u0 = 0.
+2. Solve the following second-order linear diﬀerence equations:
+(a)
+un+2 −2un+1 + un = 0,
+given that u0 = 0 and u1 = 1;
+(b)
+un+2 −4un = n,
+given that u0 = 0 and u1 = 1;
+6

@@ -1,0 +1,65 @@
+sX(s) −1 −2Y (s)
+=
+1
+s + 1
+s2.
+That is,
+2X(s) + sY (s)
+=
+1
+s −1 + 2,
+(1)
+sX(s) −2Y (s)
+=
+1
+s + 1
+s2 + 1.
+(2)
+Using (1) × 2 + (2) × s, we obtain
+(4 + s2)X(s) =
+2
+s −1 + 4 + 1 + 1
+s + s.
+Hence,
+X(s) =
+2
+(s −1)(s2 + 4) +
+5
+s2 + 4 +
+1
+s(s2 + 4) +
+s
+s2 + 4.
+Applying the methods of partial fractions, this gives
+X(s) = 2
+5.
+1
+s −1 + 7
+20.
+s
+s2 + 4 + 23
+5 .
+1
+s2 + 4 + 1
+4.1
+s.
+Thus,
+x(t) = 2
+5et + 1
+4 + 7
+20 cos 2t + 23
+10 sin 2t
+t > 0.
+We could now start again by eliminating x from equations (1) and (2) in order to calculate
+y, and this is often necessary; but, since
+2y = dx
+dt −1 −t
+in the current example,
+y(t) = 1
+5et −1
+2 −7
+20 sin 2t + 23
+10 cos 2t −t
+2
+t > 0.
+2

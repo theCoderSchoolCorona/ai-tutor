@@ -1,0 +1,49 @@
+UNIT 13.4 - INTEGRATION APPLICATIONS 4 - LENGTHS OF CURVES
+13.4.1 THE STANDARD FORMULAE
+The problem, in this unit, is to calculate the length of the arc of the curve with equation
+y = f(x),
+joining the two points, P and Q, on the curve, at which x = a and x = b.
+-
+6
+δx
+a
+b
+x
+y
+O
+P
+Q
+δs
+δy rr
+For two neighbouring points along the arc, the part of the curve joining them may be
+considered, approximately, as a straight line segment.
+Hence, if these neighbouring points are separated by distances of δx and δy, parallel to
+the x-axis and the y-axis respectively, then the length, δs, of arc between them is given,
+approximately, by
+δs ≃
+q
+(δx)2 + (δy)2 =
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx,
+using Pythagoras’s Theorem.
+The total length, s, of arc is thus given by
+s = lim
+δx→0
+x=b
+X
+x=a
+v
+u
+u
+t1 +
+ δy
+δx
+!2
+δx.
+1

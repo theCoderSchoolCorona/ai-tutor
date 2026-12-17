@@ -1,0 +1,32 @@
+which leads to the hyperbolic identity
+sech2x ≡1 −tanh2x
+since tan2x in the trigonometric identity implies that two sine functions are multiplied
+together; that is,
+tan2x ≡sin2x
+cos2x.
+4.1.6 EXERCISES
+1. If
+L = 2C sinh H
+2C ,
+determine the value of L when H = 63 and C = 50
+2. If
+v2 = 1.8L tanh 6.3d
+L ,
+determine the value of v when d = 40 and L = 315.
+3. Use Osborn’s Rule to write down hyperbolic identities for
+(a)
+sinh 2A;
+(b)
+cosh 2A.
+4. Use the results of the previous question to simplify the expression
+1 + sinh 2A + cosh 2A
+1 −sinh 2A −cosh 2A.
+5. Use Osborn’s rule to write down the hyperbolic identity which corresponds to the
+trigonometric identity
+2 sin x sin y ≡cos(x −y) −cos(x + y)
+and prove your result.
+6. If
+a = c cosh x and b = c sinh x,
+show that
+(a + b)2e−2x ≡a2 −b2 ≡c2.
+6

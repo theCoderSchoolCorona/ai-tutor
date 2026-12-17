@@ -1,0 +1,38 @@
+2. Solve the linear diﬀerence equation
+un+2 −7un+1 + 10un = 16n,
+given that u0 = 6 and u1 = 2.
+Solution
+First of all, using the second shifting theorem,
+Z{un+1} = z.Z{un} −6z
+and
+Z{un+2} = z2.Z{un} −6z2 −2z.
+Taking the Z-Transform of the diﬀerence equation, we obtain
+z2.Z{un} −6z2 −2z −7 [z.Z{un} −6z] + 10Z{un} =
+16z
+(z −1)2,
+which, on rearrangement, gives
+Z{un}[z2 −7z + 10] −6z2 + 40z =
+16z
+(z −1)2;
+and, hence,
+Z{un} =
+16z
+(z −1)2(z −5)(z −2) +
+6z2 −40z
+(z −5)(z −2).
+Using partial fractions, we obtain
+Z{un} = z.
+"
+4
+z −2 −
+3
+z −5 +
+4
+(z −1)2 +
+5
+z −1
+#
+.
+The solution of the diﬀerence equation is therefore
+{un} ≡{4(2)n −3(5)n + 4n + 5} .
+4

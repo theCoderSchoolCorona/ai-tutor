@@ -1,0 +1,52 @@
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQ
+δA
+h
+l1
+h1
+QQQQQQQQQQ
+
+
+
+
+
+
+
+
+
+h2
+l2
+The second moment about l1 is given by
+M1 =
+X
+R
+h2
+1δA
+and the second moment about l2 is given by
+M2 =
+X
+R
+h2
+2δA.
+Adding these two together gives the second moment about an axis, perpendicular to the
+plane of R and passing through the point of intersection of l1 and l2. This is because the
+square of the perpendicular distance, h3, of δA from this new axis is given, from Pythagoras’s
+Theorem, by
+h2
+3 = h2
+1 + h2
+2.
+EXAMPLES
+1. Determine the second moment of a rectangular region, R, with sides of length a and b,
+about an axis through one corner, perpendicular to the plane of R.
+4

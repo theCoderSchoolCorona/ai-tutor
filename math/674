@@ -1,0 +1,57 @@
+UNIT 12.3 - INTEGRATION 3
+THE METHOD OF COMPLETING THE SQUARE
+12.3.1 INTRODUCTION AND EXAMPLES
+A substitution such as u = αx + β may also be used with integrals of the form
+Z
+1
+px2 + qx + rdx and
+Z
+1
+√px2 + qx + rdx,
+where, in the ﬁrst of these, we assume that the quadratic will not factorise into simple linear
+factors; otherwise the method of partial fractions would be used to integrate it (see Unit
+12.6).
+Note:
+The two types of integral here are often written, for convenience, as
+Z
+dx
+px2 + qx + r
+and
+Z
+dx
+√px2 + qx + r.
+In order to deal with such functions, we shall need to quote standard results which may
+be deduced from previous ones developed in the diﬀerentiation of inverse trigonometric and
+hyperbolic functions.
+They are as follows:
+1.
+Z
+1
+a2 + x2 dx = 1
+atan−1x
+a + C.
+2.
+Z
+1
+√
+a2 −x2 dx = sin−1x
+a + C.
+3.
+Z
+1
+√
+a2 + x2 dx = sinh−1x
+a + C or
+ln(x +
+√
+x2 + a2) + C.
+4.
+Z
+1
+√
+x2 −a2 dx = cosh−1x
+a + C or
+ln(x +
+√
+x2 −a2) + C.
+1

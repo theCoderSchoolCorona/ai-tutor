@@ -1,0 +1,58 @@
+2. ABCD is a quadrilateral (four-sided ﬁgure) and E,F,G,H are the midpoints of AB, BC,
+CD and DA respectively. Show that EFGH is a parallelogram.
+Solution
+XXXXXXXXXXXX
+A
+
+
+
+
+
+
+
+
+B
+C
+
+
+
+
+
+
+
+
+
+
+
+D
+
+A
+A
+A
+A
+AA
+E
+H
+ G
+A
+A
+A
+A
+AA
+F
+By the Triangle Law,
+EF = EB + BF = 1
+2AB + 1
+2BC = 1
+2(AB + BC) = 1
+2AC
+and also
+HG = HD + DG = 1
+2AD + 1
+2DC = 1
+2(AD + DC) = 1
+2AC.
+Hence,
+EF = HG,
+which proves the result.
+5

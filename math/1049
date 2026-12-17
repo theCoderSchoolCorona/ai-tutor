@@ -1,0 +1,52 @@
+UNIT 15.10 - ORDINARY DIFFERENTIAL EQUATIONS 10
+SIMULTANEOUS EQUATIONS (C)
+15.10.1 MATRIX METHODS FOR NON-HOMOGENEOUS SYSTEMS
+In Units 15.5, 15.6 and 15.7 , it was seen that, for a single linear diﬀerential equation with
+constant coeﬃcients, the general solution is made up of a particular integral and a comple-
+mentary function (the latter being the general solution of the corresponding homogeneous
+diﬀerential equation).
+In the work which follows, a similar principle is applied to a pair of simultaneous non-
+homogeneous diﬀerential equations of the form
+dx1
+dt
+=
+ax1 + bx2 + f(t),
+dx2
+dt
+=
+cx1 + dx2 + g(t).
+The method will be illustrated by the following example, in which f(t) ≡0:
+EXAMPLE
+Determine the general solution of the simultaneous diﬀerential equations
+dx1
+dt
+=
+x2, −−−−−−−−−−−(1)
+dx2
+dt
+=
+−4x1 −5x2 + g(t), −−−−−(2)
+where g(t) is (a) t, (b) e2t (c) sin t, (d) e−t.
+Solutions
+(i) First, we write the diﬀerential equations in matrix form as
+d
+dt
+ x1
+x2
+
+=
+ 0
+1
+−4
+−5
+
+.
+ x1
+x2
+
++
+ 0
+1
+
+g(t),
+1

@@ -1,0 +1,59 @@
+Solution
+First we make up a table of values as follows:
+x
+0
+0.2
+0.4
+0.6
+0.8
+1.0
+ex2
+1
+1.041
+1.174
+1.433
+1.896
+2.718
+Then, using h = 0.2, we have
+Z 1
+0 ex2 dx ≃0.2
+2 [1 + 2.718 + 2(1.041 + 1.174 + 1.433 + 1.896)] ≃1.481
+17.2.2 EXERCISES
+Use the trapezoidal rule with six divisions of the x-axis to determine an approximation for
+each of the following, working to three decimal places throughout:
+1.
+Z 7
+1 x ln x dx.
+2.
+Z 1
+−2
+1
+5 −x2 dx.
+3.
+Z
+π
+2
+π
+4
+cot x dx.
+4.
+Z
+π
+2
+0
+sin
+√
+x2 + 1 dx.
+5.
+Z
+π
+2
+0
+ln(1 + sin x) dx.
+17.2.3 ANSWERS TO EXERCISES
+1. 35.836
+2. 0.931
+3. 0.348
+4. 1.468
+5. 0.737
+3

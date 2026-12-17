@@ -1,0 +1,51 @@
+9.4.2 GAUSSIAN ELIMINATION - THE ELEMENTARY VERSION
+Elementary row operations can also be conveniently used in another method of solving
+simultaneous linear equations which relates closely again to the elimination method some-
+times encountered in courses which do not include matrices. The method will be introduced
+through the case of three equations in three unkowns, but may be applied in other cases as
+well.
+Suppose a set of simultaneous linear equations in the variables x, y and z appeared in the
+special form:
+a1x + b1y + c1z
+=
+k1,
+b2y + c2z
+=
+k2,
+c3z
+=
+k3.
+Then it is very simple to solve the equations by ﬁrst obtaining z from the third equation,
+substituting its value into the second equation in order to ﬁnd y, then substituting for both
+y and z in the ﬁrst equation in order to ﬁnd x.
+The method of Gaussian Elimination reduces any set of linear equations to this triangular
+form by adding or subtracting suitable multiples of pairs of the equations; but the method
+is more conveniently laid out in a tabular form using only the coeﬃcients of the variables
+and the constant terms. We illustrate with an example.
+EXAMPLE
+Solve the simultaneous linear equations
+2x + y + z
+=
+3,
+x −2y −z
+=
+2,
+3x −y + z
+=
+8.
+Solution
+For the simplest arithmetic, we try to arrange that the ﬁrst coeﬃcient in the ﬁrst equation
+is 1. In the current example, we could interchange the ﬁrst two equations.
+1
+-2
+-1
+2
+2
+1
+1
+3
+3
+-1
+1
+8
+6

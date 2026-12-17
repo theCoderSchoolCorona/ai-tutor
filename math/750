@@ -1,0 +1,66 @@
+acccording as dx
+dt is positive or negative.
+(ii) For an arc whose equation is
+x = g(y),
+contained between y = c and y = d, we may reverse the roles of x and y, so that the length
+of the arc is given by
+s =
+Z d
+c
+v
+u
+u
+t1 +
+ dx
+dy
+!2
+dy.
+EXAMPLES
+1. A curve has equation
+9y2 = 16x3.
+Determine the length of the arc of the curve between the point
+
+1, 4
+3
+
+and the point
+
+4, 32
+3
+
+.
+Solution
+We may write the equation of the curve in the form
+y = 4x
+3
+2
+3 ;
+and so,
+dy
+dx = 2x
+1
+2.
+Hence,
+s =
+Z 4
+1
+√
+1 + 4x dx =
+
+(1 + 4x)
+3
+2
+6
+
+
+4
+1
+= 17
+3
+2
+6
+−5
+3
+2
+6 ≃13.55
+3

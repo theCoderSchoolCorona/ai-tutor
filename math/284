@@ -1,0 +1,35 @@
+UNIT 5.10 - GEOMETRY 10
+GRAPHICAL SOLUTIONS
+5.10.1 INTRODUCTION
+An algebraic equation in a variable quantity, x, may be written in the general form
+f(x) = 0,
+where f(x) is an algebraic expression involving x; we call it a “function of x” (see Unit
+10.1).
+In the work which follows, f(x) will usually be either a linear function of the form ax + b,
+where a and b are constants, or a quadratic function of the form ax2 + bx + c where a, b
+and c are constants.
+The solutions of the equation f(x) = 0 consist of those values of x which, when substituted
+into the function f(x), cause it to take the value zero.
+The solutions may also be interpreted as the values of x for which the graph of the equation
+y = f(x)
+meets the x-axis since, at any point of this axis, y is equal to zero.
+5.10.2 THE GRAPHICAL SOLUTION OF LINEAR EQUATIONS
+To solve the equation
+ax + b = 0,
+we may plot the graph of the equation y = ax + b to ﬁnd the point at which it meets the
+x-axis.
+EXAMPLES
+1. By plotting the graph of y = 3x −5 from x = 0 to x = 3, solve the linear equation
+3x −5 = 0.
+Solution
+x
+0
+1
+2
+3
+y
+−5
+−2
+1
+4
+1

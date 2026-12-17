@@ -1,0 +1,24 @@
+-
+6
+x
+y
+O
+x0
+y0
+Note:
+It may well happen that, for points on the curve which are some distance away from (x0, y0),
+their y co-ordinates are less than y0; hence, the deﬁnition of a local minimum point must
+refer to the behaviour of y in the immediate neighbourhood of the point.
+11.2.4 POINTS OF INFLEXION
+A stationary point (x0, y0) on the graph whose equation is
+y = f(x)
+is said to be a “point of inﬂexion” if the curve exhibits a change in the direction bending
+there.
+-
+6
+x
+y
+O
+x0
+y0
+3

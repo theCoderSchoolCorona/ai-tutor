@@ -1,0 +1,59 @@
+16.4.3 ANSWERS TO EXERCISES
+1.
+x = (2t + 1)e−t and y = te−t.
+2.
+x = (t + 4) sin t + 3 cos t and y = (t + 4) cos t −3 sin t.
+3.
+x = 2 −e−2t[1 +
+√
+3 sinh t
+√
+3 + cosh t
+√
+3]
+and
+y = 1 −e−2t
+"
+cosh t
+√
+3 + 1
+√
+3 sinh t
+√
+3
+#
+.
+4.
+x = sinh 4t and y = 2 cosh 4t.
+5.
+x = 4 cos t −2e−t and y = e−t −2 cos t.
+6.
+x = 2e−t + e−2t amd y = e−t −e−2t.
+7.
+x = e−t
+" 1
+√
+3 sin t
+√
+3 + cos t
+√
+3
+#
+,
+y = −2
+√
+3e−t sin t
+√
+3
+and
+z = e−t
+" 1
+√
+3 sin t
+√
+3 −cos t
+√
+3
+#
+.
+5

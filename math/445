@@ -1,0 +1,78 @@
+UNIT 9.1 - MATRICES 1
+DEFINITIONS AND ELEMENTARY MATRIX ALGEBRA
+9.1.1 INTRODUCTION
+(a) Presentation of Data
+Sets of numerical information can often be presented as a rectangular “array” of numbers.
+For example, a football results table might look like this:
+TEAM
+PLAYED
+WON
+DRAWN
+LOST
+Blackburn
+22
+11
+6
+5
+Burnley
+22
+9
+6
+7
+Chelsea
+21
+7
+8
+6
+Leicester
+21
+6
+8
+7
+Stoke
+21
+6
+6
+9
+If the headings are taken for granted, we write simply
+
+
+22
+11
+6
+5
+22
+9
+6
+7
+21
+7
+8
+6
+21
+6
+8
+7
+21
+6
+6
+9
+
+
+and this symbol is called a “matrix”.
+Note:
+The mould in which printers once cast type was called a matrix. In mathematics, the word
+“matrix” signiﬁes that we have spaces into which numbers can be placed.
+(b) Presentation of Algebraic Results
+In two-dimensional geometry, the “vector”, OP0, joining the origin to the point P0(x0, y0)
+can be moved to the position OP1 joining the origin to the point P1(x1, y1) by means of
+a “reﬂection”, a “rotation”, a “magniﬁcation” or a combination of such operations.
+It can be shown that the relationship between the co-ordinates of P0 and P1 in any such
+operation is given by
+x1
+=
+ax0 + by0,
+y1
+=
+cx0 + dy0.
+1

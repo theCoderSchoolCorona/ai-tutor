@@ -1,0 +1,28 @@
+d2 = (AC)2 −(AB)2.
+But, AC = c −a, so that
+(AC)2 = (c −a) • (c −a).
+Also, the length, AB, is the projection of AC onto the line, l, which is parallel to b.
+Hence,
+AB = (c −a) • b
+b
+,
+which gives the result
+d2 = (c −a) • (c −a) −
+"(c −a) • b
+b
+#2
+.
+From this result, d may be deduced.
+EXAMPLE
+Determine the perpendicular distance of the point (3, −1, 7) from the straight line passing
+through the two points, (2, 2, −1) and (0, 3, 5).
+Solution
+In the standard formula, we have
+a = 2i + 2j −j,
+b = (0 −2)i + (3 −2)j + (5 −[−1])k = −2i + j + 6k,
+b =
+q
+(−2)2 + 12 + 62 =
+√
+41,
+7

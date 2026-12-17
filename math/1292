@@ -1,0 +1,35 @@
+From tables, the required area is 0.5−0.4998 = 0.0002 and this is the probability that, when
+12 dice are thrown, 7 or more will show a 5.
+Note:
+If we had required the probability that 7 or fewer dice show a 5, we would have needed the
+area under the normal probability curve from x = −0.5 to x = 7.5. This is equivalent to
+taking the whole of the area under the standard normal probability curve which lies to the
+left of
+X = 7.5 −2
+1.29
+≃4.26
+19.8.3 NORMAL DISTRIBUTION FOR CONTINUOUS VARIABLES
+So far, the variable, x, considered in a Normal distribution has been “discrete”; that is, x
+has been able to take only the speciﬁc values 0,1,2,3.....etc.
+Here, we consider the situation when x is a “continuous” variable; that is, it may take any
+value within a certain range appropriate to the problem under consideration.
+For a large number of observations of a continuous variable, the corresponding histogram
+need not have rectangles of class-width 1 but of some other number, say c.
+In this case, it may be shown that the normal curve approximation to the histogram has
+equation
+y =
+Nc
+σ
+√
+2πe−(x−x)2
+2σ2 .
+The smaller is the value of c, the larger is the number of rectangles and the better is the
+approximation supplied by the curve.
+If we wished to calculate the number of x-values lying between x = a and x = b (where
+b > a), we would need to calculate the area of the histogram from x = a to x = b inclusive,
+then divide by c, since the base-width is no longer 1.
+We conclude that the number of these x-values approximates to the area under the normal
+curve from x = a to x = b; and similarly, the area under the normal probability curve, from
+x = a to x = b gives an estimate for the probability that values of x between x = a and
+x = b will occur.
+7

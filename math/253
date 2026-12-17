@@ -1,0 +1,38 @@
+Squaring both sides gives
+(x −a)2 + y2 = x2 + 2ax + a2,
+or
+x2 −2ax + a2 + y2 = x2 + 2ax + a2.
+This reduces to
+y2 = 4ax
+and is the standard equation of a parabola with “vertex” at the origin, focus at (a, 0) and
+axis of symmetry along the x-axis. All other versions of the equation of a parabola which
+we shall consider will be based on this version.
+Notes:
+(i) If a is negative, the bowl of the parabola faces in the opposite direction towards negative
+x values.
+(ii) Any equation of the form y2 = kx, where k is a constant, represents a parabola with
+vertex at the origin and axis of symmetry along the x-axis. Its focus will lie at the point
+
+k
+4, 0
+
+; it is worth noting this observation for future reference.
+(iii) The parabola y2 = 4ax may be represented parametrically by the pair of equations
+x = at2,
+y = 2at;
+but the parameter, t, has no signiﬁcance in the diagram such as was the case for the circle.
+5.6.2 OTHER FORMS OF THE EQUATION OF A PARABOLA
+(a) Vertex at (0, 0) with focus at (0, a)
+-
+6
+x
+y
+O
+(0, a)
+This parabola is eﬀectively the same as the standard one except that the roles of x and y
+have been reversed. We may assume, therefore that the curve has equation
+x2 = 4ay
+with associated parametric equations
+x = 2at,
+y = at2
+2

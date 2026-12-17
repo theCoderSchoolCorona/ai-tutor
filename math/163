@@ -1,0 +1,38 @@
+-
+6
+y
+x
+O
+From the positive x-direction, we measure angles positively in the anticlockwise sense and
+negatively in the clockwise sense. Special names are given to the type of angles obtained as
+follows:
+1. Angles in the range between 0◦and 90◦are called “positive acute” angles.
+2. Angles in the range between 90◦and 180◦are called “positive obtuse” angles.
+3. Angles in the range between 180◦and 360◦are called “positive reﬂex” angles.
+4. Angles measured in the clockwise sense have similar names but preceded by the word
+“negative”.
+3.1.3 TRIGONOMETRIC FUNCTIONS
+We ﬁrst consider a right-angled triangle in one corner of which is an angle θ other than
+the right-angle itself. The sides of the triangle are labelled in relation to this angle , θ, as
+“opposite”, “adjacent” and “hypotenuse” (see diagram below).
+
+θ
+adjacent
+opposite
+hypotenuse
+For future reference, we shall assume, without proof, the result known as “Pythagoras’
+Theorem”. This states that the square of the length of the hypotenuse is equal to the sum
+of the squares of the lengths of the other two sides.
+DEFINITIONS
+(a) The “sine” of the angle θ, denoted by sin θ, is deﬁned by
+sin θ ≡
+opposite
+hypotenuse;
+(b) The “cosine” of the angle θ, denoted by cos θ, is deﬁned by
+cos θ ≡
+adjacent
+hypotenuse;
+(c) The “tangent” of the angle θ, denoted by tan θ, is deﬁned by
+tan θ ≡opposite
+adjacent.
+3

@@ -1,0 +1,35 @@
+12.10.2 INTEGER POWERS OF A COSINE
+Suppose that
+In =
+Z
+cosnx dx;
+then, by writing the integrand as the product of two functions, we have
+In =
+Z
+cosn−1x cos x dx.
+Using integration by parts, with u = cosn−1x and dv
+dx = cos x, we obtain
+In = cosn−1x sin x +
+Z
+(n −1)cosn−2xsin2x dx.
+But, since sin2x ≡1 −cos2x, this becomes
+In = cosn−1x sin x + (n −1)[In−2 −In].
+Thus,
+In = 1
+n
+h
+cosn−1x sin x + (n −1)In−2
+i
+.
+EXAMPLE
+Determine the indeﬁnite integral
+Z
+cos5x dx.
+Solution
+I5 = 1
+5
+h
+cos4x sin x + 4I3
+i
+,
+3

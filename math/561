@@ -1,0 +1,38 @@
+Let z = 2 sin u where u = 5x2 −1; then,
+dz
+dx = dz
+du.du
+dx = 2 cos u.10x = 20x cos(5x2 −1).
+Hence, the complete derivative is given by
+dy
+dx = 20x cos(5x2 −1) + 19.
+Finally, when x = 1, this derivative has the value 20 cos 4 + 19, which is approximately
+equal to 5.927, remembering that the calculator must be in radian mode.
+Note:
+Again, it is hoped that the student will appreciate how there is a faster way of diﬀerentiating
+composite functions in general. We simply treat g(x) initially as if it were a single x, then
+multiply by g′(x) afterwards.
+For example,
+d
+dx
+h
+sin3x
+i
+= d
+dx
+h
+(sin x)3i
+= 3(sin x)2. cos x = 3sin2x. cos x.
+10.3.3 EXERCISES
+1. Determine an expression for dy
+dx in the following cases:
+(a)
+y = 3x3 −8x2 + 11x + 9;
+(b)
+y = 10 cos x + 5 sin x −14x7;
+(c)
+y = (2x −7)5;
+(d)
+y = (2 −5x)−5
+2;
+6

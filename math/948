@@ -1,0 +1,44 @@
+Note:
+At a stationary point, P(x0, y0, z0), on the surface with equation z = f(x, y), each of the
+planes, x = x0 and y = y0, intersect the surface in a curve which has a stationary point at
+P.
+14.10.2 SUFFICIENT CONDITIONS FOR MAXIMA AND MINIMA
+A complete explanation of the conditions for a function, z = f(x, y), to have a local maximum
+or a local minimum at a particular point require the use of Taylor’s theorem for two variables.
+At this stage, we state the standard set of suﬃcient conditions without proof.
+(a) Suﬃcient conditions for a local maximum
+A point, P(x0, y0, z0), on the surface with equation z = f(x, y), is a local maximum if
+∂z
+∂x = 0,
+∂z
+∂y = 0,
+∂2z
+∂x2 < 0 or ∂2z
+∂y2 < 0
+and
+∂2z
+∂x2.∂2z
+∂y2 −
+ ∂2z
+∂x∂y
+!2
+> 0,
+when x = x0 and y = y0.
+(b) Suﬃcient conditions for a local minimum
+A point, P(x0, y0, z0), on the surface with equation z = f(x, y), is a local minimum if
+∂z
+∂x = 0,
+∂z
+∂y = 0,
+∂2z
+∂x2 > 0 or ∂2z
+∂y2 > 0
+and
+∂2z
+∂x2.∂2z
+∂y2 −
+ ∂2z
+∂x∂y
+!2
+> 0,
+2

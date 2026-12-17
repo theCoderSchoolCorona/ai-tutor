@@ -1,0 +1,39 @@
+10.6.3 THE DERIVATIVE OF AN INVERSE COSINE
+We shall consider the formula
+y = Cos−1x
+and determine an expression for dy
+dx.
+Note:
+There is a special signiﬁcance in using the upper-case C in the formula; the reason will be
+explained later.
+The formula is equivalent to
+x = cos y,
+so we may say that
+dx
+dy = −sin y ≡±
+q
+1 −cos2y ≡±
+√
+1 −x2.
+Thus,
+dy
+dx = ±
+1
+√
+1 −x2.
+Consider now the graph of the formula
+y = Cos−1x
+which may be obtained from the graph of y = cos x by reversing the roles of x and y and
+rearranging the new axes into the usual positions. We obtain:
+6
+y
+x
+O
+π
+2π
+q
+q
+-
+−1
+1
+3

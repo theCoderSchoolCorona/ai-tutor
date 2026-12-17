@@ -1,0 +1,31 @@
+EXAMPLE
+Use the Newton-Raphson method to calculate
+√
+5, correct to three places of decimals.
+Solution
+We are required to solve the equation
+f(x) ≡x2 −5 = 0.
+By trial and error, we ﬁnd that a solution exists between x = 2 and x = 3 since f(2) = −1 < 0
+and f(3) = 4 > 0. Hence, we use x0 = 2.5
+Furthermore,
+f ′(x) = 2x,
+so that
+xn+1 = xn −x2
+n −5
+2xn
+.
+Thus,
+x1 = 2.5 −1.25
+5
+= 2.250,
+x2 = 2.250 −0.0625
+4.5
+≃2.236,
+x3 = 2.236 −−0.000304
+4.472
+≃2.236
+At each stage, we round oﬀthe result to the required number of decimal places and use the
+rounded ﬁgure in the next iteration.
+The last two iterations give the same result to three places of decimals and this is therefore
+the required result.
+7

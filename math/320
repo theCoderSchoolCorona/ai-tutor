@@ -1,0 +1,25 @@
+UNIT 6.3 - COMPLEX NUMBERS 3
+THE POLAR AND EXPONENTIAL FORMS
+6.3.1 THE POLAR FORM
+-
+6
+
+*P(x, y)
+x
+y
+θ
+r
+O
+From the above diagram, we may observe that
+x
+r = cos θ and y
+r = sin θ.
+Hence, the relationship between x, y, r and θ may also be stated in the form
+x = r cos θ,
+y = r sin θ,
+which means that the complex number x + jy may be written as r cos θ + jr sin θ. In other
+words,
+x + jy = r(cos θ + j sin θ).
+The left-hand-side of this relationship is called the “rectangular form” or “cartesian
+form” of the complex number while the right-hand-side is called the “polar form”.
+1

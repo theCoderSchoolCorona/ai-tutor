@@ -1,0 +1,46 @@
+Consider now the graph of the formula
+y = Tan−1x,
+which may be obtained from the graph of y = tan x by reversing the roles of x and y and
+rearranging the new axes into the usual positions. We obtain:
+-
+6
+x
+y
+O
+π
+2
+−π
+2
+r
+r
+Observations
+(i) The variable x may lie anywhere in the interval −∞< x < ∞;
+(ii) For each value of x, the variable y has inﬁnitely many values which are spaced at regular
+intervals of π.
+(iii) For each value of x, there is only possible value of dy
+dx, which is positive.
+(iv) By restricting the discussion to the part of the graph from y = −π
+2 to y = π
+2, there will
+be only one value of y for each value of x.
+The restricted part of the graph deﬁnes what is called the “principal value” of the inverse
+tangent function and is denoted by tan−1x using a lower-case t.
+Hence,
+d
+dx[tan−1x] =
+1
+1 + x2.
+ILLUSTRATIONS
+1.
+d
+dx[sin−12x] =
+2
+√
+1 −4x2.
+2.
+d
+dx[cos−1(x + 3)] = −
+1
+q
+1 −(x + 3)2.
+5

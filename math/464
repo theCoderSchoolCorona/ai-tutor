@@ -1,0 +1,77 @@
+(a) The inverse of a 2 x 2 matrix
+Taking
+M =
+ a1
+b1
+a2
+b2
+
+and
+M−1 =
+ P
+Q
+R
+S
+
+,
+we require that
+ a1
+b1
+a2
+b2
+
+.
+ P
+Q
+R
+S
+
+=
+ 1
+0
+0
+1
+
+.
+Hence,
+a1P + b1R
+=
+1,
+a2P + b2R
+=
+0,
+a1Q + b1S
+=
+0,
+a2Q + b2S
+=
+1.
+It is easily veriﬁed that these equations are satisﬁed by the solution
+P = b2
+|M| Q = −b1
+|M| R = −a2
+|M| S = a1
+|M|,
+where
+|M| =
+
+a1
+b1
+a2
+b2
+
+and is called “the determinant of the matrix M”.
+Summary
+The formula for the inverse of a 2 x 2 matrix is given by
+M−1 =
+1
+|M|
+ b2
+−b1
+−a2
+a1
+
+,
+in which we interchange the diagonal elements of M and reverse the sign of the other two
+elements.
+4

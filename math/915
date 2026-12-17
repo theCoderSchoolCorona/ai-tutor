@@ -1,0 +1,46 @@
+= 2r
+
+cos2θ + sin22θ
+
+and
+(ii) ∂z
+∂θ = 2x(−r sin θ) + 2y(2r cos 2θ)
+= 2r2 (2 cos 2θ sin 2θ −cos θ sin θ) .
+2. Determine the ﬁrst-order partial derivatives of w with respect to u, θ and φ in the case
+when
+w = x2 + 2y2 + 2z2,
+where
+x = u sin φ cos θ,
+y = u sin φ sin θ and z = u cos φ.
+Solution
+We may use the formulae
+∂w
+∂u = ∂w
+∂x .∂x
+∂u + ∂w
+∂y .∂y
+∂u + ∂w
+∂z .∂z
+∂u,
+∂w
+∂θ = ∂w
+∂x .∂x
+∂θ + ∂w
+∂y .∂y
+∂θ + ∂w
+∂z .∂z
+∂θ
+and
+∂w
+∂φ = ∂w
+∂x .∂x
+∂φ + ∂w
+∂y .∂y
+∂φ + ∂w
+∂z .∂z
+∂φ.
+These give
+(i) ∂w
+∂u = 2x sin φ cos θ + 4y sin φ sin θ + 4z cos φ
+= 2usin2φcos2θ + 4usin2φsin2θ + 4ucos2φ;
+5

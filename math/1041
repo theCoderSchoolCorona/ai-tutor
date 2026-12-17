@@ -1,0 +1,32 @@
+where
+K =
+ k1
+k2
+
+is a constant matrix of order 2 × 1.
+This requires that
+λKeλt = MKeλt or λK = MK,
+which we may recognise as the condition that λ is an eigenvalue of the matrix M, and K is
+an eigenvector of M.
+The solutions for λ are obtained from the “characteristic equation”
+|M −λI| = 0.
+In other words,
+
+a −λ
+b
+c
+b −λ
+ = 0,
+leading to a quadratic equation having real and distinct solutions (λ = λ1 and λ = λ2), real
+and coincident solutions (λ only) or conjugate complex solutions (λ = l ± jm).
+(iii) The possibilities for the matrix K are obtained by solving the homogeneous linear equa-
+tions
+(a −λ1k1 + bk2
+=
+0,
+ck1 + (d −λ1)k2
+=
+0,
+giving k1 : k2 = 1 : α (say)
+and
+2

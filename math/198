@@ -1,0 +1,32 @@
+UNIT 4.1 - HYPERBOLIC FUNCTIONS
+DEFINITIONS, GRAPHS AND IDENTITIES
+4.1.1 INTRODUCTION
+In this section, we introduce a new group of mathematical functions, based on the functions
+ex and e−x
+whose properties resemble, very closely, those of the standard trigonometric functions. But,
+whereas trigonometric functions can be related to the geometry of a circle (and are sometimes
+called the “circular functions”), it can be shown that the new group of functions are related
+to the geometry of a hyperbola (see unit 5.7). Because of this, they are called “hyperbolic
+functions”.
+4.1.2 DEFINITIONS
+(a) Hyperbolic Cosine
+The hyperbolic cosine of a number, x, is denoted by cosh x and is deﬁned by
+cosh x ≡ex + e−x
+2
+.
+Note:
+The name of the function is pronounced “cosh”.
+(b) Hyperbolic Sine
+The hyperbolic sine of a number, x, is denoted by sinh x and is deﬁned by
+sinh x ≡ex −e−x
+2
+.
+Note:
+The name of the function is pronounced “shine”
+(c) Hyperbolic Tangent
+The hyperbolic tangent of a number, x, is denoted by tanh x and is deﬁned by
+tanh x ≡sinh x
+cosh x.
+Notes:
+(i) The name of the function is pronounced “than”.
+1

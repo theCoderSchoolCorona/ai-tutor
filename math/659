@@ -1,0 +1,41 @@
+Proof:
+(a) Suppose, ﬁrstly, that
+z1 −z2 = C,
+where C is a constant.
+Then,
+d
+dx[z1 −z2] = 0.
+That is,
+dz1
+dx −dz2
+dx = 0,
+or
+dz1
+dx = dz2
+dx .
+From our deﬁnition, this shows that both z1 and z2 are integrals of the same function.
+(b) Secondly, suppose that z1 and z2 are integrals of the same function. Then
+dz1
+dx = dz2
+dx .
+That is,
+dz1
+dx −dz2
+dx = 0,
+or
+d
+dx[z1 −z2] = 0.
+Hence,
+z1 −z2 = C,
+where C may be any constant.
+ILLUSTRATIONS
+Any result so far encountered in diﬀerentiation could be re-stated in reverse as a result on
+integration as shown in the following illustrations:
+1.
+Z
+3x2dx = x3 + C.
+2.
+Z
+x2dx = x3
+3 + C.
+2

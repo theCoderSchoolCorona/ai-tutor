@@ -1,0 +1,33 @@
+x(t) = 5e−t −3e−2t +
+1
+−1 −j7e−t +
+1
+2 + j7e−2t + U(j7)ej7t.
+The ﬁrst four terms on the right-hand side tend to zero as t tends to inﬁnity, so that the
+ﬁnal term represents the steady state response; we need its real part if f(t) ≡cos 7t and its
+imaginary part if f(t) ≡sin 7t.
+Summary
+The above example illustrates the result that the steady-state response, s(t), of a system to
+an input of ejωt is given by
+s(t) = U(jω)ejωt.
+16.6.5 EXERCISES
+1. Evaluate
+Z ∞
+0
+e−4tδ′(t −2) dt.
+2. In the following cases, solve the diﬀerential equation
+d2x
+dt2 + 4x = f(t),
+where x = 0 and dx
+dt = 1 when t = 0:
+(a)
+f(t) ≡δ(t);
+(b)
+f(t) ≡δ(t −2).
+3. Determine the transfer function and impulse response function for the diﬀerential equa-
+tion,
+2d2x
+dt2 −3dx
+dt + x = f(t),
+assuming zero initial conditions.
+10

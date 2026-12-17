@@ -1,0 +1,32 @@
+ILLUSTRATION
+The equation
+arg(z + 1 −j5) = −π
+6
+represents the half-straight-line described from the point representing z0 = −1 + j5 to the
+point representing z = x + jy and inclined to the positive direction of the real axis at an
+angle of −π
+6.
+-
+6
+x
+y
+PPPPPPPPP
+q
+z0
+O
+In terms of cartesian co-ordinates,
+arg([x + 1] + j[y −5]) = −π
+6 ,
+in which it must be true that x + 1 > 0 and y −5 < 0 in order that the argument of
+[x + 1] + j[y −5] may be a negative acute angle.
+We thus have the half-straight-line with equation
+y −5 = tan
+
+−π
+6
+
+(x + 1) = −1
+√
+3(x + 1)
+which lies to the right of, and below the point (−1, 5).
+4

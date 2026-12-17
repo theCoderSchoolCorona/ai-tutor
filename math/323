@@ -1,0 +1,42 @@
+ejθ = 1 + jθ
+1! + (jθ)2
+2!
++ (jθ)3
+3!
++ (jθ)4
+4!
++ ...
+and, since j2 = −1, this gives
+ejθ = 1 + j θ
+1! −θ2
+2! −j θ3
+3! + θ4
+4! + ...
+On regrouping this into real and imaginary parts, then using the sine and cosine series, we
+obtain
+ejθ = cos θ + j sin θ,
+provided θ is expressed in radians and not degrees.
+The complex number x+jy, having modulus r and argument θ+k2π, may thus be expressed
+not only in polar form but also in
+the exponential form,
+rejθ.
+ILLUSTRATIONS
+Using the examples of the previous section
+1.
+√
+3 + j = 2ej( π
+6 +k2π).
+2.
+−1 + j =
+√
+2ej( 3π
+4 +k2π).
+3.
+−1 −j =
+√
+2e−j( 3π
+4 +k2π).
+Note:
+If it is required that the exponential form should contain only the principal value of the
+argument, θ, then, provided −π < θ ≤π, the component k2π of the result is simply omitted.
+4

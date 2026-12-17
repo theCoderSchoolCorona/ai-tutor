@@ -1,0 +1,29 @@
+Then,
+arg(z −z0) = θ
+and this equation is satisﬁed by all of the values of z for which the inclination of the directed
+line segment is genuinely θ and not 180◦−θ. The latter angle would correspond to points
+on the other half of the straight line joining the two points.
+-
+6
+x
+y
+
+*
+θ
+z0
+z
+O
+Note:
+If we substitute z = x + jy and z0 = x0 + jy0, we obtain
+arg([x −x0] + j[y −y0]) = θ.
+That is,
+tan−1 y −y0
+x −x0
+= θ
+or
+y −y0 = tan θ(x −x0),
+which is certainly the equation of a straight line with gradient tan θ passing through the
+point (x0, y0); but it represents only that half of the straight line for which x −x0 and y −y0
+correspond, in sign as well as value, to the real and imaginary parts of a complex number
+whose argument is genuinely θ and not 180◦−θ.
+3

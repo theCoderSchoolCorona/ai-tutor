@@ -1,0 +1,48 @@
+(vi) Having made our observations, we start again, multiplying both sides of the diﬀerential
+equation by e−st and integrating from 0 to ∞to obtain
+(s2 −10s + 21)
+Z ∞
+0
+e−stx dt =
+"e(−s+9)t
+−s + 9
+#∞
+0
+=
+−1
+−s + 9 =
+1
+s −9.
+Of course, this works only if s > 9, but we can easily assume that it is so. Hence,
+Z ∞
+0
+e−stx dt =
+1
+(s −9)(s2 −10s + 21) =
+1
+(s −9)(s −3)(s −7).
+Applying the principles of partial fractions, we obtain
+Z ∞
+0
+e−stx dt = 1
+12.
+1
+s −9 + 1
+24.
+1
+s −3 −1
+8.
+1
+s −7.
+(vii) But, ﬁnally, it can be shown by an independent method of solution that
+x = e9t
+12 + e3t
+24 −e7t
+8 .
+and we may conclude that the solution of the diﬀerential equation is closely linked to the
+integral
+Z ∞
+0
+e−stx dt,
+which is called the “Laplace Transform” of x(t).
+4

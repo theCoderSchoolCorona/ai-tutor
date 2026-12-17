@@ -1,0 +1,32 @@
+Also, when λ = −4, we solve
+4k1 + k2
+=
+0,
+−4k1 −k2
+=
+0
+which are satisﬁed by any two numbers in the ratio k1 : k2 = 1 : −4.
+The complementary function may now be written in the form
+A
+ 1
+−1
+
+e−t + B
+ 1
+−4
+
+e−4t,
+where A and B are arbitrary constants.
+(iv) In order to obtain a particular integral for the equation
+dX
+dt = MX + Ng(t),
+we note the second term on the right hand side and investigate a trial solution of a similar
+form. The three cases in this example are as follows:
+(a) g(t) ≡t
+Trial solution X = P + Qt,
+where P and Q are constant matrices of order 2 × 1.
+We require that
+Q = M(P + Qt) + Nt,
+whereupon, equating the matrix coeﬃcients of t and the constant matrices,
+MQ + N = 0 and Q = MP,
+3

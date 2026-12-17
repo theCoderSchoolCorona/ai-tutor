@@ -1,0 +1,27 @@
+3. Show that the two straight lines
+r = r1 + ta1 and r = r2 + ta2,
+where
+r1 = j,
+a1 = i + 2j −k,
+and
+r2 = i + j + k,
+a2 = −2i −2j,
+have a common point and determine its co-ordinates.
+Solution
+Any point on the ﬁrst line is such that
+x = t,
+y = 1 + 2t,
+z = −t,
+for some parameter value, t; and any point on the second line is such that
+x = 1 −2s,
+y = 1 −2s,
+z = 1,
+for some parameter value, s.
+The lines have a common point if it is possible to ﬁnd values of t and s such these are
+the same point.
+In fact, t = −1 and s = 1 are suitable values and give the common point (−1, −1, 1).
+8.5.3 THE STRAIGHT LINE PASSING THROUGH TWO GIVEN POINTS
+If a straight line passes through the two given points, P1 and P2, then it is certainly parallel
+to the vector,
+a = P1P2 = (x2 −x1)i + (y2 −y1)j + (z2 −z1)k.
+4

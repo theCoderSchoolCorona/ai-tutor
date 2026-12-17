@@ -1,0 +1,28 @@
+14.6.3 EXERCISES
+1. Use partial diﬀerentiation to determine expressions for dy
+dx in the following cases:
+(a)
+x3 + y3 −2x2y = 0;
+(b)
+ex cos y = ey sin x;
+(c)
+sin2x −5 sin x cos y + tan y = 0.
+2. If
+x2y + y2z + z2x = 10,
+where x and y are independent, determine expressions for
+∂z
+∂x and ∂z
+∂y.
+3. If
+xyz −2 sin(x2 + y + z) + cos(xy + z2) = 0,
+where x and y are independent, determine expressions for
+∂z
+∂x and ∂z
+∂y.
+4. If
+r2 sin θ = (r cos θ −1)z,
+where r and θ are independent, determine expressions for
+∂z
+∂r and ∂z
+∂θ.
+5

@@ -1,0 +1,24 @@
+18.4.2. SIMPLIFIED CALCULATION OF REGRESSION LINES
+A simpler method of determining the regression line of y on x for a given set of data, is to
+consider a temporary change of origin to the point (x, y), where x is the arithmetic mean of
+the values xi and y is the arithmetic mean of the values yi.
+RESULT
+The regression line of y on x contains the point (x, y).
+Proof:
+From the ﬁrst of the normal equations,
+Σ y
+n
+= a + bΣ x
+n .
+That is,
+y = a + bx.
+A change of origin to the point (x, y), with new variables X and Y , is associated with the
+formulae
+X = x −x and Y = y −y
+and, in this system of reference, the regression line will pass through the origin.
+Its equation is therefore
+Y = BX,
+where
+B = nΣ XY −Σ X.Σ Y
+nΣ X2 −(Σ X)2 .
+3

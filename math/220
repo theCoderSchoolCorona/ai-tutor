@@ -1,0 +1,39 @@
+EXAMPLE
+Determine, in degrees, the angle, θ, which the straight line,
+√
+3y = x,
+makes with the positive x-direction.
+Solution
+The gradient of the straight line is given by
+tan θ = 1
+√
+3.
+Hence,
+θ = tan−1 1
+√
+3 = 30◦.
+(b) Having a given gradient, and a given intercept on the vertical axis
+-
+6
+x
+y
+
+O
+c
+Let the gradient be m and let the intercept be c; then, in this case we can imagine that the
+relationship between x and y in the previous section is altered only by adding the number c
+to all of the y co-ordinates. Hence the equation of the straight line is
+y = mx + c.
+EXAMPLE
+Determine the gradient, m, and intercept c on the y-axis of the straight line whose equation
+is
+7x −5y −3 = 0.
+Solution
+On rearranging the equation, we have
+y = 7
+5x −3
+5.
+Hence,
+m = 7
+5
+2

@@ -1,0 +1,62 @@
+THEOREM
+Two functions, u(x, y) and v(x, y), are independent if and only if
+J ≡
+
+∂u
+∂x
+∂u
+∂y
+∂v
+∂x
+∂v
+∂y
+̸ ≡0.
+Proof:
+We prove an equivalent statement, namely that u(x, y) and v(x, y) are dependent if and only
+if
+J ≡
+
+∂u
+∂x
+∂u
+∂y
+∂v
+∂x
+∂v
+∂y
+ ≡0.
+(a) Suppose that v is dependent on u by virtue of the relationship
+v ≡v(u).
+By expressing ∂v
+∂x and ∂v
+∂y in terms of ∂u
+∂x and ∂u
+∂y, we shall establish that the determinant, J,
+is identically equal to zero.
+We have
+∂v
+∂x ≡dv
+du.∂u
+∂x and ∂v
+∂y ≡dv
+du.∂u
+∂y .
+Thus,
+∂v
+∂x
+∂u
+∂x
+≡
+∂v
+∂y
+∂u
+∂y
+≡dv
+du
+or
+∂u
+∂x.∂v
+∂y −∂v
+∂x.∂u
+∂y ≡0,
+2

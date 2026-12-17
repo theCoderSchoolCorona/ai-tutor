@@ -1,0 +1,32 @@
+-
+6
+x
+y
+O
+HHHHHHHHHHHH
+
+
+
+
+
+C
+θ
+The diagram shows that the co-ordinates, (xc, yc), of the centre of curvature will be such
+that xc > 0.5 and yc > −1. This will be so provided that the angle, θ, is a negative acute
+angle; (that is, its cosine will be positive and its sine will be negative).
+In fact,
+θ = tan−1(−1) = −45◦.
+Hence,
+xc
+=
+0.5 −2
+√
+2 sin(−45◦),
+yc
+=
+−1 + 2
+√
+2 cos(−45◦).
+That is,
+xc = 2.5 and yc = 1.
+4

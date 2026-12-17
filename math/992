@@ -1,0 +1,25 @@
+UNIT 15.3 - ORDINARY DIFFERENTIAL EQUATIONS 3
+FIRST ORDER EQUATIONS (C)
+15.3.1 LINEAR EQUATIONS
+For certain kinds of ﬁrst order diﬀerential equation, it is possible to multiply the equation
+throughout by a suitable factor which converts it into an exact diﬀerential equation.
+For instance, the equation
+dy
+dx + 1
+xy = x2
+may be multiplied throughout by x to give
+xdy
+dx + y = x3.
+It may now be written
+d
+dx(xy) = x3
+and, hence, it has general solution
+xy = x4
+4 + C,
+where C is an arbitrary constant.
+Notes:
+(i) The factor, x which has multiplied both sides of the diﬀerential equation serves as an
+“integrating factor”, but such factors cannot always be found by inspection.
+(ii) In the discussion which follows, we shall develop a formula for determining integrating
+factors, in general, for what are known as “linear diﬀerential equations”.
+1

@@ -1,0 +1,31 @@
+EXAMPLES
+1. Solve the cubic equation
+x3 + 3x2 −x −3 = 0.
+Solution
+By trial and error, one solution is x = 1 and so (x−1) must be a factor of the left hand
+side. In fact, we obtain the new form of the equation as
+(x −1)(x2 + 4x + 3) = 0.
+That is,
+(x −1)(x + 1)(x + 3) = 0.
+Hence, the solutions are x = 1, x = −1 and x = −3.
+2. Solve the cubic equation
+2x3 −7x2 + 5x + 54 = 0.
+Solution
+By trial and error, one solution is x = −2 and so (x + 2) must be a factor of the left
+hand side. In fact we obtain the new form of the equation as
+(x + 2)(2x2 −11x + 27) = 0.
+The quadratic factor will not conveniently factorise, but we can use the quadratic for-
+mula to determine the values of x, if any, which make it equal to zero.They are
+x = 11 ± √121 −216
+4
+.
+The discriminant here is negative so that the only (real) solution to the cubic equation
+is x = −2.
+1.8.4 LONG DIVISION OF POLYNOMIALS
+(a) Exact Division
+Having used the Factor Theorem to ﬁnd a linear factor of a polynomial expression, there
+will always be a remaining factor, Q(x), which is some other polynomial whose degree is one
+lower than that of the original; but the determination of Q(x) by trial and error is not the
+only method of doing so. An alternative method is to use the technique known as “long
+division of polynomials”; and the working is illustrated by the following examples:
+4

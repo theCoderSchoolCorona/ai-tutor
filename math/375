@@ -1,0 +1,94 @@
+3. Solve, for x, the equation
+
+x −6
+−6
+x −5
+2
+x + 2
+1
+7
+8
+x + 7
+
+= 0,
+Solution
+We may observe that the sum of the corresponding pairs of elements in the ﬁrst two
+rows is the same, namely x −4. Hence we may proceed as follows:
+0 =
+
+x −6
+−6
+x −5
+2
+x + 2
+1
+7
+8
+x + 7
+
+R1
+−→
+R1 + R2
+=
+
+x −4
+x −4
+x −4
+2
+x + 2
+1
+7
+8
+x + 7
+
+R1
+−→
+R1 ÷ (x −4)
+= (x −4)
+
+1
+1
+1
+2
+x + 2
+1
+7
+8
+x + 7
+
+C2
+−→
+C2 −C1 and C3
+−→
+C3 −C1
+= (x −4)
+
+1
+0
+0
+2
+x
+−1
+7
+1
+x
+
+= (x −4)(x2 + 1).
+In this case, the only real solution is x = 4, the others being complex numbers x = ±j.
+4. Solve, for x, the equation
+
+x
+3
+2
+4
+x + 4
+4
+2
+1
+x −1
+
+,
+Solution
+We may observe that the 2 in Row 1 may be used to reduce to zero the 4 underneath
+it in Row 2.
+7

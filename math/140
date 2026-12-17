@@ -1,0 +1,34 @@
+TEST 1 - The r-th Term Test
+An inﬁnite series,
+∞
+X
+r=1
+ur,
+cannot converge unless its terms ultimately tend to zero; that is,
+lim
+r→∞ur = 0.
+Outline Proof:
+The series will converge only if the r-th partial sums, Sr, tend to a ﬁnite limit, L (say), as
+r tends to inﬁnity; hence, if we observe that ur = Sr −Sr−1, then ur must tend to zero as r
+tends to inﬁnity since Sr and Sr−1 each tend to L.
+ILLUSTRATIONS
+1. The convergent series
+∞
+X
+r=1
+1
+2r ,
+discussed earlier, is such that
+lim
+r→∞
+1
+2r = 0.
+2. The divergent series
+∞
+X
+r=1
+r,
+discussed earlier, is such that
+lim
+r→∞r̸ = 0.
+4

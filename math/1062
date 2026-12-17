@@ -1,0 +1,71 @@
+2. f(t) ≡e−at.
+F(s) =
+Z ∞
+0
+e−ste−at dt =
+Z ∞
+0
+e−(s+a)t dt
+=
+" e−(s+a)t
+−(s + a)
+#∞
+0
+=
+1
+s + a.
+Hence,
+L[e−at] =
+1
+s + a.
+Note:
+A slightly diﬀerent form of this result, less commonly used in applications to science
+and engineering, is
+L[ebt] =
+1
+s −b;
+but, to obtain this result by integration, we would need to assume that s > b to ensure
+that e−(s−b)t is genuinely a decaying exponential.
+3. f(t) ≡cos at.
+F(s) =
+Z ∞
+0
+e−st cos at dt =
+"e−st sin at
+a
+#∞
+0
++ s
+a
+Z ∞
+0
+e−st sin at dt
+using Integration by Parts, once.
+Using Integration by Parts a second time,
+F(s) = 0 + s
+a
+("
+−e−st cos at
+a
+#∞
+0
+−s
+a
+Z ∞
+0
+e−st cos at dt
+)
+,
+which gives
+F(s) = s
+a2 −s2
+a2.F(s).
+That is,
+F(s) =
+s
+s2 + a2.
+In other words,
+L[cos at] =
+s
+s2 + a2.
+3

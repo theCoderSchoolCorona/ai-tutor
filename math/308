@@ -1,0 +1,44 @@
+The method is to multiply both the numerator and the denominator of the complex ratio
+by the conjugate of the denominator giving
+a + jb
+c + jd.c −jd
+c −jd = (ac + bd) + j(bc −ad)
+c2 + d2
+.
+The required deﬁnition is thus
+a + jb
+c + jd = (ac + bd) + j(bc −ad)
+c2 + d2
+,
+which, again, is not so much a formula to be learned oﬀ-by-heart as a technique to be applied
+in future examples.
+EXAMPLES
+1.
+5 + j3
+2 + j7 = 5 + j3
+2 + j7.2 −j7
+2 −j7
+= (10 + 21) + j(6 −35)
+22 + 72
+= 31 −j29
+53
+.
+Hence, the real part is 31
+53 and the imaginary part is −29
+53.
+2.
+6 + j
+j2 −4 = 6 + j
+j2 −4.−j2 −4
+−j2 −4
+= (−24 + 2) + j(−4 −12)
+(−2)2 + (−4)2
+= −22 −j16
+20
+.
+Hence, the real part is −22
+20 = −11
+10 and the imaginary part is −16
+20 = −4
+5.
+6

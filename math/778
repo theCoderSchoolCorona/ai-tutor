@@ -1,0 +1,28 @@
+-
+6
+δx
+a
+b
+x
+y
+O
+If a narrow strip, of width δx and height y, is regarded as approximately a rectangle, its ﬁrst
+moment about the x-axis is 1
+2y2δx. Hence, the ﬁrst moment of the whole region about the
+x-axis is given by
+lim
+δx→0
+x=b
+X
+x=a
+1
+2y2δx =
+Z b
+a
+1
+2y2 dx.
+EXAMPLES
+1. Determine the ﬁrst moment about the x-axis of the region, bounded in the ﬁrst quad-
+rant, by the x-axis, the y-axis, the line x = 1 and the curve whose equation is
+y = x2 + 1.
+5

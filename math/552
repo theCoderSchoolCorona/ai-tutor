@@ -1,0 +1,49 @@
+(b) Diﬀerentiation from First Principles
+Ultimately, the derivatives of simple functions may be quoted from a table of standard
+results; but the establishing of such results requires the use of the deﬁnition of a derivative.
+We illustrate with two examples the process involved:
+EXAMPLES
+1. Diﬀerentiate the function x4 from ﬁrst principles.
+Solution
+Here we have a situation where the variable y is not mentioned; so, we could say “let
+y = x4”, and determine dy
+dx from ﬁrst principles in order to answer the question.
+However, we shall choose the alternative notation which does not require the use of y
+at all.
+d
+dx
+h
+x4i
+= lim
+δx→0
+(x + δx)4 −x4
+δx
+.
+Then, from Pascal’s Triangle (Unit 2.2),
+d
+dx
+h
+x4i
+= lim
+δx→0
+x4 + 4x3δx + 6x2(δx)2 + 4x(δx)3 + (δx)4 −x4
+δx
+= lim
+δx→0
+h
+4x3 + 6x2δx + 4x(δx)2 + (δx)3i
+= 4x3.
+Note:
+This result illustrates a general result which will not be proved here that
+d
+dx[xn] = nxn−1
+for any constant value n, not necessarily an integer.
+2. Diﬀerentiate the function sin x from ﬁrst principles.
+Solution
+d
+dx[sin x] = lim
+δx→0
+sin(x + δx) −sin x
+δx
+,
+5

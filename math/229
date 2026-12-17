@@ -1,0 +1,35 @@
+y1
+=
+mx1 + c,
+y2
+=
+mx2 + c.
+It is a good idea if the two points chosen are as far apart as possible, since this will reduce
+errors in calculation due to the use of small quantities.
+5.3.2 LAWS REDUCIBLE TO LINEAR FORM
+Other experimental laws which are not linear can sometimes be reduced to linear form by
+using the experimental data to plot variables other than x or y, but related to them.
+EXAMPLES
+1. y = ax2 + b.
+Method
+We let X = x2, so that y = aX + b and hence we may obtain a straight line by plotting
+y against X.
+2. y = ax2 + bx.
+Method
+Here, we need to consider the equation in the equivalent form y
+x = ax + b so that, by
+letting Y = y
+x, giving Y = ax + b, a straight line will be obtained if we plot Y against
+x.
+Note:
+If one of the sets of readings taken in the experiment happens to be
+(x, y) = (0, 0), we must ignore it in this example.
+3. xy = ax + b.
+Method
+Two alternatives are available here as follows:
+(a) Letting xy = Y , giving Y = ax + b, we could plot a graph of Y against x.
+(b) Writing the equation as y = a + b
+x, we could let 1
+x = X, giving y = a + bX, and plot
+a graph of y against X.
+2

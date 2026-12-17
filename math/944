@@ -1,0 +1,89 @@
+(iv) A special case of Taylor’s series (for two independent variables) is obtained by putting
+h = 0 and k = 0 in (ii) to give
+f(x, y) = f(0, 0) +
+ 
+x ∂
+∂x + y ∂
+∂y
+!
+f(0, 0) + 1
+2!
+ 
+x ∂
+∂x + y ∂
+∂y
+!2
+f(0, 0) + . . .
+This is called a “MacLaurin’s series” but is also the Taylor expansion of f(x, y) about
+the point (0, 0).
+EXAMPLE
+Determine the Taylor series expansion of the function f
+
+x + 1, y + π
+3
+
+in ascending powers
+of x and y when
+f(x, y) ≡sin xy,
+neglecting terms of degree higher than two.
+Solution
+We use the result that
+f
+
+x + 1, y + π
+3
+
+= f
+
+1, π
+3
+
++
+ 
+x ∂
+∂x + y ∂
+∂y
+!
+f
+
+1, π
+3
+
++ 1
+2!
+ 
+x ∂
+∂x + y ∂
+∂y
+!2
+f
+
+1, π
+3
+
++ . . .,
+in which the ﬁrst term on the right has value
+√
+3/2.
+The partial derivatives required are as follows:
+∂f
+∂x ≡y cos xy giving
+−π
+6
+at x = 1,
+y = π
+3 ;
+∂f
+∂y ≡x cos xy giving 1
+2 at x = 1,
+y = π
+3 ;
+∂2f
+∂x2 ≡−y2 sin xy giving
+−π2√
+3
+18
+at x = 1,
+y = π
+3 ;
+4

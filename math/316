@@ -1,0 +1,41 @@
+In the diagram,
+tan θ = y
+x;
+that is, θ = tan−1 y
+x.
+Note:
+For a given complex number, there will be inﬁnitely many possible values of the argument,
+any two of which will diﬀer by a whole multiple of 360◦. The complete set of possible values
+is denoted by Argz, using an upper-case A.
+The particular value of the argument which lies in the interval −180◦< θ ≤180◦is called
+the “principal value” of the argument and is denoted by arg z using a lower-case a. The
+particular value, 180◦, in preference to −180◦, represents the principal value of the argument
+of a negative real number.
+ILLUSTRATIONS
+1.
+Arg(
+√
+3 + j) = tan−1
+ 1
+√
+3
+!
+= 30◦+ k360◦,
+where k may be any integer. But we note that
+arg(
+√
+3 + j) = 30◦only.
+2.
+Arg(−1 + j) = tan−1(−1) = 135◦+ k360◦
+but not −45◦+ k360◦, since the complex number −1 + j is represented by a point in
+the second quadrant of the Argand Diagram.
+We note also that
+arg(−1 + j) = 135◦only.
+3.
+Arg(−1 −j) = tan−1(1) = 225◦+ k360◦or
+−135◦+ k360◦
+but not 45◦+ k360◦since the complex number −1 −j is represented by a point in the
+third quadrant of the Argand Diagram.
+We note also that
+arg(−1 −j) = −135◦only.
+5

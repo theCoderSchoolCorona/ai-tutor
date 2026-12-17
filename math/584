@@ -1,0 +1,45 @@
+Thus,
+dy
+dx = ±
+1
+√
+1 −x2.
+Consider now the graph of the formula
+y = Sin−1x,
+which may be obtained from the graph of y = sin x by reversing the roles of x and y and
+rearranging the new axes into the usual positions. We obtain:
+6
+y
+x
+O
+q π
+2
+−π
+2
+q
+-
+−1
+1
+Observations
+(i)The variable x must lie in the interval −1 ≤x ≤1;
+(ii) For each value of x in the interval −1 ≤x ≤1, the variable y has inﬁnitely many values
+which are spaced at regular intervals of π
+2.
+(iii) For each value of x in the interval −1 ≤x ≤1, there are only two possible values of dy
+dx,
+one of which is positive and the other negative.
+(iv) By restricting the discussion to the part of the graph from y = −π
+2 to y = π
+2, there
+will be only one value of y and one (positive) value of dy
+dx for each value of x in the interval
+−1 ≤x ≤1.
+The restricted part of the graph deﬁnes what is called the “principal value” of the inverse
+sine function and is denoted by sin−1x using a lower-case s.
+Hence,
+d
+dx[sin−1x] =
+1
+√
+1 −x2.
+2

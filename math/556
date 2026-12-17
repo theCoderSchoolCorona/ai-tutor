@@ -1,0 +1,53 @@
+UNIT 10.3 - DIFFERENTIATION 3
+ELEMENTARY TECHNIQUES OF DIFFERENTIATION
+10.3.1 STANDARD DERIVATIVES
+In Unit 10.2, reference was made to the use of a table of standard derivatives and such a
+table can be found in the appendix at the end of this Unit.
+However, for the time being, a very short list of standard derivatives is all that is necessary
+since other derivatives may be developed from them using techniques to be discussed later
+in this and subsequent Units.
+f(x)
+f ′(x)
+a const.
+0
+xn
+nxn−1
+sin x
+cos x
+cos x
+−sin x
+ln x
+1
+x
+Note:
+In the work which now follows, standard derivatives may be used which have not, here, been
+obtained from ﬁrst principles; but the student is expected to be able to quote results from a
+table of derivatives including those for which no proof has been given.
+10.3.2 RULES OF DIFFERENTIATION
+(a) Linearity
+Suppose f(x) and g(x) are two functions of x while A and B are constants. Then
+d
+dx [Af(x) + Bg(x)] = A d
+dx[f(x)] + B d
+dx[g(x)].
+Proof:
+The left-hand side is equivalent to
+lim
+δx→0
+[Af(x + δx) + Bg(x + δx)] −[Af(x) + Bg(x)]
+δx
+= A
+"
+lim
+δx→0
+f(x + δx) −f(x)
+δx
+#
++ B
+"
+lim
+δx→0
+g(x + δx) −g(x)
+δx
+#
+1

@@ -1,0 +1,41 @@
+w = ln f(x, y).
+The increment (or the error) in w, when x and y are subject to increments (or errors) of δx
+and δy respectively, is given by
+δw ≃∂w
+∂x δx + ∂w
+∂y δy.
+That is,
+δw ≃
+1
+f(x, y)
+∂f
+∂xδx +
+1
+f(x, y)
+∂f
+∂y δy =
+1
+f(x, y)
+"∂f
+∂xδx + ∂f
+∂y δy
+#
+.
+In other words,
+δw ≃1
+z
+"∂z
+∂xδx + ∂z
+∂yδy
+#
+.
+We conclude that
+δw ≃δz
+z ,
+which means that the fractional increment (or error) in z approximates to the actual incre-
+ment (or error) in ln z. Multiplication by 100 will, of course, convert the fractional increment
+(or error) into a percentage.
+Note:
+The logarthmic method will apply equally well to a function of more than two independent
+variables where it takes the form of a product, a quotient, or a combination of these two.
+7

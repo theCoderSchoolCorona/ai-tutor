@@ -1,0 +1,35 @@
+UNIT 17.5 - NUMERICAL MATHEMATICS 5
+ITERATIVE METHODS FOR SOLVING SIMULTANEOUS LINEAR
+EQUATIONS
+17.5.1 INTRODUCTION
+An iterative method is one which is used repeatedly until the results obtained acquire a
+pre-assigned degree of accuracy. For example, if results are required to be accurate to ﬁve
+places of decimals, the number of “iterations” (that is, stages of the method) is continued
+until two consecutive iterations give the same result when rounded oﬀto that number of
+decimal places. It is usually enough for the calculations themselves to be carried out to two
+extra places of decimals.
+A similar interpretation holds for accuracy which requires a certain number of signiﬁcant
+ﬁgures.
+In the work which follows, we shall discuss two standard methods of solving a set of simul-
+taneous linear equations of the form
+a1x + b1y + c1z
+=
+k1,
+a2x + b2y + c2z
+=
+k2,
+a3x + b3y + c3z
+=
+k3,
+when the system is “diagonally dominant”, which, in this case, means that
+|a1|
+>
+|b1| + |c1|,
+|b2|
+>
+|a2| + |c2|,
+|c3|
+>
+|a3| + |b3|.
+The methods would be adaptable to a diﬀerent number of simultaneous equations.
+1

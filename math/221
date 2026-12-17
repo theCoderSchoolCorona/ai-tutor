@@ -1,0 +1,42 @@
+and
+c = −3
+5.
+This straight line will intersect the y-axis below the origin because the intercept is negative.
+(c) Having a given gradient and passing through a given point
+Let the gradient be m and let the given point be (x1, y1). Then,
+y = mx + c,
+where
+y1 = mx1 + c.
+Hence, on subtracting the second of these from the ﬁrst, we obtain
+y −y1 = m(x −x1).
+EXAMPLE
+Determine the equation of the straight line having gradient 3
+8 and passing through the point
+(−7, 2).
+Solution
+From the formula,
+y −2 = 3
+8(x + 7).
+That is
+8y −16 = 3x + 21,
+giving
+8y = 3x + 37.
+(d) Passing through two given points
+Let the two given points be (x1, y1) and (x2, y2). Then, the gradient is given by
+m = y2 −y1
+x2 −x1
+.
+Hence, from the previous section, the equation of the straight line is
+y −y1 = y2 −y1
+x2 −x1
+(x −x1);
+but this is more usually written
+y −y1
+y2 −y1
+= x −x1
+x2 −x1
+.
+Note:
+The same result is obtained no matter which way round the given points are taken as (x1, y1)
+and (x2, y2).
+3

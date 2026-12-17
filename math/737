@@ -1,0 +1,60 @@
+13.2.2 ROOT MEAN SQUARE VALUES
+It is sometimes convenient to use an alternative kind of average for the values of a function,
+f(x), between x = a and x = b.
+The “Root Mean Square Value” provides a measure of “central tendency” for the nu-
+merical values of f(x) and is deﬁned to be the square root of the Mean Value of f(x) from
+x = a to x = b.
+Hence,
+R.M.S.V. =
+s
+1
+b −a
+Z b
+a
+[f(x)]2 dx.
+EXAMPLE
+Determine the Root Mean Square Value of the function, f(x) ≡x2 −5, from x = 1 to x = 3.
+Solution
+The Root Mean Square Value is given by
+R.M.S.V. =
+s
+1
+3 −1
+Z 3
+1
+(x2 −5)2 dx.
+Temporarily ignoring the square root, we obtain the “Mean Square Value”,
+M.S.V. = 1
+2
+Z 3
+1
+(x4 −10x2 + 25) dx
+= 1
+2
+"x5
+5 −10x3
+3
++ 25x
+#3
+1
+= 1
+2
+243
+5
+−270
+3
++ 75
+
+−
+1
+5 −10
+3 + 25
+
+= 176
+30 .
+Thus,
+R.M.S.V. =
+s
+176
+30 ≃2.422
+3

@@ -1,0 +1,74 @@
+This is a set of “homogeneous linear equations” and, although clearly satisﬁed by x1 = 0,
+y1 = 0, z1 = 0, we regard this as a “trivial solution” and ignore it.
+Of more use to us is the fact that an inﬁnite number of non-trivial solutions can be found
+for each of which the variables x1, y1 and z1 are in a certain set of ratios. In the present
+case, from the second equation, we have
+y1 = 17
+8 z1 which means that y1 : z1 = 17 : 8.
+Substituting into the ﬁrst equation gives
+x1 −51
+8 z1 + 6z1 = 0 which means that x1 = 3
+8z1; that is, x1 : z1 = 3 : 8.
+Combining these conclusions, we can say that
+x1 : y1 : z1 = 3 : 17 : 8
+and any three numbers in these ratios will serve as a set of values for x1, y1 and z1.
+The neater form of solution can, in general, be written
+
+
+x
+y
+z
+
+=
+
+
+x0
+y0
+z0
+
++ α
+
+
+x1
+y1
+z1
+
+,
+where α may be any non-zero number.
+In our present example,
+
+
+x
+y
+z
+
+=
+
+
+1
+4
+−1
+4
+0
+
++ α
+
+
+3
+17
+8
+
+.
+Notes:
+(i) An alternative way of determining the ratios x1 : y1 : z1 is to use the fact that, since at
+least one of the variables is going to be non-zero, we may begin by letting it equal 1.
+In the above illustration, suppose we let z1 = 1; then
+y1 = 17
+8
+and x1 = 3
+8.
+Hence,
+x1 : y1 : z1 = 3
+8 : 17
+8 : 1,
+4

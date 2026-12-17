@@ -1,0 +1,37 @@
+UNIT 7.4 - DETERMINANTS 4
+HOMOGENEOUS LINEAR EQUATIONS
+7.4.1 TRIVIAL AND NON-TRIVIAL SOLUTIONS
+This Unit is concerned with a set of simultaneous linear equations in which all of the constant
+terms have value zero. Most of the discussion will involve three such “homogeneous” linear
+equations of the form
+a1x + b1y + c1z
+=
+0,
+a2x + b2y + c2z
+=
+0,
+a3x + b3y + c3z
+=
+0.
+These could have been discussed at the same time as Cramer’s Rule but are worth con-
+sidering as a completely separate case since, in scientiﬁc applications, they lend themselves
+conveniently to the methods of row and column operations.
+Observations
+1. In Cramer’s Rule for the above set of equations, if the determinant, ∆0 of the coeﬃcients
+of x, y and z is non-zero, there will exist a unique solution, namely x = 0, y = 0, z = 0,
+since each of the determinants ∆1, ∆2 and ∆3 will contain a column of zeros (that is,
+the constant terms of the three equations).
+But this solution is obvious from the given set of equations and we call it the “trivial
+solution”.
+2. The question arises as to whether it is possible for the set of equations to have any
+“non-trivial” solutions.
+3. We shall see that non-trivial solutions occur when the number of equations reduces to
+less than the number of variables being solved for; that is when the equations are not
+linearly independent.
+For example, if one of the equations is redundant, we could solve the remaining two in
+an inﬁnite number of ways by choosing one of the variables at random. Also, if two
+of the equations are redundant, we could solve the remaining equation in an inﬁnite
+number of ways by choosing two of the variables at random.
+4. It is evident from previous work that the set of homogeneous linear equations will have
+non-trivial solutions provided that
+1

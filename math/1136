@@ -1,0 +1,61 @@
+UNIT 16.10 - Z TRANSFORMS 3
+THE SOLUTION OF LINEAR DIFFERENCE EQUATIONS
+Linear diﬀerence equations may be solved by constructing the Z-Transform of both sides of
+the equation. The method will be illustrated with linear diﬀerence equations of the ﬁrst and
+second orders (with constant coeﬃcients).
+16.10.1 FIRST ORDER LINEAR DIFFERENCE QUATIONS
+EXAMPLES
+1. Solve the linear diﬀerence equation,
+un+1 −2un = (3)−n,
+given that u0 = 2/5.
+Solution
+First of all, using the second shifting theorem,
+Z{un+1} = z.Z{un} −z.2
+5.
+Taking the Z-Transform of the diﬀerence equation, we obtain
+z.Z{un} −2
+5.z −2Z{un} =
+z
+z −1
+3
+,
+so that, on rearrangement,
+Z{un} = 2
+5.
+z
+z −2 +
+z
+
+z −1
+3
+
+(z −2)
+≡2
+5.
+z
+z −2 + z.
+" −3
+5
+z −1
+3
++
+3
+5
+z −2
+#
+≡
+z
+z −2 −3
+5.
+z
+z −1
+3
+.
+Taking the inverse Z-Transform of this function of z gives the solution
+{un} ≡
+
+(2)n −3
+5(3)−n
+
+.
+1

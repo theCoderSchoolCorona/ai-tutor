@@ -1,0 +1,35 @@
+The graph of the probability distribution function is as follows:
+-
+6
+0.2
+0.4
+0.6
+0.8
+1
+0
+2
+F(x)
+4
+6
+8
+x
+(b) Probability Density Functions
+In the case of continuous random variables, a second function, f(x) called the “probability
+density function” is deﬁned to be the derivative, with respect to x, of the probability
+distribution function, F(x).
+That is,
+f(x) ≡d
+dx[F(x)].
+The probability density function measures the concentration of possible values of x.
+In the previous example, the probability density function is therefore given by
+f(x) ≡
+
+
+
+1
+2e−x
+2
+when x ≥0;
+0
+when x < 0
+4

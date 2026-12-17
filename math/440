@@ -1,0 +1,26 @@
+Secondly, the cartesian equations of the two planes are
+x + y + z = 2 and 4x + y + 2z = 17;
+and, when z = 0, these become
+x + y = 2 and 4x + y = 17,
+which, as simultaneous linear equations, have a common solution of x = 5, y = −3.
+Thirdly, therefore, a point on the line of intersection is (5, −3, 0), which has position vector
+5i −3j.
+Hence, the vector equation of the line of intersection is
+r = 5i −3j + t(i + 2j −3k).
+Finally, since x = 5 + t, y = −3 + 2t and z = −3t the line of intersection is represented, in
+standard cartesian form, by
+x −5
+1
+= y + 3
+2
+= z
+−3 (= t).
+8.6.5 THE PERPENDICULAR DISTANCE OF A POINT FROM A PLANE
+Given the plane whose vector equation is r • n = d and the point, P1, whose position vector
+is r1, the straight line through the point, P1, which is perpendicular to the plane has vector
+equation
+r = r1 + tn.
+This line meets the plane at the point, P0, with position vector r1 + t0n, where
+(r1 + t0n) • n = d.
+That is,
+6

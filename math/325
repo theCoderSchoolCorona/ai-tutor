@@ -1,0 +1,53 @@
+z1
+z2
+= r1
+r2
+([cos θ1. cos θ2 + sin θ1. sin θ2] + j[sin θ1. cos θ2 −cos θ1. sin θ2]).
+Using trigonometric identities, this reduces to
+z1
+z2
+= r1
+r2
+(cos[θ1 −θ2] + j sin[θ1 −θ2]) = r1
+r2̸
+[θ1 −θ2].
+We have shown that, to determine the quotient of two complex numbers in polar form, we
+construct the quotient of their modulus values and the diﬀerence of their argument values.
+ILLUSTRATIONS
+Using results from earlier examples:
+1.
+(
+√
+3 + j).(−1 −j) = 2̸ 30◦.
+√
+2̸ (−135◦) = 2
+√
+2̸ (−105◦).
+We notice that, for all of the complex numbers in this example, including the result,
+the argument appears as the principal value.
+2.
+√
+3 + j
+−1 −j =
+2̸ 30◦
+√
+2̸ (−135◦) =
+√
+2̸ 165◦.
+Again, for all of the complex numbers in this example, including the result, the argument
+appears as the principal value.
+Note:
+It will not always turn out that the argument of a product or quotient of two complex
+numbers appears as the principal value. For instance,
+3.
+(−1 −j).(−
+√
+3 −j) =
+√
+2̸ (−135◦).2̸ (−150◦) = 2
+√
+2̸ (−285◦),
+which must be converted to 2
+√
+2̸ (75◦) if the principal value of the argument is required.
+6

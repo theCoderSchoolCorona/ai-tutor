@@ -1,0 +1,50 @@
+5. Determine the Inverse Laplace Transform of
+F(s) =
+3s2 + 2s + 4
+(s + 1)(s2 + 4).
+Solution
+Applying the principles of partial fractions,
+3s2 + 2s + 4
+(s + 1)(s2 + 4) ≡
+A
+s + 1 + Bs + C
+s2 + 4 .
+That is,
+3s2 + 2s + 4 ≡A(s2 + 4) + (Bs + C)(s + 1).
+Substituting s = −1, we obtain
+5 = 5A which implies that A = 1.
+Equating coeﬃcients of s2 on both sides,
+3 = A + B so that B = 2.
+Equating constant terms on both sides,
+4 = 4A + C so that C = 0.
+We conclude that
+F(s) =
+1
+s + 1 +
+2s
+s2 + 4.
+Hence,
+f(t) = e−t + 2 cos 2t
+t > 0.
+6. Determine the Inverse Laplace Transform of
+F(s) =
+1
+(s + 2)5.
+Solution
+Using the First Shifting Theorem and the Inverse Laplace Transform of
+n!
+sn+1, we obtain
+f(t) = 1
+24t4e−2t
+t > 0.
+7. Determine the Inverse Laplace Transform of
+F(s) =
+3
+(s −7)2 + 9.
+Solution
+Using the First Shifting Theorem and the Inverse Laplace Transform of
+a
+s2+a2, we obtain
+f(t) = e7t sin 3t
+t > 0.
+3

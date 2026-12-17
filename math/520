@@ -1,0 +1,48 @@
+EXAMPLE
+For the matrix,
+A =
+
+
+1
+1
+−2
+−1
+2
+1
+0
+1
+−1
+
+,
+determine a modal matrix, a modal matrix of normalised eigenvectors and the spectral
+matrix.
+Solution
+The characteristic equation is
+
+1 −λ
+1
+−2
+−1
+2 −λ
+1
+0
+1
+−1 −λ
+
+= 0,
+which may be shown to give
+−(1 + λ)(1 −λ)(2 −λ) = 0.
+Hence, the eigenvalues are λ1 = 2, λ2 = 1 and λ3 = −1 in order of decreasing value.
+Case 1. λ = 2
+We solve the simultaneous equations
+−x + y −2z
+=
+0,
+−x + 0y + z
+=
+0,
+0x + y −3z
+=
+0,
+which give x : y : z = 1 : 3 : 1
+2

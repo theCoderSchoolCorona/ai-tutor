@@ -1,0 +1,45 @@
+3.3.2 INVERSE TRIGONOMETRIC FUNCTIONS
+It is frequently necessary to determine possible angles for which the value of their sine, cosine
+or tangent is already speciﬁed. This is carried out using inverse trigonometric functions
+deﬁned as follows:
+(a) The symbol
+Sin−1x
+denotes any angle whose sine value is the number x. It is necessary that −1 ≤x ≤1 since
+the sine of an angle is always in this range.
+(b) The symbol
+Cos−1x
+denotes any angle whose cosine value is the number x. Again, −1 ≤x ≤1.
+(c) The symbol
+Tan−1x
+denotes any angle whose tangent value is x. This time, x may be any value because the
+tangent function covers the range from −∞to ∞.
+We note that because of the A ll , S ine , T angent , C osine diagram, (see Unit 3.1),
+there will be two basic values of an inverse function from two diﬀerent quadrants. But either
+of these two values may be increased or decreased by a whole multiple of 360◦(2π) to yield
+other acceptable answers and hence an inﬁnite number of possible answers.
+EXAMPLES
+1. Evaluate Sin−1(1
+2).
+Solution
+Sin−1(1
+2) = 30◦± n360◦or 150◦± n360◦.
+2. Evaluate Tan−1(
+√
+3).
+Solution
+Tan−1(
+√
+3) = 60◦± n360◦or 240◦± n360◦.
+This result is in fact better written in the combined form
+Tan−1(
+√
+3) = 60◦± n180◦
+THat is, angles in opposite quadrants have the same tangent.
+Another Type of Question
+3. Obtain all of the solutions to the equation
+cos 3x = −0.432
+which lie in the interval −180◦≤x ≤180◦.
+Solution
+This type of question is of a slightly diﬀerent nature since we are asked for a speciﬁed
+selection of values rather than the general solution of the equation.
+2

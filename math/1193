@@ -1,0 +1,46 @@
+UNIT 17.8 - NUMERICAL MATHEMATICS 8
+NUMERICAL SOLUTION OF ORDINARY DIFFERENTIAL
+EQUATIONS (C)
+17.8.1 RUNGE’S METHOD
+We solve, approximately, the diﬀerential equation
+dy
+dx = f(x, y),
+subject to the condition that y = y0 when x = x0.
+Consider the graph of the solution, passing through the two points, A(x0, y0) and
+B(x0 + h, y0 + k).
+-
+6
+x
+y
+O
+A
+C
+B
+M
+N
+B0
+k
+h
+2
+h
+2
+We can say that
+Z x0+h
+x0
+dy
+dxdx =
+Z x0+h
+x0
+f(x, y)dx.
+That is,
+yB −yA =
+Z x0+h
+x0
+f(x, y)dx.
+Suppose that C is the intersection with the curve of the perpendicular bisector of MN. Then,
+by Simpson’s Rule (See Unit 17.3),
+Z x0+h
+x0
+f(x, y)dx = h/2
+3 [f(A) + f(B) + 4f(C)] .
+1

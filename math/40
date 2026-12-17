@@ -1,0 +1,35 @@
+UNIT 1.3 - ALGEBRA 3 - INDICES AND RADICALS (or Surds)
+1.3.1 INDICES
+(a) Positive Integer Indices
+It was seen earlier that, for any number a, a2 denotes a.a, a3 denotes a.a.a, a4 denotes a.a.a.a
+and so on.
+Suppose now that a and b are arbitrary numbers and that m and n are natural numbers (i.e.
+positive whole numbers)
+Then the following rules are the basic Laws of Indices:
+Law No. 1
+am × an = am+n
+Law No. 2
+am ÷ an = am−n
+assuming, for the moment, that m is greater than n.
+Note:
+It is natural to use this rule to give a deﬁnition to a0 which would otherwise be meaningless.
+Clearly am
+am = 1 but the present rule for indices suggests that am
+am = am−m = a0.
+Hence, we deﬁne a0 to be equal to 1.
+Law No. 3
+(am)n = amn
+ambm = (ab)m
+EXAMPLE
+Simplify the expression,
+x2y3
+z
+÷ xy
+z5 .
+Solution
+The expression becomes
+x2y3
+z
+× z5
+xy = xy2z4.
+1

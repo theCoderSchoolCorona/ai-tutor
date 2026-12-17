@@ -1,0 +1,31 @@
+UNIT 1.11 - ALGEBRA 11 - INEQUALITIES 2.
+1.11.1 RECAP ON MODULUS, ABSOLUTE VALUE OR NUMERICAL VALUE
+As seen in Unit 1.1, the Modulus of a numerical quantity ignores any negative signs if there
+are any. For example, the modulus of −3 is 3, but the modulus of 3 is also 3.
+The modulus of an unspeciﬁed numerical quantity x is denoted by the symbol
+| x |
+and is deﬁned by the two statements:
+| x |= x
+if
+x ≥0;
+| x |= −x
+if
+x ≤0.
+Notes:
+(i) An alternative, but less convenient formula for the modulus of x is
+| x |= +
+√
+x2.
+(ii) It is possible to show that, for any two numbers a and b,
+| a + b |≤| a | + | b | .
+This is called the “triangle inequality” and can be linked to the fact that the length of
+any side of a triangle is never greater than the sum of the lengths of the other two sides.
+The proof is a little involved since it is necessary to consider all possible cases of a and b
+being positive, negative or zero together with a consideration of their relative sizes. It will
+not be included here.
+1.11.2 INTERVAL INEQUALITIES
+(a) Using the Modulus notation
+In this section, we investigate the meaning of the inequality
+| x −a |< k,
+where a is any number and k is a positive number.
+1

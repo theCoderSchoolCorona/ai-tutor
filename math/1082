@@ -1,0 +1,58 @@
+Equating the coeﬃcients of s on both sides (we shall not need the s2 coeﬃcients in this
+example),
+0 = B + 9C + 6D.
+(2)
+Equating the constant terms on both sides,
+50 = A + 3B + 9D = 5 + 3B + 9D.
+(3)
+Putting C = −B into (2), we obtain
+−8B + 6D = 0,
+(4)
+and we already have
+3B + 9D = 45.
+(3)
+These last two solve easily to give B = 3 and D = 4 so that C = −3.
+We conclude that
+50
+(s + 3)2(s2 + 1) ≡
+5
+(s + 3)2 +
+3
+s + 3 + −3s + 4
+s2 + 1 .
+In addition to this, we also have
+s + 10
+(s + 3)2 ≡
+s + 3
+(s + 3)2 +
+7
+(s + 3)2 ≡
+1
+s + 3 +
+7
+(s + 3)2.
+The total for X(s) is therefore given by
+X(s) ≡
+12
+(s + 3)2 +
+4
+s + 3 −3.
+s
+s2 + 1 + 4.
+1
+s2 + 1.
+Finally,
+x(t) = 12te−3t + 4e−3t −3 cos t + 4 sin t
+t > 0.
+3. Solve the diﬀerential equation
+d2x
+dt2 + 4dx
+dt −3x = 4et,
+given that x = 1 and dx
+dt = −2 when t = 0.
+Solution
+Taking the Laplace Transform of the diﬀerential equation,
+s[sX(s) −1] + 2 + 4[sX(s) −1] −3X(s) =
+4
+s −1.
+3

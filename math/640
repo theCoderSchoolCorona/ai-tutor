@@ -1,0 +1,44 @@
+for a particular function. The result may not be used when the series diverges; (see Units
+2.3 and 2.4).
+(b) If x is small and it is possible to neglect powers of x after the n-th power, then Maclaurin’s
+series approximates f(x) to a polynomial of degree n.
+11.5.2 STANDARD SERIES
+Here, we determine the Maclaurin’s series for some of the functions which occur frequently
+in the applications of mathematics to science and engineering. The ranges of values of x for
+which the results are valid will be stated without proof.
+1. The Exponential Series
+(i) f(x) ≡ex;
+hence, f(0) = e0 = 1.
+(ii) f ′(x) = ex;
+hence, f ′(0) = e0 = 1.
+(iii) f ′′(x) = ex;
+hence, f ′′(0) = e0 = 1.
+(iv) f ′′′(x) = ex;
+hence, f ′′′(0) = e0 = 1.
+(v) f (iv)(x) = ex;
+hence, f (iv)(0) = e0 = 1.
+Thus,
+ex = 1 + x + x2
+2! + x3
+3! + x4
+4! + . . .
+and it may be shown that this series is valid for all values of x.
+2. The Sine Series
+(i) f(x) ≡sin x;
+hence, f(0) = sin 0 = 0.
+(ii) f ′(x) = cos x;
+hence, f ′(0) = cos 0 = 1.
+(iii) f ′′(x) = −sin x;
+hence, f ′′(0) = −sin 0 = 0.
+(iv) f ′′′(x) = −cos x;
+hence, f ′′′(0) = −cos 0 = −1.
+(v) f (iv)(x) = sin x;
+hence, f (iv)(0) = sin 0 = 0.
+(vi) f (v)(x) = cos x;
+hence, f (v)(0) = cos 0 = 1.
+Thus,
+sin x = x −x3
+3! + x5
+5! −. . .
+and it may be shown that this series is valid for all values of x.
+3

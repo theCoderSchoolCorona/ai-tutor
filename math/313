@@ -1,0 +1,32 @@
+6
+y
+- x
+
+
+
+
+
+P1
+
+1P2
+ Q
+R
+S
+
+
+
+
+
+O
+In the diagram, the triangle ORP1 has exactly the same shape as the triangle P2SQ. Hence,
+the co-ordinates of Q must be (x1 + x2, y1 + y2).
+Note:
+The diﬀerence z1 −z2 of the two complex numbers may similarly be found by completing the
+parallelogram of which two adjacent sides are the straight line segments joining the origin
+to the points with co-ordinates (x1, y1) and (−x2, −y2).
+6.2.3 MULTIPLICATION BY j OF A COMPLEX NUMBER
+Given any complex number z = x + jy, we observe that
+jz = j(x + jy) = −y + jx.
+Thus, if z is represented in the Argand Diagram by the point with co-ordinates A(x, y), then
+jz is represented by the point with co-ordinates B(−y, x).
+2

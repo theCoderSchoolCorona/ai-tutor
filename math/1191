@@ -1,0 +1,19 @@
+3. Given the diﬀerential equation
+dy
+dx = 1 −xy,
+where y(0) = 0, use Picard’s method to obtain y as a series of powers of x which will
+give two decimal place accuracy in the interval 0 ≤x ≤1.
+What is the solution when x = 1 ?
+17.7.3 ANSWERS TO EXERCISES
+1.
+y(1) ≃2.7
+2.
+y(0.5) ≃1.33
+3.
+y = x −x3
+3 + x5
+15 −x7
+105 + x9
+945 −......
+y(1) ≃0.72
+6

@@ -1,0 +1,43 @@
+UNIT 10.7 - DIFFERENTIATION
+DERIVATIVES OF INVERSE HYPERBOLIC FUNCTIONS
+10.7.1 SUMMARY OF RESULTS
+The derivatives of inverse trigonometric and inverse hyperbolic functions should be consid-
+ered as standard results. They will be stated here, ﬁrst, before their proofs are discussed.
+1.
+d
+dx[sinh−1x] =
+1
+√
+1 + x2,
+where −∞< sinh−1x < ∞.
+2.
+d
+dx[cosh−1x] =
+1
+√
+x2 −1,
+where cosh−1x ≥0.
+3.
+d
+dx[tanh−1x] =
+1
+1 −x2,
+where −∞< tanh−1x < ∞.
+10.7.2 THE DERIVATIVE OF AN INVERSE HYPERBOLIC SINE
+We shall consider the formula
+y = Sinh−1x
+and determine an expression for dy
+dx.
+Note:
+The use of the upper-case S in the formula is temporary; and the reason will be explained
+shortly.
+The formula is equivalent to
+x = sinh y,
+so we may say that
+dx
+dy = cosh y ≡
+q
+1 + sin2y ≡
+√
+1 + x2,
+1

@@ -1,0 +1,42 @@
+(iii) The coeﬃcients in the illustrated expansions follow the diagramatic pattern called
+PASCAL’S TRIANGLE:
+1
+1
+1
+2
+1
+1
+3
+3
+1
+1
+4
+6
+4
+1
+and this suggests a general pattern where each line begins and ends with the number 1
+and each of the other numbers is the sum of the two numbers above it in the previous
+line. For example, the next line would be
+1
+5
+10
+10
+5
+1
+giving the result
+5. (A + B)5 ≡
+A5 + 5A4B + 10A3B2 + 10A2B3 + 5AB4 + B5.
+(iv) The only diﬀerence which occurs in an expansion of the form
+(A −B)n
+is that the terms are alternately positive and negative. For instance,
+6. (A −B)6 ≡
+A6 −6A5B + 15A4B2 −20A3B3 + 15A2B4 −6AB5 + B6.
+2.2.2 BINOMIAL FORMULAE
+In (A + B)n, if n is a large positive integer, then the method of Pascal’s Triangle can become
+very tedious. If n is not a positive integer, then Pascal’s Triangle cannot be used anyway.
+A more general method which can be applied to any value of n is the binomial formula
+whose proof is best obtained as an application of diﬀerential calculus and hence will not be
+included here.
+Before stating appropriate versions of the binomial formula, we need to introduce a standard
+notation called a “factorial” by means of the following deﬁnition:
+2

@@ -1,0 +1,61 @@
+Solution
+Z
+1
+4 −3sin2x dx
+=
+Z
+1
+4 −
+3t2
+1+t2
+.
+1
+1 + t2 dt
+=
+Z
+1
+4 + t2 dt
+= 1
+2tan−1 t
+2 + C = 1
+2tan−1
+tan x
+2
+
++ C.
+2. Determine the indeﬁnite integral
+Z
+1
+sin2x + 9cos2x dx.
+Solution
+Z
+1
+sin2x + 9cos2x dx
+=
+Z
+1
+t2
+1+t2 +
+9
+1+t2
+.
+1
+1 + t2 dt
+=
+Z
+1
+t2 + 9 dt
+= 1
+3tan−1 t
+3 + C = 1
+3tan−1
+tan x
+3
+
++ C.
+12.8.2 THE SUBSTITUTION t = tan(x/2)
+This substitution is used for integrals of the form
+Z
+1
+a + b sin x + c cos x dx,
+2

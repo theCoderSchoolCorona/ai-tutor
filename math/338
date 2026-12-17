@@ -1,0 +1,47 @@
+2. Determine an identity for cos4θ.
+Solution
+We use the result
+24cos4θ ≡
+
+z + 1
+z
+4
+,
+where z ≡cos θ + j sin θ.
+That is,
+16cos4θ ≡z4 + 4z3.1
+z + 6z2.
+1
+z
+2
++ 4z.
+1
+z
+3
++
+1
+z
+4
+or, after cancelling common factors,
+16cos4θ ≡z4 + 4z2 + 6 + 4
+z2 + 1
+z4 ≡z4 + 1
+z4 + 4
+
+z2 + 1
+z2
+
++ 6,
+which gives
+16cos4θ ≡2 cos 4θ + 8 cos 2θ + 6.
+Hence,
+cos4θ ≡1
+8 (cos 4θ + 4 cos 2θ + 3)
+6.5.4 EXERCISES
+1. Use a complex number method to determine identities for cos 4θ and sin 4θ in terms of
+sin θ and cos θ.
+2. Use a complex number method to determine an identity for sin5θ in terms of sines of
+whole multiples of θ.
+3. Use a complex number method to deternine an identity for cos6θ in terms of cosines of
+whole multiples of θ.
+4

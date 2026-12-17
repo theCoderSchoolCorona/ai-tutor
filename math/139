@@ -1,0 +1,42 @@
+ILLUSTRATIONS
+1.
+1
+2 + 1
+4 + 1
+8 + . . . =
+∞
+X
+r=1
+1
+2r
+converges.
+2.
+1 + 2 + 3 + 4 + . . . . =
+∞
+X
+r=1
+r diverges.
+3.
+1 −1 + 1 −1 + . . . . =
+∞
+X
+r=1
+(−1)n−1 diverges.
+Notes:
+(i) The third illustration above shows that a series which diverges does not necessarily diverge
+to inﬁnity.
+(ii) Whether a series converges or diverges depends less on the starting terms than it does
+on the later terms. For example
+7 −15 + 2 + 39 + 1
+2 + 1
+4 + 1
+8 + 1
+16 + . .
+converges to 7 −15 + 2 + 39 + 1 = 33 + 1 = 34.
+(iii) It will be seen, in the next section, that it is sometimes possible to test an inﬁnite series
+for convergence or divergence without having to try and determine its sum to inﬁnity.
+2.3.2 TESTS FOR CONVERGENCE AND DIVERGENCE
+In this section, the emphasis will be on the use of certain standard tests, rather than on
+their rigorous formal proofs. Only outline proofs will be suggested.
+To begin with, we shall consider series of positive terms only.
+3

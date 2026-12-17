@@ -1,0 +1,57 @@
+UNIT 15.8 - ORDINARY DIFFERENTIAL EQUATIONS 8
+SIMULTANEOUS EQUATIONS (A)
+15.8.1 THE SUBSTITUTION METHOD
+The methods discussed in previous Units for the solution of second order ordinary linear
+diﬀerential equations with constant coeﬃcients may now be used for cases of two ﬁrst or-
+der diﬀerential equations which must be satisﬁed simultaneously.
+The technique will be
+illustrated by the following examples:
+EXAMPLES
+1. Determine the general solutions for y and z in the case when
+5dy
+dx −2dz
+dx + 4y −z
+=
+e−x, −−−−−−−−−−(1)
+dy
+dx + 8y −3z
+=
+5e−x. −−−−−−−−−(2)
+Solution
+First, we eliminate one of the dependent variables from the two equations; in this case,
+we eliminate z.
+From equation (2),
+z = 1
+3
+ dy
+dx + 8y −5e−x
+!
+and, on substituting this into equation (1), we obtain
+5dy
+dx −2
+3
+ d2y
+dx2 + 8dy
+dx + 5e−x
+!
++ 4y −1
+3
+ dy
+dx + 8y −5e−x
+!
+= e−x.
+That is,
+−2
+3
+d2y
+dx2 −2
+3
+dy
+dx + 4
+3y = 8
+3e−x
+or
+d2y
+dx2 + dy
+dx −2y = −4e−x.
+1

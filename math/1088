@@ -1,0 +1,43 @@
+UNIT 16.4 - LAPLACE TRANSFORMS 4
+SIMULTANEOUS DIFFERENTIAL EQUATIONS
+16.4.1 AN EXAMPLE OF SOLVING SIMULTANEOUS
+LINEAR DIFFERENTIAL EQUATIONS
+In this Unit, we shall consider a pair of diﬀerential equations involving an independent
+variable, t, such as a time variable, and two dependent variables, x and y, such as electric
+currents or linear displacements.
+The general format is as follows:
+a1
+dx
+dt + b1
+dy
+dt + c1x + d1y
+=
+f1(t),
+a2
+dx
+dt + b2
+dy
+dt + c2x + d2y
+=
+f2(t).
+To solve these equations simultaneously, we take the Laplace Transform of each equation
+obtaining two simultaneous algebraic equations from which we may determine X(s) and
+Y (s), the Laplace Transforms of x(t) and y(t) respectively.
+EXAMPLE
+Solve, simultaneously, the diﬀerential equations
+dy
+dt + 2x
+=
+et,
+dx
+dt −2y
+=
+1 + t,
+given that x(0) = 1 and y(0) = 2.
+Solution
+Taking the Laplace Transforms of the diﬀerential equations,
+sY (s) −2 + 2X(s)
+=
+1
+s −1,
+1

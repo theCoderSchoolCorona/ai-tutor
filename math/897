@@ -1,0 +1,42 @@
+EXAMPLES
+1. If
+w = x3z
+y4 ,
+calculate, approximately, the percentage error in w when x is too small by 3%, y is too
+large by 1% and z is too large by 2%.
+Solution
+Taking the natural logarithm of both sides of the given formula,
+ln w = 3 ln x + ln z −4 ln y,
+giving
+δw
+w ≃3δx
+x + δz
+z −4δy
+y ,
+where
+δx
+x = −3
+100,
+δy
+y =
+1
+100 and δz
+z =
+2
+100.
+Hence,
+δw
+w × 100 = −9 + 2 −4 = −13.
+Thus, w is too small by approximately 11%, as before.
+2. In the formula,
+w =
+s
+x3
+y ,
+x is subjected to an increase of 2%. Calculate, approximately, the percentage change
+needed in y to ensure that w remains unchanged.
+Solution
+Taking the natural logarithm of both sides of the formula,
+ln w = 1
+2[3 ln x −ln y].
+8

@@ -1,0 +1,46 @@
+EXAMPLES
+1. The number of cars passing over a toll-bridge during the time interval from 10a.m. until
+11a.m. is 1,200.
+(a) Determine the probability that not more than 4 cars will pass during the time
+interval from 10.45a.m. until 10.46a.m.
+(b) Determine the probability that 5 or more cars pass during the same interval.
+Solution
+The number of cars which pass in 60 minutes is 1200, so that the average number of
+cars passing, per minute, is 20 = µ.
+(a) The probability that not more than 4 cars pass in a one-minute interval is the sum
+of the probabilities for 0,1,2,3 and 4 cars.
+That is,
+4
+X
+r=0
+(20)re−20
+r!
+=
+"(20)0
+0!
++ (20)1
+1!
++ (20)2
+2!
++ (20)3
+3!
++ (20)4
+4!
+#
+e−20 =
+8221e−20 ≃1.69 × 10−5.
+(b) The probability that 5 or more cars will pass in a one-minute interval is the proba-
+bility of failure in (a). In other words,
+1 −
+4
+X
+r=0
+(20)re−20
+r!
+=
+1 −8221e−20 ≃0.99998
+2. A company ﬁnds that, on average, there is a claim for damages which it must pay 7
+times in every 10 years. It has expensive insurance to cover this situation.
+The premium has just been increased, and the ﬁrm is considering letting the insurance
+lapse for 12 months as it can aﬀord to meet a single claim.
+3

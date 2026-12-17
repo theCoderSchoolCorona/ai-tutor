@@ -1,0 +1,34 @@
+which may be obtained from the graph of y = tanh x by reversing the roles of x and y and
+rearranging the new axes into the usual positions. We obtain:
+-
+6
+O
+y
+x
+−1
+1
+Observations
+(i) The variable x must lie in the interval −1 < x < 1.
+(ii) For each value of x in the interval −1 < x < 1, the variable y has just one value.
+(iii) For each value of x in the interval −1 < x < 1, there is only possible value of dy
+dx, which
+is positive.
+(iv) In this case (unlike the case of an inverse tangent in Unit 10.6) there is no need to
+distinguish between a general value and a principal value of the inverse hyperbolic tangent
+function. This is because there is only one value of both the function and its derivative.
+However, it is customary to denote the inverse hyperbolic tangent by tan−1x using a lower-
+case t rather than an upper-case T.
+Hence,
+d
+dx[tanh−1x] =
+1
+1 −x2.
+ILLUSTRATIONS
+1.
+d
+dx[sin−1(tanh x)] =
+sech2x
+q
+1 −tanh2x
+= sechx.
+5

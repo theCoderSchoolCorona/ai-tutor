@@ -1,0 +1,42 @@
+Notes:
+(i) An impulse of unit strength located at t = T is represented by δ(t −T).
+(ii) An alternative deﬁnition of the function δ(t −T) is as follows:
+δ(t −T) =
+ 0
+for t̸ = T;
+∞
+for t = T.
+and
+lim
+h→0
+Z T+h
+T−h δ(t −T) dt = 1.
+-
+6
+t
+1
+2h
+T −h
+T + h
+O
+THEOREM
+Z b
+a f(t)δ(t −T) dt = f(T) if a < T < b.
+Proof:
+Since δ(t −T) is equal to zero everywhere except at t = T, the left-hand side of the above
+formula reduces to
+lim
+h→0
+Z T+h
+T−h f(t)δ(t −T) dt.
+But, in the small interval from T −h to T + h, f(t) is approximately constant and equal to
+f(T). Hence, the left-hand side may be written
+f(T)
+"
+lim
+h→0
+Z T+h
+T−h δ(T −T) dt
+#
+,
+2

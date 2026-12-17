@@ -1,0 +1,32 @@
+(c) The Logarithm of an Exponential
+logB pn = n logB p,
+where n need not be an integer.
+Proof:
+From Result (a) of the previous section,
+pn =
+
+BlogB pn = Bn logB p,
+by elementary properties of indices.
+(d) The Logarithm of a Reciprocal
+logB
+1
+q = −logB q.
+Proof:
+This property may be proved in two ways as follows:
+Method 1.
+The left-hand side = logB 1 −logB q = 0 −logB q = −logB q.
+Method 2.
+The left-hand side = logB q−1 = −logB q.
+(e) Change of Base
+logB x = logA x
+logA B .
+Proof:
+Suppose y = logB x, then x = By and hence
+logA x = logA By = y logA B.
+Thus,
+y = logA x
+logA B
+and the result follows.
+Note:
+The result shows that the logarithms of any set of numbers to a given base will be directly
+4

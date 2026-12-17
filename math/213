@@ -1,0 +1,31 @@
+UNIT 5.1 - GEOMETRY 1
+CO-ORDINATES, DISTANCE AND GRADIENT
+5.1.1 CO-ORDINATES
+(a) Cartesian Co-ordinates
+The position of a point, P, in a plane may be speciﬁed completely if we know its perpendic-
+ular distances from two chosen ﬁxed straight lines, where we distinguish between positive
+distances on one side of each line and negative distances on the other side of each line.
+It is not essential that the two chosen ﬁxed lines should be at right-angles to each other, but
+we usually take them to be so for the sake of convenience.
+Consider the following diagram:
+-
+6
+(x, y)
+.................
+...
+...
+...
+x
+y
+O
+The horizontal directed line, Ox, is called the “x-axis” and distances to the right of the
+origin (point O) are taken as positive.
+The vertical directed line, Oy, is called the “y-axis” and distances above the origin (point
+O) are taken as positive.
+The notation (x, y) denotes a point whose perpendicular distances from Oy and Ox are x
+and y respectively, these being called the “cartesian co-ordinates” of the point.
+(b) Polar Co-ordinates
+An alternative method of ﬁxing the position of a point P in a plane is to choose ﬁrst a point,
+O, called the “pole” and directed line , Ox, emanating from the pole in one direction only
+and called the “initial line”.
+1

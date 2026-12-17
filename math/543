@@ -1,0 +1,21 @@
+Solution
+-
+6
+x
+y
+O
+3
+ALGEBRAIC PROPERTIES OF ODD AND EVEN FUNCTIONS
+1. The product of an even function and an odd function is an odd function.
+Proof:
+If f(x) is even and g(x) is odd, then
+f(−x).g(−x) ≡f(x).[−g(x)] ≡−f(x).g(x).
+2. The product of an even function and an even function is an even function.
+Proof:
+If f(x) and g(x) are both even functions, then
+f(−x).g(−x) ≡f(x).g(x).
+3. The product of an odd function and an odd function is and even function.
+Proof:
+If f(x) and g(x) are both odd functions, then
+f(−x).g(−x) ≡[−f(x)].[−g(x)] ≡f(x).g(x).
+9

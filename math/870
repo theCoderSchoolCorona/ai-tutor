@@ -1,0 +1,44 @@
+13.16.3 THE DEPTH OF THE CENTRE OF PRESSURE
+In this section, we consider again an earlier diagram for a rectangular plate, immersed
+vertically in a liquid whose weight per unit volume is w.
+a
+
+-
+P
+Q
+δz
+z
+6
+?
+d1
+6
+?
+d2
+6
+?
+Surface
+We have already seen that the total thrust on the plate is
+Z d2
+d1
+waz dz = w
+Z d2
+d1
+az dz
+and is the resultant of varying thrusts, acting according to depth, at each level of the plate.
+But, by taking ﬁrst moments of these thrusts about the line in which the plane of the plate
+intersects the surface of the liquid, we may determine a particular depth at which the total
+thrust may be considered to act.
+This depth is called “the depth of the centre of pressure”.
+The Calculation
+In the diagram, the thrust on the strip PQ is wazδz and its ﬁrst moment about the line in
+the surface is waz2δz so that the sum of the ﬁrst moments on all such strips is given by
+z=d2
+X
+z=d1
+waz2δz = w
+Z d2
+d1
+az2 dz
+where the deﬁnite integral is, in fact, the second moment of the plate about the line in the
+surface.
+5

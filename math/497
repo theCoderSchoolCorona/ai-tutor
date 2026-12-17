@@ -1,0 +1,59 @@
+X = β
+ 4
+5
+
+,
+where β is any non-zero scalar.
+2. Determine the eigenvalues and eigenvectors of the matrix
+A =
+
+
+3
+2
+4
+2
+0
+2
+4
+2
+3
+
+.
+Solution
+(a) The eigenvalues
+The characteristic equation is given by
+0 = |A −λI| =
+
+3 −λ
+2
+4
+2
+−λ
+2
+4
+2
+3 −λ
+
+.
+Direct expansion of the determinant gives the equation
+−λ3 + 6λ2 + 15λ + 8 = 0,
+which will factorise into
+(1 + λ)2(8 −λ) = 0.
+Note:
+Students who have studied row and column operations for determinants (see Unit 7.3)
+may obtain this by simplifying the determinant ﬁrst. (One way is to subtract the third
+column from the ﬁrst column and then add the third row to the ﬁrst row).
+The eigenvalues are therefore λ = −1(repeated) and λ = 8.
+(b) The eigenvectors
+Case 1. λ = 8
+We require to solve the homogeneous equations
+−5x + 2y + 4z
+=
+0,
+2x −8y + 2z
+=
+0,
+4x + 2y −5z
+=
+0.
+4

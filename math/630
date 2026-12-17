@@ -1,0 +1,19 @@
+11.3.3 EXERCISES
+In the following questions, state your answer in decimals correct to three places of decimals:
+1. Calculate the curvature at the point (−1, 3) on the curve whose equation is
+y = x + 3x2 −x3.
+2. Calculate the curvature at the origin on the curve whose equation is
+y = x −x2
+1 + x2 .
+3. Calculate the curvature at the point (1, 1) on the curve whose equation is
+x3 −2xy + y3 = 0.
+4. Calculate the curvature at the point for which θ = 30◦on the curve whose parametric
+equations are
+x = 1 + sin θ and y = sin θ −1
+2 cos 2θ.
+11.3.4 ANSWERS TO EXERCISES
+1. κ = 0.023
+2. κ = −0.707
+3. κ = −5.650
+4. κ = 0.179
+6

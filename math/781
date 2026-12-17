@@ -1,0 +1,34 @@
+(ii) The centroid eﬀectively tries to concentrate the whole area at a single point for the
+purposes of considering ﬁrst moments. In practice, it corresponds to the position of the
+centre of mass for a thin plate with uniform density, whose shape is that of the region which
+we have been considering.
+EXAMPLES
+1. Determine the position of the centroid of a rectangular region with sides of lengths, a
+and b.
+Solution
+- x
+6
+y
+b
+a
+O
+The area of the rectangle is ab and, from Example 1 in section 13.7.2, the ﬁrst moments
+about the y-axis and the x-axis are 1
+2a2b and 1
+2b2a, respectively.
+Hence,
+x =
+1
+2a2b
+ab
+= 1
+2a
+and
+y =
+1
+2b2a
+ab
+= 1
+2b,
+as we would expect for a rectangle.
+8

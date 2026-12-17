@@ -1,0 +1,45 @@
+O
+-
+6
+x
+y
+(4, 0)
+(−0.2, 1)
+(4.2, 1)
+(0.6, −2)
+(3.4, −2)
+Hence, the three sets of solutions are:
+(a)
+x = 0 and x = 4;
+(b)
+x ≃3.4 and x ≃0.6;
+(c)
+x ≃4.2 and x ≃−0.2
+5.10.4 THE GRAPHICAL SOLUTION OF SIMULTANEOUS EQUATIONS
+A simple extension of the ideas covered in the previous paragraphs is to solve either a pair
+of simultaneous linear equations or a pair of simultaneous equations consisting of one linear
+and one quadratic equation. More complicated cases can also be dealt with by a graphical
+method but we shall limit the discussion to the simpler ones.
+EXAMPLES
+1. By plotting the graphs of 5x+y = 2 and −3x+y = 6 from x = −2 to x = 2, determine
+the common solution of the two equations.
+Solution
+x
+−2
+−1
+0
+1
+2
+y1 = 2 −5x
+12
+7
+2
+−3
+−8
+y2 = 6 + 3x
+0
+3
+6
+9
+12
+4

@@ -1,0 +1,49 @@
+(c)
+e−2t 
+2t3 + 3t −2
+
+;
+(d)
+cosh2t. sin t;
+(e)
+e−atf ′(t),
+where L[f(t)] = F(s).
+3. (a) If
+x = t3e−t,
+determine the Laplace Transform of d2x
+dt2 without diﬀerentiating x more than once
+with respect to t.
+(b) If
+dx
+dt + x = et,
+where x(0) = 0, show that
+X(s) =
+1
+s2 −1.
+4. Verify the Initial and Final Value Theorems for the function
+f(t) = te−3t.
+16.1.6 ANSWERS TO EXERCISES
+1. (a)
+6
+s3 + 4
+s2 −1
+s;
+(b)
+6
+s4 + 6
+s3 + 3
+s2 + 1
+s;
+(c)
+2
+s −5 −
+3
+s −1 +
+1
+s + 7;
+(d)
+6
+s2 + 9 −
+3s
+s2 + 4;
+9

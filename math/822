@@ -1,0 +1,36 @@
+UNIT 13.11 - INTEGRATION APPLICATIONS 11
+SECOND MOMENTS OF AN AREA (A)
+13.11.1 INTRODUCTION
+Suppose that R denotes a region (with area A) of the xy-plane in cartesian co-ordinates, and
+suppose that δA is the area of a small element of this region.
+Then the “second moment” of R about a ﬁxed line, l, not necessarily in the plane of
+R, is given by
+lim
+δA→0
+X
+R
+h2δA,
+where h is the perpendicular distance from l of the element with area, δA.
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQδA
+e
+l
+h
+R
+13.11.2 THE SECOND MOMENT OF AN AREA ABOUT THE Y-AXIS
+Let us consider a region in the ﬁrst quadrant of the xy-plane bounded by the x-axis, the
+lines x = a, x = b and the curve whose equation is
+y = f(x).
+1

@@ -1,0 +1,48 @@
+The curve clearly intersects the x-axis at (±a, 0) and the y-axis at (0, ±b). Whichever is the
+larger of a and b deﬁnes the length of the “semi-major axis” and whichever is the smaller
+deﬁnes the length of the “semi-minor axis”.
+For the sake of completeness, it may further be shown that the eccentricity, ϵ, is obtainable
+from the formula
+b2 = a2 
+1 −ϵ2
+and, having done so, the foci lie at (±aϵ, 0) with directrices at x = ±a
+ϵ. However, in these
+units, students will not normally be expected to determine the eccentricity, foci or directrices
+of an ellipse.
+5.7.2 A MORE GENERAL FORM FOR THE EQUATION OF AN ELLIPSE
+The equation of an ellipse, with centre (h, k) and axes of symmetry parallel to Ox and Oy
+respectively, is easily obtainable from the standard form of equation by a temporary change
+of origin to the point (h, k). We obtain
+(x −h)2
+a2
++ (y −k)2
+b2
+= 1
+with associated parametric equations
+x = h + a cos θ,
+y = k + b sin θ.
+Ellipses will usually be encountered in the expanded form of the above cartesian equation
+and it will be necessary to complete the square in both the x terms and the y terms in order
+to locate the centre of the ellipse. The expanded form will be similar in appearance to that
+of a circle but the coeﬃcients of x2 and y2, though both of the same sign, will not be equal
+to each other.
+EXAMPLE
+Determine the co-ordinates of the centre and the lengths of the semi-axes of the ellipse whose
+equation is
+3x2 + y2 + 12x −2y + 1 = 0.
+Solution
+Completing the square in the x terms gives
+3x2 + 12x ≡3
+h
+x2 + 4x
+i
+≡3
+h
+(x + 2)2 −4
+i
+≡3(x + 2)2 −12.
+Completing the square in the y terms gives
+y2 −2y ≡(y −1)2 −1.
+Hence, the equation of the ellipse becomes
+3(x + 2)2 + (y −1)2 = 12.
+2

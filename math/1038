@@ -1,0 +1,52 @@
+5.
+dy
+dx + 4dz
+dx + 6z
+=
+0,
+5dy
+dx + 2dz
+dx + 6y
+=
+0,
+given that y = 3 and z = 0 when x = 0.
+Hint: First eliminate the dz
+dx terms to obtain a formula for z in terms of y and dy
+dx.
+6.
+10dy
+dx −3dz
+dx + 6y + 5z
+=
+0,
+2dy
+dx −dz
+dx + 2y + z
+=
+2e−x,
+given that y = 2 and z = −1 when x = 0.
+Hint: First, eliminate the dy
+dx and z terms in one step, to obtain a formula for y in
+terms of dz
+dx and x.
+15.8.3 ANSWERS TO EXERCISES
+1.
+y = (2x + 1)e−x and z = xe−x.
+2.
+y = (x + 4) sin x + 3 cos x and z = (x + 4) cos x −3 sin x.
+3.
+y = 1
+2ex + 1
+2e−3x −e−2x and z = 1
+2ex −1
+6e−3x −1
+3.
+4.
+y = 1
+2e4x −1
+2e−4x ≡sinh 4x and z = e4x + e−4x ≡2 cosh 4x.
+5.
+y = 2e−x + e−2x and z = e−x −e−2x.
+6.
+y = sin x + 2e−x and z = e−x −2 cos x.
+5

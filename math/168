@@ -1,0 +1,46 @@
+UNIT 3.2 - TRIGONOMETRY 2.
+GRAPHS OF TRIGONOMETRIC FUNCTIONS
+3.2.1 GRAPHS OF ELEMENTARY TRIGONOMETRIC FUNCTIONS
+The following diagrams illustrate the graphs of the basic trigonometric functions sinθ, cosθ
+and tanθ,
+1. y = sin θ
+6
+1
+−1
+π
+2π
+3π
+0
+−π
+−2π
+−3π
+−4π
+x -
+y
+The graph illustrates that
+sin(θ + 2π) ≡sin θ
+and we say that sinθ is a “periodic function with period 2π”.
+Other numbers which can act as a period are ±2nπ where n is any integer; but 2π itself is
+the smallest positive period and, as such, is called the “primitive period” or sometimes
+the “wavelength”.
+We may also observe that
+sin(−θ) ≡−sin θ
+which makes sinθ what is called an “odd function”.
+2. y = cos θ
+6
+1
+−1
+π
+2π
+3π
+0
+−π
+−2π
+−3π
+−4π
+x
+y
+-
+The graph illustrates that
+cos(θ + 2π) ≡cos θ
+1

@@ -1,0 +1,36 @@
+Therefore,
+r6 = 3.6
+and so
+r ≃1.238
+4. The expenses of a company are £200,000 a year. It is decided that each year they shall
+be reduced by 5% of those for the preceding year.
+What will be the expenses during the fourth year, the ﬁrst reduction taking place at
+the end of the ﬁrst year ?
+Solution
+In this problem, we use a geometric progression with ﬁrst term 200,000 and common
+ratio 0.95.
+The expenses during the fourth year will thus be the fourth term of the progression;
+that is, £200,000 ×(0.95)3 = £171475.
+2.1.4 GEOMETRIC SERIES
+If the terms of a geometric progression are added together, we obtain what is called a
+“geometric series” . The total sum of a geometric series with n terms may be denoted by
+Sn so that
+Sn = a + ar + ar2 + ar3 + ... + arn−1
+but, as with arithmetic series, this is not the most practical formula for evaluating Sn.
+This time, a trick to establish a convenient formula for Sn is to write down both Sn and rSn,
+the latter giving
+rSn =
+ar + ar2 + ar3 + ar4 + ... + arn−1 + arn.
+Subtracting the second formula from the ﬁrst gives
+Sn −rSn = a −arn,
+so that
+Sn = a(1 −rn)
+1 −r
+.
+This is the version of the formula most commonly used since, in many practical applications,
+r will be less than one; but, for examples in which r is greater than one, it may be better to
+use the alternative version, namely
+Sn = a(rn −1)
+r −1
+.
+5

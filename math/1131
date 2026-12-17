@@ -1,0 +1,41 @@
+2. Determine the Inverse Z-Transform of the function
+F(z) ≡
+1
+z −a.
+Solution
+In this example, there is no factor, z, in the function F(z) and we shall see that it is
+necessary to make use of the ﬁrst shifting theorem.
+First, we may write
+F(z) ≡1
+z
+
+z
+z −a
+
+and, since the inverse Z-Transform of the expression inside the brackets is an, the ﬁrst
+shifting theorem tells us that
+Z−1[F(z)] =
+ 0
+when n = 0;
+an−1
+when n > 0.
+Note:
+This may now be taken as a standard result.
+3. Determine the inverse Z-Transform of the function
+F(z) ≡
+4(2z + 1)
+(z + 1)(z −3).
+Solution
+Expressing F(z) in partial fractions, we obtain
+F(z) ≡
+1
+z + 1 +
+7
+(z −3).
+Hence,
+Z−1[F(z)] =
+ 0
+when n = 0;
+(−1)n−1 + 7.(3)n−1
+when n > 0.
+2

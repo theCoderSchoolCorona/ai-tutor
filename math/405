@@ -1,0 +1,31 @@
+8.3.3 THE STANDARD FORMULA FOR DOT PRODUCT
+If
+a = a1i + a2j + a3k and b = b1i + b2j + b3k,
+then
+a • b = a1b1 + a2b2 + a3b3.
+Proof:
+This result follows easily from the multiplication table in (vi).
+Note: The angle between two vectors
+If θ is the angle between the two vectors a and b, then
+cos θ = a • b
+ab .
+Proof:
+This result is just a restatement of the original deﬁnition of a Scalar Product.
+EXAMPLE
+If
+a = 2i + 2j −k
+and
+b = 3j −4k,
+then,
+a • b = 2 × 0 + 2 × 3 + (−1) × (−4) = 10.
+Hence,
+cos θ =
+10
+√
+22 + 22 + 12√
+32 + 42 = 10
+15 = 2
+3.
+Thus,
+θ = 48.19◦or 0.84 radians.
+3

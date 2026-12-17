@@ -1,0 +1,68 @@
+A new set of linearly independent mutually orthogonal eigenvectors can thus be given
+by
+X1 =
+
+
+2
+1
+2
+
+,
+X2 =
+
+
+−1
+4
+−1
+
+,
+and
+X3 =
+
+
+−1
+0
+1
+
+.
+9.10.2 QUADRATIC FORMS
+An algebraic expression of the form
+ax2 + by2 + cz2 + 2fyz + 2yzx + 2hxy
+is called a “quadratic form”.
+In matrix notation, it may be written as
+[ x
+y
+z ]
+
+
+a
+h
+g
+h
+b
+f
+g
+f
+c
+
+
+
+
+x
+y
+z
+
+≡XTAX,
+and we note that the matrix A is symmetric.
+In the scientiﬁc applications of quadratic forms, it is desirable to know whether such a form
+is
+(a) always positive,
+(b) always negative,
+(c) both positive and negative.
+It may be shown that, if we change to new variables, (u, v, w), using a linear transformation
+X = PU,
+where P is some non-singular matrix, then the new quadratic form has the same properties
+as the original, concerning its sign.
+We now show that a good choice for P is a modal matrix, N, of normalised, linearly inde-
+pendent, mutually orthogonal eigenvectors for A.
+3

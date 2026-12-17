@@ -1,0 +1,31 @@
+2. Determine the position of the centroid of a solid hemisphere with base-radius, a.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Let us consider the volume of revolution about the x-axis of the region bounded in the
+ﬁrst quadrant by the x-axis, the y-axis and the circle whose equation is
+x2 + y2 = a2
+From Example 2 in Section 13.8.2, the centroid will lie on the x-axis and the ﬁrst
+moment of volume about a plane through the origin, perpendicular to the x-axis is πa4
+4 .
+Also, the volume of the hemisphere is 2
+3πa3 and so,
+x =
+2
+3πa3
+πa4
+4
+= 3a
+8 .
+3. Determine the position of the centroid of the volume of revolution about the y-axis
+of region bounded in the ﬁrst quadrant by the x-axis, the y-axis and the curve whose
+equation is
+y = 1 −x2.
+7

@@ -1,0 +1,45 @@
+and
+I1 = xex −I0.
+But
+I0 =
+Z
+ex dx = ex + constant,
+which leads us to the conclusion that
+I3 = x3ex −3
+h
+x2ex −2 (xex −ex)
+i
++ constant.
+In other words,
+I3 = ex h
+x3 −3x2 + 6x −6
+i
++ C,
+where C is an arbitrary constant.
+2. Obtain a reduction formula for the indeﬁnite integral
+In =
+Z
+xn cos x dx
+and, hence, determine I2 and I3.
+Solution
+Using integration by parts with u = xn and dv
+dx = cos x, we obtain
+In = xn sin x −
+Z
+sin x.nxn−1 dx = xn sin x −n
+Z
+xn−1 sin x dx.
+Using integration by parts in this last integral, with u = xn−1 and dv
+dx = sin x, we obtain
+In = xn sin x −n
+
+−xn−1 cos x +
+Z
+cos x.(n −1)xn−2 dx
+
+.
+That is,
+In = xn sin x + nxn−1 cos x −n(n −1)In−2.
+Substituting n = 2,
+I2 = x2 sin x + 2x cos x −2I0,
+2

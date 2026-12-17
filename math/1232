@@ -1,0 +1,36 @@
+UNIT 19.1 - PROBABILITY 1 - DEFINITIONS AND RULES
+19.1.1 INTRODUCTION
+To introduce the deﬁnition of probability, suppose 30 high-strength bolts became mixed with
+25 ordinary bolts by mistake, all of the bolts being identical in appearance.
+We would like to know how sure we can be that, in choosing a bolt, it will be a high-strength
+one. Phrases like “quite sure” or “fairly sure” are useless, mathematically, and we deﬁne a
+way of measuring the certainty.
+We know that, in 55 simultaneous choices, 30 will be of high strength and 25 will be ordinary;
+so we say that, in one choice, there is a 30
+55 chance of success; that is, approximately, a 0.55
+chance of success.
+Obviously, in one single choice, we haven’t any idea what the result will be; but experience
+has proved that, in a signiﬁcant number of choices, just over half will most likely give a
+high-strength bolt.
+Such predictions can be used, for example, to estimate the cost of mistakes on a production
+line.
+DEFINITION 1.
+The various occurrences which are possible in a statistical problem are called “events”.
+If we are interested in one particular event, it is termed “successful” when it occurs and
+“unsuccessful” when it does not.
+ILLUSTRATION
+If, in a collection of 100 bolts, there are 30 high-strength, 25 ordinary and 45 low-strength,
+then we have three possible events according to which type is chosen.
+We can make 100 “trials” and, in each trial, one of three events will occur.
+DEFINITION 2.
+If, in n possible trials, a successful event occurs s times, then the number
+s
+n is called the
+“probability of success in a single trial”. It is also known as the “relative frequency
+of success”.
+ILLUSTRATIONS
+1. From a bag containing 7 black balls and 4 white balls, the probability of drawing a
+white ball is
+4
+11.
+1

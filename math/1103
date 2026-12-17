@@ -1,0 +1,32 @@
+UNIT 16.6 - LAPLACE TRANSFORMS 6
+THE DIRAC UNIT IMPULSE FUNCTION
+16.6.1 THE DEFINITION OF THE DIRAC UNIT IMPULSE FUNCTION
+A pulse of large magnitude, short duration and ﬁnite strength is called an “impulse”. In
+particular, a “unit impulse” is an impulse of strength 1.
+ILLUSTRATION
+Consider a pulse, of duration α, between t = 0 and t = α, having magnitude,
+1
+α. The
+strength of the pulse is then 1.
+-
+6
+t
+1
+α
+α
+O
+From Unit 16.5, this pulse is given by
+H(t) −H(t −α)
+α
+.
+If we now allow α to tend to zero, we obtain a unit impulse located at t = 0. This leads to
+the following deﬁnition:
+DEFINITION 2
+The “Dirac unit impulse function” , δ(t) is deﬁned to be an impulse of unit strength
+located at t = 0. It is given by
+δ(t) = lim
+α→0
+H(t) −H(t −α)
+α
+.
+1

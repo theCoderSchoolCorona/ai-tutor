@@ -1,0 +1,47 @@
+Suppose it is the total diﬀerential of the function, F(x, y, z).
+Then,
+∂F
+∂x
+≡
+yz + 2,
+−−−−−−−−(1)
+∂F
+∂y
+≡
+xz + 6y,
+−−−−−−−(2)
+∂F
+∂z
+≡
+xy + 3z2.
+−−−−−−−(3)
+Integrating (1) partially with respect to x gives
+F(x, y, z) ≡xyz + 2x + A(y, z),
+where A(y, z) is an arbitrary function of y and z only.
+Substituting this result into both (2) and (3) gives
+xz + ∂A
+∂y
+≡
+xz + 6y,
+xy + ∂A
+∂z
+≡
+xy + 3z2.
+That is,
+∂A
+∂y
+≡
+6y,
+−−−−−−(4)
+∂A
+∂z
+≡
+3z2.
+−−−−−−(5)
+Integrating (4) partially with respect to y gives
+A(y, z) ≡3y2 + B(z),
+where B(z) is an arbitrary function of z only.
+Substituting this result into (5) gives
+dB
+dz ≡3z2,
+7

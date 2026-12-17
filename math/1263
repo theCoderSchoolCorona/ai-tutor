@@ -1,0 +1,39 @@
+UNIT 19.5 - PROBABILITY 5 - THE BINOMIAL DISTRIBUTION
+19.5.1 INTRODUCTION AND THEORY
+In this Unit, we shall be concerned, ﬁrstly, with probability problems having only two events
+(which are mutually exclusive and independent), although many trials may be possible. For
+example, the pairs of events could be “up and down”, “black and white”, “good and bad”,
+and, in general, “successful and unsuccessful”.
+Statement of the problem
+Suppose that the probability of success in a single trial is unaﬀected when successive trials
+are carried out (that is, we have independent events). Then what is the probability that, in
+n successive trials, exactly r will be successful ?
+General Analysis of the problem
+Let us build up the solution in simple stages:
+(a) If p is the probability of success in a single trial, then the probability of failure is 1−p = q,
+say.
+(b) In the following table, let S stand for success and let F stand for failure. The table shows
+the possible results of one, two or three trials and their corresponding probabilities:
+NO. OF TRIALS
+POSSIBLE RESULTS
+RESPECTIVE PROBABILITIES
+1
+F,S
+q, p
+2
+FF,FS,SF,SS
+q2, qp, pq, p2
+3
+FFF,FFS,FSF,FSS,
+q3, q2p, q2p, qp2,
+SFF,SFS,SSF,SSS
+q2p, qp2, qp2, p3
+(c) Summary
+(i) In one trial, the probabilities that there will be exactly 0 or exactly 1 successes are the
+respective terms of the expression
+q + p.
+(ii) In two trials, the probabilities that there will be exactly 0, exactly 1 or exactly 2 successes
+are the respective terms of the expression
+q2 + 2qp + p2;
+that is, (q + p)2.
+1

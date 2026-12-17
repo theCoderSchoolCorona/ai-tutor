@@ -1,0 +1,78 @@
+Also,
+∞
+X
+r=1
+1
+r2
+is convergent and gives
+lim
+r→∞
+ur+1
+ur
+= lim
+r→∞
+r2
+(r + 1)2 = lim
+r→∞
+
+r
+r + 1
+2
+= lim
+r→∞
+ 
+1
+1 + 1
+r
+!2
+= 1.
+Note:
+A convenient way to calculate the limit as r tends to inﬁnity of any ratio of two polynomials
+in r is ﬁrst to divide the numerator and the denominator by the highest power of r.
+For example,
+lim
+r→∞
+3r3 + 1
+2r3 + 1 = lim
+r→∞
+3 + 1
+r3
+2 + 1
+r3
+= 3
+2.
+ILLUSTRATIONS
+1. For the series
+∞
+X
+r=1
+ur =
+∞
+X
+r=1
+r
+2r ,
+ur+1
+ur
+= r + 1
+2r+1 .2r
+r = r + 1
+2r .
+Thus,
+lim
+r→∞
+ur+1
+ur
+= lim
+r→∞
+r + 1
+2r
+= lim
+r→∞
+1 + 1
+r
+2
+= 1
+2.
+The limiting value is less than 1 so that the series converges.
+10

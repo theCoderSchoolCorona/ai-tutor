@@ -1,0 +1,35 @@
+2. Show that, for any function, f(t),
+Z ∞
+0
+f(t)δ′(t −a) dt = −f ′(a).
+Solution
+Using Integration by Parts, the left-hand side of the formula may be written
+[f(t)δ(t −a)]∞
+0 −
+Z ∞
+0
+f ′(t)δ(t −a) dt.
+The ﬁrst term of this reduces to zero, since δ(t −a) is equal to zero except when t = a.
+The required result follows from the Theorem discussed earlier, with T = a.
+16.6.3 TRANSFER FUNCTIONS
+In scientiﬁc applications, the solution of an ordinary diﬀerential equation having the form
+ad2x
+dt2 + bdx
+dt + cx = f(t),
+is sometimes called the “response of a system to the function f(t)”.
+The term “system” may, for example, refer to an oscillatory electrical circuit or a mechanical
+vibration.
+It is also customary to refer to f(t) as the “input” and x(t) as the “output” of a system.
+In the work which follows, we shall consider the special case in which x = 0 and dx
+dt = 0 when
+t = 0; that is, we shall assume zero initial conditions.
+Impulse response function and transfer function
+Consider, for the moment, the diﬀerential equation having the form,
+ad2u
+dt2 + bdu
+dt + cu = δ(t).
+Here, we refer to the function, u(t), as the “impulse response function” of the original
+system.
+The Laplace Transform of its diﬀerential equation is given by
+(as2 + bs + c)U(s) = 1.
+4

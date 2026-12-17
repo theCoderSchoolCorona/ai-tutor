@@ -1,0 +1,48 @@
+That is,
+σ2 = 1
+n
+n
+X
+i=1
+x2
+i −2x2 + x2,
+which gives the formula
+σ =
+v
+u
+u
+t1
+n
+ n
+X
+i=1
+x2
+i
+!
+−x2.
+Note:
+In advanced statistical work, the above formulae for standard deviation are used only for
+descriptive problems in which we know every member of a collection of observations.
+For inference problems, it may be shown that the standard deviation of a sample is always
+smaller than that of a total population; and the basic formula used for a sample is
+σ =
+v
+u
+u
+t
+1
+n −1
+n
+X
+i=1
+(xi −x)2.
+18.3.6 OTHER MEASURES OF DISPERSION
+We mention here, brieﬂy, two other measures of dispersion:
+(i) The Range
+This is the diﬀerence between the highest and the smallest members of a collection of values.
+(ii) The Coeﬃcient of Variation
+This is a quantity which expresses the standard deviation as a percentage of the arithmetic
+mean. It is given by the formula
+C.V. = σ
+x × 100.
+4

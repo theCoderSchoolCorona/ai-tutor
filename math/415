@@ -1,0 +1,34 @@
+8.4.2 THE TRIPLE VECTOR PRODUCT
+DEFINITION 2
+If a, b and c are any three vectors, then the expression
+a x (b x c)
+is called the “triple vector product” of a with b and c.
+Notes:
+(i) The triple vector product is clearly a vector quantity.
+(ii) The inclusion of the brackets in a triple vector product is important since it can be shown
+that, in general,
+a x (b x c)̸ = (a x b) x c.
+For example, if the three vectors are considered as position vectors, with the origin as a
+common end-point, then a x (b x c) is perpendicular to both a and b x c, the latter of which
+is already perpendicular to both b and c. It therefore lies in the plane of b and c.
+Consequently, (a x b) x c, which is the same as −c x (a x b), will lie in the plane of a and
+b.
+Hence it will, in general, be diﬀerent from a x (b x c).
+The formula for a triple vector product
+Suppose that
+a = a1i + a2j + a3k,
+b = b1i + b2j + b3k and c = c1i + c2j + c3k.
+Then,
+a x (b x c) = a x
+
+i
+j
+k
+b1
+b2
+b3
+c1
+c2
+c3
+
+4

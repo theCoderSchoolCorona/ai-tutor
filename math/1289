@@ -1,0 +1,35 @@
+In this equation
+x is the mean of the binomial distribution = np;
+σ is the standard deviation of the binomial distribution =
+q
+np(1 −p);
+y is the frequency of occurence of the value, x.
+For example, the histogram for 32 tosses of 4 coins approximates to the following normal
+curve:
+-
+y
+x
+2
+12
+8
+6
+0
+1
+2
+3
+4
+Notes:
+(i) We omit the proof of the Theorem since it is beyond the scope of the present text.
+(ii) The larger the value of n, the better is the level of approximation.
+(iii) The normal curve is symmetrical about the straight line x = x, since the value of y is
+the same at x = x ± h for any number, h.
+(iv) If the relative frequency (or probability) with which the value, x, occurs is denoted by
+P, then P = y/N and the above relationship can be written
+P =
+1
+σ
+√
+2πe−(x−x)2
+2σ2 ,
+the graph of which is called the “normal probability curve”.
+4

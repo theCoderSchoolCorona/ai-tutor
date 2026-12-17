@@ -1,0 +1,72 @@
+Solution
+If y = vx, then dy
+dx = v + x dv
+dx, so that the diﬀerential equation becomes
+(x + vx)
+ 
+v + xdv
+dx
+!
++ (4x −vx) = 0.
+That is,
+(1 + v)
+ 
+v + xdv
+dx
+!
++ (4 −v) = 0
+or
+v + xdv
+dx = v −4
+v + 1.
+On further rearrangement, we obtain
+xdv
+dx = v −4
+v + 1 −v = −4 −v2
+v + 1 ;
+and, on separating the variables,
+Z
+v + 1
+4 + v2 dv = −
+Z
+1
+x dx
+or
+1
+2
+Z
+
+2v
+4 + v2 +
+2
+4 + v2
+
+dv = −
+Z
+1
+x dx.
+Hence,
+1
+2
+
+ln(4 + v2) + tan−1v
+2
+
+= −ln x + C,
+where C is an arbitrary constant.
+Substituting back v = y
+x, gives the general solution
+1
+2
+"
+ln
+ 
+4 + y2
+x2
+!
++ tan−1
+ y
+2x
+#
+= −ln x + C.
+3

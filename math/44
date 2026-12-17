@@ -1,0 +1,102 @@
+(b) Rationalisation of Radical (or Surd) Expressions.
+It is often desirable to eliminate expressions containing radicals from the denominator of a
+quotient. This process is called
+rationalising the denominator.
+The process involves multiplying numerator and denominator of the quotient by the same
+amount - an amount which eliminates the radicals in the denominator (often using the fact
+that the square root of a number multiplied by itself gives just the number;
+i.e. √a.√a = a). We illustrate with examples:
+EXAMPLES
+1. Rationalise the surd form
+5
+4
+√
+3
+Solution
+We simply multiply numerator and denominator by
+√
+3 to give
+5
+4
+√
+3 =
+5
+4
+√
+3 ×
+√
+3
+√
+3 = 5
+√
+3
+12 .
+2. Rationalise the surd form
+3√a
+3√
+b
+Solution
+Here we observe that, if we can convert the denominator into the cube root of bn, where
+n is a whole multiple of 3, then the square root sign will disappear.
+We have
+3√a
+3√
+b =
+3√a
+3√
+b ×
+3√
+b2
+3√
+b2 =
+3√
+ab2
+3√
+b3 =
+3√
+ab2
+b
+.
+If the denominator is of the form √a +
+√
+b, we multiply the numerator and the denom-
+inator by the expression √a −
+√
+b because
+(√a +
+√
+b)(√a −
+√
+b) = a −b.
+3. Rationalise the surd form
+4
+√
+5+
+√
+2.
+Solution
+Multiplying numerator and denominator by
+√
+5 −
+√
+2 gives
+4
+√
+5 +
+√
+2 ×
+√
+5 −
+√
+2
+√
+5 −
+√
+2 = 4
+√
+5 −4
+√
+2
+3
+.
+5

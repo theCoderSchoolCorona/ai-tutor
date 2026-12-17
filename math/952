@@ -1,0 +1,29 @@
+Outline proof of the suﬃcient conditions
+From Taylor’s theorem for two variables,
+f(a+h, b+k)−f(a, b) = hfx(a, b)+kfy(a, b)+1
+2
+
+h2fxx(a, b) + 2hkfxy(a, b) + k2fyy(a, b)
+
++ . . ,
+where h and k are small compared with a and b, fx means ∂f
+∂x, fy means ∂f
+∂y, fxx means ∂2f
+∂x2,
+fyy means ∂2f
+∂y2 and fxy means
+∂2f
+∂x∂y.
+If fx(a, b) = 0 and fy(a, b) = 0, the conditions for a local minimum at the point (a, b, f(a, b))
+will be satisﬁed when the second term on the right-hand side is positive; and the conditions
+for a local maximum at this point are satisﬁed when the second term on the right is negative.
+We assume, here, that later terms of the Taylor series expansion are negligible.
+Also, it may be shown that a quadratic expression of the form
+Lh2 + 2Mhk + Nk2
+is positive when L > 0 or N > 0 and LN −M 2 > 0; but negative when L < 0 or N < 0 and
+LN −M 2 > 0.
+If it happens that LN −M 2 < 0, then it may be shown that the quadratic expression may
+take both positive and negative values.
+Finally, replacing L, M and N by fxx(a, b), fyy(a, b) and fxy(a, b) respectively, the suﬃcient
+conditions for local maxima, local minima and saddle-points follow.
+6

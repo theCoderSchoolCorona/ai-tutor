@@ -1,0 +1,28 @@
+19.7.2 EXERCISES
+1. The probability that a glass ﬁbre will shatter during an experiment is believed to follow
+a Poisson distribution.
+In a certain apparatus, it was found that, on average, 7 glass ﬁbres shattered.
+Determine the probability that, during a single demonstration of the experiment,
+(a) two glass ﬁbres will shatter;
+(b) at least one glass ﬁbre will shatter.
+2. A major airline operates 350 ﬂights per day throughout the world. The probability that
+a ﬂight will be delayed for more than one hour, for any reason, is 0.7%. If more than
+four ﬂights suﬀer such delays in one day, the implications for route organisation and
+crewing become serious. Calling such a day a “bad day”, determine the probabilities
+that
+(a) any particular day is a bad day;
+(b) at most two bad days occur in one week;
+(c) more than 50 bad days occur in a year of 365 days.
+State your answers correct to three signiﬁcant ﬁgures.
+3. It is known that 3% of bolts made by a certain machine are defective. If the bolts
+are packaged in boxes of 50, determine the probability that a given box will contain 4
+defectives.
+4. If 0.04% of cars break down while driving through a certain tunnel, determine the
+probability that at most 2 break down out of 2000 cars entering the tunnel on a given
+day. State your answer correct to three signiﬁcant ﬁgures.
+19.7.3 ANSWERS TO EXERCISES
+1. (a) 2.28 × 10−3; (b) 0.0676
+2. (a) 0.102; (b) 0.128; (c) 0.011
+3. 0.047 using µ = 1.5
+4. 0.952 using µ = 0.8
+5

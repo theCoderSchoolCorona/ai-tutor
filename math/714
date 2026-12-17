@@ -1,0 +1,39 @@
+Solution
+From the ﬁrst example in section 12.9.1,
+In = [xnex]1
+0 −nIn−1 = e −nIn−1.
+Substituting n = 3,
+I3 = e −3I2,
+where
+I2 = e −2I1
+and
+I1 = e −I0.
+But
+I0 =
+Z 1
+0
+ex dx = e −1,
+which leads us to the conclusion that
+I3 = e −3e + 6e −6e + 6 = 6 −2e.
+2. Obtain a reduction formula for the deﬁnite integral
+In =
+Z π
+0
+xn cos x dx
+and, hence, determine I2 and I3.
+Solution
+From the second example in section 12.9.1,
+In =
+h
+xn sin x + nxn−1 cos x
+iπ
+0 −n(n −1)In−2 = −nπn−1 −n(n −1)In−2.
+Substituting n = 2,
+I2 = −2π −2I0,
+where
+I0 =
+Z π
+0
+cos x dx = [sin x]π
+0 = 0.
+4

@@ -1,0 +1,43 @@
+16.8.3 PROPERTIES OF Z-TRANSFORMS
+(a) Linearity
+If {un} and {vn} are sequences of numbers, while A and B are constants, then
+Z{Aun + Bvn} ≡A.Z{un} + B.Z{vn}.
+Proof:
+The left-hand side of the above identity is equivalent to
+∞
+X
+r=0
+(Aur + Bvr)z−r ≡A
+∞
+X
+r=0
+urz−r + B
+∞
+X
+r=0
+vrz−r,
+which, in turn, is equivalent to the right-hand side.
+EXAMPLE
+Z{5.2n −3n} =
+5z
+z −2 −
+3z
+(z −1)2.
+(b) The First Shifting Theorem
+Z{un−1} ≡1
+z.Z{un},
+where {un−1} denotes the sequence whose ﬁrst term, corresponding to n = 0, is taken as
+zero and whose subsequent terms, corresponding to n = 1, 2, 3, 4, . . . ., are the terms
+u0, u1, u3, u4,
+. . . of the original sequence.
+Proof:
+The left-hand side of the above identity is equivalent to
+∞
+X
+r=0
+ur−1z−r ≡u0
+z + u1
+z2 + u2
+z3 + u3
+z4 + . . . .,
+5

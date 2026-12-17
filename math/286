@@ -1,0 +1,40 @@
+5.10.3 THE GRAPHICAL SOLUTION OF QUADRATIC EQUATIONS
+To solve the quadratic equation
+ax2 + bx + c = 0
+by means of a graph, we may plot the graph of the equation y = ax2 + bx + c and determine
+the points at which it crosses the x-axis.
+An alternative method is to plot the graphs of the two equations y = ax2 + bx and y = −c
+in order to determine their points of intersection. This method is convenient since the ﬁrst
+graph has the advantage of passing through the origin.
+EXAMPLE
+By plotting the graph of y = x2 −4x from x = −2 to x = 6, solve the quadratic equations
+(a)
+x2 −4x = 0;
+(b)
+x2 −4x + 2 = 0;
+(c)
+x2 −4x −1 = 0.
+Solution
+A table of values for the graph of y = x2 −4x is
+x
+−2
+−1
+0
+1
+2
+3
+4
+5
+6
+y
+12
+5
+0
+−3
+−2
+−3
+0
+5
+12
+For parts (b) and (c), we shall also need the graphs of y = −2 and y = 1.
+3

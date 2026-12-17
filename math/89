@@ -1,0 +1,33 @@
+EXAMPLES
+1. Factorise the cubic expression
+x3 + 3x2 −x −3.
+Solution
+By trial and error, the cubic expression has the value zero when x = 1 so that (x −1)
+is a factor.
+Dividing the given cubic expression (called the “dividend”) by (x −1) (called the
+“divisor”), we have the following scheme:
+x2 + 4x + 3
+x −1)x3 + 3x2 −x −3
+x3 −x2
+4x2 −x −3
+4x2 −4x
+3x −3
+3x −3
+0
+Note:
+At each stage, using positive powers of x or constants only, we examine what the highest
+power of x in the divisor would have to be multiplied by in order to give the highest
+power of x in the dividend. The results are written in the top line as the “quotient”
+so that, on multiplying down, we can subtract to ﬁnd each “remainder”.
+The process stops when, to continue would need negative powers of x; the ﬁnal remain-
+der will be zero when the divisor is a factor of the original expression.
+We conclude here that
+x3 + 3x2 −x −3 ≡(x −1)(x2 + 4x + 3).
+Further factorisation leads to the complete result,
+x3 + 3x2 −x −3 ≡(x −1)(x + 1)(x + 3).
+2. Solve, completely, the cubic equation
+x3 + 4x2 + 4x + 1 = 0.
+Solution
+By trial and error, one solution is x = −1 so that (x + 1) is a factor of the left hand
+side.
+5

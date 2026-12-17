@@ -1,0 +1,53 @@
+(b) For an arc whose equation is
+x = g(y),
+contained between y = c and y = d, we may reverse the roles of x and y in section 13.6.2 so
+that the ﬁrst moment of the arc about the x-axis is given by
+Z d
+c
+y
+v
+u
+u
+t1 +
+ dx
+dy
+!2
+dy.
+-
+6
+δy
+c
+d
+x
+y
+O
+δs
+δx
+rr
+R
+S
+Note:
+If the curve is given parametrically by
+x = x(t),
+y = y(t),
+then, using the same principles as in Unit 13.4, we may conclude that the ﬁrst moment of
+the arc about the x-axis is given by
+±
+Z t2
+t1
+y
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+according as dy
+dt is positive or negative and where t = t1 when y = c and t = t2 when y = d.
+4

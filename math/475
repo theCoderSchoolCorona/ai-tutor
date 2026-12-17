@@ -1,0 +1,68 @@
+Secondly, we try to arrange that the ﬁrst element in the ﬁrst column of this arrangement
+is 1; and this can be carried out by subtracting the second row from the ﬁrst row.
+(Instruction: R1 →R1 −R2).
+
+1
+2
+...
+1
+−1
+2
+5
+...
+0
+1
+
+.
+Thirdly, we try to convert the ﬁrst column of the display into the ﬁrst column of the
+identity matrix; and this can be carried out by subtracting twice the ﬁrst row from the
+second row.
+(Instruction: R2 →R2 −2R1).
+
+1
+2
+...
+1
+−1
+0
+1
+...
+−2
+3
+
+.
+Lastly, we try to convert the second column of the display into the second column of
+the identity matrix: and this can be carried out by subtracting twice the second row
+from the ﬁrst row.
+(Instruction: R1 →R1 −2R2).
+
+1
+0
+...
+5
+−7
+0
+1
+...
+−2
+3
+
+.
+The inverse matrix is therefore
+ 5
+−7
+−2
+3
+
+,
+as we would have obtained by the cofactor method.
+Notes:
+(i) The technique used for a 2 × 2 matrix applies to square matrices of all orders with
+appropriate modiﬁcations.
+(ii) The idea of the method is to obtain, in chronological order, the columns of the
+identity matrix from the columns of the given matrix. We do this by using elementary
+row operations to convert each diagonal element in the given matrix to 1 and then using
+multiples of 1 to reduce the remaining elements in the same column to zero.
+(iii) Once any row has been used to reduce elements to zero, that row must not be used
+again as the operator; otherwise the zeros obtained may change to other values.
+3

@@ -1,0 +1,36 @@
+Notes:
+(i) The parametric equations of this circle with reference to the temporary new axes through
+the point (h, k) would be
+X = a cos θ,
+Y = a sin θ.
+Hence, the parametric equations of the circle with reference to the original axes are
+x = h + a cos θ,
+y = k + a sin θ.
+(ii) If the equation of a circle is encountered in the form
+(x −h)2 + (y −k)2 = a2,
+it is very easy to identify the centre, (h, k) and the radius, a. If the equation is encountered
+in its expanded form, the best way to identify the centre and radius is to complete the
+square in the x and y terms in order to return to the ﬁrst form.
+EXAMPLES
+1. Determine the co-ordinates of the centre and the value of the radius of the circle whose
+equation is
+x2 + y2 + 4x + 6y + 4 = 0.
+Solution
+Completing the square in the x terms,
+x2 + 4x ≡(x + 2)2 −4.
+Completing the square in the y terms,
+y2 + 6y ≡(y + 3)2 −9.
+The equation of the circle therefore becomes
+(x + 2)2 + (y + 3)2 = 9.
+Hence the centre is the point (−2, −3) and the radius is 3.
+2. Determine the co-ordinates of the centre and the value of the radius of the circle whose
+equation is
+5x2 + 5y2 −10x + 15y + 1 = 0.
+Solution
+Here it is best to divide throughout by the coeﬃcient of the x2 and y2 terms, even if
+some of the new coeﬃcients become fractions. We obtain
+x2 + y2 −2x + 3y + 1
+5 = 0.
+Completing the square in the x terms,
+x2 −2x ≡(x −1)2 −1.
+3

@@ -1,0 +1,35 @@
+16.5.3 PULSE FUNCTIONS
+If a < b, a “rectangular pulse”, P(t), of duration, b −a, and magnitude, k, is deﬁned by
+the statements,
+P(t) =
+ k
+for a < t < b;
+0
+for t < a or t > b.
+-
+6
+P(t)
+t
+k
+a
+b
+O
+We can show that, in terms of Heaviside functions, the above pulse may be represented by
+P(t) ≡k[H(t −a) −H(t −b)].
+Proof:
+(i) If t < a, then H(t −a) = 0 and H(t −b) = 0. Hence, the above right-hand side = 0.
+(ii) If t > b, then H(t −a) = 1 and H(t −b) = 1. Hence, the above right-hand side = 0.
+(iii) If a < t < b, then H(t−a) = 1 and H(t−b) = 0. Hence, the above right-hand side = k.
+EXAMPLE
+Determine the Laplace Transform of a pulse, P(t), of duration, b −a, having magnitude, k.
+Solution
+L[P(t)] = k
+"e−sa
+s
+−e−sb
+s
+#
+= k.e−sa −e−sb
+s
+.
+3

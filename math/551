@@ -1,0 +1,43 @@
+This process is represented by
+lim
+δx→0
+δy
+δx
+and it forms the basis of our main discussion on diﬀerential calculus which now follows.
+10.2.4 DERIVATIVES
+(a) The Deﬁnition of a Derivative
+In the functional relationship
+y = f(x)
+the “derivative of y with respect to x” at any point (x, y) on the graph of the function
+is deﬁned to be the instantaneous rate of increase of y with respect to x at that point.
+Assuming that a small increase of δx in x gives rise to a corresponding increase (positive or
+negative) of δy in y, the derivative will be given by
+lim
+δx→0
+δy
+δx = lim
+δx→0
+f(x + δx) −f(x)
+δx
+.
+This limiting value is usually denoted by one of the three symbols
+dy
+dx,
+f ′(x) or
+d
+dx[f(x)].
+Notes:
+(i) In the third of these notations, the symbol
+d
+dx is called a “diﬀerential operator”; it
+cannot exist on its own, but needs to be operating on some function of x. In fact, the ﬁrst
+alternative notation is really this diﬀerential operator operating on y, which we certainly
+know to be a function of x.
+(ii) The second and third alternative notations are normally used when the derivative of a
+function of x is being considered without reference to a second variable, y.
+(iii) The derivative of a constant function must be zero since the rate of change of something
+which never changes is obviously zero.
+(iv) Geometrically, the derivative represents the gradient of the tangent at the point
+(x, y) to the curve whose equation is
+y = f(x).
+4

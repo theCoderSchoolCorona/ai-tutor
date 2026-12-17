@@ -1,0 +1,110 @@
+EXAMPLES
+1. Evaluate the determinant
+∆=
+
+−3
+2
+7
+0
+4
+−2
+5
+−1
+3
+
+.
+Solution
+∆= −3
+
+4
+−2
+−1
+3
+ −2
+
+0
+−2
+5
+3
+ + 7
+
+0
+4
+5
+−1
+ .
+That is,
+∆= −3(12 −2) −2(0 + 10) + 7(0 −20) = −190.
+2. Show that the simultaneous linear equations
+3x −y + 2
+=
+0,
+2x + 5y −1
+=
+0,
+5x + 4y + 1
+=
+0
+are consistent (assuming that any two of the three have a common solution), and obtain
+the common solution.
+Solution
+The condition for consistency is that the determinant of coeﬃcients and constants must
+be zero. We have
+
+3
+−1
+2
+2
+5
+−1
+5
+4
+1
+
+= 3
+
+5
+−1
+4
+1
+ −(−1)
+
+2
+−1
+5
+1
+ + 2
+
+2
+5
+5
+4
+
+= 3(5 + 4) + (2 + 5) + 2(8 −25) = 27 + 7 −34 = 0.
+Thus, the equations are consistent and, to obtain their common solution, we may solve
+(say) the ﬁrst two as follows:
+x
+
+−1
+2
+5
+−1
+
+=
+−y
+
+3
+2
+2
+−1
+
+=
+1
+
+3
+−1
+2
+5
+
+.
+3

@@ -1,0 +1,55 @@
+However, suppose that the coeﬃcient of x in the second equation is altered to 1.000, which
+is a mere 0.1%. Then the equations have no solution at all since x + y cannot be equal to 1
+and 2 at the same time.
+Secondly, suppose that the coeﬃcient of x in the second equation is altered to 0.999 which
+is still only a 0.2% alteration.
+The solutions obtained are now x = −1000, y = 1001 and so a change of about 200% has
+occurred in original values of x and y.
+1.7.4 EXERCISES
+1. Solve, for x and y, the following pairs of simultaneous linear equations:
+(a)
+x −2y
+=
+5,
+3x + y
+=
+1;
+(b)
+2x + 3y
+=
+42,
+5x −y
+=
+20.
+2. Solve, for x, y and z, the following sets of simultaneous equations:
+(a)
+x + y + z
+=
+0,
+2x −y −3z
+=
+4,
+3x + 3y
+=
+7;
+(b)
+x + y −10
+=
+0,
+y + z −3
+=
+0,
+x + z + 1
+=
+0;
+(c)
+2x −y −z
+=
+6,
+x + 3y + 2z
+=
+1,
+3x −y −5z
+=
+1;
+5

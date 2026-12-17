@@ -1,0 +1,57 @@
+UNIT 9.9 - MATRICES 9
+MODAL AND SPECTRAL MATRICES
+9.9.1 ASSUMPTIONS AND DEFINITIONS
+For convenience, we shall make, here, the following assumptions:
+(a) The n eigenvalues, λ1, λ2, λ3, . . . , λn, of an n × n matrix, A, are arranged in order of
+decreasing value.
+(b) Corresponding to λ1, λ2, λ3, . . . , λn, respectively, A possesses a full set of eigenvectors
+X1, X2, X3, . . . , Xn, which are linearly independent.
+If two eigenvalues coincide, the order of writing down the corresponding pair of eigenvectors
+will be immaterial.
+DEFINITION 1
+The square matrix obtained by using as its columns any set of linearly independent eigen-
+vectors of a matrix A is called a “modal matrix” of A, and may be denoted by M.
+Notes:
+(i) There are inﬁnitely many modal matrices for a given matrix, A, since any multiple of an
+eigenvector is also an eigenvector.
+(ii) It is sometimes convenient to use a set of normalised eigenvectors.
+When using normalised eigenvectors, the modal matrix may be denoted by N and, for an n×n
+matrix, A, there are 2n possibilities for N since each of the n columns has two possibilities.
+DEFINITION 2
+If λ1, λ2, λ3, . . . , λn are the eigenvalues of an n × n matrix, A, then the diagonal matrix,
+
+
+λ1
+0
+0
+.
+.
+0
+0
+λ2
+0
+.
+.
+0
+0
+0
+λ3
+.
+.
+0
+.
+.
+.
+.
+.
+.
+0
+0
+0
+.
+.
+λn
+
+
+is called the “spectral matrix” of A, and may be denoted by S.
+1

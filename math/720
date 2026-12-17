@@ -1,0 +1,53 @@
+EXAMPLE
+Determine the indeﬁnite integral
+Z
+sin6x dx.
+Solution
+I6 = 1
+6
+h
+−sin5x cos x + 5I4
+i
+,
+where
+I4 = 1
+4
+h
+−sin3x cos x + 3I2
+i
+,
+I2 = 1
+2 [−sin x cos x + I0]
+and
+I0 =
+Z
+dx = x + constant.
+Hence,
+I2 = 1
+2 [−sin x cos x + x + constant] ;
+I4 = 1
+4
+
+−sin3x cos x −3
+2 sin x cos x + 3
+2x + constant
+
+;
+I6 = 1
+6
+
+−sin5x cos x −5
+4sin3x cos x −15
+8 sin x cos x + 15
+8 x + constant
+
+.
+Thus,
+Z
+sin6x dx = −1
+6sin5x cos x −5
+24sin3x cos x −5
+16 sin x cos x + 5x
+16 + C,
+where C is an arbitrary constant.
+2

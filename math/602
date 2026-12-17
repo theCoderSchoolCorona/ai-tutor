@@ -1,0 +1,43 @@
+(a)
+dy
+dx = tan θ
+2;
+(b)
+d2y
+dx2 =
+1
+12 sin θ
+2cos3 θ
+2
+.
+5. If y = 3e2x cos(2x −3), verify that
+d2y
+dx2 −4dy
+dx + 8y = 0.
+10.8.3 ANSWERS TO EXERCISES
+1. (a)
+d2y
+dx2 = 12x2 −14;
+(b)
+d2y
+dx2 = 810(3x −2)8;
+(c)
+d2y
+dx2 = e4x h
+16x2 + 16x + 2
+i
+;
+(d)
+d2y
+dx2 = −
+4
+(x + 13.
+2.
+−9
+√
+2.
+3.
+3
+4 and −25
+64.
+4

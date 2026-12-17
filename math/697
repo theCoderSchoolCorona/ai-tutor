@@ -1,0 +1,42 @@
+UNIT 12.7 - INTEGRATION 7 - FURTHER TRIGONOMETRIC FUNCTIONS
+12.7.1 PRODUCTS OF SINES AND COSINES
+In order to integrate the product of a sine and a cosine, or two cosines, or two sines, we may
+use one of the following trigonometric identities:
+sinAcosB ≡1
+2 [sin(A + B) + sin(A −B)] ;
+cosAsinB ≡1
+2 [sin(A + B) −sin(A −B)] ;
+cosAcosB ≡1
+2 [cos(A + B) + cos(A −B)] ;
+sinAsinB ≡1
+2 [cos(A −B) −cos(A + B)] .
+EXAMPLES
+1. Determine the indeﬁnite integral
+Z
+sin 2x cos 5x dx.
+Solution
+Z
+sin 2x cos 5x dx = 1
+2
+Z
+[sin 7x −sin 3x] dx
+= −cos 7x
+14
++ cos 3x
+6
++ C.
+2. Determine the indeﬁnite integral
+Z
+sin 3x sin x dx.
+Solution
+Z
+sin 3x sin x dx = 1
+2
+Z
+[cos 2x −cos 4x] dx
+= sin 2x
+4
+−sin 4x
+8
++ C.
+1

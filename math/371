@@ -1,0 +1,47 @@
+7.3.2 ROW AND COLUMN OPERATIONS ON DETERMINANTS
+INTRODUCTION
+Certain types of problem in scientiﬁc work can involve determinants for which some or all of
+the elements are variable quantities rather than ﬁxed numerical quantities. In these cases,
+the methods so far encountered for expanding a determinant may not be appropriate.
+Described below is a set of standard properties for determinants of any order but, where
+necessary, they will be explained using either 3 × 3 determinants or 2 × 2 determinants.
+STANDARD PROPERTIES OF DETERMINANTS
+In this section, the methods of expanding a determinant by any row or any column will be
+useful to have in mind.
+1. If all of the elements in a row or a column have the value zero, then the value of the
+determinant is equal to zero.
+Proof:
+We simply expand the determinant by the row or column of zeros.
+2. If all but one of the elements in a row or column are equal to zero, then the value of
+the determinant is the product of the non-zero element in that row or column with its
+cofactor.
+Proof:
+We simply expand the determinant by the row or column containing the single non-
+zero element; and we also notice that the determinant is eﬀectively equivalent to a
+determinant of one order lower.
+For example,
+
+5
+1
+0
+−2
+4
+3
+6
+8
+0
+
+= −3
+
+5
+1
+6
+8
+ = −3(40 −6) = −102.
+3. If a determinant contains two identical rows or two identical columns, then the value of
+the determinant is zero.
+Proof:
+If we expand the determinant by a row or column other than the two identical ones, it
+will turn out that all of the cofactors have value zero.
+For example,
+3

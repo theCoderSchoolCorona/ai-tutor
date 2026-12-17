@@ -1,0 +1,45 @@
+Indexing language...
+Indexing health...
+Indexing math...
+Indexing science...
+Indexing ela...
+Indexing history...
+Library: language 651, health 76, math 1268, science 311, ela 83, history 321 (2710 pages)
+Clara is at http://127.0.0.1:8766
+> can i have a banana
+  sources: language/french/65, ela/27, language/french/564
+> name
+  sources: language/french/65, ela/27, language/french/564
+> what is your name
+  sources: ela/24, language/french/310, language/french/437
+> This is an Essay
+By a Student
+Not An AI
+
+
+
+	Hi my AI is called Clara and is a tutor.
+help me write plaese
+  sources: ela/67, health/72, science/337
+> you
+  sources: ela/67, health/72, science/337
+> my topic is you
+  sources: ela/50, ela/30, language/french/129
+> being an AI
+  sources: ela/50, ela/30, language/french/129
+> about being an AI tutor made by children
+  sources: (none)
+> give me citations for all of the textbooks you have
+  sources: ela/77, ela/76, ela/48
+> give me the url for all of the textbooks you have
+  sources: language/french/124, ela/77, ela/76
+> give me the firstpage for all of the books
+  sources: health/44, ela/78, history/162
+> history
+  sources: history/162, history/42, history/6
+> book
+  sources: history/16, science/6, ela/76
+> the history book
+  sources: history/16, science/6, ela/76
+> plwease
+  sources: history/16, science/6, ela/76

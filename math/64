@@ -1,0 +1,30 @@
+we observe that 2 is the product of 2 and 1 only, while 12 is the product of either 12 and
+1, 6 and 2 or 4 and 3. All terms of the quadratic expression are positive and hence we
+may try (2x+1)(x+12), (2x+12)(x+1), (2x+6)(x+2), (2x+2)(x+6), (2x+4)(x+3)
+and (2x + 3)(x + 4) . Only the last of these is correct and so
+2x2 + 11x + 12 ≡(2x + 3)(x + 4).
+2. To factorise the expression
+6x2 + 7x −3,
+we observe that 6 is the product of either 6 and 1 or 3 and 2 while 3 is the product
+of 3 and 1 only. A negative constant term implies that, in the ﬁnal result, its two
+factors must have opposite signs. Hence we may try (6x + 3)(x −1), (6x −3)(x + 1),
+(6x + 1)(x −3), (6x −1)(x + 3), (3x + 3)(2x −1), (3x −3)(2x + 1), (3x + 1)(2x −3)
+and (3x −1)(2x + 3). Again, only the last of these is correct and so
+6x2 + 7x −3 ≡(3x −1)(2x + 3).
+Note:
+The more factors there are in the coeﬃcients considered, the more possibilities there are to
+try of the ﬁnal factorisation.
+1.5.3 COMPLETING THE SQUARE IN A QUADRATIC EXPRESSION
+The following work is based on the standard expansions
+(x + a)2 ≡x2 + 2ax + a2
+and
+(x −a)2 ≡x2 −2ax + a2.
+Both of these last expressions are called “complete squares” (or “perfect squares”) in
+which we observe that one half of the coeﬃcient of x, when multiplied by itself, gives the
+constant term. That is
+(1
+2 × 2a)2 = a2.
+ILLUSTRATIONS
+1.
+x2 + 6x + 9 ≡(x + 3)2.
+5

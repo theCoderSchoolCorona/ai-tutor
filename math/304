@@ -1,0 +1,37 @@
+However, if we assume that the diﬀerential equation represents a genuine scientiﬁc problem
+with a genuine scientiﬁc solution, we cannot simply dismiss the result obtained from the
+quadratic formula.
+The diﬃculty seems to be, not so much with the −16 but with the minus sign in front of the
+16. We shall therefore write the solutions in the form
+6 ± 4√−1
+2
+= 3 ± 2
+√
+−1.
+Notes:
+(i) The symbol √−1 will be regarded as an “imaginary” number.
+(ii) In mathematical work, √−1 is normally denoted by i but, in scientiﬁc work it is denoted
+by j in order to avoid confusion with other quantities (eg. electric current) which could be
+denoted by the same symbol.
+(iii) Whenever the imaginary quantity j = √−1 occurs in the solutions of a quadratic
+equation, those solutions will always be of the form a + bj (or a + jb), where a and b are
+ordinary numbers of elementary arithmetic.
+DEFINITIONS
+1. The term “complex number” is used to denote any expression of the form a + bj or
+a + jb where a and b are ordinary numbers of elementary arithmetic (including zero)
+and j denotes the imaginary number √−1; i.e. j2 = −1.
+2. If the value a happens to be zero, then the complex number a + bj or a + jb is called
+“purely imaginary” and is written bj or jb.
+3. If the value b happens to be zero, then the complex number a + bj or a + jb is deﬁned
+to be the same as the number a and is called “real”. That is a + j0 = a + 0j = a.
+4. For the complex number a + bj or a + jb, the value a is called the “real part” and the
+value b is called the “imaginary part”. Notice that the imaginary part is b and not
+jb.
+5. The complex numbers a ± bj are said to form a pair of “complex conjugates” and
+similarly a ± jb form a pair of complex conjugates.
+Alternatively, we may say, for
+instance, that a −jb is the complex conjugate of a + jb and a + jb is the complex
+conjugate of a −jb.
+Note:
+In some work on complex numbers, especially where many complex numbers may be under
+2

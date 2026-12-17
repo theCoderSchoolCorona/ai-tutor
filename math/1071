@@ -1,0 +1,36 @@
+UNIT 16.2 - LAPLACE TRANSFORMS 2
+INVERSE LAPLACE TRANSFORMS
+In order to solve diﬀerential equations, we now examine how to determine a function of the
+variable, t, whose Laplace Transform is already known.
+16.2.1 THE DEFINITION OF AN INVERSE LAPLACE TRANSFORMS
+A function of t, whose Laplace Transform is the given expression, F(s), is called the “Inverse
+Laplace Transform” of f(t) and may be denoted by the symbol
+L−1[F(s)].
+Notes:
+(i) Since two functions which coincide for t > 0 will have the same Laplace Transform, we
+can determine the Inverse Laplace Transform of F(s) only for positive values of t.
+(ii) Inverse Laplace Transforms are linear since
+L−1 [AF(s) + BG(s)]
+is a function of t whose Laplace Transform is
+AF(s) + BG(s);
+and, by the linearity of Laplace Transforms, discussed in Unit 16.1, such a function is
+AL−1[F(s)] + BL−1[G(s)].
+16.2.2 METHODS OF DETERMINING AN INVERSE LAPLACE
+TRANSFORM
+The type of diﬀerential equation to be encountered in simple practical problems usually
+lead to Laplace Transforms which are “rational functions of s”. We shall restrict the
+discussion to such cases, as illustrated in the following examples, where the table of standard
+Laplace Transforms is used whenever possible. The partial fractions are discussed in detail,
+but other, shorter, methods may be used if known (for example, the “Cover-up Rule” and
+“Keily’s Method”; see Unit 1.9)
+EXAMPLES
+1. Determine the Inverse Laplace Transform of
+F(s) = 3
+s3 +
+4
+s −2.
+Solution
+f(t) = 3
+2t2 + 4e2t
+t > 0
+1

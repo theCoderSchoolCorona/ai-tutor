@@ -1,0 +1,35 @@
+f[g(x)],
+whatever the functions f(x) and g(x) happen to be. All we need to do is to write
+y = f(u) where u = g(x),
+then apply the formula.
+EXAMPLES
+1. Determine an expression for dy
+dx in the case when
+y = (x2 + 7x −3)4.
+Solution
+Letting y = u4 where u = x2 + 7x −3, we have
+dy
+dx = dy
+du.du
+dx = 4u3.(2x + 7)
+= 4(x2 + 7x −3)3(2x + 7).
+2. Determine an expression for dy
+dx in the case when
+y = ln(x2 −3x + 1).
+Solution
+Letting y = ln u where u = x2 −3x + 1, we have
+dy
+dx = dy
+du.du
+dx = 1
+u.(2x −3) =
+2x −3
+x2 −3x + 1.
+3. Determine the value of dy
+dx at x = 1 in the case when
+y = 2 sin(5x2 −1) + 19x.
+Solution
+Consider, ﬁrst, the function 2 sin(5x2 −1) which we shall call z.
+Its derivative is dz
+dx, where z = 2 sin(5x2 −1).
+5

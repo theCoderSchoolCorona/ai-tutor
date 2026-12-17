@@ -1,0 +1,54 @@
+2. Evaluate dy
+dx at x = −1 in the case when
+y = (x2 −8) ln(2x + 3).
+Solution
+dy
+dx = (x2 −8).
+1
+2x + 3.2 + ln(2x + 3).2x = 2
+"x2 −8
+2x + 3 + x ln(2x + 3)
+#
+.
+When x = −1, this has value −14 since ln 1 = 0.
+10.4.2 QUOTIENTS
+Suppose, this time, that
+y = u(x)
+v(x).
+Then, we may write
+y = u(x).[v(x)]−1
+in order to use the rule already known for products.
+We obtain
+dy
+dx = u.(−1)[v]−2.dv
+dx + v−1.du
+dx,
+which can be rewritten as
+d
+dx
+u
+v
+
+= v du
+dx −u dv
+dx
+v2
+.
+EXAMPLES
+1. Using the formula for the derivative of a quotient, show that the derivative with respect
+to x of the function tan x is the function sec2x.
+Solution
+d
+dx[tan x] = d
+dx
+ sin x
+cos x
+
+= (cos x).(cos x) −(sin x).(−sin x)
+cos2x
+= cos2x + sin2x
+cos2x
+=
+1
+cos2x = sec2x.
+2

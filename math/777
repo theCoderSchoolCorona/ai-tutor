@@ -1,0 +1,42 @@
+2. Determine the ﬁrst moment about the y-axis of the semi-circular region, bounded in
+the ﬁrst and fourth quadrants by the y-axis and the circle whose equation is
+x2 + y2 = a2.
+Solution
+- x
+6
+y
+O
+
+
+
+
+a
+Since there will be equal contributions from the upper and lower halves of the region,
+the ﬁrst moment about the y-axis is given by
+2
+Z a
+0
+x
+√
+a2 −x2 dx =
+
+−2
+3(a2 −x2)
+3
+2
+a
+0 = 2
+3a3.
+Note:
+Although ﬁrst moments about the x-axis will be discussed mainly in the next section
+of this Unit, we note that the symmetry of the above region shows that its ﬁrst mo-
+ment about the x-axis would be zero; this is because, for each y(xδy), there will be
+a corresponding −y(xδy) in calculating the ﬁrst moments of the strips parallel to the
+x-axis.
+13.7.3 FIRST MOMENT OF AN AREA ABOUT THE X-AXIS
+In the ﬁrst example of the previous section, a formula was established for the ﬁrst moment
+of a rectangular region about one of its sides. This result may now be used to determine the
+ﬁrst moment about the x-axis of a region enclosed in the ﬁrst quadrant by the x-axis, the
+lines x = a, x = b and the curve whose equation is
+y = f(x).
+4

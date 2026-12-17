@@ -1,0 +1,20 @@
+6
+y
+- x
+O
+Similarly, for a rectangular hyperbola with centre at the point (h, k) and asymptotes used
+as the axes of reference, the equation will be (x −h)(y −k) = C.
+6
+y
+- x
+O
+(h, k)
+Note:
+A suitable pair of parametric equations for the rectangular hyperbola (x−h)(y −k) = C are
+x = t + h,
+y = k + C
+t .
+EXAMPLES
+1. Determine the centre of the rectangular hyperbola whose equation is
+7x −3y + xy −31 = 0.
+5

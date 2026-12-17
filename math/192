@@ -1,0 +1,42 @@
+3.5.2 AMPLITUDE, WAVE-LENGTH, FREQUENCY AND PHASE ANGLE
+In the scientiﬁc applications of Mathematics, importance is attached to trigonometric func-
+tions of the form
+A sin(ωt + α) and A cos(ωt + α),
+where A, ω and α are constants and t is usually a time variable.
+It is useful to note, from trigonometric identities, that the expanded forms of the above two
+functions are given by
+A sin(ωt + α) ≡A sin ωt cos α + A cos ωt sin α
+and
+A cos(ωt + α) ≡A cos ωt cos α −A sin ωt sin α.
+(a) The Amplitude
+In view of the fact that the sine and the cosine of any angle always lies within the closed in-
+terval from −1 to +1 inclusive, the constant, A, represents the maximum value (numerically)
+which can be attained by each of the above trigonometric functions.
+A is called the “amplitude” of each of the functions.
+(b) The Wave Length (Or Period)
+If the value, t, increases or decreases by a whole multiple of 2π
+ω , then the value, (ωt + α),
+increases or decreases by a whole multiple of 2π; and, hence, the functions remain unchanged
+in value.
+A graph, against t, of either A sin(ωt + α) or A cos(ωt + α) would be repeated in shape at
+regular intervals of length 2π
+ω .
+The repeated shape of the graph is called the “wave proﬁle” and 2π
+ω is called the
+“wave-length”, or “period” of each of the functions.
+(c) The Frequency
+If t is indeed a time variable, then the wave length (or period) represents the time taken to
+complete a single wave-proﬁle. Consequently, the number of wave-proﬁles completed in one
+unit of time is given by
+ω
+2π.
+ω
+2π is called the “frequency” of each of the functions.
+Note:
+The constant ω itself is called the “angular frequency”; it represents the change in the
+quantity (ωt + α) for every unit of change in the value of t.
+(d) The Phase Angle
+The constant, α, aﬀects the starting value, at t = 0, of the trigonometric functions
+A sin(ωt+α) and A cos(ωt+α). Each of these is said to be “out of phase”, by an amount,
+α, with the trigonometric functions A sin ωt and A cos ωt respectively.
+4

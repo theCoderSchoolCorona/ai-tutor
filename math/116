@@ -1,0 +1,37 @@
+which is simply n times the average of the ﬁrst and last terms.
+EXAMPLES
+1. Determine the sum of the natural numbers from 1 to 100.
+Solution
+The sum is given by
+100
+2
+× [1 + 100] = 5050.
+2. How many terms of the arithmetic series
+10 + 12 + 14 + ...
+must be taken so that the sum of the series is 252 ?
+Solution
+The ﬁrst term is clearly 10 and the common diﬀerence is 2.
+Hence, letting n be the number of terms, we require that
+252 = n
+2[20 + (n −1) × 2].
+That is,
+252 = n
+2[2n + 18] = n(n + 9).
+By trial and error, n = 12 will balance this equation; but it is more conclusive to obtain
+n as the solution to the quadratic equation
+n2 + 9n −252 = 0
+or
+(n −12)(n + 21) = 0,
+which gives n = 12 only, since the negative value n = −21 may be ignored.
+3. A contractor agrees to sink a well 250 metres deep at a cost of £2.70 for the ﬁrst metre,
+£2.85 for the second metre and an extra 15p for each additional metre. Find the cost
+of the last metre and the total cost.
+Solution
+In this problem we are dealing with an arithmetic series of 250 terms whose ﬁrst term
+is 2.70 and whose common diﬀerence is 0.15. The cost of the last metre is the 250-th
+term of the series and therefore
+£[2.70 + 249 × 0.15] = £40.05
+The total cost will be
+£ 250
+2 × [2.70 + 40.05] = £5343.75
+3

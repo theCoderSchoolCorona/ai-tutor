@@ -1,0 +1,38 @@
+The sequence of successive results is:
+y0 = 1, x0 = 1, z0 = 1,
+y1 = 0.43, x1 = 1.51, z1 = 2.96,
+y2 = 0.63, x2 = 1.08, z2 = 2.71,
+y3 = 0.66, x3 = 1.13, z3 = 2.73
+Once more, to the nearest whole number, the solutions are x = 1, y = 1, z = 3.
+17.5.4 EXERCISES
+1. Setting x0 = y0 = z0 = 1 and working to three places of decimals, complete four
+iterations of
+(a) The Gauss-Jacobi method
+and
+(b) The Gauss-Seidel method
+for the system of simultaneous linear equations
+7x −y + z
+=
+7.3,
+2x −8y −z
+=
+−6.4,
+x + 2y + 9z
+=
+13.6
+To how many decimal places are your results accurate ?
+2. Rearrange the following equations to form a diagonally dominant system and perform
+the ﬁrst four iterations of the Gauss-Seidel method, setting x0 = 1, y0 = 1 and z0 = 1
+and working to two places of decimals:
+x + 5y −z
+=
+8,
+−9x + 3y + 2z
+=
+3,
+x + 2y + 7z
+=
+26.
+Estimate the accuracy of your results and suggest the exact solutions (checking that
+they are valid).
+6

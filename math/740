@@ -1,0 +1,32 @@
+UNIT 13.3 - INTEGRATION APLICATIONS 3
+VOLUMES OF REVOLUTION
+13.3.1 VOLUMES OF REVOLUTION ABOUT THE X-AXIS
+Suppose that the area between a curve whose equation is
+y = f(x)
+and the x-axis, from x = a to x = b, lies wholly above the x-axis; suppose, also, that this
+area is rotated through 2π radians about the x-axis. Then a solid ﬁgure is obtained whose
+volume may be determined as an application of deﬁnite integration.
+-
+6
+δx
+a
+b
+x
+y
+O
+When a narrow strip of width, δx, and height, y, is rotated through 2π radians about the
+x-axis, we obtain a disc whose volume, δV , is given approximately by
+δV ≃πy2δx.
+Thus, the total volume, V , obtained is given by
+V = lim
+δx→0
+x=b
+X
+x=a
+πy2δx.
+That is,
+V =
+Z b
+a
+πy2 dx.
+1

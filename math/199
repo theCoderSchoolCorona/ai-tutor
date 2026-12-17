@@ -1,0 +1,20 @@
+(ii) In terms of exponentials, it is easily shown that
+tanh x ≡ex −e−x
+ex + e−x ≡e2x −1
+e2x + 1.
+(d) Other Hyperbolic Functions
+Other, less commonly used, hyperbolic functions are deﬁned as follows:
+(i) Hyperbolic secant, pronounced “shek”, is deﬁned by
+sechx ≡
+1
+cosh x.
+(ii) Hyperbolic cosecant, pronounced “coshek” is deﬁned by
+cosechx ≡
+1
+sinh x.
+(iii) Hyperbolic cotangent, pronounced “coth” is deﬁned by
+cothx ≡
+1
+tanh x ≡cosh x
+sinh x .
+2

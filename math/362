@@ -1,0 +1,57 @@
+(a1b2c3 + b1c2a3 + c1a2b3) −(a3b2c1 + b2c3a1 + c3a2b1);
+and it may be shown that these are exactly the same terms as those obtained by the original
+formula.
+This “Rule of Sarrus” makes it possible to evaluate a third order determinant with an
+electronic calculator, almost without putting pen to paper, provided the calculator memory
+is used to store, then recall, the various products.
+EXAMPLE
+
+−3
+2
+7
+0
+4
+−2
+5
+−1
+3
+
+=
+
+−3
+2
+7
+0
+4
+−2
+5
+−1
+3
+
+−3
+2
+0
+4
+5
+−1
+= ([−3].4.3 + 2.[−2].5 + 7.0.[−1]) −(5.4.7 + [−1].[−2].[−3] + 3.0.2)
+= (−36 −20 + 0) −(140 −6 + 0) = −56 −134 = −190
+as in a previous example.
+7.2.4 CRAMER’S RULE FOR THREE SIMULTANEOUS LINEAR
+EQUATIONS IN THREE UNKNOWNS
+In the same way that, under certain conditions, two simultaneous linear equations may be
+solved by determinants of the second order, it is possible to show that, under certain condi-
+tions, three simultaneous linear equations in three unknowns may be solved by determinants
+of the third order.
+The proof of this result will not be included here , but we state it for reference.
+The simultaneous linear equations
+a1x + b1y + c1z + d1
+=
+0,
+a2x + b2y + c2z + d2
+=
+0,
+a3x + b3y + c3z + d3
+=
+0,
+5

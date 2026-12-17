@@ -1,0 +1,68 @@
+UNIT 13.14 - INTEGRATION APPLICATIONS 14
+SECOND MOMENTS OF A VOLUME (B)
+13.14.1 THE PARALLEL AXIS THEOREM
+Suppose that Mg denotes the second moment of a given region, R, about an axis, g, through
+its centroid.
+Suppose also that Ml denotes the second moment of R about an axis, l, which is parallel to
+the ﬁrst axis and has a perpendicular distance of d from the ﬁrst axis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+g
+
+
+
+
+
+
+
+
+
+
+
+
+
+l
+• centroid
+@
+@
+@
+@@
+aaaaaaaaaaaa
+δV
+rg
+rl
+θ
+h
+d
+h
+In the above three-dimensional diagram, we have
+Ml =
+X
+R
+r2
+l δV and Mg =
+X
+R
+r2
+gδV.
+But, from the Cosine Rule,
+r2
+l = r2
+g + d2 −2rgd cos(180◦−θ) = r2
+g + d2 + 2rgd cos θ.
+Hence,
+r2
+l = r2
+g + d2 + 2dh
+1

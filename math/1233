@@ -1,0 +1,33 @@
+2. In tossing a perfectly balanced coin, the probability of obtaining a head is 1
+2.
+3. In throwing a die, the probability of getting a six is 1
+6.
+4. If 50 chocolates are identical in appearance, but consist of 15 soft-centres and 35 hard-
+centres, the probability of choosing a soft-centre is 15
+50 = 0.3.
+19.1.2 APPLICATION OF PROBABILITY TO GAMES OF CHANCE
+If a competitor in a game of chance has a probability, p, of winning, and the prize money is
+£m, then £mp is considered to be a fair price for entry to the game.
+The quantity mp is known as the “expectation” of the competitor.
+19.1.3 EMPIRICAL PROBABILITY
+So far, all the problems discussed on probability have been “descriptive”; that is, we know all
+the possible events, the number of successes and the number of failures. In other problems,
+called “inference” problems, it is necessary either (a) to take “samples” in order to infer
+facts about a total “population’ (for example, a public census or an investigation of moon-
+rock); or (b) to rely on past experience (for example past records of heart deaths, road
+accidents, component failure).
+If the probability of success, used in a problem, has been inferred by samples or previous
+experience, it is called “empirical probability”.
+However, once the probability has been calculated, the calculations are carried out in the
+same way as for descriptive problems.
+19.1.4 TYPES OF EVENT
+DEFINITION 3.
+If two or more events are such that not more than one of them can occur in a single trial,
+they are called “mutually exclusive”.
+ILLUSTRATION
+Drawing an Ace or drawing a King from a pack of cards are mutually exclusive events; but
+drawing an Ace and drawing a Spade are not mutually exclusive events.
+DEFINITION 4.
+If two or more events are such that the probability of any one of them occurring is not
+aﬀected by the occurrence of another, they are called “independent” events.
+2

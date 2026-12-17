@@ -1,0 +1,31 @@
+and
+a1 = 2i −4j −2k,
+a2 = 9i −3j −6k
+Determine the co-ordinates of the common point.
+4. Determine, in standard cartesian form, the equation of the straight line passing through
+the two points, (−2, 4, 9) and (2, −1, 6).
+5. Determine the perpendicular distance of the point (0, −2, 5) from the straight line which
+passes through the point (1, −1, 3) and is parallel to the vector 3i + j + k.
+6. Determine the shortest distance between the two parallel straight lines
+r = r1 + ta and r = r2 + ta,
+where
+r1 = −3i + 2j + k,
+r2 = 2i −j −k
+and
+a = i + 5j + k.
+7. Determine the shortest distance between the two skew straight lines
+r = r1 + ta1 and r = r2 + ta2,
+where
+r1 = i −2j + k,
+r2 = −i + 3j + 2k,
+and
+a1 = i −j −k,
+a2 = 5i + j −2k
+8.5.8 ANSWERS TO EXERCISES
+1.
+r = (5i −2j + k + t(i −3j + k),
+giving
+x = 5 + t,
+y = −2 −3t,
+z = 1 + t.
+13

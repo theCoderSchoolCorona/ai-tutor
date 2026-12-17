@@ -1,0 +1,32 @@
+Solution
+The equation factorises into the form
+(x −3)(y + 7) = 10.
+Hence, the centre is located at the point (3, −7).
+2. A certain rectangular hyperbola has parametric equations
+x = 1 + t,
+y = 3 −1
+t .
+Determine its points of intersection with the straight line x + y = 4.
+Solution
+Substituting for x and y into the equation of the straight line, we obtain
+1 + t + 3 −1
+t = 4 or t2 −1 = 0.
+Hence, t = ±1 giving points of intersection at (2, 2) and (0, 4).
+5.8.5 EXERCISES
+1. For each of the following hyperbolae, determine the co-ordinates of the centre and the
+equations of the asympotes. Give a sketch of the curve, indicating where appropriate,
+the co-ordinates of its points of intersection with the x-axis and y-axis:
+(a)
+x2 −y2 −2y = 0;
+(b)
+y2 −x2 −6x = 10;
+(c)
+x2 −y2 −2x −2y = 4;
+(d)
+y2 −x2 −6x + 4y = 14;
+(e)
+9x2 −4y2 + 18x −16y = 43.
+2. Determine a pair of parametric equations for the rectangular hyperbola whose equation
+is xy −x + 2y −6 = 0 and hence obtain its points of intersection with the straight line
+y = x + 3. Sketch the hyperbola and the straight line on the same diagram.
+6

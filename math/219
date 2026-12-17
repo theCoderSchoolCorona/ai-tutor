@@ -1,0 +1,30 @@
+UNIT 5.2 - GEOMETRY 2
+THE STRAIGHT LINE
+5.2.1 PREAMBLE
+It is not possible to give a satisfactory diagramatic deﬁnition of a straight line since the
+attempt is likely to assume a knowledge of linear measurement which, itself, depends on
+the concept of a straight line. For example, it is no use deﬁning a straight line as “the
+shortest path between two points” since the word “shortest” assumes a knowledge of linear
+measurement.
+In fact, the straight line is deﬁned algebraically as follows:
+DEFINITION
+A straight line is a set of points, (x, y), satisfying an equation of the form
+ax + by + c = 0
+where a, b and c are constants. This equation is called a “linear equation” and the symbol
+(x, y) itself, rather than a dot on the page, represents an arbitrary point of the line.
+5.2.2 STANDARD EQUATIONS OF A STRAIGHT LINE
+(a) Having a given gradient and passing through the origin
+-
+6
+x
+y
+
+O
+Let the gradient be m; then, from the diagram, all points (x, y) on the straight line (but no
+others) satisfy the relationship,
+y
+x = m.
+That is,
+y = mx
+which is the equation of this straight line.
+1

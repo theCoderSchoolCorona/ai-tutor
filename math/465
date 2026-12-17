@@ -1,0 +1,116 @@
+EXAMPLES
+1. Write down the inverse of the matrix
+M =
+ 5
+−3
+2
+7
+
+.
+Solution
+Since | M |= 41, we have
+M−1 = 1
+41
+ 7
+3
+−2
+5
+
+.
+Check
+M−1.M = 1
+41
+ 7
+3
+−2
+5
+
+.
+ 5
+−3
+2
+7
+
+= 1
+41
+ 41
+0
+0
+41
+
+=
+ 1
+0
+0
+1
+
+.
+2. Use matrices to solve the simultaneous linear equations
+3x + y
+=
+1,
+x −2y
+=
+5.
+Solution
+The equations can be written in the form MX = K, where
+M =
+ 3
+1
+1
+−2
+
+,
+X =
+ x
+y
+
+and K =
+ 1
+5
+
+.
+Initially, we must check that M is non-singluar by evaluating its determinant:
+| M |=
+
+3
+1
+1
+−2
+
+= −6 −1 = −7.
+The inverse matrix is now given by
+M−1 = −1
+7
+ −2
+−1
+−1
+3
+
+.
+Thus, the solution of the simultaneous equations is given by
+ x
+y
+
+= −1
+7
+ −2
+−1
+−1
+3
+  1
+5
+
+= −1
+7
+ −7
+14
+
+=
+ 1
+−2
+
+.
+That is,
+x = 1 and y = −2.
+5

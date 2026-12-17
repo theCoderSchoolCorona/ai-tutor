@@ -1,0 +1,51 @@
+ILLUSTRATION 2 - Expansion by the third column.
+It may be observed that the expression
+c1(a2b3 −a3b2) −c2(a1b3 −a3b1) + c3(a1b2 −a2b1)
+gives exactly the same result as in the original formula.
+Note:
+Similar patterns of symbols give the expansions by the remaining rows and columns.
+Summary
+A third order determinant may be expanded (that is, evaluated) if we multiply each of the
+three elements in any row or (any column) by its minor then combined the results according
+the following pattern of so-called “place-signs”.
+
++
+−
++
+−
++
+−
++
+−
++
+
+.
+Note:
+It is useful to have a special name for the “signed-minor” which any element of a deter-
+minant is mutiplied by, when expanding it by a row or a column. In fact every signed-minor
+is called a “cofactor”. This means that, wherever the place-sign is +, the minor and the
+cofactor are the same; but, wherever the place-sign is −, the cofactor is numerically equal
+to the minor but opposite in sign.
+For instance,
+(i) The minor of b1 is
+
+a2
+c2
+a3
+c3
+ ,
+but the cofactor of b1 is −
+
+a2
+c2
+a3
+c3
+.
+(ii) The minor and cofactor of b2 are both equal to
+
+a1
+c1
+a3
+c3
+.
+2

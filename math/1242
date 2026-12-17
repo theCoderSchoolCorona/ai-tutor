@@ -1,0 +1,45 @@
+5. A coin is tossed six times. Determine the probablity of obtaining exactly four heads.
+Solution
+In a single throw of the coin, the probability of a head (and of a tail) is 1
+2.
+Secondly, the probability that a particular four out of six throws will be heads, and the
+other two tails, will be
+1
+2.1
+2.1
+2.1
+2.
+1
+2.1
+2
+
+= 1
+26 = 1
+64.
+Finally, the number of choices of four throws from six throws is
+6C4 = 6!
+2!4! = 15.
+Hence, the required probability of exactly four heads is 15
+64.
+19.2.3 PERMUTATIONS OF SETS WITH SOME OBJECTS ALIKE
+INTRODUCTORY EXAMPLE
+Suppose twelve switch buttons are to be arranged in a row, and there are two red buttons,
+three yellow and seven green. How many possible distinct patterns can be formed ?
+Solution
+If all twelve buttons were of a diﬀerent colour, there would be 12! possible arrangements.
+If we now colour two switches red, there will be only half the number of arrangements since
+every pair of positions previously held by them would have counted 2! times; that is, twice.
+If we then colour another three switches yellow, the positions previously occupied by them
+would have counted 3! times; that is, 6 times, so we reduce the number of arrangements
+further by a factor of 6.
+Similarly, by colouring another seven switches green, we reduce the number of arrangements
+further by a factor of 7!.
+Hence, the ﬁnal number of arrangements will be
+12!
+2!3!7! = 7920.
+This example illustrates another standard rule that, if we have n objects of which r1 are alike
+of one kind, r2 are alike of another, r3 are alike of another ........and rk are alike of another,
+then the number of permutations of these n objects is given by
+n!
+r1!r2!r3!...rk!
+5

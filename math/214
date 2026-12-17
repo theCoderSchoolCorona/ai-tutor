@@ -1,0 +1,42 @@
+Consider the following diagram:
+-
+
+*
+x
+θ
+O
+r
+P(r, θ)
+The position of P is determined by its distance r from the pole and the angle, θ which the
+line OP makes with the initial line, measuring this angle positively in a counter-clockwise
+sense or negatively in a clockwise sense from the initial line. The notation (r, θ) denotes the
+“polar co-ordinates” of the point.
+5.1.2 THE RELATIONSHIP BETWEEN POLAR AND CARTESIAN CO-ORDINATES
+It is convenient to superimpose the diagram for Polar Co-ordinates onto the diagram for
+Cartesian Co-ordinates as follows:
+-
+6
+
+*
+x
+y
+P(r, θ)
+θ
+r
+O
+The trigonometry of the combined diagram shows that
+(a) x = r. cos θ and y = r. sin θ;
+(b) r2 = x2 + y2 and θ = tan−1 y
+x.
+EXAMPLES
+1. Express the equation
+2x + 3y = 1
+in polar co-ordinates.
+Solution
+Substituting for x and y separately, we obtain
+2r cos θ + 3r sin θ = 1
+That is
+r =
+1
+2 cos θ + 3 sin θ
+2

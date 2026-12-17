@@ -1,0 +1,33 @@
+(c) The Second Shifting Theorem
+Z{un+1} ≡z.Z{un} −z.u0
+Proof:
+The left-hand side of the above identity is equivalent to
+∞
+X
+r=0
+ur+1z−r ≡u1 + u2
+z + u3
+z2 + u4
+z4 + . . . .
+This may be rearranged as
+z.
+
+u0 + u1
+z + u2
+z2 + u3
+z3 + u4
+z4 + . . . .
+
+−z.u0
+which, in turn, is equivalent to the right-hand side.
+Note:
+This “recursive relationship” may be applied repeatedly. For example, we may deduce
+that
+Z{un+2} ≡z.Z{un+1} −z.u1 ≡z2.Z{un} −z2.u0 −z.u1
+16.8.4 EXERCISES
+1. Determine, from ﬁrst principles, the Z-Transforms of the following sequences, {un}:
+(a)
+{un} ≡{e−n};
+(b)
+{un} ≡{cos πn}.
+7

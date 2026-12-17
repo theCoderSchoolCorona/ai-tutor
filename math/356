@@ -1,0 +1,51 @@
+7.1.5 ANSWERS TO EXERCISES
+1. The values are:
+(a) 5; (b) 5; (c) −1;
+(d) x2 −y2; (e) 0; (f) a2 + b2.
+2. (a)
+x
+−276 = −y
+621 =
+1
+−230;
+hence, x = 1.2 and y = 2.7;
+(b)
+x
+−58 = −y
+−87 =
+1
+−29;
+hence, x = 2 and y = −3;
+(c)
+x
+22 = −y
+−11 =
+1
+−11;
+hence, x = −2 and y = −1;
+(d)
+x
+−26 = −y
+1 = 1
+−7;
+hence, x = 26
+7 and y = 1
+7;
+(e)
+i1
+−29 = −i2
+−16 =
+1
+−11;
+hence, i1 = 29
+11 and i2 = −16
+11 ;
+(f)
+x
+−6 = −z
+3 = 1
+0,
+which means that Cramer’s rule breaks down. In fact, the second equation gives two
+contradictory statements 2x −4z = 5 and 2x −4z = 2.
+3. By following the instructions, the results may be veriﬁed.
+7

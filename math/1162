@@ -1,0 +1,58 @@
+Hence, we need to evaluate the negative area between x = −1 and x = 1 and the
+positive area between x = 1 and x = 2; then we add their numerical values together to
+ﬁnd the total area.
+-
+6
+x
+y
+O
+(a) The Negative Area
+xi
+yi = (x2 −1)e−x
+F & L
+E
+R
+−1
+0
+0
+−0.75
+−0.926
+−0.926
+−0.5
+−1.237
+−1.237
+−0.25
+−1.204
+−1.204
+0
+−1
+−1
+0.25
+−0.730
+−0.730
+0.50
+−0.455
+−0.455
+0.75
+−0.207
+−0.207
+1
+0
+0
+F + L →
+0
+−2.860
+−2.692
+4E →
+−11.440
+×4
+×2
+2R →
+−5.384
+−11.440
+−5.384
+(F + L) + 4E + 2R →
+−16.824
+//////
+//////
+5

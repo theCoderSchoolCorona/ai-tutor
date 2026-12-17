@@ -1,0 +1,68 @@
+5.
+Z
+1
+a2 −x2 dx = 1
+atanh−1x
+a + C;
+or
+1
+2a ln
+a + x
+a −x
+
++ C when |x| < a,
+and
+1
+2a ln
+x + a
+x −a
+
++ C when |x| > a.
+EXAMPLES
+1. Determine the indeﬁnite integral
+z =
+Z
+dx
+√
+x2 + 2x −3.
+Solution
+Completing the square in the quadratic expression gives
+x2 + 2x −3 ≡(x + 1)2 −4 ≡(x + 1)2 −22.
+Hence,
+z =
+Z
+dx
+q
+(x + 1)2 −22.
+Putting u = x + 1 gives du
+dx = 1; and so dx
+du = 1.
+Thus,
+z =
+Z
+du
+√
+u2 −22,
+giving
+z = ln
+h
+u +
+√
+u2 −22
+i
++ C.
+Returning to the variable, x, we have
+z = ln
+h
+x + 1 +
+√
+x2 + 2x −3
+i
++ C.
+2. Evaluate the deﬁnite integral
+z =
+Z 7
+3
+dx
+x2 −6x + 25.
+2

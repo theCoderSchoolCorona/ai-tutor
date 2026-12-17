@@ -1,0 +1,34 @@
+19.6.3 EXERCISES
+1. Four dice are rolled 81 times. If less than 5 on a die is considered to be a success, and
+everything else a failure,
+(a) draw the corresponding histogram for the expected frequencies of success;
+(b) determine the expected number of times of obtaining at least three successes among
+the four dice;
+(c) shade the area of the histogram which is a measure of the result in (c);
+(d) calculate the mean and the standard deviation of the frequency distribution in (a).
+2. In a seed-viability test, 450 seeds were placed on a ﬁlter-paper in 90 rows of 5. The
+number of seeds that germinated in each row were counted, and the results were as
+follows:
+No. of seeds germinating per row
+0
+1
+2
+3
+4
+5
+Observed Frequency of rows
+0
+1
+11
+30
+38
+10
+If the germinating seeds were distributed, at random, among the rows, we would expect
+a binomial distribution with an index of n = 5.
+Determine
+(a) the average number of seeds germinating per row;
+(b) the probability of a single seed germinating;
+(c) the expected frequencies of rows for each number of seeds germinating;
+Draw the histogram for the expected frequencies and the histogram for the observed
+frequencies.
+8

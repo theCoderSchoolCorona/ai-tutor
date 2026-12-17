@@ -1,0 +1,90 @@
+Solution
+Z{an} =
+∞
+X
+r=0
+arz−r.
+That is,
+Z{an} = 1 + a
+z + a2
+z2 + a3
+z3 + . . . . =
+1
+1 −a
+z
+=
+z
+z −a,
+by properties of inﬁnite geometric series.
+Thus,
+Z{an} =
+z
+z −a.
+2. Determine the Z-Transform of the sequence,
+{un} = {n}.
+Solution
+Z{n} =
+∞
+X
+r=0
+rz−r.
+That is,
+Z{n} = 1
+z + 2
+z2 + 3
+z3 + 4
+z4 + . . . . ,
+which may be rearranged as
+Z{n} =
+1
+z + 1
+z2 + 1
+z3 + . . . .
+
++
+ 1
+z2 + 1
+z3 + 1
+z4 + . . . .
+
++
+ 1
+z3 + 1
+z4 + . . . .
+
+,
+giving
+Z{n} =
+1
+z
+1 −1
+z
++
+1
+z2
+1 −1
+z
++
+1
+z3
+1 −1
+z
++ . . . . =
+1
+1 −1
+z
+"
+1
+z
+1 −1
+z
+#
+,
+by properties of inﬁnite geometric series.
+Thus,
+Z{n} =
+z
+(1 −z)2 =
+z
+(z −1)2.
+3

@@ -1,0 +1,49 @@
+The co-ordinates of B2 are (x0 +h, y0 +k2) and the gradient of the solution curve through B2
+is taken as a closer approximation than before to the gradient of the solution curve through
+B. Its value is
+f(x0 + h, y0 + k2).
+(iii) The Value of f(C)
+A
+C
+C1
+k1
+B0
+ B1
+B
+Let C1 be the intersection of the ordinate through C and the tangent at A. Then C1 is the
+point,
+ 
+x0 + h
+2, y0 + k1
+2
+!
+,
+and the gradient at C1 of the solution curve through C1 is
+f
+ 
+x0 + h
+2, y0 + k1
+2
+!
+.
+We take this to be an approximation to the gradient at C for the arc, AB.
+We saw earlier that
+yB −yA =
+Z x0+h
+x0
+f(x, y)dx.
+Therefore,
+yB −yA = h
+6[f(A) + f(B) + 4f(C)].
+That is,
+y = y0 + h
+6
+"
+f(x0, y0) + f(x0 + h, y0 + k2) + 4f
+ 
+x0 + h
+2, y0 + k1
+2
+!#
+.
+3

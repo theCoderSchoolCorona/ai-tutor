@@ -1,0 +1,40 @@
+-
+6
+x
+y
+
+A
+A
+A
+A
+A
+A
+P(a, b)
+Q(−b, a)
+O
+In the diagram, the gradient of OP = b
+a and the gradient of OQ =
+a
+−b.
+Hence the product of the gradients is equal to −1 or, in other words, each gradient
+is minus the reciprocal of the other gradient.
+EXAMPLE
+Determine the equation of the straight line which passes through the point (−2, 6) and is
+perpendicular to the straight line,
+3x + 5y + 11 = 0.
+Solution
+The gradient of the given line is −3
+5 which implies that the gradient of a perpendicular line
+is 5
+3. Hence, the required line has equation
+y −6 = 5
+3(x + 2),
+giving
+3y −18 = 5x + 10.
+That is,
+3y = 5x + 28.
+5.2.4 CHANGE OF ORIGIN
+Given a cartesian system of reference with axes Ox and Oy, it may sometimes be convenient
+to consider a new set of axes O′X parallel to Ox and O′Y parallel to Oy with new origin at
+O′ whose co-ordinates are (h, k) referred to the original set of axes.
+6

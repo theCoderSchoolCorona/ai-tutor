@@ -1,0 +1,44 @@
+-
+6
+δy
+c
+d
+x
+y
+O
+Alternatively, if the curve is given parametrically,
+S = ±
+Z t2
+t1
+2πx
+v
+u
+u
+t
+ dx
+dt
+!2
++
+ dy
+dt
+!2
+dt,
+acccording as dy
+dt is positive or negative.
+EXAMPLE
+If the arc of the parabola, with equation
+x2 = 2y,
+joining the two points (2, 2) and (4, 8), is rotated through 2π radians about the y-axis,
+determine the surface area obtained.
+Solution
+Using the result from the previous section, the surface area obtained is given by
+S =
+Z 8
+2
+2π
+q
+2y
+s
+1 + 1
+2y dy ≃19.64
+5

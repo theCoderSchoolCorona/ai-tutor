@@ -1,0 +1,59 @@
+9.3.2 MATRIX REPRESENTATION OF SIMULTANEOUS
+LINEAR EQUATIONS
+In this section, we consider the matrix equivalent of three simultaneous linear equations in
+three unknowns; this case is neither too trivial, nor too diﬃcult to follow. Let the equations
+have the form:
+a1x + b1y + c1z
+=
+k1,
+a2x + b2y + c2z
+=
+k2,
+a3x + b3y + c3z
+=
+k3.
+Then, from the properties of matrix equality and matrix multiplication, these can be written
+as one matrix equation, namely
+
+
+a1
+b1
+c1
+a2
+b2
+c2
+a3
+b3
+c3
+
+.
+
+
+x
+y
+z
+
+=
+
+
+k1
+k2
+k3
+
+,
+which will be written for short in the form
+MX = K.
+Note:
+If we could ﬁnd a matrix, say N, such that NM = I, we could pre-multiply the above statement
+by it to give
+N(MX) = NK.
+That is,
+(NM)X = NK.
+In other words,
+IX = NK.
+Hence,
+X = NK.
+Clearly N exhibits a similar behaviour to the number m−1 encountered earlier and, for this
+reason, a better notation for N would be M−1. This is what we shall use in the work which
+follows.
+2

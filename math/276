@@ -1,0 +1,28 @@
+then equate to zero the coeﬃcients of the highest powers of x and y. That is,
+The coeﬃcient of y2 gives x −1 = 0.
+The coeﬃcient of x3 gives 3 −2y = 0.
+It can be shown that this method may be used with any curve to ﬁnd asymptotes parallel
+to the co-ordinate axes. Of course, there may not be any, in which case the method will not
+work.
+(ii) Asymptotes in General for a Polynomial Curve
+This paragraph requires a fairly advanced piece of algebraical argument, but an outline proof
+will be included, for the sake of completeness.
+Suppose a given curve has an equation of the form
+P(x, y) = 0
+where P(x, y) is a polynomial in x and y.
+Then, to ﬁnd the intersections with this curve of a straight line
+y = mx + c,
+we substitute mx + c in place of y into the equation of the curve, obtaining a polynomial
+equation in x, say
+a0 + a1x + a2x2 + ...... + anxn = 0.
+In order for the line y = mx + c to be an asymptote, this polynomial equation must have
+coincident solutions at inﬁnity.
+But now let us replace x by 1
+u giving, after multiplying throughout by un, the new polynomial
+equation
+a0un + a1un−1 + a2un−2 + ...... + an−1u + an = 0
+This equation must have coincident solutions at u = 0 which will be the case provided
+an = 0 and an−1 = 0.
+Conclusion
+To ﬁnd the asymptotes (if any) to a polynomial curve, we ﬁrst substitute y = mx + c into
+4

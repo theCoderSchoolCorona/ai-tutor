@@ -1,0 +1,41 @@
+2.
+Z
+(3 cos x + 4sec2x)dx = 3 sin x + 4 tan x + C.
+(b) Functions of a Linear Function
+(i) Inspection Method
+Provided the method of diﬀerentiating functions of a linear function has been fully under-
+stood, the fastest method of integrating such functions is to examine, by inspection, what
+needs to be diﬀerentiated in order to arrive at them.
+EXAMPLES
+1. Determine the indeﬁnite integral
+Z
+(2x + 3)12dx.
+Solution
+In order to arrive at the function (2x + 3)12 by a diﬀerentiation process, we would have
+to begin with a function related to (2x + 3)13.
+In fact,
+d
+dx
+h
+(2x + 3)13i
+= 13(2x + 3)12.2 = 26(2x + 3)12.
+Since this is 26 times the function we are trying to integrate, we may say that
+Z
+(2x + 3)12 = (2x + 3)13
+26
++ C.
+2. Determine the indeﬁnite integral
+Z
+cos(3 −5x)dx.
+Solution
+In order to arrive at the function cos(3−5x) by a diﬀerentiation process, we would have
+to begin with a function related to sin(3 −5x).
+In fact,
+d
+dx[sin(3 −5x)] = cos(3 −5x). −5 = −5 cos(3 −5x).
+Since this is −5 times the function we are trying to integrate, we may say that
+Z
+cos(3 −5x) = −sin(3 −5x)
+5
++ C.
+4

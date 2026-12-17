@@ -1,0 +1,38 @@
+13.10.5 EXERCISES
+1. Determine the second moments about (a) the x-axis and (b) the y-axis of the straight
+line segment with equation
+y = 2x + 1,
+lying between x = 0 and x = 3.
+2. Determine the second moment about the y-axis of the ﬁrst-quadrant arc of the curve
+whose equation is
+25y2 = 4x5,
+lying between x = 0 and x = 2.
+3. Determine, correct to two places of decimals, the second moment, about the x-axis, of
+the arc of the curve whose equation is
+y = ex,
+lying between x = 0.1 and x = 0.5.
+4. Given that
+Z
+√
+x2 −1 dx = 1
+2
+
+x
+√
+x2 −1 −ln(x +
+√
+x2 −1)
+
++ C,
+determine, correct to two places of decimals, the second moment, about the x-axis, of
+the arc of the curve whose equation is
+y2 = 8x,
+lying between x = 0 and x = 1.
+5. Verify, using integration, that the radius of gyration, about the y-axis, of the straight
+line segment deﬁned by the equation
+y = 3x + 2,
+from x = 0 to x = 1 is
+1
+√
+3.
+10

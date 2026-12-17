@@ -1,0 +1,56 @@
+APPENDIX - A Table of Standard Derivatives
+f(x)
+f ′(x)
+a (const.)
+0
+xn
+nxn−1
+sin ax
+a cos ax
+cos ax
+−a sin ax
+tan ax
+asec2ax
+cot ax
+−acosec2 ax
+sec ax
+asec ax. tan ax
+cosec ax
+−acosec ax. cot ax
+ln x
+1/x
+eax
+aeax
+ax
+ax. ln a
+sinh ax
+a cosh ax
+cosh ax
+a sinh ax
+tanh ax
+asech2 ax
+sech ax
+−asech ax. tanh ax
+cosech ax
+−acosech ax. coth x
+ln(sin x)
+cot x
+ln(cos x)
+−tan x
+ln(sinh x)
+coth x
+ln(cosh x)
+tanh x
+sin−1(x/a)
+1/√(a2 −x2)
+cos−1(x/a)
+−1/√(a2 −x2)
+tan−1(x/a)
+a/(a2 + x2)
+sinh−1(x/a)
+1/√(x2 + a2)
+cosh−1(x/a)
+1/√(x2 −a2)
+tanh−1(x/a)
+a/(a2 −x2)
+9

@@ -1,0 +1,17 @@
+7. λ = 1, giving XT = α[−12 4 1],
+where α is any non-zero scalar;
+λ = 0 (repeated), giving XT = β[−3 1 0] + γ[−4 0 1],
+where β and γ are any scalar numbers which are not simultaneously zero.
+8. λ = 5, giving XT = α[1 1 1],
+where α is any non-zero scalar;
+λ = 1 (repeated), giving XT = β[−2 1 0] + γ[−1 0 1],
+where β and γ are any scalar numbers which are not simultaneously zero.
+9. λ = 2 (repeated), giving XT = β[0 1 0] + γ[0 0 1]
+where β and γ are any scalar numbers which are not simultaneously zero.
+10. λ = 2, giving XT = α[1 1 1],
+where α is any non-zero number;
+λ = 3, giving XT = α[1
+1
+2 0] + γ[0 0 1],
+where α and γ are any scalar numbers which are not simultaneously zero.
+9

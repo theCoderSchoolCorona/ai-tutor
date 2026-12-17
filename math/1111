@@ -1,0 +1,43 @@
+EXAMPLE
+Consider that
+d2x
+dt2 + 3dx
+dt + 2x = ej7t,
+where x = 2 and dx
+dt = 1 when t = 0.
+Taking the Laplace Transform of the diﬀerential equation,
+s(sX(s) −2) −1 + 3(sX(s) −2) + 2X(s) =
+1
+s −j7.
+That is,
+(s2 + 3s + 2)X(s) = 2s + 7 +
+1
+s −j7,
+giving
+X(s) =
+2s + 7
+s2 + 3s + 2 +
+1
+(s −j7)(s2 + 3s + 2) =
+2s + 7
+(s + 2)(s + 1) +
+1
+(s −j7)(s + 2)(s + 1).
+Using the “cover-up” rule for partial fractions, we obtain
+X(s) =
+5
+s + 1 −
+3
+s + 2 +
+1
+(−1 −j7)(s + 1) +
+1
+(2 + j7)(s + 2) + U(j7)
+(s −j7),
+where
+U(s) ≡
+1
+s2 + 3s + 2
+is the transfer function.
+Taking inverse Laplace Transforms,
+9

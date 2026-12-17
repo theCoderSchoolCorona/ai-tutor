@@ -1,0 +1,44 @@
+such as separation of the variables. It is therefore useful to compare the exact result so
+obtained with the approximation which comes from Eulers’ method.
+Z dy
+y =
+Z
+xdx.
+Therefore
+ln y = x2
+2 + C;
+that is,
+y = Ae
+x2
+2 .
+At x = 0, we are told that y = 1 and, hence, A = 1, giving
+y = e
+x2
+2 .
+But a table of values of x against y in the previous interval reveals the following:
+x
+e
+x2
+2
+0
+1
+0.1
+1.00501
+0.2
+1.0202
+0.3
+1.04603
+0.4
+1.08329
+0.5
+1.13315
+There is thus an error in our approximate value of 0.0296, which is about 2.6%. Attempts
+to determine y for values of x which are greater than 0.5 would result in a very rapid growth
+of error.
+17.6.2 EULER’S MODIFIED METHOD
+In the previous method, we used the gradient to the solution curve at the point P0 in order
+to ﬁnd an approximate position for the point P1, and so on up to Pn.
+But the approximation turns out to be much better if, instead, we use the average of the
+two gradients at P0 and P1 for which we need use only x0, y0 and δx in order to calculate
+approximately.
+3

@@ -1,0 +1,31 @@
+That is,
+v + xdv
+dx = 1 + 2v
+or
+xdv
+dx = 1 + v.
+On separating the variables,
+Z
+1
+1 + v dv =
+Z
+1
+x dx,
+giving
+ln(1 + v) = ln x + ln A,
+where A is an arbitrary constant.
+An alternative form of this solution, without logarithms, is
+Ax = 1 + v
+and, substituting back v = y
+x, the solution becomes
+Ax = 1 + y
+x
+or
+y = Ax2 −x.
+Finally, if y = 6 when x = 1, we have 6 = A −1 and, hence, A = 7.
+The required particular solution is thus
+y = 7x2 −x.
+2. Determine the general solution of the diﬀerential equation
+(x + y)dy
+dx + (4x −y) = 0.
+2

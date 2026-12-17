@@ -1,0 +1,49 @@
+UNIT 5.6 - GEOMETRY 6
+CONIC SECTIONS - THE PARABOLA
+5.5.1 INTRODUCTION
+The Standard Form for the equation of a Parabola
+DEFINITION
+A parabola is the path traced out by (or “locus” of) a point, P, whose distance, SP, from a
+ﬁxed point, S, called the “focus”, is equal to its perpendicular distance, PM, from a ﬁxed
+line, l, called the “directrix”.
+
+
+
+
+
+
+
+
+
+
+
+l
+HHHHHHHHHHHHHHH
+M HHHHHHP
+\
+\
+\
+\
+\\ S
+For convenience, we may take the directrix, l, to be a vertical line - with the perpendicular
+onto it from the focus, S, being the x-axis. We could take the y-axis to be the directrix itself,
+but the equation of the parabola turns out to be simpler if we use a diﬀerent line; namely
+the line parallel to the directrix passing through the mid-point of the perpendicular from the
+focus onto the directrix. This point is one of the points on the parabola so that we make
+the curve pass through the origin.
+-
+6
+x
+y
+O
+QQQQ
+S(a, 0)
+x = −a
+l
+M
+P
+Letting the focus be the point (a, 0) (since it lies on the x-axis) the deﬁnition of the parabola
+implies that SP = PM. That is,
+q
+(x −a)2 + y2 = x + a.
+1

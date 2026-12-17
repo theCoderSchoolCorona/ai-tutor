@@ -1,0 +1,30 @@
+The required second moment is thus
+πa4
+4
++ πa4
+4
+= πa4
+2 .
+13.12.3 THE RADIUS OF GYRATION OF AN AREA
+Having calculated the second moment of a two dimensional region about a certain axis it is
+possible to determine a positive value, k, with the property that the second moment about
+the axis is given by Ak2, where A is the total area of the region.
+We simply divide the value of the second moment by A in order to obtain the value of k2
+and hence the value of k.
+The value of k is called the “radius of gyration” of the given region about the given axis.
+Note:
+The radius of gyration eﬀectively tries to concentrate the whole area at a single point for the
+purposes of considering second moments; but, unlike a centroid, this point has no speciﬁc
+location.
+EXAMPLES
+1. Determine the radius of gyration of a rectangular region, R, with sides of lengths a and
+b about an axis through one corner, perpendicular to the plane of R.
+Solution
+- x
+6
+y
+b
+a
+O
+R
+6

@@ -1,0 +1,84 @@
+5. Determine the general solution of the simultaneous diﬀerential equations
+dx1
+dt
+=
+5x1 + 2x2,
+dx2
+dt
+=
+−2x1 + x2.
+6. Determine the general solution of the simultaneous diﬀerential equations
+dx1
+dt
+=
+8x1 + x2,
+dx2
+dt
+=
+−5x1 + 6x2.
+15.9.4 ANSWERS TO EXERCISES
+1.
+A
+ 1
+1
+
+e4t + B
+ 1
+−1
+
+e−2t.
+2.
+ 1
+1
+
+e5t + 2
+ 1
+−2
+
+e−t.
+3.
+2
+ 1
+−1
+
+e−10t +
+ 18
+22
+
+e10t.
+4.
+ 1
+1
+
+e4t +
+ 1
+−1
+
+e−2t.
+5.
+
+(At + B)
+ 1
+−1
+
++ A
+2
+ 0
+1
+
+e3t.
+6.
+e7t
+
+A
+−A + 2B
+
+cos 2t +
+
+B
+−B −2A
+
+sin 2t
+
+.
+8

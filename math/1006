@@ -1,0 +1,47 @@
+which does not genuinely contain two arbitrary constants since it can be rewritten as
+y = Cem1x where C = A + B.
+It will not, therefore, count as the general solution, though the fault seems to lie with the
+constants A and B rather than with m1.
+Consequently, let us now examine a new trial solution of the form
+y = zem1x,
+where z denotes a function of x rather than a constant.
+We shall also need
+dy
+dx = zm1em1x + em1x dz
+dx
+and
+d2y
+dx2 = zm2
+1em1x + 2m1em1x dz
+dx + em1x d2z
+dx2.
+On substituting these into the diﬀerential equation, we obtain the condition that
+em1x
+"
+a
+ 
+zm2
+1 + 2m1
+dz
+dx + d2z
+dx2
+!
++ b
+ 
+zm1 + dz
+dx
+!
++ cz
+#
+= 0
+or
+z(am2
+1 + bm1 + c) + dz
+dx(2am1 + b) + ad2z
+dx2 = 0.
+The ﬁrst term on the left hand side of this condition is zero since m1 is already a solution
+of the auxiliary equation; and the second term is also zero since the auxiliary equation,
+am2 + bm + c = 0, is equivalent to a(m −m1)2 = 0; that is, am2 −2am1m + am2
+1 = 0. Thus
+b = −2am1.
+5

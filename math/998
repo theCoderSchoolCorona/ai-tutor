@@ -1,0 +1,45 @@
+Solution
+The diﬀerential equation may be rewritten
+y−2 dy
+dx + 1
+x.y−1 = x.
+On substituting z = y−1 we obtain dz
+dx = −y−2 dy
+dx so that
+−dz
+dx + 1
+x.z = x
+or
+dz
+dx −1
+x.z = −x.
+An integrating factor for this equation is
+e
+R (−1
+x) dx = e−ln x = 1
+x.
+Hence,
+d
+dx
+
+z × 1
+x
+
+= −1,
+giving
+z
+x = −x + C,
+where C is an arbitrary constant.
+The general solution of the given diﬀerential equation is therefore
+1
+xy = −x + C or y =
+1
+Cx −x2.
+15.3.3 EXERCISES
+Use an integrating factor to solve the following diﬀerential equations subject to the given
+boundary condition:
+1.
+3dy
+dx + 2y = 0,
+where y = 10 when x = 0.
+7

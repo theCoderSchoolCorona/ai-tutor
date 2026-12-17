@@ -1,0 +1,40 @@
+(v) Solve for a and b the simultaneous equations
+log10 y1
+=
+log10 a + b log10 x1,
+log10 y2
+=
+log10 a + b log10 x2.
+If it is possible to choose readings which are powers of 10, so much the better, but this
+is not essential.
+2. y = abx.
+Method
+(i) Taking logarithms (base 10), log10 y = log10 a + x log10 b.
+(ii) Plot a graph of y against x with y on a logarithmic scale and x on a linear scale.
+(iii) Estimate the position of the best straight line.
+(iv) Read oﬀfrom the graph two sets of co-ordinates, (x1, y1) and (x2, y2), as far apart
+as possible.
+(v) Solve for a and b the simultaneous equations
+log10 y1
+=
+log10 a + x1 log10 b,
+log10 y2
+=
+log10 a + x2 log10 b.
+If it is possible to choose zero for the x1 value, so much the better, but this is not
+essential.
+3. y = aebx.
+Method
+(i) Taking natural logarithms, ln y = ln a + bx.
+(ii) Plot a graph of y against x with y on a logarithmic scale and x on a linear scale.
+(iii) Estimate the position of the best straight line.
+(iv) Read oﬀtwo sets of co-ordinates, (x1, y1) and (x2, y2), as far apart as possible.
+(v) Solve for a and b the simultaneous equations
+ln y1
+=
+ln a + bx1,
+ln y2
+=
+ln a + bx2.
+If it possible to choose zero for the x1 value, so much the better, but this is not essential.
+5

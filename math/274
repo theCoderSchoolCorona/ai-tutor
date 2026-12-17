@@ -1,0 +1,32 @@
+ILLUSTRATION
+The circle
+x2 + y2 −4x −2y + 4 = 0
+meets the x-axis where
+x2 −4x + 4 = 0.
+That is,
+(x −2)2 = 0,
+giving a double intersection at the point (2, 0). This means that the circle touches the
+x-axis at (2, 0).
+The circle meets the y-axis where
+y2 −2y + 4 = 0.
+That is,
+(y −1)2 = −3,
+which is impossible, since the left hand side is bound to be positive when y is a real number.
+Thus, there are no intersections with the y-axis.
+5.9.3 RESTRICTIONS ON THE RANGE OF EITHER VARIABLE
+It is sometimes possible to detect a range of x values or a range of y values outside of which
+the equation of a curve would be meaningless in terms of real geometrical points of the
+cartesian diagram. Usually, this involves ensuring that neither x nor y would have to assume
+complex number values; but other kinds of restriction can also occur.
+ILLUSTRATIONS
+1. The curve whose equation is
+y2 = 4x
+requires that x shall not be negative; that is, x ≥0.
+2. The curve whose equation is
+y2 = x
+
+x2 −1
+
+requires that the right hand side shall not be negative; and from the methods of Unit
+1.10, this will be so when either x ≥1 or −1 ≤x ≤0.
+2

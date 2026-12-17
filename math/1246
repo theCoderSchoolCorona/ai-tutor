@@ -1,0 +1,30 @@
+UNIT 19.3 - PROBABILITY 3 - RANDOM VARIABLES
+19.3.1 DEFINING RANDOM VARIABLES
+(i) The kind of experiments discussed in the theory of probability are usually what are known
+as “random experiments”.
+For example, in an experiment which involves throwing a die, suppose that the die is “unbi-
+ased”. This means that it is just as likely to show one face as any other.
+Similarly, drawing 6 numbers out of a possible 45 for a lottery is a random experiment,
+provided it is just as likely for one number to be drawn as any other.
+In general, an experiment is a random experiment if there is more than one possible outcome
+(or event) and any one of those possible outcomes may occur. We assume that the outcomes
+are mutually exclusive (see Unit 19.1, section 19.1.4).
+The probabilities of the possible outcomes of a random experiment form a collection called
+the “probability distribution” of the experiment. These probabilities need not be the
+same as one another.
+The complete list of possible outcomes is called the “sample space” of the experiment.
+(ii) In a random experiment, each of the possible outcomes may, for convenience, be asso-
+ciated with a certain numerical value called a “random variable”. This variable, which
+we shall call x in general, makes it possible to refer to an outcome without having to use a
+complete description of it.
+In tossing a coin, for instance, we might associate a head with the number 1 and a tail with
+the number 0; then we could state the probabilities of either a head or a tail being obtained
+by means of the formulae
+P(x = 1) = 0.5 and P(x = 1) = 0.5
+Note:
+There is no restriction on the way we deﬁne the values of x; it would have been just as correct
+to associate a head with −1 and a tail with 1. But it is customary to assign the values of
+random variables as logically as possible. For example, in discussing the probability that
+two 6’s would be obtained in 5 throws of a dice, we could sensibly use x = 1, 2, 3, 4, 5 and 6,
+respectively, for the results that a 1,2,3,4,5 and 6 would be thrown.
+1

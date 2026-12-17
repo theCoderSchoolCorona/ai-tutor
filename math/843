@@ -1,0 +1,25 @@
+-
+6
+c
+d
+x
+y
+O
+δy
+EXAMPLE
+Determine the second moment, about a diameter, of a solid sphere with radius a.
+Solution
+We may consider, ﬁrst, the volume of revolution about the y-axis of the region, bounded in
+the ﬁrst quadrant, by the x-axis, the y-axis and the circle whose equation is
+x2 + y2 = a2,
+then double the result obtained.
+- x
+6
+y
+O
+
+
+
+
+a
+4

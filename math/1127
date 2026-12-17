@@ -1,0 +1,34 @@
+2. Determine the Z-Transform of the following sequences:
+(a)
+{un} ≡{7.(3)n −4.(−1)n} ;
+(b)
+{un} ≡
+n
+6n + 2e−5no
+;
+(c)
+{un} ≡{13 + sin 2n −cos 2n} .
+3. Determine the Z-Transform of {un−1} and {un−2} for the sequences in question 1.
+4. Determine the Z-Transform of {un+1} and {un+2} for the sequences in question 1.
+16.8.5 ANSWERS TO EXERCISES
+1. (a)
+ez
+ez −1;
+(b)
+z
+z + 1.
+2. (a)
+7z
+z −3 −
+4z
+z + 1;
+(b)
+6z
+(z −1)2 +
+2z
+z −e−5;
+(c)
+13z
+z −1 + z(sin 2 + cos 2 −z)
+z2 −2z cos 2 + 1 .
+8

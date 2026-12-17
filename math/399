@@ -1,0 +1,53 @@
+8.2.4 THE DIRECTION COSINES OF A VECTOR
+Suppose that
+OP = r = xi + yj + zk
+and suppose that OP makes angles α, β and γ with Ox, Oy and Oz respectively.
+Then,
+cos α = x
+r ,
+cos β = y
+r
+and
+cos γ = z
+r .
+-
+6
+
+
+
+
+
+
+
+
+
+
+
+
+y
+z
+x
+O
+γ
+The three quantities cos α, cos β and cos γ are called the “direction cosines” of r.
+Any three numbers in the same ratio as the direction cosines are said to form a set of
+“direction ratios” for the vector r and we note that x : y : z is one possible set of direction
+ratios.
+EXAMPLE
+The direction cosines of the vector
+6i + 2j −k
+are
+6
+√
+41,
+2
+√
+41 and
+−1
+√
+41,
+since the vector has magnitude √36 + 4 + 1 =
+√
+41.
+A set of direction ratios for this vector are 6 : 2 : −1.
+4

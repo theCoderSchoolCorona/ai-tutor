@@ -1,0 +1,46 @@
+Solution
+There is no factorising to do in this type of exercise; we simply divide the numerator and
+the denominator by the highest power of x appearing, then allow x to become inﬁnite.
+The result is therefore
+lim
+x→∞
+2 + 3
+x −1
+x2
+7 −2
+x + 5
+x2
+= 2
+7.
+Note:
+In the case of the ratio of two polynomials of equal degree, the limiting value as x →±∞
+will always be the ratio of the leading coeﬃcients of x. The same principle can be applied
+to the ratio of two polynomials of unequal degree if we insert zero coeﬃcients in appropriate
+places to consider them as being of equal degree. The results then obtained will be either
+zero or inﬁnity.
+ILLUSTRATION
+lim
+x→∞
+5x + 11
+3x2 −4x + 1 = lim
+x→∞
+0x2 + 5x + 11
+3x2 −4x + 1 = 0
+3 = 0.
+A Useful Standard Limit
+In Unit 3.3, it is shown that, for very small values of x in radians, sin x ≃x.
+This suggests that
+lim
+x→0
+sin x
+x
+= 1,
+though we may not actually use the result from Unit 3.3 to prove the validity of this new
+limiting value. We shall see later that “sin x ≃x for small x” is developed from a calculus
+technique which assumes that sin x
+x
+→1 as x →0; so, we would be using the result to prove
+itself !
+An alternative, non-rigorous, proof is to consider the following diagram in which the angle
+x is situated at the centre of a circle with radius 1:
+5

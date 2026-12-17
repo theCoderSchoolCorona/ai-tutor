@@ -1,0 +1,34 @@
+UNIT 13.13 - INTEGRATION APPLICATIONS 13
+SECOND MOMENTS OF A VOLUME (A)
+13.13.1 INTRODUCTION
+Suppose that R denotes a region (with volume V ) in space and suppose that δV is the
+volume of a small element of this region.
+Then the “second moment” of R about a ﬁxed line, l, is given by
+lim
+δV →0
+X
+R
+h2δV,
+where h is the perpendicular distance from l of the element with volume δV .
+
+
+
+
+
+
+
+
+
+
+
+
+
+QQQQQQQQQδV
+e
+l
+h
+R
+EXAMPLE
+Determine the second moment, about its own axis, of a solid right-circular cylinder with
+height, h, and radius, a.
+1

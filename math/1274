@@ -1,0 +1,59 @@
+ILLUSTRATION
+For direct calculation of the mean and the standard deviation for the data in the previous
+coin-tossing problem, we may use the following table, in which xi denotes numbers of heads
+and fi denotes the corresponding expected frequencies:
+xi
+fi
+fixi
+fix2
+i
+0
+2
+0
+0
+1
+8
+8
+8
+2
+12
+24
+48
+3
+8
+24
+72
+4
+2
+8
+32
+Totals
+32
+64
+160
+The mean is given by
+x = 64
+32 = 2 (obviously),
+which agrees with np = 4 × 1
+2.
+The standard deviation is given by
+σ =
+s160
+32 −22
+
+= 1,
+which agrees with √npq =
+q
+4 × 1
+2 × 1
+2.
+Note:
+If the experiment were carried out N times instead of 32 times, all values in the last three
+columns of the above table would be multiplied by a factor of N
+32, which would then cancel
+out in the remaining calculations.
+EXAMPLE
+Three dice are rolled 216 times. Construct a binomial distribution and show the frequencies
+of occurrence for 0,1,2 and 3 sixes.
+Evaluate the mean and the standard deviation of the distribution.
+6

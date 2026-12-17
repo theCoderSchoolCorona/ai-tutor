@@ -1,0 +1,27 @@
+(d) All of the previous observations may be summarised by means of the formula
+df = ∂f
+∂xdx + ∂f
+∂y dy + . . .
+14.4.2 TESTING FOR EXACT DIFFERENTIALS
+In general, an expression of the form
+P(x, y, ...)dx + Q(x, y, ...)dy + . . .
+will not be the total diﬀerential of a function, f(x, y, ...), unless the functions, P(x, y, ...),
+Q(x, y, ...) etc. can be identiﬁed with ∂f
+∂x, ∂f
+∂y etc., respectively.
+If this is possible, then the expression is known as an “exact diﬀerential”.
+RESULTS
+(i) The expression
+P(x, y)dx + Q(x, y)dy
+is an exact diﬀerential if and only if
+∂P
+∂y ≡∂Q
+∂x .
+Proof:
+(a) If the expression,
+P(x, y)dx + Q(x, y)dy,
+is an exact diﬀerential, df, then
+∂f
+∂x ≡P(x, y) and ∂f
+∂y ≡Q(x, y).
+2

@@ -1,0 +1,35 @@
+9.6.4 ANSWERS TO EXERCISES
+The eigenvectors will be written as XT instead of X, in order to avoid unnecessary waste of
+space.
+1. λ = 0, giving XT = α[−3 1],
+where α is any non-zero scalar;
+λ = 7, giving XT = β[1 2],
+where β is any non-zero scalar.
+2. λ = 1, giving XT = α[1
+−1 0],
+where α is any non-zero scalar;
+λ = 2, giving XT = β[−2 1 2],
+where β is any non-zero scalar;
+λ = 3, giving XT = γ[−1 1 2],
+where γ is any non-zero scalar.
+3. λ = 1, giving XT = α[3 2 1],
+where α is any non-zero scalar;
+λ = −1, giving XT = β[1 0 1],
+where β is any non-zero scalar;
+λ = 2, giving XT = γ[1 3 1],
+where γ is any non-zero scalar.
+4. λ = 1, giving XT = α[1 1
+−1],
+where α is any non-zero scalar;
+λ = 2 (repeated), giving XT = β[2 1 0],
+where β is any non-zero scalar.
+5. λ = 1 (repeated), giving XT = α[1 1 1],
+where α is any non-zero scalar.
+6. λ = 0, giving XT = α[−4 1 0],
+where α is any non-zero scalar;
+λ = 2, giving XT = β[−2 1 0],
+where β is any non-zero scalar;
+λ = −1, giving XT = γ[28
+−8 3],
+where γ is any non-zero scalar.
+8

@@ -1,0 +1,24 @@
+DEFINITION
+A function f(x) is aid to be “odd” if it satisﬁes the identity
+f(−x) ≡−f(x).
+ILLUSTRATIONS
+x3, x5 −3x3 + 2x, sin x.
+Note:
+It is not necessary for every function to be either even or odd. For example, the function
+x + 3 is neither even nor odd.
+EXAMPLE
+Express an arbitrary function, f(x), as the sum of an even function and an odd function.
+Solution
+We may write
+f(x) ≡f(x) + f(−x)
+2
++ f(x) −f(−x)
+2
+,
+in which the ﬁrst term on the right hand side is unchanged if x is replaced by −x and the
+second term on the right hand side is reversed in sign if x is replaced by −x.
+We have thus expressed f(x) as the sum of an even function and an odd function.
+(ii) GRAPHS OF EVEN AND ODD FUNCTIONS
+(i) The graph of the relationship y = f(x), where f(x) is even, will be symmetrical about
+the y-axis since, for every point (x, y) on the graph, there is also the point (−x, y).
+7

@@ -1,0 +1,28 @@
+UNIT 1.4 - ALGEBRA 4 - LOGARITHMS
+1.4.1 COMMON LOGARITHMS
+The system of numbers with which we normally count and calculate has a base of 10; this
+means that each of the successive digits of a particular number correspond to that digit
+multiplied by a certain power of 10.
+For example
+73, 520 = 7 × 104 + 3 × 103 + 5 × 102 + 2 × 101.
+Note:
+Other systems (not discussed here) are sometimes used - such as the binary system which
+uses successive powers of 2.
+The question now arises as to whether a given number can be expressed as a single power
+of 10, not necessarily an integer power. It will certainly need to be a positive number since
+powers of 10 are not normally negative (or even zero).
+It can easily be veriﬁed by calculator, for instance that
+1.99526 ≃100.3
+and
+2 ≃100.30103.
+DEFINITION
+In general, when it occurs that
+x = 10y,
+for some positive number x, we say that y is the “logarithm to base 10” of x
+(or “ common logarithm” of x) and we write
+y = log10 x.
+EXAMPLES
+1. log10 1.99526 = 0.3 from the illustrations above.
+2. log10 2 = 0.30103 from the illustrations above.
+3. log10 1 = 0 simply because 100 = 1.
+1

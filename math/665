@@ -1,0 +1,30 @@
+12.1.3 EXERCISES
+1. Integrate the following functions with respect to x:
+(a)
+x5;
+(b)
+x
+3
+2;
+(c)
+1
+x6;
+(d)
+2x2 −x + 5;
+(e)
+x3 −7x2 + x + 1.
+2. Use a substitution of the form u = ax + b in order to determine the following integrals:
+(a)
+Z
+sin(5x −6)dx;
+(b)
+Z
+e2x+11dx;
+(c)
+Z
+(3x + 2)6dx.
+3. Write down, by inspection, the indeﬁnite integrals with respect to x of the following
+functions:
+(a)
+(1 + 2x)10;
+8

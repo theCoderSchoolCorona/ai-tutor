@@ -1,0 +1,28 @@
+still holds. That is,
+d2y
+dx2 = 0 and changes sign.
+EXAMPLE
+For the curve whose equation is
+y = x3 + x,
+we have
+dy
+dx = 3x2 + 1 and d2y
+dx2 = 6x.
+Hence, there are no stationary points at all; but d2y
+dx2 = 0 at x = 0 and changes sign as x
+passes through x = 0.
+That is, there is an ordinary point of inﬂexion at (0, 0).
+-
+6
+x
+y
+O
+Notes:
+(i) In any interval of the x-axis, the greatest value of a function of x will be either the
+greatest maximum or possibly the value at one end of the interval. Similarly, the least value
+of the function will be either the smallest minimum or possibly the value at one end of the
+interval.
+(ii) In sketching a curve whose maxima, minima and points of inﬂexion are known, it may
+also be necessary to determine, from the equation of the curve, its points of intersection with
+the axes of reference.
+12

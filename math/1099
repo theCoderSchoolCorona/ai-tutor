@@ -1,0 +1,48 @@
+2. Determine the inverse Laplace Transform of the expression
+e−7s
+s2 + 4s + 5.
+Solution
+First, we ﬁnd the inverse Laplace Transform of the expression,
+1
+s2 + 4s + 5 ≡
+1
+(s + 2)2 + 1.
+From the ﬁrst shifting theorem, this will be the function
+e−2t sin t,
+t > 0.
+From the second shifting theorem, the required function will be
+H(t −7)e−2(t−7) sin(t −7),
+t > 0.
+16.5.5 EXERCISES
+1. (a) For values of t > 0, express, in terms of Heaviside functions, the function,
+f(t) =
+ e−t
+for 0 < t < 3;
+0
+for t > 3.
+(b) Determine the Laplace Transform of the function, f(t), in part (a).
+2. For values of t > 0, express, in terms of Heaviside functions, the function,
+f(t) =
+ f1(t)
+for 0 < t < a;
+f2(t)
+for t > a.
+3. For values of t > 0, express the following functions in terms of Heaviside functions:
+(a)
+f(t) =
+ t2
+for 0 < t < 2;
+4t
+for t > 2.
+(b)
+f(t) =
+
+
+
+sin t
+for 0 < t < π;
+sin 2t
+for π < t < 2π;
+sin 3t
+for t > 2π.
+6

@@ -1,0 +1,22 @@
+11.2.2 LOCAL MAXIMA
+A stationary point (x0, y0) on the graph whose equation is
+y = f(x)
+is said to be a “local maximum” if y0 is greater than the y co-ordinates of all other points
+on the curve in the immediate neighbourhood of (x0, y0).
+-
+6
+x
+y
+O
+x0
+y0
+Note:
+It may well happen that, for points on the curve which are some distance away from (x0, y0),
+their y co-ordinates are greater than y0; hence, the deﬁnition of a local maximum point must
+refer to the behaviour of y in the immediate neighbourhood of the point.
+11.2.3 LOCAL MINIMA
+A stationary point (x0, y0) on the graph whose equation is
+y = f(x)
+is said to be a “local minimum” if y0 is less than the y co-ordinates of all other points on
+the curve in the immediate neighbourhood of (x0, y0).
+2

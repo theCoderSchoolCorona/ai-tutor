@@ -1,0 +1,38 @@
+Hence, it must be true that
+∂P
+∂y ≡∂Q
+∂x
+ 
+≡∂2f
+∂x∂y
+!
+.
+(b) Conversely, suppose that
+∂P
+∂y ≡∂Q
+∂x .
+We can certainly say that
+P(x, y) ≡∂u
+∂x
+for some function u(x, y), since P(x, y) could be integrated partially with respect to x.
+But then,
+∂Q
+∂x ≡∂P
+∂y ≡∂2u
+∂y∂x;
+and, on integrating partially with respect to x, we obtain
+Q(x, y) = ∂u
+∂y + A(y),
+where A(y) is an arbitrary function of y.
+Thus,
+P(x, y)dx + Q(x, y)dy = ∂u
+∂xdx +
+ ∂u
+∂y + A(y)
+!
+dy;
+and the right-hand side is the exact diﬀerential of the function,
+u(x, y) +
+Z
+A(y) dy.
+3

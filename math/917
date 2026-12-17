@@ -1,0 +1,44 @@
+3. The base radius, r, of a cone is decreasing at a rate of 0.1cms/sec while the perpendicular
+height, h, is increasing at a rate of 0.2cms/sec. Determine the rate at which the volume,
+V , is changing when r = 2cm and h = 3cm. (Hint: V = (πr2h)/3).
+4. A rectangular solid has sides of lengths 3cms, 4cms and 5cms. Determine the rate of
+increase of the length of the diagonal of the solid if the sides are increasing at rates of
+1
+3cms./sec, 1
+4cms./sec and 1
+5cms/sec, respectively.
+5. If
+z = (2x + 3y)2 where x = r2 −s2 and y = 2rs,
+determine, in terms of r and s the ﬁrst-order partial derivatives of z with respect to r
+and s.
+6. If
+z = f(x, y) where x = eu cos v and y = eu sin v,
+show that
+∂z
+∂u = x∂f
+∂x + y∂f
+∂y
+and ∂z
+∂v = −y∂f
+∂x + x∂f
+∂y .
+7. If
+w = 5x −3y2 + 7z3 where x = 2s + 3t,
+y = s −t and z = 4s + t,
+determine, in terms of s and t, the ﬁrst order partial derivatives of w with respect to s
+and t.
+14.5.4 ANSWERS TO EXERCISES
+1. (a)
+dz
+dt = 3 cos 2t −4 sin 2t;
+(b)
+dz
+dt = 2
+"e4t −1
+e4t + 1
+#
+;
+(c)
+dz
+dt = 360t9.
+7

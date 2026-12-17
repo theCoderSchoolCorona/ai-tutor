@@ -1,0 +1,45 @@
+the third equation is inconsistent with the diﬀerence between the ﬁrst two equations.
+That is,
+x −3y + 4z −7 = 0 is inconsistent with x −3y + 4z −4 = 0.
+In this case, there are no common solutions.
+3. For the simultaneous linear equations
+x −2y + 3z −1
+=
+0,
+2x −4y + 6z −2
+=
+0,
+3x −6y + 9z −3
+=
+0,
+we have only one independent equation since the second and third equations are mul-
+tiples of the ﬁrst equation.
+Again, there will be an inﬁnite number of solutions which may be obtained by choos-
+ing two of the variables at random, then determining the corresponding value of the
+remaining variable.
+Summary of the special cases
+If ∆0 = 0, further investigation of the simultaneous linear equations is necessary.
+7.2.5 EXERCISES
+1. Show that the simultaneous linear equations
+x + y + 2
+=
+0,
+3x + 2y −1
+=
+0,
+2x + y −3
+=
+0,
+are consistent and determine their common solution.
+2. Show that the simultaneous linear equations
+7x −2y + 1
+=
+0,
+3x + 2y −4
+=
+0,
+x −6y −9
+=
+0,
+are inconsistent.
+9

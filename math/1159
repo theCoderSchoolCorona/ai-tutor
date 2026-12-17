@@ -1,0 +1,35 @@
+y1
+=
+Lh2 −Mh + N,
+y2
+=
+N,
+y3
+=
+Lh2 + Mh + N.
+Also, the area of the ﬁrst pair of strips is given by
+Area =
+Z h
+−h (Lx2 + Mx + N) dx
+=
+"
+Lx3
+3 + M x2
+2 + Nx
+#h
+−h
+= 2Lh3
+3
++ 2Nh
+= h
+3[2Lh2 + 6N],
+which, from the simultaneous equations earlier, gives
+Area = h
+3[y1 + y3 + 4y2].
+But the area of every pair of strips will be dependent only on the three corresponding y
+co-ordinates, together with the value of h.
+Hence, the area of the next pair of strips will be
+h
+3[y3 + y5 + 4y4],
+and the area of the pair after that will be
+2

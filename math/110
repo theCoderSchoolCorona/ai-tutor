@@ -1,0 +1,32 @@
+EXAMPLE
+Find the range of values of x for which the polynomial
+(x + 3)(x −1)(x −2)
+is strictly positive.
+Solution
+The ﬁrst task is to ﬁnd what are called the “critical values”. These are the values of x at
+which the polynomial becomes equal to zero. In our case, the critical values are x = −3, 1, 2.
+Next, the critical values divide the x-line into separate intervals where, for the moment, we
+exclude the critical values themselves. In this case, we obtain
+x < −3,
+−3 < x < 1,
+1 < x < 2,
+x > 2.
+All that is now necessary is to select a value from each of these intervals and investigate how
+it aﬀects the signs of the factors of the polynomial and hence the sign of the polynomial
+itself.
+x < −3 gives (neg)(neg)(neg) and therefore < 0;
+−3 < x < 1 gives (pos)(neg)(neg) and therefore > 0;
+1 < x < 2 gives (pos)(pos)(neg) and therefore < 0;
+x > 2 gives (pos)(pos)(pos) and therefore > 0.
+Clearly the critical values will not be included in the answer for this example because they
+cause the polynomial to have the value zero.
+The required ranges are thus
+−3 < x < 1
+and
+x > 2.
+Note:
+An alternative method is to sketch the graph of the polynomial as a smooth curve passing
+through all the critical values on the x-axis. One point only between each critical value will
+make it clear whether the graph is on the positive side of the x-axis or the negative side. For
+the above example, the graph is as follows:
+3

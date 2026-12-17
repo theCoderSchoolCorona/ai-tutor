@@ -1,0 +1,48 @@
+8. Determine the Inverse Laplace Transform of
+F(s) =
+s
+s2 + 4s + 13.
+Solution
+The denominator will not factorise conveniently, so we complete the square, giving
+F(s) =
+s
+(s + 2)2 + 9.
+In order to use the First Shifting Theorem, we must try to include s+2 in the numerator;
+so we write
+F(s) = (s + 2) −2
+(s + 2)2 + 9 =
+s + 2
+(s + 2)2 + 32 −2
+3.
+3
+(s + 2)2 + 32.
+Hence,
+f(t) = e−2t cos 3t −2
+3e−2t sin 3t = 1
+3e−2t [3 cos 3t −2 sin 3t]
+t > 0.
+9. Determine the Inverse Laplace Transform of
+F(s) =
+8(s + 1)
+s(s2 + 4s + 8).
+Solution
+Applying the principles of partial fractions,
+8(s + 1)
+s(s2 + 4s + 8) ≡A
+s +
+Bs + C
+s2 + 4s + 8.
+Mutiplying up, we obtain
+8(s + 1) ≡A(s2 + 4s + 8) + (Bs + C)s.
+Substituting s = 0 gives
+8 = 8A so that A = 1.
+Equating coeﬃcients of s2 on both sides,
+0 = A + B which gives B = −1.
+Equating coeﬃcients of s on both sides,
+8 = 4A + C which gives C = 4.
+Thus,
+F(s) = 1
+s +
+−s + 4
+s2 + 4s + 8.
+4

@@ -1,0 +1,38 @@
+The general solution is therefore
+y = e3x[A cos 2x + B sin 2x],
+where A and B are arbitrary constants.
+15.4.4 EXERCISES
+1. Determine the general solutions of the following diﬀerential equations:
+(a)
+d2y
+dx2 + 7dy
+dx + 12y = 0;
+(b)
+d2r
+dθ2 + 6dr
+dθ + 9r = 0;
+(c)
+d2θ
+dt2 + 4dθ
+dt + 5θ = 0.
+2. Solve the following diﬀerential equations, subject to the given boundary conditions:
+(a)
+d2y
+dx2 −3dy
+dx + 2y = 0,
+where y = 2 and dy
+dx = 1 when x = 0;
+(b)
+d2x
+dt2 −4dx
+dt + 3x = 0,
+where x = 3 and dx
+dt = 5 when t = 0;
+(c)
+4d2z
+ds2 −12dz
+ds + 9z = 0,
+where z = 1 and dz
+ds = 5
+2 when s = 0;
+8

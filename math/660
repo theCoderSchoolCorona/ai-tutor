@@ -1,0 +1,41 @@
+3.
+Z
+xndx = xn+1
+n + 1 + C Provided n̸ = −1.
+4.
+Z 1
+xdx i.e.
+Z
+x−1dx = ln x + C.
+5.
+Z
+exdx = ex + C.
+6.
+Z
+cos xdx = sin x + C.
+7.
+Z
+sin xdx = −cos x + C.
+Note:
+Basic integrals of the above kinds may simply be quoted from a table of standard integrals
+in a suitable formula booklet. More advanced integrals are obtainable using the rules to be
+discussed below.
+12.1.2 ELEMENTARY TECHNIQUES OF INTEGRATION
+(a) Linearity
+Suppose f(x) and g(x) are two functions of x while A and B are constants. Then,
+Z
+[Af(x) + Bg(x)]dx = A
+Z
+f(x)dx + B
+Z
+g(x)dx.
+The proof follows from the fact that diﬀerentiation is already linear and hence the derivative
+of the right hand side is the integrand of the left hand side. The result itself is easily extended
+to linear combinations of three or more functions.
+ILLUSTRATIONS
+1.
+Z
+(x2 + 3x −7)dx = x3
+3 + 3x2
+2 −7x + C.
+3

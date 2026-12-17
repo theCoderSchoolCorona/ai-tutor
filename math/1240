@@ -1,0 +1,37 @@
+Note:
+In Example 2 of the previous section, the number of permutations of ﬁve components
+two at a time is given by
+5!
+(5 −2)! = 5!
+3! = 5.4.3.2.1
+3.2.1
+= 20.
+This is double the number of choices we obtained for any two components out of ﬁve
+because, in a permutation, the order matters.
+3. The number of combinations of n objects r at a time is given by
+n!
+(n −r)!r!
+Explanation
+This is very much the same problem as the number of permutations of n objects r at a
+time; but, as permutations, a particular set of objects will be counted r! times. In the
+case of combinations, such a set will be counted only once, which reduces the number
+of possibilities by a factor of r!.
+In Example 2 of the previous section, it is precisely the number of combinations of ﬁve
+objects two at a time which is being calculated. That is,
+5!
+(5 −2)!2! = 5!
+3!2! = 5.4.3.2.1
+3.2.1.2.1 = 10,
+as before.
+Note:
+A traditional notation for the number of permutations of n objects r at a time is nPr.
+That is,
+nPr =
+n!
+(n −r)!
+A traditional notation for the number of combinations of n objects r at a time is nCr.
+That is,
+nCr =
+n!
+(n −r)!r!
+3

@@ -1,0 +1,39 @@
+2. Express the equation
+r = sin θ
+in cartesian co-ordinates.
+Solution
+We could try substituting for r and θ separately, but it is easier, in this case, to rewrite
+the equation as
+r2 = r sin θ
+which gives
+x2 + y2 = y
+5.1.3 THE DISTANCE BETWEEN TWO POINTS
+Given two points (x1, y1) and (x2, y2), the quantity | x2 −x1 | is called the “horizontal sep-
+aration” of the two points and the quantity | y2 −y1 | is called the “vertical separation”
+of the two points, assuming, of course, that the x-axis is horizontal.
+The expressions for the horizontal and vertical separations remain valid even when one or
+more of the co-ordinates is negative. For example, the horizontal separation of the points
+(5, 7) and (−3, 2) is given by | −3 −5 |= 8 which agrees with the fact that the two points
+are on opposite sides of the y-axis.
+The actual distance between (x1, y1) and (x2, y2) is easily calculated from Pythagoras’ The-
+orem, using the horizontal and vertical separations of the points.
+-
+6
+
+P(x1, y1)
+Q(x2, y2)
+R
+x
+y
+O
+In the diagram,
+PQ2 = PR2 + RQ2.
+That is,
+d2 = (x2 −x1)2 + (y2 −y1)2,
+giving
+d =
+q
+(x2 −x1)2 + (y2 −y1)2.
+Note:
+We do not need to include the modulus signs of the horizontal and vertical separations
+3

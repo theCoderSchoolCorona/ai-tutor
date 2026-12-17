@@ -1,0 +1,40 @@
+(ii) By similar reasoning, it may be shown that the expression
+P(x, y, z)dx + Q(x, y, z)dy + R(x, y, z)dz
+is an exact diﬀerential, provided that
+∂P
+∂y ≡∂Q
+∂x ,
+∂Q
+∂z = ∂R
+∂y ,
+and ∂R
+∂x = ∂P
+∂z .
+ILLUSTRATIONS
+1.
+xdx + ydy = d
+1
+2
+
+x2 + y2
+.
+2.
+ydx + xdy = d[xy].
+3.
+ydx −xdy
+is not an exact diﬀerential since
+∂y
+∂y = 1 and ∂(−x)
+∂x
+= −1.
+4.
+2 ln ydx + (x + z)dy + z2dz
+is not an exact diﬀerential since
+∂(2 ln y)
+∂y
+= 2
+y,
+and ∂(x + z)
+∂x
+= 1.
+4

@@ -1,0 +1,33 @@
+UNIT 14.10 - PARTIAL DIFFERENTIATION 10
+STATIONARY VALUES FOR FUNCTIONS OF TWO VARIABLES
+14.10.1 INTRODUCTION
+If f(x, y) is a function of the two independent variables, x and y, then the equation,
+z = f(x, y),
+will normally represent some surface in space, referred to cartesian axes, Ox, Oy and Oz.
+-
+6
+
+
+
+
+
+
+z
+x
+y
+O
+DEFINITION 1
+The “stationary points”, on a surface whose equation is z = f(x, y), are deﬁned to be the
+points for which
+∂z
+∂x = 0 and ∂z
+∂y = 0.
+DEFINITION 2
+The function, z = f(x, y), is said to have a “local maximum” at a point, P(x0, y0, z0), if z0
+is larger than the z co-ordinates of all other points on the surface, with equation z = f(x, y),
+in the neighbourhood of P.
+DEFINITION 3
+The function z = f(x, y) is said to have a “local minimum” at a point, P(x0, y0, z0), if z0 is
+smaller than the z co-ordinates of all other points on the surface, with equation z = f(x, y),
+in the neighbourhood of P.
+1

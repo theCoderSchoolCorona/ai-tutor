@@ -1,0 +1,37 @@
+∂f
+∂y = z2x + 2zyx + 2y
+and
+∂f
+∂z = 2zxy + y2x.
+Hence,
+∂z
+∂x = −z2y + zy2 + 2x
+2zxy + y2x
+and
+∂z
+∂y = −z2x + 2zyx + 2y
+2zxy + y2x
+.
+2. If
+f(x, y, z) ≡xey2+2z,
+determine expressions for dz
+dx and dz
+dy.
+Solution
+∂f
+∂x = ey2+2z,
+∂f
+∂y = 2yxey2+2z,
+and
+∂f
+∂z = 2xey2+2z.
+Hence,
+∂z
+∂x = −ey2+2z
+2xey2+2z = −1
+2x
+and
+∂z
+∂y = −2yxey2+2z
+2xey2+2z = −y.
+4

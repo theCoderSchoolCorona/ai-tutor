@@ -1,0 +1,71 @@
+which can be rewritten
+x1 : y1 : z1 = 3 : 17 : 8,
+as before.
+(ii) Should it happen that a set of simultaneous linear equations reduces to only one equation
+(that is, each equation is just a multiple of the ﬁrst) then a similar procedure can be applied
+as in the following illustration:
+ILLUSTRATION 3.
+Using trial and error, the equation
+3x −2y + 5z = 6
+has a particular solution x0 = 1, y0 = 1, z0 = 1, so that the general solution is given by
+x = x0 + x1, y = y0 + y1, z = z0 + z1,
+where
+3x1 −2y1 + 5z1 = 0.
+We could choose x1 = α and y1 = β at random for this equation to give z1 = 2β−3α
+5
+. That is,
+
+
+x1
+y1
+z1
+
+= α
+
+
+1
+0
+−3
+5
+
++ β
+
+
+0
+1
+2
+5
+
+.
+Hence,
+
+
+x
+y
+z
+
+=
+
+
+1
+1
+1
+
++ α
+
+
+1
+0
+−3
+5
+
++ β
+
+
+0
+1
+2
+5
+
+.
+5

@@ -1,0 +1,36 @@
+2.3.4 ANSWERS TO EXERCISES
+1. (a)
+lim
+r→∞
+ur+1
+ur
+= 1̸ = 0;
+(b)
+lim
+r→∞
+ur+1
+ur
+= 2̸ = 0.
+2. (a) Convergent;
+(b) Convergent;
+(c) Divergent.
+3. (a) Divergent;
+(b) Convergent;
+(c) Convergent.
+4. (a)
+ur =
+1
+r × 2r ;
+The series is convergent by D’Alembert’s Ratio Test;
+(b)
+ur = 2r −1
+2r−1r2;
+The series is convergent by Comparison Test;
+(c)
+ur =
+1
+√r + 2 −√r;
+The series is divergent by r-th Term Test.
+Note:
+For further discussion of limiting values, see Unit 10.1
+13

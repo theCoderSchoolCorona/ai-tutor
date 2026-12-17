@@ -1,0 +1,41 @@
+ILLUSTRATION
+From a pack of 52 cards (that is, Jokers removed), the event of drawing and immediately
+replacing a red card will have a probability of 26
+52 = 0.5; and the probability of this occurring
+a second time will be exactly the same. They are independent events.
+However, two successive events of drawing a red card without replacing it are not indepen-
+dent. If the ﬁrst card drawn is red, the probability that the second is red will be 25
+51; but, if
+the ﬁrst card drawn is black, the probability that the second is red will be 26
+51
+19.1.5 RULES OF PROBABILITY
+1. If p1, p2, p3, ......, pr are the separate probabilities of r mutually exclusive events, then
+the probability that some one of the r events will occur is
+p1 + p2 + p3 + ...... + pr.
+ILLUSTRATION
+Suppose a bag contains 100 balls of which 1 is red, 2 are blue and 3 are black. The
+probability of choosing any one of these three colours will be
+0.06 = 0.01 + 0.02 + 0.03
+However, the probability of drawing a spade or an ace from a pack of 52 cards will not
+be 13
+52 + 4
+52 = 17
+52 but 16
+52 since there are just 16 cards which are either a spade or an ace.
+2. If p1, p2, p3, ......, pr are the separate probabilities of r independent events, then the
+probability that all will occur in a single trial is
+p1.p2.p3......pr.
+ILLUSTRATION
+Suppose there are three bags, each containing white, red and blue balls. Suppose also
+that the probabilities of drawing a white ball from the ﬁrst bag, a red ball from the
+second bag and a blue ball from the third bag are respectively p1, p2 and p3.
+The
+probability of making these three choices in succession is p1.p2.p3 because they are
+independent events.
+However, if three cards are drawn, without replacing, from a pack of 52 cards, the
+probability of drawing a 3, followed by an ace, followed by a red card will not be
+4
+52. 4
+52.26
+52.
+3

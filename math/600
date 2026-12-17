@@ -1,0 +1,55 @@
+Solution
+Firstly,
+dy
+dx = 2 cos 2x,
+so that, on diﬀerentiating a second time, we obtain
+d2y
+dx2 = −4 sin 2x = −4y.
+Hence, the result follows.
+2. If y = x4, show that every derivative of y with respect to x after the fourth derivative
+is zero.
+Solution
+dy
+dx = 4x3;
+d2y
+dx2 = 12x2;
+d3y
+dx3 = 24x;
+d4y
+dx4 = 24.
+We now have a constant function, so that all future derivatives will be zero.
+Note:
+In general, every derivative of y = xn after the n-th derivative will be zero.
+3. If x = 3t2 and y = 6t, obtain an expression for d2y
+dx2 in terms of t.
+Solution
+dy
+dx =
+dy
+dt
+dx
+dt
+,
+giving
+dy
+dx = 6
+6t = 1
+t .
+In order to diﬀerentiate again with respect to x, we observe that, in the formula for the
+ﬁrst derivative with respect to x, we need to replace y with dy
+dx.
+That is,
+d2y
+dx2 = d
+dx
+"dy
+dx
+#
+=
+d
+h
+dy
+dx
+i
+dx .
+2

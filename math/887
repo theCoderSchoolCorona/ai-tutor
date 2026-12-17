@@ -1,0 +1,48 @@
+4. If
+z = f(x + ay) + F(x −ay),
+show that
+∂2z
+∂x2 = 1
+a2
+∂2z
+∂y2.
+14.2.3 ANSWERS TO EXERCISES
+1. (a) The required partial derivatives are as follows:
+∂z
+∂x = 10xy3 −21x2y5;
+∂z
+∂y = 15x2y2 −35x3y4;
+∂2z
+∂x2 = 10y3 −42xy5;
+∂2z
+∂y2 = 30x2y −140x3y3;
+∂2z
+∂y∂x = 30xy2 −105x2y4;
+∂2z
+∂x∂y = 30xy2 −105x2y4.
+(b) The required partial derivatives are as follows:
+∂z
+∂x = 4x3 sin 3y;
+∂z
+∂y = 3x4 cos 3y;
+∂2z
+∂x2 = 12x2 sin 3y;
+∂2z
+∂y2 = −9x4 sin 3y;
+∂2z
+∂y∂x = 12x3 cos 3y;
+∂2z
+∂x∂y = 12x3 cos 3y.
+2. The required partial derivatives are as follows:
+∂w
+∂x = yz2exy + cos(y2z);
+∂w
+∂y = z2xexy −2xyz sin(y2z);
+∂w
+∂z = 2zexy −xy2 sin(y2z);
+∂2w
+∂x2 = y2z2exy;
+∂2w
+∂y2 = z2x2exy−2xz sin(y2z)+4xy2z2 cos(y2z); ∂2w
+∂z2 = 2exy−xy4 cos(y2z);
+4

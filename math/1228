@@ -1,0 +1,44 @@
+However,
+Σ X = Σ (x −x) = Σ x −Σ x = nx −nx = 0
+and
+Σ Y = Σ (y −y) = Σ y −Σ y = ny −ny = 0.
+Thus,
+B = Σ XY
+Σ X2 .
+Note:
+In a given problem, we make a table of values of xi, yi, Xi, Yi, XiYi and X2
+i .
+The regression line is then
+y −y = B(x −x) or y = BX + (y −Bx);
+though, there may be slight diﬀerences in the result obtained compared with that from the
+earlier method.
+EXAMPLE
+Determine the equation of the regression line of y on x for the following data which shows
+the Packed Cell Volume, xmm, and the Red Blood Cell Count, y millions, of 10 dogs:
+x
+45
+42
+56
+48
+42
+35
+58
+40
+39
+50
+y
+6.53
+6.30
+9.52
+7.50
+6.99
+5.90
+9.49
+6.20
+6.55
+8.72
+Solution
+The arithmetic mean of the x values is x = 45.5
+The arithmetic mean of the y values is y = 7.37
+This gives the following table:
+4

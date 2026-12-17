@@ -1,0 +1,92 @@
+EXAMPLE
+Solve the example in the previous section using Euler’s Modiﬁed method.
+Solution
+i
+xi
+yi
+mi =
+δyi =
+mi+1 =
+m∗
+i =
+yi+1 =
+f(xi, yi)
+f(xi, yi)δx
+f(xi + δx, yi + δyi)
+1
+2(mi + mi+1)
+yi + m∗
+i δx
+0
+0
+1
+0
+0
+0.1
+0.05
+1.005
+1
+0.1
+1.005
+0.1005
+0.0101
+0.2030
+0.1518
+1.0202
+2
+0.2
+1.0202
+0.2040
+0.0204
+0.3122
+0.2581
+1.0460
+3
+0.3
+1.0460
+0.3138
+0.0314
+0.4310
+0.3724
+1.0832
+4
+0.4
+1.0832
+0.4333
+0.0433
+0.5633
+0.4983
+1.1330
+5
+0.5
+1.1330
+——
+——
+——
+——
+——
+17.6.3 EXERCISES
+1. (a) Taking intervals δx = 0.2, use Euler’s unmodiﬁed method to determine y(1), given
+that
+dy
+dx + y = 0,
+and that y(0) = 1
+Compare your solution with the exact solution given by
+y = e−x.
+(b) Taking intervals δx = 0.1, use Euler’s unmodiﬁed method to determine y(1), given
+that
+dy
+dx = x2 + y
+x
+and that y(0.5) = 0.5.
+Compare your solution with the exact solution given by
+y = x2 + x
+2.
+(c) Taking intervals δx = 0.2, use Euler’s unmodiﬁed method to determine y(1), given
+that
+dy
+dx = y + e−x,
+and that y(0) = 0.
+Compare your solution with the exact solution given by
+y = sinh x.
+5

@@ -1,0 +1,41 @@
+Eliminating λ shows that 6x −2y = 0, or y = 3x; and, if we substitute this into the
+constraint, we obtain 7x −1 = 0.
+Hence,
+x = 1
+7,
+y = 3
+7 and λ = −6
+7.
+A single stationary point therefore occurs at the point where
+x = 1
+7,
+y = 3
+7 and z = 3
+1
+7
+2
++ 2
+3
+7
+2
+= 3
+7.
+Finally, the geometrical conditions imply that the stationary value of z occurs at a point
+on the straight line whose equation is x + 2y −1 = 0.
+-
+6
+x
+y
+HHHHHHHHHHHHHHHHHHHH
+O
+The stationary point is, in fact, a minimum value of z, since the function, 3x2 + 2y2,
+has values larger than 3/7 ≃0.429 at any point either side of the point, (1/7, 3/7) =
+(0.14, 0.43), on the line whose equation is x + 2y −1 = 0.
+For example, at the points, 0.12, 0.44) and (0.16, 0.42), on the line, the values of z are
+0.4304 and 0.4296, respectively.
+2. Determine the maximum and minimum values of the function, z ≡3x + 4y, subject to
+the constraint that x2 + y2 = 1.
+Solution
+Firstly, we write
+φ(x, y, λ) ≡3x + 4y + λ(x2 + y2 −1).
+6

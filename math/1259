@@ -1,0 +1,62 @@
+2. Determine (a) the mean, (b) the median, (c) the mode and (d) the standard deviation
+for the distribution function
+F(x) ≡
+ 1 −e−x
+2
+when x ≥0;
+0
+when x < 0.
+Solution
+First, we need the probability density function, f(x), which is given by
+f(x) ≡
+
+
+
+1
+2e−x
+2
+when x ≥0;
+0
+when x < 0
+Hence,
+(a)
+µ =
+Z ∞
+0
+1
+2xe−x
+2 dx,
+which, on integration by parts, gives
+µ =
+h
+−xe−x
+2
+i∞
+0 +
+Z ∞
+0
+e−x
+2 dx =
+h
+−2e−x
+2
+i∞
+0 = 2.
+(b) The median is the value, m, for which
+F(m) = 1
+2.
+That is,
+1 −e−m
+2 = 1
+2,
+giving
+−m
+2 = ln
+1
+2
+
+;
+and, hence, m ≃1.386.
+(c) The mode is zero, since the maximum value of the probability density function
+occurs when x = 0.
+4

@@ -1,0 +1,24 @@
+UNIT 5.4 - GEOMETRY 4
+ELEMENTARY LINEAR PROGRAMMING
+5.4.1 FEASIBLE REGIONS
+(i) The equation, y = mx + c, of a straight line is satisﬁed only by points which lie on the
+line. But it is useful to investigate the conditions under which a point with co-ordinates
+(x, y) may lie on one side of the line or the other.
+(ii) For example, the inequality y < mx + c is satisﬁed by points which lie below the line
+and the inequality y > mx + c is satisﬁed by points which lie above the line.
+(iii) Linear inequalities of the form Ax+By+C < 0 or Ax+By+C > 0 may be interpretted
+in the same way by converting, if necessary, to one of the forms in (ii).
+(iv) Weak inequalities of the form Ax + By + C ≤0 or Ax + By + C ≥0 include the points
+which lie on the line itself as well as those lying on one side of it.
+(v) Several simultaneous linear inequalties may be used to determine a region of the xy-
+plane throughout which all of the inequalities are satisﬁed. The region is called the “feasible
+region”.
+EXAMPLES
+1. Determine the feasible region for the simultaneous inequalities
+x ≥0, y ≥0, x + y ≤20, and 3x + 2y ≤48
+Solution
+We require the points of the ﬁrst quadrant which lie on or below the straight line
+y = 20 −x and on or below the straight line y = −3
+2x + 16.
+The feasible region is shown as the shaded area in the following diagram:
+1

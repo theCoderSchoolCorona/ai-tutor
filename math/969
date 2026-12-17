@@ -1,0 +1,64 @@
+By eliminating a and b in turn, we obtain the solutions
+a = Σ x2.Σ y −Σx.Σ xy
+nΣ x2 −(Σ x)2
+and b = nΣ xy −Σ x.Σ y
+nΣ x2 −(Σ x)2 .
+With these values of a and b, the straight line with equation, y = a + bx, is called the
+“regression line of y on x”.
+Note:
+To verify that the y-deviations from the regression line have indeed been minimised, we also
+need the results that
+∂2P
+∂a2 =
+n
+X
+i=1
+2 = 2n,
+∂2P
+∂b2 =
+n
+X
+i=1
+2x2
+i ,
+and
+∂2P
+∂a∂b =
+n
+X
+i=1
+2xi.
+The ﬁrst two of these are clearly positive; and it may be shown that
+∂2P
+∂a2 .∂2P
+∂b2 −
+ ∂2P
+∂a∂b
+!2
+> 0.
+EXAMPLE
+Determine the equation of the regression line of y on x for the following data, which shows
+the Packed Cell Volume, xmm, and the Red Blood Cell Count, y millions, of 10 dogs:
+x
+45
+42
+56
+48
+42
+35
+58
+40
+39
+50
+y
+6.53
+6.30
+9.52
+7.50
+6.99
+5.90
+9.49
+6.20
+6.55
+8.72
+3

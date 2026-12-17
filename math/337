@@ -1,0 +1,48 @@
+Adding (3) and (4) together, then subtracting (4) from (3), we obtain
+zn +
+1
+zn ≡2 cos nθ
+zn −
+1
+zn ≡j2 sin nθ
+We are now in a position to discuss some examples on ﬁnding trigonometric identities for
+whole number powers of sin θ or cos θ.
+EXAMPLES
+1. Determine an identity for sin3θ.
+Solution
+We use the result
+j323sin3θ ≡
+
+z −1
+z
+3
+,
+where z ≡cos θ + j sin θ.
+That is,
+−j8sin3θ ≡z3 −3z2.1
+z + 3z.
+1
+z
+2
+−1
+z3
+or, after cancelling common factors,
+−j8sin3θ ≡z3 −3z + 3
+z −1
+z3 ≡
+
+z3 −1
+z3
+
+−3
+
+z −1
+z
+
+,
+which gives
+−j8sin3θ ≡j2 sin 3θ −j6 sin θ.
+Hence,
+sin3θ ≡1
+4 (3 sin θ −sin 3θ) .
+3

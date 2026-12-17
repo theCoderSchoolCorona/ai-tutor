@@ -1,0 +1,33 @@
+4. Remove the modulus signs from the expression | a−2 | in the cases when (i) a is greater
+than (or equal to) 2 and (ii) a is less than 2.
+Solution
+(i) If a is greater than or equal to 2,
+| a −2 |= a −2;
+(ii) If a is less than 2,
+| a −2 |= −(a −2) = 2 −a.
+1.1.2 THE LAWS OF ALGEBRA
+If the symbols a, b and c denote numbers of arithmetic, then the following Laws are obeyed
+by them:
+(a) The Commutative Law of Addition
+a + b = b + a
+(b) The Associative Law of Addition
+a + (b + c) = (a + b) + c
+(c) The Commutative Law of Multiplication
+a.b = b.a
+(d) The Associative Law of Multipication
+a.(b.c) = (a.b).c
+(e) The Distributive Laws
+a.(b + c) = a.b + a.c and (a + b).c = a.c + b.c
+Notes:
+(i) A consequence of the Distributive Laws is the rule for multiplying together a pair of
+bracketted expressions. It will be encountered more formally later, but we state it here for
+reference:
+(a + b).(c + d) = a.c + b.c + a.d + b.d
+(ii) The alphabetical letters so far used for numbers in arithmetic have been taken from the
+beginning of the alphabet. These tend to be reserved for ﬁxed quantities called constants.
+Letters from the end of the alphabet, such as w, x, y, z are normally used for quantities
+which may take many values, and are called variables.
+1.1.3 PRIORITIES IN CALCULATIONS
+Suppose that we encountered the expression 5 × 6 −4. It would seem to be ambiguous,
+meaning either 30 −4 = 26 or 5 × 2 = 10.
+3

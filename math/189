@@ -1,0 +1,44 @@
+UNIT 3.5 - TRIGONOMETRY 5
+TRIGONOMETRIC IDENTITIES AND WAVE FORMS
+3.5.1 TRIGONOMETRIC IDENTITIES
+The standard trigonometric functions can be shown to satisfy a certain group of relationships
+for any value of the angle θ. They are called “trigonometric identities”.
+ILLUSTRATION
+Prove that
+cos2θ + sin2θ ≡1.
+Proof:
+The following diagram was ﬁrst encountered in Unit 3.1
+6
+-
+
+O θ
+h
+x
+y
+(x, y)
+From the diagram,
+cos θ = x
+h and
+sin θ = y
+h.
+But, by Pythagoras’ Theorem,
+x2 + y2 = h2.
+In other words,
+x
+h
+2
++
+y
+h
+2
+= 1.
+That is,
+cos2θ + sin2θ ≡1.
+It is also worth noting various consequences of this identity:
+(a) cos2θ ≡1 −sin2θ; (rearrangement).
+(b) sin2θ ≡1 −cos2θ; (rearrangement).
+(c) sec2θ ≡1 + tan2θ; (divide by cos2θ).
+(d) cosec2θ ≡1 + cot2θ; (divide by sin2θ).
+Other Trigonometric Identities in common use will not be proved here, but they are listed
+for reference. However, a booklet of Mathematical Formulae should be obtained.
+1

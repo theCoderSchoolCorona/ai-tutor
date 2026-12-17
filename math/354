@@ -1,0 +1,40 @@
+Special Cases
+When using Cramer’s Rule, the determinant ∆0 must not have the value zero. But if it does
+have the value zero, then, the simultaneous linear equations
+a1x + b1y + c1
+=
+0, −−−−−−−−(1)
+a2x + b2y + c2
+=
+0. −−−−−−−−(2)
+are such that
+a1b2 −a2b1 = 0.
+In other words,
+a1
+a2
+= b1
+b2
+,
+which means that the x and y terms in one of the equations are proportional to the x and
+y terms in the other equation.
+Two situations may arise which may be illustrated by the following examples:
+EXAMPLES
+1. For the set of equations
+3x −2y
+=
+5,
+6x −4y
+=
+10,
+∆0 = 0 but the second equation is simply a multiple of the ﬁrst equation. That is, one
+of the equations is redundant and so there exists an inﬁnite number of solutions;
+either of the variables may be chosen at random, with the remaining variable being
+expressible in terms of it.
+2. For the set of equations
+3x −2y
+=
+5,
+6x −4y
+=
+7,
+5
