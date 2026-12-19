@@ -10,6 +10,7 @@ closest to each question, and sends those excerpts to the local model.
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import math
 import random
@@ -162,6 +163,42 @@ def sort_key(name: str) -> tuple:
     return (0, int(name)) if name.isdigit() else (1, name)
 
 
+INDEX_FILE = ROOT / "index.json.gz"
+
+
+def compute_idf() -> None:
+    global IDF
+    total = len(DOCS) or 1
+    IDF = {
+        word: math.log((total + 1) / (len(postings) + 1)) + 1.0
+        for word, postings in INVERTED.items()
+    }
+
+
+def save_index() -> None:
+    data = {"docs": DOCS, "inverted": INVERTED, "counts": COUNTS}
+    with gzip.open(INDEX_FILE, "wt", encoding="utf-8", compresslevel=6) as fh:
+        json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+    print(f"Saved index to {INDEX_FILE.name}", flush=True)
+
+
+def load_index() -> bool:
+    global DOCS, INVERTED, COUNTS
+    if not INDEX_FILE.is_file():
+        return False
+    try:
+        with gzip.open(INDEX_FILE, "rt", encoding="utf-8") as fh:
+            data = json.load(fh)
+        DOCS = data["docs"]
+        INVERTED = {word: [tuple(p) for p in postings] for word, postings in data["inverted"].items()}
+        COUNTS = data["counts"]
+    except (OSError, ValueError, KeyError):
+        return False
+    compute_idf()
+    print(f"Loaded cached index ({len(DOCS)} pages)", flush=True)
+    return True
+
+
 def build_index() -> None:
     global DOCS, INVERTED, IDF, COUNTS
     DOCS = []
@@ -228,11 +265,7 @@ def build_index() -> None:
 
     INVERTED = dict(inverted)
     COUNTS = counts
-    total = len(DOCS) or 1
-    IDF = {
-        word: math.log((total + 1) / (len(postings) + 1)) + 1.0
-        for word, postings in INVERTED.items()
-    }
+    compute_idf()
     print(
         "Library: "
         + ", ".join(f"{subject} {counts[subject]}" for subject in SUBJECTS)
@@ -1548,10 +1581,13 @@ def serve(port: int, open_browser: bool) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Clara tutor web UI")
     parser.add_argument("--check", action="store_true", help="index the folders and print sample matches")
+    parser.add_argument("--reindex", action="store_true", help="rebuild index.json.gz from the folders")
     parser.add_argument("--no-browser", action="store_true", help="do not open a browser window")
     parser.add_argument("--port", type=int, default=DEFAULT_PORT)
     args = parser.parse_args()
-    build_index()
+    if args.reindex or not load_index():
+        build_index()
+        save_index()
     if args.check:
         run_check()
         return
