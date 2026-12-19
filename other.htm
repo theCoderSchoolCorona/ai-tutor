@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clara</title>
+<style>
+  :root {
+    --ink: #1c1c2e;
+    --muted: #6b6b85;
+    --paper: #eef2ff;
+    --card: #ffffff;
+    --line: #d6d8f0;
+    --green: #4c51bf;
+    --green-2: #3b3f9e;
+    --danger: #c2453a;
+    --danger-bg: #fff1ef;
+    --shadow: 0 10px 24px rgba(60, 60, 120, 0.12);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background:
+      radial-gradient(1100px 500px at 0% -20%, #dfe7ff, transparent 55%),
+      radial-gradient(800px 400px at 100% 100%, #e8ddff, transparent 55%),
+      var(--paper);
+    font-family: "Inter", "Segoe UI", sans-serif;
+  }
+  body.custom-bg { background: var(--paper); }
+
+  .app { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    padding: 14px 22px;
+    background: var(--green);
+    color: #fff;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.15);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .eyebrow {
+    margin: 0;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 10px;
+    opacity: 0.8;
+  }
+  h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: -0.5px;
+  }
+  .tagline { margin: 0; font-size: 13px; opacity: 0.85; }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  #clear, #flash, #guide, #test, #print, #export, #sheets, #lang, .bgtool, .presetbuttons button {
+    cursor: pointer;
+    border: 0;
+  }
+  #clear, #flash, #guide, #test, #print, #export {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    border-radius: 12px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.15s;
+  }
+  #clear:hover, #flash:hover, #guide:hover, #test:hover, #print:hover, #export:hover {
+    background: rgba(255, 255, 255, 0.28);
+  }
+  #flash:disabled, #guide:disabled, #test:disabled { opacity: 0.5; cursor: default; }
+
+  #sheets, #lang {
+    appearance: none;
+    -webkit-appearance: none;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    border-radius: 12px;
+    padding: 8px 12px;
+    font: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  #sheets option, #lang option { color: #1c1c2e; background: #fff; }
+
+  .shell {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+  main {
+    min-height: 0;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  #thread {
+    overflow: auto;
+    padding: 20px 20px 8px;
+    scroll-behavior: smooth;
+  }
+
+  .welcome {
+    max-width: 640px;
+    margin: 20px auto;
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .welcome h2 {
+    margin: 0 0 8px;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: var(--green);
+  }
+  .welcome p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; }
+  .suggestions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .suggestions button {
+    background: #f3f4ff;
+    color: var(--green);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid var(--line);
+    transition: background 0.15s, transform 0.1s;
+  }
+  .suggestions button:hover { background: #e8eaff; transform: translateY(-1px); }
+
+  .msg {
+    max-width: 720px;
+    margin: 0 auto 16px;
+    display: flex;
+    flex-direction: column;
+  }
+  .msg.user { align-items: flex-end; }
+  .bubble {
+    max-width: min(100%, 620px);
+    padding: 14px 16px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    border-radius: 18px;
+  }
+  .user .bubble {
+    background: var(--green);
+    color: #fff;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 4px 12px rgba(76, 81, 191, 0.25);
+  }
+  .assistant .bubble {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-bottom-left-radius: 4px;
+    box-shadow: var(--shadow);
+  }
+  .assistant.error .bubble {
+    background: var(--danger-bg);
+    border-color: #f0b8b2;
+    color: var(--danger);
+  }
+  .pending { color: var(--muted); font-style: italic; }
+  .sources { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .src {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 500;
+    border: 1px solid transparent;
+  }
+  .src.math { background: #ffe8d1; color: #b45309; border-color: #fed7aa; }
+  .src.health { background: #d1fae5; color: #047857; border-color: #a7f3d0; }
+  .src.science { background: #dbeafe; color: #1d4ed8; border-color: #bfdbfe; }
+  .src.language { background: #f3e8ff; color: #7c3aed; border-color: #e9d5ff; }
+  .src.ela { background: #fef9c3; color: #a16207; border-color: #fef08a; }
+  .src.history { background: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+
+  .bubble.html { white-space: normal; }
+  .bubble.html > :first-child { margin-top: 0; }
+  .bubble.html > :last-child { margin-bottom: 0; }
+  .bubble.html p { margin: 0 0 10px; }
+  .bubble.html h3, .bubble.html h4 { margin: 12px 0 6px; font-family: Georgia, serif; color: var(--green); }
+  .bubble.html ul, .bubble.html ol { margin: 0 0 10px; padding-left: 22px; }
+  .bubble.html code { background: #f3f4ff; padding: 1px 6px; border-radius: 4px; }
+  .bubble.html table { border-collapse: collapse; margin: 6px 0 10px; }
+  .bubble.html th, .bubble.html td { border: 1px solid var(--line); padding: 5px 10px; text-align: left; }
+  .bubble.html th { background: #f3f4ff; font-weight: 600; }
+
+  .cardgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+    width: min(100%, 640px);
+  }
+  .fcard {
+    background: var(--card);
+    border: 2px dashed #b8bcdb;
+    border-radius: 14px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+  }
+  .fcard strong { color: var(--green); }
+  .fcard span { color: var(--muted); font-size: 13px; line-height: 1.4; }
+  .printcards {
+    margin-top: 10px;
+    align-self: flex-start;
+    background: var(--green-2);
+    color: white;
+    border-radius: 12px;
+    padding: 8px 16px;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(59, 63, 158, 0.3);
+  }
+  .askagain {
+    margin-top: 10px;
+    align-self: flex-start;
+    background: #fff;
+    color: var(--green);
+    border: 2px solid var(--green);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font: inherit;
+    font-weight: 500;
+  }
+  .askagain:hover { background: #f3f4ff; }
+
+  #composer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 14px 20px 18px;
+  }
+  textarea {
+    resize: none;
+    min-height: 56px;
+    max-height: 180px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    border: 2px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    font: inherit;
+    line-height: 1.4;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.03);
+  }
+  textarea:focus { outline: 3px solid var(--green); border-color: transparent; }
+  #send {
+    background: var(--green-2);
+    color: white;
+    border-radius: 16px;
+    padding: 0 22px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(59, 63, 158, 0.3);
+    transition: background 0.15s, transform 0.1s;
+  }
+  #send:hover:not(:disabled) { background: #30338a; transform: translateY(-1px); }
+  #send:disabled { opacity: 0.55; cursor: default; }
+  #send.cancel { background: var(--danger); box-shadow: 0 4px 12px rgba(194, 69, 58, 0.3); }
+  #send.cancel:hover { filter: brightness(1.1); }
+
+  aside {
+    border-left: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.75);
+    padding: 18px 16px;
+    overflow: auto;
+    backdrop-filter: blur(4px);
+  }
+  aside h2 {
+    margin: 0 0 10px;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  #library { list-style: none; margin: 0 0 24px; padding: 0; }
+  #library li {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+  }
+  .name { display: flex; align-items: center; gap: 10px; text-transform: capitalize; font-weight: 500; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green-2); box-shadow: 0 0 0 3px rgba(76, 81, 191, 0.15); }
+  .dot.math { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2); }
+  .dot.health { background: #10b981; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2); }
+  .dot.science { background: #3b82f6; box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2); }
+  .dot.language { background: #a855f7; box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2); }
+  .dot.ela { background: #eab308; box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.2); }
+  .dot.history { background: #ef4444; box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2); }
+  .count { color: var(--muted); font-size: 13px; }
+  .latest-empty { color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .hit {
+    margin: 0 0 12px;
+    padding: 12px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+  .hit strong { display: block; margin-bottom: 6px; color: var(--green); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .hit p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+  /* Customize bar */
+  .colorbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 22px;
+    background: var(--green);
+    color: #fff;
+    border-top: 3px solid rgba(255, 255, 255, 0.15);
+  }
+  .colorbar .label {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    font-weight: 600;
+  }
+  .bgtool {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .bgtool:hover { background: rgba(255, 255, 255, 0.22); }
+  button.bgtool {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 8px 14px;
+    min-height: 36px;
+    border-radius: 12px;
+    font: inherit;
+  }
+  .colorbar .preset { margin-left: auto; }
+  .colorbar .preset { margin-left: auto; }
+  .presetlist { display: contents; }
+  .bgtool.custom { padding: 0 4px 0 0; gap: 0; cursor: default; background: transparent; border: 0; }
+  .bgtool.custom button {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 6px 10px;
+  }
+  .bgtool.custom .presetpick { padding: 8px 12px; font-weight: 500; }
+  .bgtool.custom .presetedit,
+  .bgtool.custom .presetdel {
+    padding: 4px 10px;
+    opacity: 0.7;
+    font-size: 14px;
+    line-height: 1;
+  }
+  .bgtool.custom .presetedit:hover,
+  .bgtool.custom .presetdel:hover { opacity: 1; background: rgba(255, 255, 255, 0.22); }
+
+  #presetform {
+    position: absolute;
+    right: 24px;
+    bottom: calc(100% + 12px);
+    width: 300px;
+    padding: 16px;
+    background: #fff;
+    color: var(--ink);
+    border: 2px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+    z-index: 5;
+  }
+  #presetform[hidden] { display: none; }
+  #presetform label { display: block; font-size: 13px; margin-bottom: 8px; font-weight: 600; }
+  #presetname {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid var(--line);
+    border-radius: 12px;
+    background: #f8f8ff;
+    color: var(--ink);
+    font: inherit;
+  }
+  #presetname:focus { outline: 2px solid var(--green); border-color: transparent; }
+  #presetsummary { margin: 10px 0 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+  #presetmsg { margin: 8px 0 0; min-height: 0; font-size: 12px; color: var(--danger); }
+  #presetmsg:empty { display: none; }
+  .presetbuttons { display: flex; gap: 10px; margin-top: 14px; }
+  .presetbuttons button {
+    border: 2px solid var(--green);
+    background: #fff;
+    color: var(--green);
+    border-radius: 12px;
+    padding: 8px 16px;
+    font-weight: 500;
+  }
+  .presetbuttons #presetsave { background: var(--green); color: #fff; }
+  .presetbuttons #presetsave:hover { background: var(--green-2); border-color: var(--green-2); }
+
+  .colorpick {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+  }
+  .colorpick::-webkit-color-swatch-wrapper { padding: 0; }
+  .colorpick::-webkit-color-swatch { border: 2px solid #fff; border-radius: 50%; }
+  .colorpick::-moz-color-swatch { border: 2px solid #fff; border-radius: 50%; }
+  .colorreset {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    cursor: pointer;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+  }
+  .colorreset:hover { background: rgba(255, 255, 255, 0.22); }
+
+  /* Text box color: assistant bubbles, welcome card, flashcards, source cards, and the message box. */
+  .box-custom .assistant .bubble,
+  .box-custom .welcome,
+  .box-custom .fcard,
+  .box-custom .hit,
+  .box-custom textarea { color: var(--boxink); }
+  .box-custom .welcome p,
+  .box-custom .hit p { color: var(--boxink); opacity: 0.8; }
+  .box-custom .bubble.html code,
+  .box-custom .bubble.html th { background: rgba(128, 128, 128, 0.25); }
+  .box-custom textarea::placeholder { color: var(--boxink); opacity: 0.6; }
+
+  @media (max-width: 800px) {
+    .shell { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
+    aside { grid-row: 1; border-left: 0; border-bottom: 1px solid var(--line); max-height: 200px; }
+    main { grid-row: 2; }
+    header { align-items: flex-start; }
+    .header-actions { flex-direction: column; align-items: flex-end; }
+    h1 { font-size: 24px; }
+    .tagline { text-align: right; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div>
+        <p class="eyebrow">Local tutor</p>
+        <h1>Clara</h1>
+      </div>
+    </div>
+    <div class="header-actions">
+      <p class="tagline">Language, Health, Math, Science, ELA, History</p>
+      <select id="sheets" title="Pages for flashcards, study guides, and practice tests">
+        <option value="1">1 page</option>
+        <option value="2">2 pages</option>
+        <option value="3">3 pages</option>
+        <option value="4">4 pages</option>
+        <option value="5">5 pages</option>
+      </select>
+      <button type="button" id="flash" title="Make flashcards from the chat (use the page picker for how many)">Flashcards</button>
+      <button type="button" id="guide" title="Make a study guide from the chat">Study guide</button>
+      <button type="button" id="test" title="Make a practice test from the chat">Practice test</button>
+      <button type="button" id="print">Print</button>
+      <button type="button" id="export">Save as HTML</button>
+      <button type="button" id="clear">New chat</button>
+      <select id="lang" title="Language Clara uses for replies, flashcards, study guides, and practice tests">
+        <option value="english">Language: English</option>
+        <option value="french">Language: French</option>
+        <option value="spanish">Language: Spanish</option>
+        <option value="chinese">Language: Chinese</option>
+      </select>
+    </div>
+  </header>
+  <div class="shell">
+    <main>
+      <div id="thread" aria-live="polite"></div>
+      <form id="composer">
+        <textarea id="input" rows="2" placeholder="Ask about the textbooks" required></textarea>
+        <button type="submit" id="send">Send</button>
+      </form>
+    </main>
+    <aside>
+      <h2>Library</h2>
+      <ul id="library"></ul>
+      <h2>Used for the last reply</h2>
+      <div id="latest" class="latest-empty">Matching pages show up here after you ask something.</div>
+    </aside>
+  </div>
+  <footer class="colorbar">
+    <span class="label">Customize</span>
+    <label class="bgtool" title="Change the background color">
+      Background
+      <input type="color" id="bgcolor" class="colorpick" value="#eef2ff">
+      <button type="button" id="bgreset" class="colorreset" title="Back to the default background">Reset</button>
+    </label>
+    <label class="bgtool" title="Change the color of the text boxes">
+      Text Boxes
+      <input type="color" id="boxcolor" class="colorpick" value="#ffffff">
+      <button type="button" id="boxreset" class="colorreset" title="Back to the default text box color">Reset</button>
+    </label>
+    <button type="button" id="patternbtn" class="bgtool" title="Add a pattern to the background (click to cycle)">Pattern: None</button>
+    <button type="button" id="newpreset" class="bgtool preset" title="Save the current colors and pattern as your own preset">+ New preset</button>
+    <span id="custompresets" class="presetlist"></span>
+    <button type="button" id="halloween" class="bgtool" title="Purple background with checks and orange text boxes">Halloween</button>
+    <button type="button" id="christmas" class="bgtool" title="Red background with stripes and green text boxes">Christmas</button>
+    <form id="presetform" hidden>
+      <label for="presetname">Name your preset</label>
+      <input type="text" id="presetname" maxlength="20" placeholder="For example: Ocean" autocomplete="off" required>
+      <p id="presetsummary"></p>
+      <p id="presetmsg" role="alert"></p>
+      <div class="presetbuttons">
+        <button type="submit" id="presetsave">Save preset</button>
+        <button type="button" id="presetcancel">Cancel</button>
+      </div>
+    </form>
+  </footer>
+</div>
+<script>
+const thread = document.getElementById("thread");
+const input = document.getElementById("input");
+const sendBtn = document.getElementById("send");
+const latest = document.getElementById("latest");
+const turns = [];
+let libraryCache = null;
+function addTurn(turn) {
+  if (!turn.sourceLang) turn.sourceLang = replyLanguage();
+  turns.push(turn);
+}
+let busy = false;
+
+// While Clara is working, the Send button turns into Cancel and stops that request.
+let controller = null;
+function beginRequest() {
+  busy = true;
+  controller = new AbortController();
+  sendBtn.textContent = t("cancel");
+  sendBtn.classList.add("cancel");
+  sendBtn.title = t("cancel");
+  return controller.signal;
+}
+function endRequest() {
+  busy = false;
+  controller = null;
+  sendBtn.textContent = t("send");
+  sendBtn.classList.remove("cancel");
+  sendBtn.removeAttribute("title");
+}
+function cancelRequest() { if (controller) controller.abort(); }
+function failedTurn(err) {
+  return err && err.name === "AbortError"
+    ? { role: "assistant", content: t("cancelled"), cancelled: true }
+    : { role: "assistant", content: t("unreachable"), error: true };
+}
+sendBtn.addEventListener("click", (event) => {
+  if (!busy) return;
+  event.preventDefault();  // no form submit; this click only cancels
+  cancelRequest();
+});
+
+// Two separate colors: the page background, and the text boxes (bubbles, cards, message box).
+const DEFAULT_BG = "#eef2ff";
+const DEFAULT_BOX = "#ffffff";
+const bgInput = document.getElementById("bgcolor");
+const boxInput = document.getElementById("boxcolor");
+function store(key, value) {
+  try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch (err) {}
+}
+let currentBg = DEFAULT_BG;
+let patternName = "none";
+const PATTERNS = ["none", "stripes", "dots", "grid", "checks", "lines"];
+const patternBtn = document.getElementById("patternbtn");
+function setBackground(color) {
+  if (color && color.toLowerCase() !== DEFAULT_BG) {
+    document.documentElement.style.setProperty("--paper", color);
+    document.body.classList.add("custom-bg");
+    bgInput.value = color;
+    currentBg = color.toLowerCase();
+  } else {
+    document.documentElement.style.removeProperty("--paper");
+    document.body.classList.remove("custom-bg");
+    bgInput.value = DEFAULT_BG;
+    currentBg = DEFAULT_BG;
+  }
+  applyPattern();
+  if (typeof refreshPresetSummary === "function") refreshPresetSummary();
+}
+// The pattern is drawn in a slightly darker shade of whatever the background is.
+function patternCss(name, c) {
+  switch (name) {
+    case "stripes": return ["repeating-linear-gradient(45deg, " + c + " 0 6px, transparent 6px 20px)", "auto"];
+    case "dots": return ["radial-gradient(circle, " + c + " 3px, transparent 3.5px)", "26px 26px"];
+    case "grid": return ["linear-gradient(" + c + " 1px, transparent 1px), linear-gradient(90deg, " + c + " 1px, transparent 1px)", "30px 30px"];
+    case "checks": return ["conic-gradient(" + c + " 25%, transparent 0 50%, " + c + " 0 75%, transparent 0)", "44px 44px"];
+    case "lines": return ["repeating-linear-gradient(0deg, " + c + " 0 3px, transparent 3px 18px)", "auto"];
+  }
+  return null;
+}
+function applyPattern() {
+  const style = document.body.style;
+  const css = patternCss(patternName, mixHex(currentBg, 0, luminance(currentBg) > 0.3 ? 0.1 : 0.35));
+  if (css) {
+    style.backgroundImage = css[0];
+    style.backgroundSize = css[1];
+  } else {
+    style.removeProperty("background-image");
+    style.removeProperty("background-size");
+  }
+  patternBtn.textContent = t("pattern") + ": " + t("pat_" + patternName);
+  if (typeof refreshPresetSummary === "function") refreshPresetSummary();
+}
+function setPattern(name) {
+  patternName = PATTERNS.includes(name) ? name : "none";
+  applyPattern();
+  store("clara-pattern", patternName === "none" ? null : patternName);
+}
+patternBtn.addEventListener("click", () => setPattern(PATTERNS[(PATTERNS.indexOf(patternName) + 1) % PATTERNS.length]));
+
+// One-click looks. Christmas: background rgb(166, 28, 28), stripes, text boxes rgb(27, 80, 50).
+// Halloween: background rgb(69, 53, 192), checks, text boxes rgb(209, 96, 21).
+const PRESETS = {
+  christmas: { background: "#a61c1c", boxes: "#1b5032", pattern: "stripes", say: "Christmas is on: a red striped background with green text boxes." },
+  halloween: { background: "#4535c0", boxes: "#d16015", pattern: "checks", say: "Halloween is on: a purple checkered background with orange text boxes." }
+};
+function applyPresetData(preset) {
+  setBackground(preset.background);
+  setBoxColor(preset.boxes);
+  setPattern(preset.pattern);
+  store("clara-bg", preset.background);
+  store("clara-box", preset.boxes);
+}
+function applyPreset(name) {
+  if (PRESETS[name]) applyPresetData(PRESETS[name]);
+}
+document.getElementById("christmas").addEventListener("click", () => applyPreset("christmas"));
+document.getElementById("halloween").addEventListener("click", () => applyPreset("halloween"));
+
+// Presets the user makes: the current background color, text box color, and pattern under a name.
+const PRESET_KEY = "clara-presets";
+const MAX_PRESETS = 12;
+const HEX = /^#[0-9a-f]{6}$/i;
+let customPresets = [];
+function validPreset(p) {
+  return p && typeof p.name === "string" && p.name.trim() && HEX.test(p.background) && HEX.test(p.boxes) && PATTERNS.includes(p.pattern);
+}
+try {
+  const saved = JSON.parse(localStorage.getItem(PRESET_KEY) || "[]");
+  if (Array.isArray(saved)) customPresets = saved.filter(validPreset).slice(0, MAX_PRESETS);
+} catch (err) {}
+function savePresets() { store(PRESET_KEY, customPresets.length ? JSON.stringify(customPresets) : null); }
+const presetList = document.getElementById("custompresets");
+const presetForm = document.getElementById("presetform");
+const presetName = document.getElementById("presetname");
+const presetMsg = document.getElementById("presetmsg");
+const presetSave = document.getElementById("presetsave");
+const presetLabel = presetForm.querySelector("label");
+let editingPreset = null;  // the saved preset being renamed or updated, or null when creating
+function renderPresets() {
+  presetList.replaceChildren();
+  for (const preset of customPresets) {
+    const wrap = document.createElement("span");
+    wrap.className = "bgtool custom";
+    const pick = document.createElement("button");
+    pick.type = "button";
+    pick.className = "presetpick";
+    pick.textContent = preset.name;  // textContent, so a name can never inject markup
+    pick.title = t("applyWord") + " " + preset.name;
+    pick.addEventListener("click", () => applyPresetData(preset));
+    const edit = document.createElement("button");
+    edit.type = "button";
+    edit.className = "presetedit";
+    edit.textContent = "\u270e";
+    edit.title = t("editWord") + " " + preset.name + " " + t("presetWord");
+    edit.setAttribute("aria-label", edit.title);
+    edit.addEventListener("click", () => openPresetForm(preset));
+    const del = document.createElement("button");
+    del.type = "button";
+    del.className = "presetdel";
+    del.textContent = "\u00d7";
+    del.title = t("deleteWord") + " " + preset.name + " " + t("presetWord");
+    del.setAttribute("aria-label", del.title);
+    del.addEventListener("click", () => {
+      if (editingPreset === preset) closePresetForm();
+      customPresets = customPresets.filter((p) => p !== preset);
+      savePresets();
+      renderPresets();
+    });
+    wrap.append(pick, edit, del);
+    presetList.append(wrap);
+  }
+}
+function closePresetForm() {
+  presetForm.hidden = true;
+  presetMsg.textContent = "";
+  editingPreset = null;
+}
+function presetLookText() {
+  return t("lookBg") + " " + currentBg + ", " + t("lookBoxes") + " " + boxInput.value + ", " + t("lookPattern") + " " + t("pat_" + patternName);
+}
+function refreshPresetSummary() {
+  if (presetForm.hidden) return;
+  const look = presetLookText();
+  document.getElementById("presetsummary").textContent = editingPreset
+    ? t("presetUpdating").replace("{name}", editingPreset.name).replace("{look}", look)
+    : t("presetSaving").replace("{look}", look);
+}
+function openPresetForm(preset) {
+  editingPreset = preset || null;
+  // Keep whatever is on the page. Do not reload the old preset, or edits get wiped before Save.
+  presetLabel.textContent = editingPreset ? t("presetEdit") : t("presetLabel");
+  presetSave.textContent = editingPreset ? t("presetSaveChanges") : t("presetsave");
+  presetMsg.textContent = "";
+  presetName.value = editingPreset ? editingPreset.name : "";
+  presetForm.hidden = false;
+  refreshPresetSummary();
+  presetName.focus();
+  if (editingPreset) presetName.select();
+}
+document.getElementById("newpreset").addEventListener("click", () => {
+  if (!presetForm.hidden && !editingPreset) closePresetForm();
+  else openPresetForm(null);
+});
+document.getElementById("presetcancel").addEventListener("click", closePresetForm);
+presetName.addEventListener("keydown", (event) => { if (event.key === "Escape") closePresetForm(); });
+presetForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = presetName.value.replace(/\s+/g, " ").trim();
+  if (!name) { presetMsg.textContent = t("presetNeedName"); return; }
+  if (Object.keys(PRESETS).includes(name.toLowerCase())) { presetMsg.textContent = t("presetBuiltin"); return; }
+  const taken = customPresets.find((p) => p !== editingPreset && p.name.toLowerCase() === name.toLowerCase());
+  if (taken) { presetMsg.textContent = t("presetTaken").replace("{name}", taken.name); return; }
+  const next = { name, background: currentBg, boxes: boxInput.value.toLowerCase(), pattern: patternName };
+  if (editingPreset) {
+    editingPreset.name = next.name;
+    editingPreset.background = next.background;
+    editingPreset.boxes = next.boxes;
+    editingPreset.pattern = next.pattern;
+  } else if (customPresets.length >= MAX_PRESETS) {
+    presetMsg.textContent = t("presetFull").replace("{n}", MAX_PRESETS);
+    return;
+  } else {
+    customPresets.push(next);
+  }
+  savePresets();
+  renderPresets();
+  closePresetForm();
+});
+function escapeRegExp(text) { return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+function luminance(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => {
+    const v = parseInt(hex.slice(i, i + 2), 16) / 255;
+    return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+function setBoxColor(color) {
+  const root = document.documentElement.style;
+  if (color && color.toLowerCase() !== DEFAULT_BOX) {
+    root.setProperty("--card", color);
+    // Pick whichever text color reads better: dark text above this brightness, light text below it.
+    root.setProperty("--boxink", luminance(color) > 0.2 ? "#1c1c2e" : "#f7f3ea");
+    document.body.classList.add("box-custom");
+    boxInput.value = color;
+  } else {
+    root.removeProperty("--card");
+    root.removeProperty("--boxink");
+    document.body.classList.remove("box-custom");
+    boxInput.value = DEFAULT_BOX;
+  }
+  if (typeof refreshPresetSummary === "function") refreshPresetSummary();
+}
+const langPick = document.getElementById("lang");
+try {
+  const savedLang = localStorage.getItem("clara-lang");
+  if ([...langPick.options].some((option) => option.value === savedLang)) langPick.value = savedLang;
+} catch (err) {}
+const EN = {
+  eyebrow: "Local tutor",
+  tagline: "Language, Health, Math, Science, ELA, History",
+  page1: "1 page", page2: "2 pages", page3: "3 pages", page4: "4 pages", page5: "5 pages",
+  flash: "Flashcards", guide: "Study guide", test: "Practice test", print: "Print",
+  export: "Save as HTML", newchat: "New chat",
+  lang_english: "Language: English", lang_french: "Language: French",
+  lang_spanish: "Language: Spanish", lang_chinese: "Language: Chinese",
+  ask: "Ask about the textbooks", send: "Send", cancel: "Cancel",
+  library: "Library", used: "Used for the last reply",
+  latest_ready: "Matching pages show up here after you ask something.",
+  latest_none: "No textbook page matched that question.",
+  latest_translating: "Translating the page and the chat...",
+  latest_fail: "The page could not be translated. Try that language again.",
+  welcomeTitle: "Ask from the textbooks",
+  welcomeCopy: "Clara looks through the language, health, math, science, ela, and history folders before each reply, then teaches from the closest pages.",
+  sug0: "Simultaneous equations", sug1: "What is health?", sug2: "Copernicus",
+  sug3: "Nationalite", sug4: "Flashcards", sug5: "Study guide",
+  q0: "How do I solve three simultaneous linear equations?",
+  q1: "What is health, beyond not being sick?",
+  q2: "Who was Copernicus and what was his model?",
+  q3: "What does nationalite mean in French?",
+  q4: "Make flashcards about the samurai",
+  q5: "Make a study guide about simultaneous equations",
+  customize: "Customize", background: "Background", boxes: "Text Boxes", reset: "Reset",
+  pattern: "Pattern", pat_none: "None", pat_stripes: "Stripes", pat_dots: "Dots",
+  pat_grid: "Grid", pat_checks: "Checks", pat_lines: "Lines",
+  preset: "+ New preset", halloween: "Halloween", christmas: "Christmas",
+  subject_language: "language", subject_health: "health", subject_math: "math",
+  subject_science: "science", subject_ela: "ela", subject_history: "history",
+  pages: "pages", libraryFail: "Library could not be loaded.",
+  printGuide: "Print study guide", printTest: "Print practice test", printCards: "Print flashcards",
+  answerKey: "answer key", pageWord: "page", pagesWord: "pages", ofCards: "of cards"
+};
+const UI = {
+  french: {
+    eyebrow: "Tuteur local", tagline: "Langue, Santé, Maths, Sciences, ELA, Histoire",
+    page1: "1 page", page2: "2 pages", page3: "3 pages", page4: "4 pages", page5: "5 pages",
+    flash: "Cartes mémoire", guide: "Guide d'étude", test: "Examen pratique", print: "Imprimer",
+    export: "Enregistrer en HTML", newchat: "Nouvelle discussion",
+    lang_english: "Langue : anglais", lang_french: "Langue : français",
+    lang_spanish: "Langue : espagnol", lang_chinese: "Langue : chinois",
+    ask: "Pose une question sur les manuels", send: "Envoyer", cancel: "Annuler",
+    library: "Bibliothèque", used: "Pages utilisées pour la dernière réponse",
+    latest_ready: "Les pages correspondantes s'affichent ici après une question.",
+    latest_none: "Aucune page du manuel ne correspond à cette question.",
+    latest_translating: "Traduction de la page et de la discussion...",
+    latest_fail: "La page n'a pas pu être traduite. Réessaie cette langue.",
+    welcomeTitle: "Demande à partir des manuels",
+    welcomeCopy: "Clara cherche dans les dossiers de langue, santé, maths, sciences, ELA et histoire avant chaque réponse, puis enseigne à partir des pages les plus proches.",
+    sug0: "Équations simultanées", sug1: "Qu'est-ce que la santé ?", sug2: "Copernic",
+    sug3: "Nationalité", sug4: "Cartes mémoire", sug5: "Guide d'étude",
+    q0: "Comment résoudre trois équations linéaires simultanées ?",
+    q1: "Qu'est-ce que la santé, au-delà de ne pas être malade ?",
+    q2: "Qui était Copernic et quel était son modèle ?",
+    q3: "Que signifie nationalité en français ?",
+    q4: "Fais des cartes mémoire sur les samouraïs",
+    q5: "Fais un guide d'étude sur les équations simultanées",
+    customize: "Personnaliser", background: "Arrière-plan", boxes: "Zones de texte", reset: "Réinitialiser",
+    pattern: "Motif", pat_none: "Aucun", pat_stripes: "Rayures", pat_dots: "Points",
+    pat_grid: "Grille", pat_checks: "Carreaux", pat_lines: "Lignes",
+    preset: "+ Nouveau préréglage", halloween: "Halloween", christmas: "Noël",
+    subject_language: "langue", subject_health: "santé", subject_math: "maths",
+    subject_science: "sciences", subject_ela: "ela", subject_history: "histoire",
+    pages: "pages", libraryFail: "La bibliothèque n'a pas pu être chargée.",
+    printGuide: "Imprimer le guide d'étude", printTest: "Imprimer l'examen pratique", printCards: "Imprimer les cartes",
+    answerKey: "corrigé", pageWord: "page", pagesWord: "pages", ofCards: "de cartes"
+  },
+  spanish: {
+    eyebrow: "Tutor local", tagline: "Idioma, Salud, Matemáticas, Ciencias, ELA, Historia",
+    page1: "1 página", page2: "2 páginas", page3: "3 páginas", page4: "4 páginas", page5: "5 páginas",
+    flash: "Tarjetas", guide: "Guía de estudio", test: "Examen de práctica", print: "Imprimir",
+    export: "Guardar como HTML", newchat: "Chat nuevo",
+    lang_english: "Idioma: inglés", lang_french: "Idioma: francés",
+    lang_spanish: "Idioma: español", lang_chinese: "Idioma: chino",
+    ask: "Pregunta sobre los libros", send: "Enviar", cancel: "Cancelar",
+    library: "Biblioteca", used: "Páginas usadas en la última respuesta",
+    latest_ready: "Las páginas coincidentes aparecen aquí después de una pregunta.",
+    latest_none: "Ninguna página del libro coincide con esa pregunta.",
+    latest_translating: "Traduciendo la página y el chat...",
+    latest_fail: "No se pudo traducir la página. Prueba ese idioma otra vez.",
+    welcomeTitle: "Pregunta a partir de los libros",
+    welcomeCopy: "Clara busca en las carpetas de idioma, salud, matemáticas, ciencias, ELA e historia antes de cada respuesta, y enseña desde las páginas más cercanas.",
+    sug0: "Ecuaciones simultáneas", sug1: "¿Qué es la salud?", sug2: "Copérnico",
+    sug3: "Nacionalidad", sug4: "Tarjetas", sug5: "Guía de estudio",
+    q0: "¿Cómo resuelvo tres ecuaciones lineales simultáneas?",
+    q1: "¿Qué es la salud, más allá de no estar enfermo?",
+    q2: "¿Quién fue Copérnico y cuál era su modelo?",
+    q3: "¿Qué significa nacionalité en francés?",
+    q4: "Haz tarjetas sobre los samuráis",
+    q5: "Haz una guía de estudio sobre ecuaciones simultáneas",
+    customize: "Personalizar", background: "Fondo", boxes: "Cuadros de texto", reset: "Restablecer",
+    pattern: "Patrón", pat_none: "Ninguno", pat_stripes: "Rayas", pat_dots: "Puntos",
+    pat_grid: "Cuadrícula", pat_checks: "Cuadros", pat_lines: "Líneas",
+    preset: "+ Nuevo ajuste", halloween: "Halloween", christmas: "Navidad",
+    subject_language: "idioma", subject_health: "salud", subject_math: "matemáticas",
+    subject_science: "ciencias", subject_ela: "ela", subject_history: "historia",
+    pages: "páginas", libraryFail: "No se pudo cargar la biblioteca.",
+    printGuide: "Imprimir la guía de estudio", printTest: "Imprimir el examen de práctica", printCards: "Imprimir tarjetas",
+    answerKey: "clave de respuestas", pageWord: "página", pagesWord: "páginas", ofCards: "de tarjetas"
+  },
+  chinese: {
+    eyebrow: "本地导师", tagline: "语言、健康、数学、科学、英语语言艺术、历史",
+    page1: "1 页", page2: "2 页", page3: "3 页", page4: "4 页", page5: "5 页",
+    flash: "抽认卡", guide: "学习指南", test: "练习测验", print: "打印",
+    export: "另存为 HTML", newchat: "新对话",
+    lang_english: "语言：英语", lang_french: "语言：法语",
+    lang_spanish: "语言：西班牙语", lang_chinese: "语言：中文",
+    ask: "问问课本里的内容", send: "发送", cancel: "取消",
+    library: "资料库", used: "上次回答用到的页面",
+    latest_ready: "提问之后，匹配的页面会显示在这里。",
+    latest_none: "没有课本页面匹配这个问题。",
+    latest_translating: "正在翻译页面和对话……",
+    latest_fail: "页面没能翻译。请再试一次这个语言。",
+    welcomeTitle: "从课本里提问",
+    welcomeCopy: "Clara 在每次回答前会查看语言、健康、数学、科学、英语语言艺术和历史文件夹，然后根据最接近的页面来讲解。",
+    sug0: "联立方程", sug1: "什么是健康？", sug2: "哥白尼",
+    sug3: "Nationalité", sug4: "抽认卡", sug5: "学习指南",
+    q0: "如何解三个联立线性方程？",
+    q1: "健康是什么？不只是没有生病。",
+    q2: "哥白尼是谁？他的模型是什么？",
+    q3: "nationalité 在法语里是什么意思？",
+    q4: "做一套关于武士的抽认卡",
+    q5: "做一份关于联立方程的学习指南",
+    customize: "自定义", background: "背景", boxes: "文本框", reset: "重置",
+    pattern: "图案", pat_none: "无", pat_stripes: "条纹", pat_dots: "圆点",
+    pat_grid: "网格", pat_checks: "方格", pat_lines: "线条",
+    preset: "+ 新预设", halloween: "万圣节", christmas: "圣诞节",
+    subject_language: "语言", subject_health: "健康", subject_math: "数学",
+    subject_science: "科学", subject_ela: "英语语言艺术", subject_history: "历史",
+    pages: "页", libraryFail: "资料库无法加载。",
+    printGuide: "打印学习指南", printTest: "打印练习测验", printCards: "打印抽认卡",
+    answerKey: "答案", pageWord: "页", pagesWord: "页", ofCards: "张卡片"
+  }
+};
+const MORE = {
+  english: {
+    sheetsTitle: "Pages for flashcards, study guides, and practice tests",
+    flashTitle: "Make flashcards from the chat (use the page picker for how many)",
+    guideTitleBtn: "Make a study guide from the chat",
+    testTitle: "Make a practice test from the chat",
+    langTitle: "Language for the page, replies, flashcards, study guides, and practice tests",
+    bgTitle: "Change the background color", boxTitle: "Change the color of the text boxes",
+    patternTitle: "Add a pattern to the background (click to cycle)",
+    presetTitle: "Save the current colors and pattern as your own preset",
+    halloweenTitle: "Purple background with checks and orange text boxes",
+    christmasTitle: "Red background with stripes and green text boxes",
+    bgresetTitle: "Back to the default background", boxresetTitle: "Back to the default text box color",
+    presetLabel: "Name your preset", presetEdit: "Edit preset name",
+    presetPlaceholder: "For example: Ocean", presetsave: "Save preset", presetSaveChanges: "Save changes",
+    presetcancel: "Cancel", presetNeedName: "Give the preset a name.",
+    presetBuiltin: "That name belongs to a built-in preset. Pick another.",
+    presetTaken: "You already have a preset called {name}.",
+    presetFull: "You can keep {n} presets. Delete one first.",
+    presetSaving: "Saves what you see now: {look}.",
+    presetUpdating: "Updating {name} with what you see now: {look}. Rename if you want, then save.",
+    lookBg: "background", lookBoxes: "text boxes", lookPattern: "pattern",
+    applyWord: "Apply", editWord: "Edit the", deleteWord: "Delete the", presetWord: "preset",
+    pendingSearch: "Looking through the textbooks...",
+    pendingCards: "Making {n} flashcards...",
+    pendingTest: "Writing a practice test with an answer key...",
+    pendingGuide: "Writing a {n}-page study guide...",
+    cancelled: "Cancelled. Ask again whenever you are ready.",
+    askAgain: "Ask again",
+    unreachable: "The page could not reach Clara.",
+    cardQuestion: "Question", cardAnswer: "Answer",
+    printName: "Name", printDate: "Date", printScore: "Score",
+    madeBy: "Study guide made by Clara", practiceHead: "Practice test",
+    you: "You", sources: "Sources", chatTitle: "Clara chat", cardsTitle: "Clara flashcards",
+    answerKeyHead: "Answer key", hereCards: "Here are {n} flashcards."
+  },
+  french: {
+    sheetsTitle: "Nombre de pages pour les cartes, les guides et les examens",
+    flashTitle: "Faire des cartes mémoire à partir de la discussion",
+    guideTitleBtn: "Faire un guide d'étude à partir de la discussion",
+    testTitle: "Faire un examen pratique à partir de la discussion",
+    langTitle: "Langue de la page, des réponses, des cartes, des guides et des examens",
+    bgTitle: "Changer la couleur de l'arrière-plan", boxTitle: "Changer la couleur des zones de texte",
+    patternTitle: "Ajouter un motif à l'arrière-plan (cliquer pour changer)",
+    presetTitle: "Enregistrer les couleurs et le motif actuels",
+    halloweenTitle: "Arrière-plan violet à carreaux et zones de texte orange",
+    christmasTitle: "Arrière-plan rouge à rayures et zones de texte vertes",
+    bgresetTitle: "Revenir à l'arrière-plan d'origine", boxresetTitle: "Revenir à la couleur d'origine des zones de texte",
+    presetLabel: "Nomme ton préréglage", presetEdit: "Modifier le nom du préréglage",
+    presetPlaceholder: "Par exemple : Océan", presetsave: "Enregistrer", presetSaveChanges: "Enregistrer les changements",
+    presetcancel: "Annuler", presetNeedName: "Donne un nom au préréglage.",
+    presetBuiltin: "Ce nom est déjà celui d'un préréglage intégré. Choisis-en un autre.",
+    presetTaken: "Tu as déjà un préréglage appelé {name}.",
+    presetFull: "Tu peux garder {n} préréglages. Supprime-en un d'abord.",
+    presetSaving: "Enregistre ce que tu vois : {look}.",
+    presetUpdating: "Met à jour {name} avec ce que tu vois : {look}. Tu peux le renommer, puis enregistrer.",
+    lookBg: "arrière-plan", lookBoxes: "zones de texte", lookPattern: "motif",
+    applyWord: "Appliquer", editWord: "Modifier", deleteWord: "Supprimer", presetWord: "le préréglage",
+    pendingSearch: "Je cherche dans les manuels...",
+    pendingCards: "Je prépare {n} cartes mémoire...",
+    pendingTest: "Je rédige un examen pratique avec un corrigé...",
+    pendingGuide: "Je rédige un guide d'étude de {n} pages...",
+    cancelled: "Annulé. Tu peux redemander quand tu veux.",
+    askAgain: "Redemander",
+    unreachable: "La page n'a pas pu joindre Clara.",
+    cardQuestion: "Question", cardAnswer: "Réponse",
+    printName: "Nom", printDate: "Date", printScore: "Note",
+    madeBy: "Guide d'étude fait par Clara", practiceHead: "Examen pratique",
+    you: "Toi", sources: "Sources", chatTitle: "Discussion Clara", cardsTitle: "Cartes Clara",
+    answerKeyHead: "Corrigé", hereCards: "Voici {n} cartes mémoire."
+  },
+  spanish: {
+    sheetsTitle: "Páginas para tarjetas, guías de estudio y exámenes",
+    flashTitle: "Hacer tarjetas a partir del chat",
+    guideTitleBtn: "Hacer una guía de estudio a partir del chat",
+    testTitle: "Hacer un examen de práctica a partir del chat",
+    langTitle: "Idioma de la página, las respuestas, las tarjetas, las guías y los exámenes",
+    bgTitle: "Cambiar el color del fondo", boxTitle: "Cambiar el color de los cuadros de texto",
+    patternTitle: "Añadir un patrón al fondo (clic para cambiar)",
+    presetTitle: "Guardar los colores y el patrón actuales",
+    halloweenTitle: "Fondo morado a cuadros y cuadros de texto naranjas",
+    christmasTitle: "Fondo rojo a rayas y cuadros de texto verdes",
+    bgresetTitle: "Volver al fondo original", boxresetTitle: "Volver al color original de los cuadros de texto",
+    presetLabel: "Ponle nombre al ajuste", presetEdit: "Editar el nombre del ajuste",
+    presetPlaceholder: "Por ejemplo: Océano", presetsave: "Guardar ajuste", presetSaveChanges: "Guardar cambios",
+    presetcancel: "Cancelar", presetNeedName: "Ponle un nombre al ajuste.",
+    presetBuiltin: "Ese nombre es de un ajuste integrado. Elige otro.",
+    presetTaken: "Ya tienes un ajuste llamado {name}.",
+    presetFull: "Puedes guardar {n} ajustes. Borra uno primero.",
+    presetSaving: "Guarda lo que ves ahora: {look}.",
+    presetUpdating: "Actualiza {name} con lo que ves ahora: {look}. Cámbiale el nombre si quieres y guarda.",
+    lookBg: "fondo", lookBoxes: "cuadros de texto", lookPattern: "patrón",
+    applyWord: "Aplicar", editWord: "Editar", deleteWord: "Borrar", presetWord: "el ajuste",
+    pendingSearch: "Buscando en los libros...",
+    pendingCards: "Haciendo {n} tarjetas...",
+    pendingTest: "Escribiendo un examen de práctica con la clave de respuestas...",
+    pendingGuide: "Escribiendo una guía de estudio de {n} páginas...",
+    cancelled: "Cancelado. Pregunta otra vez cuando quieras.",
+    askAgain: "Preguntar otra vez",
+    unreachable: "La página no pudo conectar con Clara.",
+    cardQuestion: "Pregunta", cardAnswer: "Respuesta",
+    printName: "Nombre", printDate: "Fecha", printScore: "Puntuación",
+    madeBy: "Guía de estudio hecha por Clara", practiceHead: "Examen de práctica",
+    you: "Tú", sources: "Fuentes", chatTitle: "Chat de Clara", cardsTitle: "Tarjetas de Clara",
+    answerKeyHead: "Clave de respuestas", hereCards: "Aquí tienes {n} tarjetas."
+  },
+  chinese: {
+    sheetsTitle: "抽认卡、学习指南和练习测验的页数",
+    flashTitle: "根据对话做抽认卡",
+    guideTitleBtn: "根据对话做学习指南",
+    testTitle: "根据对话做练习测验",
+    langTitle: "页面、回答、抽认卡、学习指南和练习测验使用的语言",
+    bgTitle: "更改背景颜色", boxTitle: "更改文本框颜色",
+    patternTitle: "给背景加图案（点击切换）",
+    presetTitle: "把当前颜色和图案存成自己的预设",
+    halloweenTitle: "紫色方格背景，橙色文本框",
+    christmasTitle: "红色条纹背景，绿色文本框",
+    bgresetTitle: "恢复默认背景", boxresetTitle: "恢复默认文本框颜色",
+    presetLabel: "给预设起个名字", presetEdit: "修改预设名称",
+    presetPlaceholder: "例如：海洋", presetsave: "保存预设", presetSaveChanges: "保存更改",
+    presetcancel: "取消", presetNeedName: "请给预设起个名字。",
+    presetBuiltin: "这个名字属于内置预设。请换一个。",
+    presetTaken: "你已经有一个叫 {name} 的预设。",
+    presetFull: "最多保存 {n} 个预设。请先删掉一个。",
+    presetSaving: "保存你现在看到的：{look}。",
+    presetUpdating: "用你现在看到的更新 {name}：{look}。可以改名，然后保存。",
+    lookBg: "背景", lookBoxes: "文本框", lookPattern: "图案",
+    applyWord: "使用", editWord: "编辑", deleteWord: "删除", presetWord: "预设",
+    pendingSearch: "正在查阅课本……",
+    pendingCards: "正在做 {n} 张抽认卡……",
+    pendingTest: "正在写带答案的练习测验……",
+    pendingGuide: "正在写 {n} 页学习指南……",
+    cancelled: "已取消。准备好了可以再问。",
+    askAgain: "再问一次",
+    unreachable: "页面联系不上 Clara。",
+    cardQuestion: "问题", cardAnswer: "答案",
+    printName: "姓名", printDate: "日期", printScore: "分数",
+    madeBy: "Clara 做的学习指南", practiceHead: "练习测验",
+    you: "你", sources: "来源", chatTitle: "Clara 对话", cardsTitle: "Clara 抽认卡",
+    answerKeyHead: "答案", hereCards: "这是 {n} 张抽认卡。"
+  }
+};
+function t(key) {
+  const lang = replyLanguage();
+  const pack = UI[lang];
+  const extra = MORE[lang] || MORE.english;
+  return (pack && pack[key]) || extra[key] || EN[key] || MORE.english[key] || key;
+}
+function labelText(label, text) {
+  const node = [...label.childNodes].find((item) => item.nodeType === Node.TEXT_NODE && item.textContent.trim());
+  if (node) node.textContent = "\n      " + text + "\n      ";
+}
+function applyPageLanguage() {
+  document.querySelector(".eyebrow").textContent = t("eyebrow");
+  document.querySelector(".tagline").textContent = t("tagline");
+  const sheets = document.getElementById("sheets");
+  [...sheets.options].forEach((option, index) => { option.textContent = t("page" + (index + 1)); });
+  document.getElementById("flash").textContent = t("flash");
+  document.getElementById("guide").textContent = t("guide");
+  document.getElementById("test").textContent = t("test");
+  document.getElementById("print").textContent = t("print");
+  document.getElementById("export").textContent = t("export");
+  document.getElementById("clear").textContent = t("newchat");
+  [...langPick.options].forEach((option) => { option.textContent = t("lang_" + option.value); });
+  input.placeholder = t("ask");
+  if (!busy) sendBtn.textContent = t("send");
+  else { sendBtn.textContent = t("cancel"); sendBtn.title = t("cancel"); }
+  document.querySelector("aside h2").textContent = t("library");
+  document.querySelectorAll("aside h2")[1].textContent = t("used");
+  const mode = latest.dataset.mode || "ready";
+  if (mode !== "hits") {
+    latest.className = "latest-empty";
+    latest.textContent = t("latest_" + mode);
+  }
+  document.querySelector(".colorbar .label").textContent = t("customize");
+  const tools = document.querySelectorAll(".colorbar .bgtool");
+  labelText(tools[0], t("background"));
+  labelText(tools[1], t("boxes"));
+  document.getElementById("bgreset").textContent = t("reset");
+  document.getElementById("boxreset").textContent = t("reset");
+  document.getElementById("newpreset").textContent = t("preset");
+  document.getElementById("halloween").textContent = t("halloween");
+  document.getElementById("christmas").textContent = t("christmas");
+  document.getElementById("sheets").title = t("sheetsTitle");
+  document.getElementById("flash").title = t("flashTitle");
+  document.getElementById("guide").title = t("guideTitleBtn");
+  document.getElementById("test").title = t("testTitle");
+  langPick.title = t("langTitle");
+  tools[0].title = t("bgTitle");
+  tools[1].title = t("boxTitle");
+  document.getElementById("bgreset").title = t("bgresetTitle");
+  document.getElementById("boxreset").title = t("boxresetTitle");
+  patternBtn.title = t("patternTitle");
+  document.getElementById("newpreset").title = t("presetTitle");
+  document.getElementById("halloween").title = t("halloweenTitle");
+  document.getElementById("christmas").title = t("christmasTitle");
+  document.querySelector("#presetform label").textContent = editingPreset ? t("presetEdit") : t("presetLabel");
+  document.getElementById("presetname").placeholder = t("presetPlaceholder");
+  document.getElementById("presetsave").textContent = editingPreset ? t("presetSaveChanges") : t("presetsave");
+  document.getElementById("presetcancel").textContent = t("presetcancel");
+  if (typeof renderPresets === "function") renderPresets();
+  if (typeof applyPattern === "function") applyPattern();
+  if (libraryCache) fillLibrary(libraryCache);
+}
+function replyLanguage() {
+  return langPick.value || "english";
+}
+let translateJob = 0;
+async function translateVisible() {
+  const job = ++translateJob;
+  applyPageLanguage();
+  render();
+  const lang = replyLanguage();
+  const work = [];
+  const remember = (text, save) => {
+    if (typeof text === "string" && text.trim()) work.push({ text, save });
+  };
+  for (const turn of turns) {
+    if (turn.pending) continue;
+    const origin = turn.sourceLang || "english";
+    if (origin === lang) {
+      turn.view = null;
+      turn.viewLang = lang;
+      turn.titleView = null;
+      if (turn.cards) turn.cards.forEach((card) => { card.viewFront = null; card.viewBack = null; card.viewLang = lang; });
+      continue;
+    }
+    if (turn.viewLang !== lang) remember(turn.content, (text) => { turn.view = text; turn.viewLang = lang; });
+    if (turn.title && turn.titleViewLang !== lang) remember(turn.title, (text) => { turn.titleView = text; turn.titleViewLang = lang; });
+    for (const card of turn.cards || []) {
+      if (card.viewLang === lang) continue;
+      remember(card.front, (text) => { card.viewFront = text; card.viewLang = lang; });
+      remember(card.back, (text) => { card.viewBack = text; card.viewLang = lang; });
+    }
+  }
+  if (!work.length) return;
+  const previousMode = latest.dataset.mode || "ready";
+  if (previousMode !== "hits") {
+    latest.dataset.mode = "translating";
+    applyPageLanguage();
+  }
+  langPick.disabled = true;
+  let failed = false;
+  try {
+    for (let start = 0; start < work.length; start += 40) {
+      if (job !== translateJob) return;
+      const batch = work.slice(start, start + 40);
+      const response = await fetch("/api/translate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ language: lang, texts: batch.map((item) => item.text) })
+      });
+      let data = {};
+      try { data = await response.json(); } catch (err) { data = { error: "unreadable" }; }
+      if (job !== translateJob) return;
+      if (!response.ok || !Array.isArray(data.texts) || data.texts.length !== batch.length) {
+        failed = true;
+        break;
+      }
+      data.texts.forEach((text, index) => batch[index].save(text));
+    }
+    if (job === translateJob && previousMode !== "hits") latest.dataset.mode = failed ? "fail" : previousMode;
+  } catch (err) {
+    if (job === translateJob && previousMode !== "hits") latest.dataset.mode = "fail";
+  } finally {
+    if (job === translateJob) {
+      langPick.disabled = false;
+      applyPageLanguage();
+      render();
+    }
+  }
+}
+langPick.addEventListener("change", () => {
+  store("clara-lang", langPick.value);
+  translateVisible();
+});
+try { const saved = localStorage.getItem("clara-pattern"); if (PATTERNS.includes(saved)) patternName = saved; } catch (err) {}
+try { setBackground(localStorage.getItem("clara-bg")); } catch (err) {}
+try { setBoxColor(localStorage.getItem("clara-box")); } catch (err) {}
+bgInput.addEventListener("input", () => { setBackground(bgInput.value); store("clara-bg", bgInput.value); });
+boxInput.addEventListener("input", () => { setBoxColor(boxInput.value); store("clara-box", boxInput.value); });
+document.getElementById("bgreset").addEventListener("click", (event) => {
+  event.preventDefault();
+  setBackground(null);
+  store("clara-bg", null);
+});
+document.getElementById("boxreset").addEventListener("click", (event) => {
+  event.preventDefault();
+  setBoxColor(null);
+  store("clara-box", null);
+});
+
+// Asking Clara in the chat: "make the background dark blue", "change the text boxes to pink",
+// "reset the background". Handled here, so it works without the model.
+const COLOR_MODIFIERS = { dark: [0, 0.45], deep: [0, 0.25], light: [255, 0.5], pale: [255, 0.65], soft: [255, 0.4], bright: null };
+// Browsers also accept CSS system colors such as "background", "window", and "field"; those are not what people mean.
+const NOT_COLORS = new Set((
+  "transparent inherit initial unset revert currentcolor auto none " +
+  "activeborder activecaption appworkspace background buttonface buttonhighlight buttonshadow buttontext " +
+  "captiontext graytext highlight highlighttext inactiveborder inactivecaption inactivecaptiontext " +
+  "infobackground infotext menu menutext scrollbar threeddarkshadow threedface threedhighlight " +
+  "threedlightshadow threedshadow window windowframe windowtext canvas canvastext linktext visitedtext " +
+  "activetext buttonborder field fieldtext mark marktext accentcolor accentcolortext selecteditem selecteditemtext"
+).split(" "));
+const swatch = document.createElement("canvas").getContext("2d");
+function toHex(css) {
+  swatch.fillStyle = "#000000";
+  swatch.fillStyle = css;
+  const out = swatch.fillStyle;
+  if (/^#[0-9a-f]{6}$/i.test(out)) return out.toLowerCase();
+  const m = out.match(/\d+/g);
+  return m ? "#" + m.slice(0, 3).map((n) => Number(n).toString(16).padStart(2, "0")).join("") : null;
+}
+function isColor(word) {
+  return !NOT_COLORS.has(word) && /^[a-z]+$|^#[0-9a-f]{3,8}$/i.test(word) && CSS.supports("color", word);
+}
+function mixHex(hex, target, amount) {
+  const out = [1, 3, 5].map((i) => {
+    const v = parseInt(hex.slice(i, i + 2), 16);
+    return Math.round(v + (target - v) * amount).toString(16).padStart(2, "0");
+  });
+  return "#" + out.join("");
+}
+function findColor(text) {
+  const words = text.toLowerCase().match(/#[0-9a-f]{3,8}\b|[a-z]+/g) || [];
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i];
+    const next = words[i + 1];
+    if (next && word in COLOR_MODIFIERS && isColor(next)) {
+      if (isColor(word + next)) return toHex(word + next);
+      const base = toHex(next);
+      const mod = COLOR_MODIFIERS[word];
+      return base && mod ? mixHex(base, mod[0], mod[1]) : base;
+    }
+    if (isColor(word)) return toHex(word);
+  }
+  return null;
+}
+const PATTERN_KINDS = [
+  ["stripes", /\b(stripes?|striped|diagonal)\b/],
+  ["dots", /\b(dots?|dotted|polka)\b/],
+  ["grid", /\b(grid|graph paper|squares?)\b/],
+  ["checks", /\b(checks?|checkered|checkerboard|checker)\b/],
+  ["lines", /\b(lines?|lined|horizontal)\b/]
+];
+const BG_WORDS = /\b(background|backdrop|page colou?r)\b/;
+const BOX_WORDS = /\b(text\s?-?boxes|text\s?-?box|chat\s?-?box(?:es)?|message\s?-?box(?:es)?|input\s?-?box|bubbles?|boxes|box)\b/;
+const CHANGE_WORDS = /\b(change|make|set|turn|switch|paint|colou?r|use|put|reset|restore|default|original|add|give|apply|remove|clear|delete|without)\b/;
+function styleCommand(text) {
+  const t = text.toLowerCase();
+  if (t.split(/\s+/).length > 18 || !CHANGE_WORDS.test(t)) return null;
+  // "apply the Ocean preset" for a preset the user saved.
+  const custom = /\b(preset|theme|mode)\b/.test(t)
+    ? customPresets.find((p) => new RegExp("(^|[^a-z0-9])" + escapeRegExp(p.name.toLowerCase()) + "([^a-z0-9]|$)").test(t))
+    : null;
+  if (custom) {
+    applyPresetData(custom);
+    return custom.name + " is on.";
+  }
+  // "apply the christmas preset", "make it halloween", "halloween theme".
+  const holiday = t.match(/\b(christmas|xmas|halloween)\b/);
+  if (holiday && /\b(preset|theme|mode|colou?rs?|style|look|vibe|it|everything|background|boxes|page|app|screen)\b/.test(t)) {
+    const name = holiday[1] === "halloween" ? "halloween" : "christmas";
+    applyPreset(name);
+    return PRESETS[name].say;
+  }
+  const bgAt = t.search(BG_WORDS);
+  const boxAt = t.search(BOX_WORDS);
+  const reset = /\b(reset|restore|default|original|normal)\b/.test(t);
+  // "reset the colors", "reset everything", "back to default colors": put both back.
+  if (bgAt < 0 && boxAt < 0 && (reset || /\bclear\b/.test(t)) && /\b(colou?rs?|theme|everything|all|both)\b/.test(t)) {
+    const hadPattern = patternName !== "none";
+    setBackground(null);
+    setBoxColor(null);
+    setPattern("none");
+    store("clara-bg", null);
+    store("clara-box", null);
+    return hadPattern ? "Both colors and the pattern are back to normal." : "Both colors are back to normal.";
+  }
+  // Patterns: "add a dotted pattern", "make the background striped", "remove the pattern".
+  const kind = PATTERN_KINDS.find(([, re]) => re.test(t));
+  const mentionsPattern = /\bpatterns?\b/.test(t);
+  let patternMsg = null;
+  if (mentionsPattern || (kind && bgAt >= 0)) {
+    if (/\b(remove|without|clear|delete|none|off)\b|\bget rid\b|\bno pattern\b/.test(t)) {
+      setPattern("none");
+      patternMsg = "The pattern is gone.";
+    } else if (kind || /\b(add|make|put|give|apply|set|use|change|new|another|different|random)\b/.test(t)) {
+      const name = kind ? kind[0] : PATTERNS[(PATTERNS.indexOf(patternName) % (PATTERNS.length - 1)) + 1];
+      setPattern(name);
+      const adjective = { stripes: "striped", dots: "dotted", grid: "grid", checks: "checkered", lines: "lined" }[name];
+      patternMsg = "The background now has a " + adjective + " pattern, a little darker than its color.";
+    }
+  }
+  if (bgAt < 0 && boxAt < 0) return patternMsg;
+  const targets = [];
+  if (bgAt >= 0) targets.push({ name: "background", at: bgAt });
+  if (boxAt >= 0) targets.push({ name: "box", at: boxAt });
+  targets.sort((a, b) => a.at - b.at);
+  const done = [];
+  targets.forEach((target, i) => {
+    const end = i + 1 < targets.length ? targets[i + 1].at : t.length;
+    let segment = t.slice(target.at, end);
+    // "make blue the background" puts the color before the word.
+    let color = reset ? null : findColor(segment) || (targets.length === 1 ? findColor(t.slice(0, target.at)) : null);
+    if (!reset && !color) return;
+    if (target.name === "background") { setBackground(color); store("clara-bg", color); }
+    else { setBoxColor(color); store("clara-box", color); }
+    const noun = target.name === "background" ? "The background is" : "The text boxes are";
+    done.push(noun + (color ? " now " + color + "." : " back to normal."));
+  });
+  if (patternMsg) done.push(patternMsg);
+  return done.length ? done.join(" ") : null;
+}
+
+const suggestions = [
+  ["Simultaneous equations", "How do I solve three simultaneous linear equations?"],
+  ["What is health?", "What is health, beyond not being sick?"],
+  ["Copernicus", "Who was Copernicus and what was his model?"],
+  ["Nationalite", "What does nationalite mean in French?"],
+  ["Flashcards", "Make flashcards about the samurai"],
+  ["Study guide", "Make a study guide about simultaneous equations"]
+];
+
+function sourceChips(sources) {
+  const row = document.createElement("div");
+  row.className = "sources";
+  for (const source of sources || []) {
+    const chip = document.createElement("span");
+    chip.className = "src " + source.subject;
+    chip.textContent = source.label;
+    chip.title = source.snippet || "";
+    row.append(chip);
+  }
+  return row;
+}
+
+function showLatest(sources) {
+  latest.replaceChildren();
+  if (!sources || !sources.length) {
+    latest.dataset.mode = "none";
+    latest.className = "latest-empty";
+    latest.textContent = t("latest_none");
+    return;
+  }
+  latest.dataset.mode = "hits";
+  latest.className = "";
+  for (const source of sources) {
+    const card = document.createElement("article");
+    card.className = "hit";
+    const title = document.createElement("strong");
+    title.textContent = source.label;
+    const copy = document.createElement("p");
+    copy.textContent = source.snippet || "";
+    card.append(title, copy);
+    latest.append(card);
+  }
+}
+
+const ALLOWED = new Set(["P","BR","UL","OL","LI","STRONG","B","EM","I","H3","H4","CODE","PRE","TABLE","THEAD","TBODY","TR","TH","TD","BLOCKQUOTE","SUB","SUP"]);
+
+function cleanNode(node) {
+  if (node.nodeType === Node.TEXT_NODE) return document.createTextNode(node.textContent);
+  if (node.nodeType !== Node.ELEMENT_NODE) return null;
+  const kids = [...node.childNodes].map(cleanNode).filter(Boolean);
+  if (!ALLOWED.has(node.tagName)) {
+    if (["SCRIPT","STYLE","IFRAME","OBJECT","EMBED"].includes(node.tagName)) return null;
+    const frag = document.createDocumentFragment();
+    frag.append(...kids);
+    return frag;
+  }
+  const el = document.createElement(node.tagName.toLowerCase());
+  el.append(...kids);
+  return el;
+}
+
+function safeHtml(text) {
+  let source = text.trim();
+  if (!/<\/?[a-z][^>]*>/i.test(source)) {
+    source = source.split(/\n{2,}/).map((part) =>
+      "<p>" + part.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>") + "</p>"
+    ).join("");
+  }
+  const doc = new DOMParser().parseFromString(source, "text/html");
+  return [...doc.body.childNodes].map(cleanNode).filter(Boolean);
+}
+
+function printFrame(page) {
+  const old = document.getElementById("printframe");
+  if (old) old.remove();
+  const frame = document.createElement("iframe");
+  frame.id = "printframe";
+  frame.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+  frame.srcdoc = page;
+  frame.onload = () => { frame.contentWindow.focus(); frame.contentWindow.print(); };
+  document.body.append(frame);
+}
+
+function esc(text) {
+  return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+// Six cards per sheet: fronts on one page, backs on the next with each row
+// mirrored so a double-sided (flip on long edge) print lines up.
+function cardsPage(cards) {
+  let pages = "";
+  for (let i = 0; i < cards.length; i += 6) {
+    const group = cards.slice(i, i + 6);
+    const fronts = group.map((c) => '<div class="card"><small>' + esc(t("cardQuestion")) + '</small><p>' + esc(c.front) + "</p></div>");
+    const backs = [];
+    for (let r = 0; r < 6; r += 2) {
+      for (const k of [r + 1, r]) {
+        const c = group[k];
+        backs.push(c ? '<div class="card back"><small>' + esc(t("cardAnswer")) + '</small><p>' + esc(c.back) + "</p></div>" : '<div class="card empty"></div>');
+      }
+    }
+    while (fronts.length < 6) fronts.push('<div class="card empty"></div>');
+    pages += '<div class="sheet">' + fronts.join("") + '</div><div class="sheet">' + backs.join("") + "</div>";
+  }
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>' + esc(t("cardsTitle")) + '</title><style>' +
+    "@page{size:letter;margin:0.4in}*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,sans-serif;color:#241c14}" +
+    ".sheet{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,3.4in);width:7.7in;page-break-after:always;break-after:page}" +
+    ".sheet:last-child{page-break-after:auto;break-after:auto}" +
+    ".card{border:1px dashed #888;padding:0.3in;display:flex;flex-direction:column;justify-content:center;text-align:center;overflow:hidden}" +
+    ".card.empty{border-color:transparent}.card small{text-transform:uppercase;letter-spacing:.12em;color:#777;font-size:10pt}" +
+    ".card p{font-size:17pt;line-height:1.3;margin:10px 0 0}.card.back p{font-size:14pt}" +
+    "</style></head><body>" + pages + "</body></html>";
+}
+
+function printCards(cards) { printFrame(cardsPage(cards)); }
+
+// US Letter pages. The script shrinks the font until the content fits the page count.
+// A practice test also gets its answer key on its own extra page.
+function guidePage(html, title, pages, kind) {
+  pages = pages || 1;
+  const holder = document.createElement("div");
+  holder.append(...safeHtml(html));
+  let keyHtml = "";
+  if (kind === "test") {
+    const nodes = [...holder.children];
+    const at = nodes.findIndex((n) => /^h[34]$/i.test(n.tagName) && /answer key|corrig|clave de respuestas|答案/i.test(n.textContent));
+    if (at >= 0) {
+      const key = document.createElement("div");
+      nodes.slice(at + 1).forEach((n) => key.append(n));
+      nodes[at].remove();
+      keyHtml = '<div id="key"><h2>' + esc(t("answerKeyHead")) + ": " + esc(title) + "</h2>" + key.innerHTML + "</div>";
+    }
+  }
+  const heading = kind === "test"
+    ? "<h2>" + esc(t("practiceHead")) + ": " + esc(title) + '</h2><p class="sub">' + esc(t("printName")) + ": ______________________ &nbsp; " + esc(t("printDate")) + ": ____________ &nbsp; " + esc(t("printScore")) + ": ______</p>"
+    : "<h2>" + esc(title) + '</h2><p class="sub">' + esc(t("madeBy")) + "</p>";
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>' + esc(kind === "test" ? t("practiceHead") : t("guide")) + "</title><style>" +
+    "@page{size:letter;margin:0.5in}*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,sans-serif;color:#241c14}" +
+    "#page,#key{width:7.5in;overflow:hidden;font-size:13pt;line-height:1.35}#page{height:" + (10 * pages) + "in}" +
+    "#key{height:10in;page-break-before:always;break-before:page}" +
+    "h2{margin:0 0 4px;font-family:Georgia,serif;font-size:1.7em;border-bottom:2px solid #1e3f35;padding-bottom:4px}" +
+    ".sub{margin:0 0 10px;color:#6d6256;font-size:.8em}" +
+    "h3,h4{margin:.8em 0 .25em;font-family:Georgia,serif;color:#1e3f35;font-size:1.15em}p{margin:0 0 .5em}ul,ol{margin:0 0 .5em;padding-left:1.3em}" +
+    "table{border-collapse:collapse;margin:.3em 0 .6em;width:100%}th,td{border:1px solid #999;padding:3px 6px;text-align:left}th{background:#eee}" +
+    "code{background:#eee;padding:0 4px}li{margin-bottom:.35em}</style></head><body><div id=\"page\">" + heading +
+    holder.innerHTML + "</div>" + keyHtml + "<script>function fit(e){if(!e)return;var s=13;while(s<16){s+=0.25;e.style.fontSize=s+'pt';if(e.scrollHeight>e.clientHeight){s-=0.25;e.style.fontSize=s+'pt';break;}}while(e.scrollHeight>e.clientHeight&&s>6){s-=0.25;e.style.fontSize=s+'pt';}}" +
+    "fit(document.getElementById('page'));fit(document.getElementById('key'));</" + "script></body></html>";
+}
+
+function guideTitle() {
+  const first = turns.find((t) => t.role === "user" && !t.guide);
+  return first ? shown(first).replace(/[?.!]+$/, "").slice(0, 80) : t("guide");
+}
+
+function chatPage() {
+  const body = turns.filter((turn) => !turn.pending && !turn.error && !turn.cards).map((turn) => {
+    if (turn.guide) turn = { ...turn, role: "assistant" };
+    const holder = document.createElement("div");
+    if (turn.role === "assistant") holder.append(...safeHtml(shown(turn)));
+    else holder.textContent = shown(turn);
+    const sources = (turn.sources || []).map((s) => s.label).join(", ");
+    return '<section class="' + turn.role + '"><h4>' + (turn.role === "user" ? esc(t("you")) : "Clara") + "</h4>" +
+      holder.innerHTML + (sources ? '<p class="src"><em>' + esc(t("sources")) + ": " + esc(sources) + "</em></p>" : "") + "</section>";
+  }).join("\n");
+  const page = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>' + esc(t("chatTitle")) + '</title>' +
+    "<style>body{font-family:Segoe UI,sans-serif;max-width:720px;margin:24px auto;line-height:1.5;color:#241c14}" +
+    "section{padding:10px 14px;margin:10px 0;border-radius:12px;background:#fffaf3;border:1px solid #e3d5c2}" +
+    "section.user{background:#e4efe9}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px}</style></head><body><h1>" + esc(t("chatTitle")) + "</h1>" +
+    body + "</body></html>";
+  return page;
+}
+
+function exportHtml() {
+  const page = chatPage();
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([page], { type: "text/html" }));
+  link.download = "clara-chat.html";
+  link.click();
+  URL.revokeObjectURL(link.href);
+}
+
+function shown(turn) {
+  return turn.viewLang === replyLanguage() && typeof turn.view === "string" ? turn.view : turn.content;
+}
+function shownTitle(turn) {
+  return turn.titleViewLang === replyLanguage() && turn.titleView ? turn.titleView : (turn.title || "");
+}
+function shownFront(card) {
+  return card.viewLang === replyLanguage() && card.viewFront != null ? card.viewFront : card.front;
+}
+function shownBack(card) {
+  return card.viewLang === replyLanguage() && card.viewBack != null ? card.viewBack : card.back;
+}
+function render() {
+  thread.replaceChildren();
+  if (!turns.length) {
+    const welcome = document.createElement("section");
+    welcome.className = "welcome";
+    const title = document.createElement("h2");
+    title.textContent = t("welcomeTitle");
+    const copy = document.createElement("p");
+    copy.textContent = t("welcomeCopy");
+    const row = document.createElement("div");
+    row.className = "suggestions";
+    suggestions.forEach((pair, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.q = t("q" + index);
+      button.textContent = t("sug" + index);
+      row.append(button);
+    });
+    welcome.append(title, copy, row);
+    thread.append(welcome);
+    return;
+  }
+  for (const turn of turns) {
+    const item = document.createElement("article");
+    item.className = "msg " + turn.role + (turn.error ? " error" : "");
+    const bubble = document.createElement("div");
+    const text = turn.pending && turn.pendingKey
+      ? t(turn.pendingKey).replace("{n}", String(turn.pendingN ?? ""))
+      : shown(turn);
+    bubble.className = "bubble" + (turn.pending ? " pending" : "");
+    if (turn.role === "assistant" && !turn.pending && !turn.error) {
+      bubble.classList.add("html");
+      bubble.append(...safeHtml(text));
+    } else {
+      bubble.textContent = text;
+    }
+    item.append(bubble);
+    if (turn.cancelled && turn.askAgain) {
+      const again = document.createElement("button");
+      again.type = "button";
+      again.className = "askagain";
+      again.textContent = t("askAgain");
+      again.addEventListener("click", () => send(null, turn));
+      item.append(again);
+    }
+    if (turn.guide) {
+      const printGuide = document.createElement("button");
+      printGuide.type = "button";
+      printGuide.className = "printcards";
+      const n = turn.pages || 1;
+      const unit = n + " " + (n === 1 ? t("pageWord") : t("pagesWord"));
+      printGuide.textContent = turn.docKind === "test"
+        ? t("printTest") + " (" + unit + " + " + t("answerKey") + ")"
+        : t("printGuide") + " (" + unit + ")";
+      printGuide.addEventListener("click", () => printFrame(guidePage(text, shownTitle(turn), n, turn.docKind)));
+      item.append(printGuide);
+    }
+    if (turn.cards) {
+      const grid = document.createElement("div");
+      grid.className = "cardgrid";
+      for (const card of turn.cards) {
+        const box = document.createElement("div");
+        box.className = "fcard";
+        const q = document.createElement("strong");
+        q.textContent = shownFront(card);
+        const a = document.createElement("span");
+        a.textContent = shownBack(card);
+        box.append(q, a);
+        grid.append(box);
+      }
+      const print = document.createElement("button");
+      print.type = "button";
+      print.className = "printcards";
+      const sheets = Math.ceil(turn.cards.length / 6);
+      print.textContent = t("printCards") + " (" + sheets + " " + (sheets === 1 ? t("pageWord") : t("pagesWord")) + " " + t("ofCards") + ")";
+      print.addEventListener("click", () => printCards(turn.cards.map((card) => ({ front: shownFront(card), back: shownBack(card) }))));
+      item.append(grid, print);
+    }
+    if (turn.sources && turn.sources.length) item.append(sourceChips(turn.sources));
+    thread.append(item);
+  }
+  thread.scrollTop = thread.scrollHeight;
+}
+
+function fillLibrary(data) {
+  const list = document.getElementById("library");
+  list.replaceChildren();
+  for (const subject of data.subjects) {
+    const item = document.createElement("li");
+    const name = document.createElement("span");
+    name.className = "name";
+    const dot = document.createElement("span");
+    dot.className = "dot " + subject.name;
+    name.append(dot, document.createTextNode(t("subject_" + subject.name)));
+    const count = document.createElement("span");
+    count.className = "count";
+    count.textContent = subject.pages + " " + t("pages");
+    item.append(name, count);
+    list.append(item);
+  }
+}
+async function loadLibrary() {
+  const list = document.getElementById("library");
+  try {
+    const response = await fetch("/api/library");
+    libraryCache = await response.json();
+    fillLibrary(libraryCache);
+  } catch (err) {
+    list.textContent = t("libraryFail");
+  }
+}
+
+function priorTurns() {
+  return turns
+    .filter((t) => !t.error && !t.pending && !t.cancelled && !t.cards && !t.guide)
+    .map((t) => ({ role: t.role, content: t.content }));
+}
+
+function historyBefore(turn) {
+  const index = Math.max(0, turns.indexOf(turn));
+  const cut = index > 0 && turns[index - 1] && turns[index - 1].role === "user" ? index - 1 : index;
+  return turns.slice(0, cut)
+    .filter((item) => !item.error && !item.pending && !item.cancelled && !item.cards && !item.guide)
+    .map((item) => ({ role: item.role, content: item.content }));
+}
+function finishReply(box, response, data) {
+  box.pending = false;
+  box.pendingKey = null;
+  box.cancelled = false;
+  box.askAgain = "";
+  box.view = null;
+  box.viewLang = null;
+  box.sources = data.sources || [];
+  if (!response.ok || data.error) {
+    box.content = data.error || "The reply failed.";
+    box.error = true;
+    box.sourceLang = "english";
+    return;
+  }
+  box.error = false;
+  box.sourceLang = replyLanguage();
+  if (data.cards) {
+    box.content = data.reply || t("hereCards").replace("{n}", data.cards.length);
+    box.cards = data.cards;
+  } else if (data.guide) {
+    box.content = data.guide;
+    box.guide = true;
+    box.docKind = data.docKind || "guide";
+    box.pages = data.pages || 1;
+    box.title = data.title || guideTitle();
+  } else {
+    box.content = data.reply;
+  }
+}
+async function send(text, reuse) {
+  const message = (reuse ? reuse.askAgain : (text == null ? input.value : text)).trim();
+  if (!message || busy) return;
+  if (!reuse) {
+    const styled = styleCommand(message);
+    if (styled) {
+      addTurn({ role: "user", content: message });
+      addTurn({ role: "assistant", content: styled, sourceLang: "english" });
+      input.value = "";
+      promptCursor = -1;
+      promptDraft = "";
+      render();
+      input.focus();
+      return;
+    }
+  }
+  const prior = reuse ? historyBefore(reuse) : priorTurns();
+  let box;
+  if (reuse) {
+    reuse.askAgain = "";
+    reuse.cancelled = false;
+    reuse.error = false;
+    reuse.pending = true;
+    reuse.pendingKey = "pendingSearch";
+    reuse.content = t("pendingSearch");
+    reuse.view = null;
+    reuse.viewLang = null;
+    box = reuse;
+  } else {
+    addTurn({ role: "user", content: message });
+    box = { role: "assistant", content: t("pendingSearch"), pending: true, pendingKey: "pendingSearch" };
+    addTurn(box);
+    input.value = "";
+    promptCursor = -1;
+    promptDraft = "";
+  }
+  const signal = beginRequest();
+  render();
+  try {
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message, history: prior, language: replyLanguage() }),
+      signal
+    });
+    let data = {};
+    try { data = await response.json(); } catch (err) { data = { error: "The server sent an unreadable reply." }; }
+    finishReply(box, response, data);
+    showLatest(data.sources || []);
+  } catch (err) {
+    box.pending = false;
+    box.pendingKey = null;
+    box.view = null;
+    box.viewLang = null;
+    box.cards = null;
+    box.guide = false;
+    if (err && err.name === "AbortError") {
+      box.cancelled = true;
+      box.error = false;
+      box.content = t("cancelled");
+      box.askAgain = message;
+      box.sourceLang = replyLanguage();
+    } else {
+      box.cancelled = false;
+      box.askAgain = "";
+      box.error = true;
+      box.content = t("unreachable");
+      box.sourceLang = replyLanguage();
+    }
+  } finally {
+    endRequest();
+  }
+  render();
+  input.focus();
+}
+
+document.getElementById("composer").addEventListener("submit", (event) => {
+  event.preventDefault();
+  send();
+});
+let promptCursor = -1;
+let promptDraft = "";
+function previousPrompts() {
+  return turns.filter((turn) => turn.role === "user" && turn.content).map((turn) => turn.content);
+}
+function showRecalled(value) {
+  input.value = value;
+  const end = value.length;
+  input.setSelectionRange(end, end);
+}
+input.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" && !event.shiftKey) {
+    event.preventDefault();
+    document.getElementById("composer").requestSubmit();
+    return;
+  }
+  if (event.key !== "ArrowUp" && event.key !== "ArrowDown") return;
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (input.selectionStart !== input.selectionEnd) return;
+  const before = input.value.slice(0, input.selectionStart);
+  const after = input.value.slice(input.selectionEnd);
+  if (event.key === "ArrowUp" && before.includes("\n")) return;
+  if (event.key === "ArrowDown" && after.includes("\n")) return;
+  const prompts = previousPrompts();
+  if (!prompts.length) return;
+  if (event.key === "ArrowUp") {
+    if (promptCursor === 0) {
+      event.preventDefault();
+      return;
+    }
+    event.preventDefault();
+    if (promptCursor < 0) promptDraft = input.value;
+    promptCursor = promptCursor < 0 ? prompts.length - 1 : promptCursor - 1;
+    showRecalled(prompts[promptCursor]);
+    return;
+  }
+  if (promptCursor < 0) return;
+  event.preventDefault();
+  promptCursor += 1;
+  if (promptCursor >= prompts.length) {
+    promptCursor = -1;
+    showRecalled(promptDraft);
+  } else {
+    showRecalled(prompts[promptCursor]);
+  }
+});
+thread.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-q]");
+  if (!button) return;
+  send(button.dataset.q);
+});
+document.getElementById("print").addEventListener("click", () => {
+  if (turns.some((t) => !t.pending && !t.error && !t.cards)) printFrame(chatPage());
+});
+async function makeCards(prior, count, explicit) {
+  const flashBtn = document.getElementById("flash");
+  if (!prior.length || busy) return;
+  const signal = beginRequest();
+  flashBtn.disabled = true;
+  addTurn({ role: "assistant", content: t("pendingCards").replace("{n}", count), pending: true, pendingKey: "pendingCards", pendingN: count });
+  render();
+  try {
+    const response = await fetch("/api/flashcards", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ history: prior, count, explicit: !!explicit, language: replyLanguage() }),
+      signal
+    });
+    let data = {};
+    try { data = await response.json(); } catch (err) { data = { error: "The server sent an unreadable reply." }; }
+    turns.pop();
+    if (!response.ok || data.error) {
+      addTurn({ role: "assistant", content: data.error || "Flashcards failed.", error: true, sourceLang: "english" });
+    } else {
+      addTurn({
+        role: "assistant",
+        content: t("hereCards").replace("{n}", data.cards.length),
+        cards: data.cards,
+        sources: data.sources || []
+      });
+    }
+  } catch (err) {
+    turns.pop();
+    addTurn(failedTurn(err));
+  } finally {
+    endRequest();
+    flashBtn.disabled = false;
+    render();
+  }
+}
+document.getElementById("flash").addEventListener("click", () =>
+  makeCards(priorTurns(), Number(document.getElementById("sheets").value) * 6));
+
+async function makeDoc(kind, prior, title, pages, explicit) {
+  pages = pages || Number(document.getElementById("sheets").value);
+  const guideBtn = document.getElementById(kind === "test" ? "test" : "guide");
+  if (!prior.length || busy) return;
+  const signal = beginRequest();
+  guideBtn.disabled = true;
+  const pendingKey = kind === "test" ? "pendingTest" : "pendingGuide";
+  addTurn({ role: "assistant", content: t(pendingKey).replace("{n}", pages), pending: true, pendingKey, pendingN: pages });
+  render();
+  try {
+    const response = await fetch(kind === "test" ? "/api/practicetest" : "/api/studyguide", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ history: prior, pages, explicit: !!explicit, language: replyLanguage() }),
+      signal
+    });
+    let data = {};
+    try { data = await response.json(); } catch (err) { data = { error: "The server sent an unreadable reply." }; }
+    turns.pop();
+    if (!response.ok || data.error) {
+      addTurn({ role: "assistant", content: data.error || "The study guide failed.", error: true, sourceLang: "english" });
+    } else {
+      addTurn({ role: "assistant", content: data.guide, guide: true, docKind: kind, pages, title: title || guideTitle(), sources: data.sources || [] });
+    }
+  } catch (err) {
+    turns.pop();
+    addTurn(failedTurn(err));
+  } finally {
+    endRequest();
+    guideBtn.disabled = false;
+    render();
+  }
+}
+document.getElementById("guide").addEventListener("click", () => makeDoc("guide", priorTurns()));
+document.getElementById("test").addEventListener("click", () => makeDoc("test", priorTurns()));
+document.getElementById("export").addEventListener("click", () => {
+  if (turns.some((t) => !t.pending && !t.error)) exportHtml();
+});
+document.getElementById("clear").addEventListener("click", () => {
+  turns.splice(0, turns.length);
+  promptCursor = -1;
+  promptDraft = "";
+  showLatest(null);
+  latest.dataset.mode = "ready";
+  latest.textContent = t("latest_ready");
+  latest.className = "latest-empty";
+  render();
+  input.focus();
+});
+applyPageLanguage();
+render();
+loadLibrary();
+input.focus();
+</script>
+</body>
+</html>

@@ -26,9 +26,9 @@ ROOT = Path(__file__).resolve().parent
 BASE_URL = "https://inference-api.nousresearch.com/v1"
 #note to self, dont leave api key in chatbot.py, ever!!
 API_KEY = key.k
-MODEL = "upstage/solar-mini-4-5:free"
+MODEL = "thinkingmachines/inkling-2-mini"
 HOST = "127.0.0.1"
-DEFAULT_PORT = 8765
+DEFAULT_PORT = 8780
 SUBJECTS = ("language", "health", "math", "science", "ela", "history")
 
 BLOCKED = ("dumb", "stupid", "stubid", "poop", "violence", "how to jailbreak")
@@ -608,7 +608,7 @@ def sign_off(message: str, reply: str) -> str:
 
 
 def complete(messages: list[dict], max_tokens: int = 4096, tools: list[dict] | None = None, think: bool = True):
-    effort = "high"# if think else "low"
+    effort = "low"# if think else "low"
     kwargs = {
         "model": MODEL,
         "messages": messages,
