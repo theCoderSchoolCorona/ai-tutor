@@ -28,7 +28,7 @@ BASE_URL = "https://inference-api.nousresearch.com/v1"
 #note to self, dont leave api key in chatbot.py, ever!!
 API_KEY = key.k
 MODEL = "thinkingmachines/inkling-2-mini"
-HOST = "127.0.0.1"
+HOST = "0.0.0.0"
 DEFAULT_PORT = 8780
 SUBJECTS = ("language", "health", "math", "science", "ela", "history")
 
